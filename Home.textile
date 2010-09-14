@@ -1,1 +1,1 @@
-The "User Wiki":http://appleseedhq.net/wiki/user-wiki and "Development Wiki":http://appleseedhq.net/wiki/dev-wiki are hosted on "http://appleseedhq.net/":http://appleseedhq.net/.
+Welcome to the appleseed wiki!
