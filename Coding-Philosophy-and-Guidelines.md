@@ -16,7 +16,7 @@ This document summarizes the coding guidelines in appleseed. This is a perpetual
 
 * Know when to **[break these rules](/stuff/bird-breaking-the-rules.png)**. Software development cannot be reduced to a strict set of rules. Be measured and reasonable.
 
-### Naming conventions
+### Naming Conventions
 
 * Namespaces: a single (preferably short) word in lower case
   - excepted for namespaces hiding implementation details in header files: in this case, add a `_impl` suffix: `namespace thread_impl`
@@ -72,7 +72,7 @@ You will need to include `foundation/platform/compiler.h` to make sure `OVERRIDE
 * Comments on their own lines start with a capital letter and end with a period.
 * Comments on the same line as code start with a lower case letter and don't end with a period.
 
-### Code examples
+### Code Examples
 
 ~~~
 // This function foo is as weird as it is useless.
