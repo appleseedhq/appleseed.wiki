@@ -38,7 +38,7 @@ This document summarizes the coding guidelines in appleseed. This is a perpetual
 
 ### Spacing
 
-* Operators + - * / % = == != < > <= >=
+* Operators `+` `-` `*` `/` `%` `=` `==` `!=` `<` `>` `<=` `>=`
   - surrounded by spaces
   - excepted after 'operator' keyword
 * References and pointers: `int& x`, `int* p`
