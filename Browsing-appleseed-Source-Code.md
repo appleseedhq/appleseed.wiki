@@ -1,5 +1,5 @@
 The Woboq code browser is very nice to read code because it has full cross-referencing:
-http://code.woboq.org/appleseed/appleseed/
+http://code.woboq.org/appleseed/appleseed/.
 
 ## Top-level Libraries
 
