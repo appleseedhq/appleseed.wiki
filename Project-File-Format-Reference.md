@@ -185,6 +185,15 @@ There may be zero, one or many `<assembly>` elements inside a `<scene>` or `<ass
 | Element                 | Description                                         |
 | :---------------------- | :-------------------------------------------------- |
 | `bsdf`                  | Add a new BSDF to the assembly.                     |
+| `color`                 | Add a new color to the assembly.                    |
+| `edf`                   | Add a new EDF to the assembly.                      |
+| `light`                 | Add a new non-physical light to the assembly.       |
+| `material`              | Add a new material to the assembly.                 |
+| `object`                | Add a new geometric object to the assembly.         |
+| `object_instance`       | Instantiate an existing geometric object.           |
+| `surface_shader`        | Add a new surface shader to the assembly.           |
+| `texture`               | Add a new texture to the assembly.                  |
+| `texture_instance`      | Instantiate an existing texture.                    |
 
 <a name="annexes"/>
 ### 5. Annexes
