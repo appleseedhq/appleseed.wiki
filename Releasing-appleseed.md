@@ -2,8 +2,8 @@ This page will guide you through the process of preparing and releasing a new bu
 
 ### Preparation
 
-* Make sure all local changes are **committed** and **pushed** to GitHub.
 * **Make sure that QMC sampling is disabled!**
+* Make sure all local changes are committed and pushed to GitHub.
 * Make sure the contents of the `sandbox/extras/` folder is up-to-date (Blenderseed, mayaseed, etc.).
 
 ### Tagging
@@ -33,7 +33,7 @@ On each supported platform:
 2. Run appleseed.cli with the `-v` command line option and check the version information that get printed.
 3. Start appleseed.studio and:
    1. Check the version information in the About window.
-   2. Run all unit tests and check that they all pass.
+   2. Make sure all unit tests pass.
    3. Render the built-in Cornell Box project.
    4. Check that there is no warning or error messages in the Log panel.
 
