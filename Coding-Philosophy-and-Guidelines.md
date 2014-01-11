@@ -1,6 +1,6 @@
 This document summarizes the coding guidelines in appleseed. This is a perpetual work in progress.
 
-## Philosophy
+### Philosophy
 
 * We believe in **[collective code ownership](http://www.extremeprogramming.org/rules/collective.html)**. All the code belongs to everyone. Feel free to fix or improve any part of the code.
 
@@ -16,7 +16,7 @@ This document summarizes the coding guidelines in appleseed. This is a perpetual
 
 * Know when to **[break these rules](/stuff/bird-breaking-the-rules.png)**. Software development cannot be reduced to a strict set of rules. Be measured and reasonable.
 
-## Naming conventions
+### Naming conventions
 
 * Namespaces: a single (preferably short) word in lower case
   - excepted for namespaces hiding implementation details in header files: in this case, add a `_impl` suffix: `namespace thread_impl`
@@ -28,15 +28,15 @@ This document summarizes the coding guidelines in appleseed. This is a perpetual
     - excepted in the following classes: `foundation::Vector`, `foundation::Matrix`, `foundation::Color` and `foundation::AABB`
     - excepted for private implementation (`impl`)
 
-## Formatting
+### Formatting
 
-### Indentation
+#### Indentation
 
 * Tab size 4, indent 4, tabs as spaces
 * Curly braces on their own line
 * Keywords public, protected and private indented with two spaces
 
-### Spacing
+#### Spacing
 
 * Operators `+` `-` `*` `/` `%` `=` `==` `!=` `<` `>` `<=` `>=`
   - surrounded by spaces
@@ -47,32 +47,32 @@ This document summarizes the coding guidelines in appleseed. This is a perpetual
 * No space before commas, one space after commas
 * During definition, `template <...>` statements go on their one line
 
-## Style
+### Style
 
-### Usage of `struct` and `class`
+#### Usage of `struct` and `class`
 
 Use `struct` only for trivial classes, otherwise stick to `class`, even if all members are public. The goal is to simplify forward declarations, where it is mandatory to use the same keyword (`struct` or `class`) as in the definition.
 
-### `inline` keyword
+#### `inline` keyword
 
 In general, don't *declare* functions/methods inline, but *define* them as inline.
 
-### `const` keyword
+#### `const` keyword
 
 Use `const` copiously. Everything that can be `const` should be `const`, including integral parameters of functions and methods.
 
-### `override` keyword
+#### `override` keyword
 
 Just like `const`, use `OVERRIDE` (our portable version of C++11's [`override`](http://en.wikipedia.org/wiki/C%2B%2B11#Explicit_overrides_and_final)) every time it makes sense.
 
 You will need to include `foundation/platform/compiler.h` to make sure `OVERRIDE` is properly defined on all platforms.
 
-### Comments
+#### Comments
 
 * Comments on their own lines start with a capital letter and end with a period.
 * Comments on the same line as code start with a lower case letter and don't end with a period.
 
-## Code examples
+### Code examples
 
 ~~~
 // This function foo is as weird as it is useless.
@@ -83,6 +83,6 @@ inline void foo(void* ptr, const size_t size)
 }
 ~~~
 
-## User Interfaces
+### User Interfaces
 
 As far as possible, we are following [Apple Human Interface Guidelines](https://developer.apple.com/library/mac/documentation/userexperience/conceptual/applehiguidelines/).
