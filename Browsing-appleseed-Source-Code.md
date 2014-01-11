@@ -25,13 +25,10 @@ intersection subsystem, built on top of the generic BVH code and relying on the 
 * [`appleseed/renderer/kernel/rendering/final/uniformpixelrenderer.cpp`](https://github.com/appleseedhq/appleseed/blob/master/src/appleseed/renderer/kernel/rendering/final/uniformpixelrenderer.cpp): the code that renders a single pixel (uniform, non-adaptive sampling).
 * [`appleseed/renderer/kernel/rendering/final/adaptivepixelrenderer.cpp`](https://github.com/appleseedhq/appleseed/blob/master/src/appleseed/renderer/kernel/rendering/final/adaptivepixelrenderer.cpp): the adaptive version.
 
-## appleseed.cli
+## Applications
 
 * [`appleseed.cli/main.cpp`](https://github.com/appleseedhq/appleseed/blob/936738c559c83fc08de4a5c7956ad194ad4a01b2/src/appleseed.cli/main.cpp#L746): entry point of appleseed.cli, the command line interface of appleseed.
 * [`appleseed.cli/main.cpp`](https://github.com/appleseedhq/appleseed/blob/936738c559c83fc08de4a5c7956ad194ad4a01b2/src/appleseed.cli/main.cpp#L592): function that renders a project file in appleseed.cli.
-
-## appleseed.studio
-
 * [`appleseed.studio/main/main.cpp`](https://github.com/appleseedhq/appleseed/blob/cee0efd5e94dfda7c82e13dd54118131642a2e9d/src/appleseed.studio/main/main.cpp#L219): entry point of appleseed.studio, the graphical user interface of appleseed.
 
 ## Hot Spots
