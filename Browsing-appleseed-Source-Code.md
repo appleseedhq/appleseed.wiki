@@ -3,13 +3,11 @@ http://code.woboq.org/appleseed/appleseed/.
 
 ## Top-level Libraries
 
-`src/appleseed/foundation/*`: base code, utilities, etc. Not specific to rendering:
+* `src/appleseed/foundation/*`: base code, utilities, etc. Not specific to rendering:
 https://github.com/appleseedhq/appleseed/tree/master/src/appleseed/foundation
-
-`src/appleseed/renderer/*`: the entire renderer is there:
+* `src/appleseed/renderer/*`: the entire renderer is there:
 https://github.com/appleseedhq/appleseed/tree/master/src/appleseed/renderer
-
-`src/appleseed/main/*`: the entry point of the shared library / DLL:
+* `src/appleseed/main/*`: the entry point of the shared library / DLL:
 https://github.com/appleseedhq/appleseed/tree/master/src/appleseed/main
 
 ## Foundation Code
