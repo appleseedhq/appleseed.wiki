@@ -119,7 +119,3 @@ In case you want to use a specific version of Qt, replace the first line with
 cmake -DBOOST_ROOT=<absolute-path-to-boost>
       -DQT_QMAKE_EXECUTABLE=<absolute-path-to-qmake-executable> ../src
 ~~~
-
-### Testing appleseed
-
-You can now proceed to the [Quick Start](/documentation/quickstart) guide and give your build of appleseed a spin (you can skip the installation part obviously).
