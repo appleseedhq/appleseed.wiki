@@ -3,14 +3,14 @@ Welcome to the appleseed wiki. You will find here everything you need in order t
 ## Developers documentation
 
 * [[Building appleseed]]
-* [[Browsing appleseed source code]]
-* [[Coding philosophy and guidelines]]
+* [[Browsing appleseed Source Code]]
+* [[Coding Philosophy and Guidelines]]
 
 ## Reference documentation
 
-* [[Project file format reference]]
+* [[Project File Format Reference]]
 
 ## Internal documentation
 
-* [[Version numbering scheme]]
+* [[Version Numbering Scheme]]
 * [[Releasing appleseed]]
