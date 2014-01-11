@@ -2,7 +2,7 @@ Welcome to the appleseed wiki. You will find here everything you need in order t
 
 ### External links
 
-* [Home Site](http://appleseedhq.net/)
+* [appleseedhq website](http://appleseedhq.net/)
 * [Twitter account](https://twitter.com/appleseedhq)
 * [Vimeo account](https://vimeo.com/appleseedhq)
 * [Ohloh account](https://www.ohloh.net/p/appleseedhq)
