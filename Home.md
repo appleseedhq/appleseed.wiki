@@ -2,11 +2,11 @@ Welcome to the appleseed wiki. You will find here everything you need in order t
 
 ### External links
 
-* [Home website](http://appleseedhq.net/)
-* [Twitter account](https://twitter.com/appleseedhq)
-* [Vimeo account](https://vimeo.com/appleseedhq)
-* [Ohloh account](https://www.ohloh.net/p/appleseedhq)
-* [Woboq account](http://code.woboq.org/appleseed/appleseed/)
+* [Home Website](http://appleseedhq.net/)
+* [Twitter Account](https://twitter.com/appleseedhq)
+* [Vimeo Account](https://vimeo.com/appleseedhq)
+* [Ohloh Account](https://www.ohloh.net/p/appleseedhq)
+* [Woboq Account](http://code.woboq.org/appleseed/appleseed/)
 
 ### Developers documentation
 
