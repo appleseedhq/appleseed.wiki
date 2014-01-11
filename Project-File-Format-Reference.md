@@ -69,12 +69,25 @@ For instance, if a BSDF located in an assembly references a color (by name), a c
 ### 3. Concepts
 
 #### 3.1. Assemblies
+
 An assembly is a part of a scene. It can either be fully self-contained, or it can reference elements from the parent scene, but in no circumstances can an assembly reference elements from another assembly.
 
 Assemblies can be loaded on-demand by the renderer (lazy loading). They can also be unloaded (“flushed”) during rendering to free some memory. Finally, an assembly can be rotated, translated or scaled during rendering, at virtually no cost (but rendering will be started again from scratch).
 
 Assemblies can also be instantiated multiple times: that is, an assembly can be replicated many times in the scene with a minimal impact on memory usage.
 Assemblies are a relatively heavyweight primitive and should be used sparsely (TODO: measure the real cost of assemblies).
+
+#### 3.2. Objects
+
+An object is a geometric entity: it defines a shape and assigns materials to it.
+
+All objects of an assembly are loaded when the assembly is loaded. Individual objects cannot be unloaded. Objects can be instantiated but there is no memory advantage in doing so (objects’ geometry is replicated).
+
+#### 3.3. Instances
+
+appleseed distinguishes entities and entity instances. For instance, objects, assemblies and textures are entities. They cannot be used or referenced directly: they must be instantiated first. Instantiating an entity usually means placing it in the scene (defining its position, orientation and scale) and often allows setting additional parameters on the instance.
+
+The sections 4.2.1 (assembly instances), 4.2.1.7 (object instances) and 4.2.8 (texture instances) detail which additional parameters can be set on those particular instance types.
 
 <a name="file-structure"/>
 ### 4. File Structure
