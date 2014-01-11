@@ -1,10 +1,10 @@
 This page will guide you through the steps required to build appleseed on Linux.
 
-## Installing Qt (4.7 or later)
+### Installing Qt (4.7 or later)
 
 Download the Qt development environment from [qt-project.org/downloads](http://qt-project.org/downloads) and install it on your system.
 
-## Downloading and building the Boost C++ libraries (1.47.0 or later)
+### Downloading and building the Boost C++ libraries (1.47.0 or later)
 
 By default, appleseed is configured to link against a static build of Boost C++ libraries. If you have the Boost libraries already installed on your system, it's most likely as shared (dynamic) libraries.
 
@@ -23,13 +23,13 @@ by
 cmake -DUSE_STATIC_BOOST=OFF ../src
 ~~~
 
-## **New**: Using external libraries
+### **New**: Using external libraries
 
 Est from Jupiter Jazz has improved the build system to allow using the libraries installed in the system rather than the ones that ship with appleseed. Here is some guidance from Est:
 
 > I use cmake-gui to set options and paths. I check `USE_EXTERNAL_ALEMBIC` and `USE_EXTERNAL_PNG`. I also uncheck `USE_STATIC_BOOST` as I use dynamic boost libs. After that, I press Configure, set the paths to Alembic, libpng and other dependencies if needed. Lastly I press Generate and build as usual.
 
-## Building zlib
+### Building zlib
 
 zlib sources are included in the appleseed repository in `src/zlib/`.
 
@@ -42,7 +42,7 @@ cp libz.a ../../build/linux-gcc4/zlib/
 make clean
 ~~~
 
-## Building libpng
+### Building libpng
 
 libpng sources are included in the appleseed repository in `src/libpng/`.
 
@@ -56,7 +56,7 @@ cp libpng15.a ../../build/linux-gcc4/libpng/libpng.a
 
 Don't do `make clean` at the end since this would delete `pnglibconf.h` which is required by `png.h`.
 
-## Building OpenEXR
+### Building OpenEXR
 
 OpenEXR sources are included in the appleseed repository in `src/openexr/`.
 
@@ -70,7 +70,7 @@ cp lib/*.a ../../build/linux-gcc4/openexr/
 make clean
 ~~~
 
-## Building HDF5
+### Building HDF5
 
 HDF5 sources are included in the appleseed repository in `src/hdf5/`.
 
@@ -82,7 +82,7 @@ cmake -DCMAKE_C_FLAGS="-fPIC" -DHDF5_BUILD_HL_LIB=1
 make
 ~~~
 
-## Building Alembic
+### Building Alembic
 
 Alembic sources are included in the appleseed repository in `src/alembic/`.
 
@@ -93,7 +93,7 @@ cmake -DCMAKE_CXX_FLAGS="-fPIC" -DBOOST_ROOT=<absolute-path-to-boost> ..
 make
 ~~~
 
-## Building Xerces-C++
+### Building Xerces-C++
 
 Xerces-C++ sources are included in the appleseed repository in `src/xerces-c/`.
 
@@ -106,7 +106,7 @@ cp src/.libs/libxerces-c.a ../../build/linux-gcc4/xerces-c/
 make clean
 ~~~
 
-## Building appleseed
+### Building appleseed
 
 Open a terminal in the `build/` directory of your appleseed installation and type:
 ~~~
@@ -120,6 +120,6 @@ cmake -DBOOST_ROOT=<absolute-path-to-boost>
       -DQT_QMAKE_EXECUTABLE=<absolute-path-to-qmake-executable> ../src
 ~~~
 
-## Testing appleseed
+### Testing appleseed
 
 You can now proceed to the [Quick Start](/documentation/quickstart) guide and give your build of appleseed a spin (you can skip the installation part obviously).
