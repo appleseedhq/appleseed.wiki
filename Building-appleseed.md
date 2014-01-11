@@ -1,6 +1,6 @@
 This page will guide you through the process of building appleseed from scratch.
 
-### Required tools
+### Required Tools
 
 Regardless on the platform you are using, you will need the following tools:
 * [Git](http://git-scm.com/). On Windows, we recommend [SourceTree](http://www.sourcetreeapp.com/) or [Git Extensions](https://code.google.com/p/gitextensions/).
@@ -8,7 +8,7 @@ Regardless on the platform you are using, you will need the following tools:
 
 Important: make sure Git is in the path as it is used by our CMake-based build system.
 
-### Getting the source code
+### Getting the Source Code
 
 You need to clone the appleseed repository. On any platform, just type:
 ~~~
@@ -17,7 +17,7 @@ git clone git://github.com/appleseedhq/appleseed.git
 
 This will put everything inside an `appleseed/` directory.
 
-### Building appleseed and its dependencies
+### Building appleseed and its Dependencies
 
 * [[Building appleseed on Windows]]
 * [[Building appleseed on Linux]]
