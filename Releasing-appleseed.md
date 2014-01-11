@@ -29,7 +29,7 @@ On each supported platform:
 
 ### Testing
 
-1. Unzip the package file to `archives/releases/<VERSION>-<MATURITY>/`.
+1. Unzip the package file somewhere.
 2. Run appleseed.cli with the `-v` command line option and check the version information that get printed.
 3. Start appleseed.studio and:
    1. Check the version information in the About window.
