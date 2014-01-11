@@ -43,8 +43,38 @@ Traditionally, appleseed project files use the `.appleseed` extension.
 <a name="conventions"/>
 ### 2. Conventions
 
+#### 2.1. Coordinate System
+
+appleseed uses a right-handed coordinate system, where X+ (positive X axis) points to the right, Y+ points upward and Z+ points out of the screen, toward the viewer.
+
+#### 2.2. Units
+
+appleseed is not tied to the use of particular units (e.g. for distance). Any unit (like meters or inches) may be used as long as it is used consistently for the whole scene and all other measures (e.g. radiance) are scaled appropriately.
+
+#### 2.3. Identifiers
+
+Identifiers, such as entity names, are user-defined strings assigned to entities in order to uniquely identify them within a scene and allow entities to reference each other.
+
+Identifiers can use any characters that is allowed by the XML standard, including spaces. Identifiers are case-sensitive: “bunny” and “Bunny” are considered distinct identifiers.
+
+#### 2.4. Scopes
+
+A scope is a context in which an entity can be defined and used. The scene defines a scope, and each assembly defines its own distinct scope.
+
+When an entity A references another entity B, the referenced entity B is first searched in the same scope as entity A, then in the immediately parent scope, then in the next parent scope, etc.
+
+For instance, if a BSDF located in an assembly references a color (by name), a color with this name will be first searched in the scope of the assembly containing the BSDF. If a color with this name is found in this scope, it will be bound to the BSDF. Otherwise, it will be searched in the parent scope, in this case the scope of the scene. If one is found there, it will be bound to the BSDF, otherwise an error will be emitted and rendering will stop since there is no other scope to look for the color.
+
 <a name="concepts"/>
 ### 3. Concepts
+
+#### 3.1. Assemblies
+An assembly is a part of a scene. It can either be fully self-contained, or it can reference elements from the parent scene, but in no circumstances can an assembly reference elements from another assembly.
+
+Assemblies can be loaded on-demand by the renderer (lazy loading). They can also be unloaded (“flushed”) during rendering to free some memory. Finally, an assembly can be rotated, translated or scaled during rendering, at virtually no cost (but rendering will be started again from scratch).
+
+Assemblies can also be instantiated multiple times: that is, an assembly can be replicated many times in the scene with a minimal impact on memory usage.
+Assemblies are a relatively heavyweight primitive and should be used sparsely (TODO: measure the real cost of assemblies).
 
 <a name="file-structure"/>
 ### 4. File Structure
