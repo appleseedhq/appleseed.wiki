@@ -89,6 +89,21 @@ appleseed distinguishes entities and entity instances. For instance, objects, as
 
 The sections 4.2.1 (assembly instances), 4.2.1.7 (object instances) and 4.2.8 (texture instances) detail which additional parameters can be set on those particular instance types.
 
+#### 3.4. The Material Model
+
+In appleseed, the appearance of objects is defined by materials. A material is a collection of entities defining its light reflection, light emission and shading properties.
+
+The principal characteristic of a material is its appearance when lit by an exterior light source, that is how it reflects (for opaque materials) or transmits (for transparent materials) the incoming light. In appleseed, the reflection/transmission properties of a material are defined by [Bidirectional Scattering Distribution Functions](http://en.wikipedia.org/wiki/Bidirectional_scattering_distribution_function) (BSDF). A BSDF characterizes how much of the light energy coming from a given direction is reflected/transmitted in another given direction.
+
+BSDF fall into two broad categories:
+* BRDF (for Bidirectional Reflection Distribution Functions) define how light is reflected by the surface of opaque materials.
+* BTDF (for Bidirectional Transmission Distribution Functions) define how light is transmitted through the surface of transparent or translucent materials.
+
+In appleseed, a material may also emit light. The light emission properties of a material are defined by Emission Distribution Functions (EDF). An EDF characterizes the amount of light energy (intensity and “color”) emitted in a given direction
+
+If a material has no EDF associated, it doesn’t emit light.
+
+Finally, an appleseed material must define a surface shader which will describe how directly visible surfaces (surfaces that are directly visible to the camera) are rendered. For physically-based rendering, a “physical” surface shader must be used: it simply uses the EDF and BSDF of the material to determine the appearance of directly visible surfaces.
 <a name="file-structure"/>
 ### 4. File Structure
 
