@@ -2,8 +2,9 @@ This page will guide you through the process of preparing and releasing a new bu
 
 ### Preparation
 
-* Make sure the contents of the `sandbox/extras/` folder is up-to-date (Blenderseed, mayaseed, etc.)
-* Make sure all local changes are **committed** and **pushed** to the remote repository on GitHub, on each supported platform. **In particular, make sure that QMC sampling is disabled!**
+* Make sure all local changes are **committed** and **pushed** to the remote repository on GitHub, on each supported platform.
+* **Make sure that QMC sampling is disabled!**
+* Make sure the contents of the `sandbox/extras/` folder is up-to-date (Blenderseed, mayaseed, etc.).
 
 ### Tagging
 
