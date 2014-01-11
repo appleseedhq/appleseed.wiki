@@ -130,13 +130,13 @@ A valid project file thus always adhere to the following structure:
     <?xml version="1.0" encoding="UTF-8"?>
     <project>
         <scene>
-            *Description of the scene contents*
+            <!-- Description of the scene contents goes here -->
         </scene>
         <output>
-            *Description of the desired outputs*
+            <!-- Description of the desired outputs goes here -->
         </output>
         <configurations>
-            *Rendering parameters organized in configurations*
+            <!-- Rendering parameters organized in configurations go here -->
         </configurations>
     </project>
 
