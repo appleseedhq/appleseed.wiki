@@ -48,7 +48,7 @@ On each supported platform:
 ### Publishing
 
 1. Upload all the packages (currently to Google Drive).
-2. Create a new **wiki** page titled "appleseed &lt;VERSION&gt; &lt;MATURITY&gt; Release Notes".
+2. Create a new wiki page titled "appleseed &lt;VERSION&gt; &lt;MATURITY&gt; Release Notes".
 3. Copy the release notes from the [Next Build](http://appleseedhq.net/dev/next-build) page.
    1. Update the introduction paragraphs.
    2. Change "What's new in the next release" to "What's new in this release".
