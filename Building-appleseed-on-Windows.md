@@ -124,7 +124,3 @@ In order to run appleseed.cli or appleseed.studio from within the Visual Studio 
 5. Click Ok to close the *Property Pages* window.
 6. Select appleseed.studio as the startup project (right-click on `appleseed.studio` in the Solution Explorer and select *Set as StartUp Project*).
 7. Press F5 to start appleseed.studio.
-
-### Testing appleseed
-
-You can now proceed to the [Quick Start](/documentation/quickstart) guide and give your build of appleseed a spin (you can skip the installation part obviously).
