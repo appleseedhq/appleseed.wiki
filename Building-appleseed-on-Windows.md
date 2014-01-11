@@ -1,6 +1,6 @@
 This page will guide you through the steps required to build appleseed on Windows using **Microsoft Visual Studio 2010** (internally version 10.0).
 
-## Installing/Building Qt (4.7 or later)
+### Installing/Building Qt (4.7 or later)
 
 You need to have a working Qt development environment installed on your machine. You can download the Qt development environment from [qt-project.org/downloads](http://qt-project.org/downloads). Scroll down and download the binary package called "Qt&nbsp;libraries&nbsp;&lt;version&gt; for Windows&nbsp;(VS&nbsp;2010)".
 
@@ -14,9 +14,9 @@ Alternatively, you can download the Qt libraries source code and compile it your
 
 **Note about building Qt for 64-bit Windows**: out of the box, Qt 4.8.0, Qt 4.8.1 and probably many other versions as well fail to build properly on 64-bit Windows. [This blog post](http://blog.inventic.eu/2011/01/problem-with-qt-compilation-under-windows-64-bit/) explains how to fix this.
 
-## Installing/Building Boost C++ Libraries (1.47.0 or later)
+### Installing/Building Boost C++ Libraries (1.47.0 or later)
 
-### 32-bit Binaries
+#### 32-bit Binaries
 
 The easiest way to get the Boost libraries is to download them from [*boostpro computing*](http://www.boostpro.com/download/). Choose *BoostPro 1.47.0 Installer* or later, and run the installation program. When prompted which variants to download, choose the Visual Studio 2010 multithreaded static libraries:
 
@@ -28,7 +28,7 @@ bootstrap
 bjam
 ~~~
 
-### 64-bit Binaries
+#### 64-bit Binaries
 
 boostpro computing does not provide 64-bit binaries so you will need to build Boost yourself. Download Boost's sources from [here](http://www.boost.org/users/download/), then open a command prompt in the directory where you unpacked them and type:
 ~~~
@@ -36,7 +36,7 @@ bootstrap
 bjam address-model=64
 ~~~
 
-## Building zlib
+### Building zlib
 
 zlib sources are included in the appleseed repository in `src\zlib\`.
 
@@ -44,7 +44,7 @@ zlib sources are included in the appleseed repository in `src\zlib\`.
 2. Go to *Build* &rarr; *Batch Build...*
 3. Check all the project configurations corresponding to the target platform (`Win32` or `x64`) then click *Rebuild*.
 
-## Building libpng
+### Building libpng
 
 libpng sources are included in the appleseed repository in `src\libpng\`.
 
@@ -52,7 +52,7 @@ libpng sources are included in the appleseed repository in `src\libpng\`.
 2. Go to *Build* &rarr; *Batch Build...*
 3. Check all the project configurations corresponding to the target platform (`Win32` or `x64`) then click *Rebuild*.
 
-## Building OpenEXR
+### Building OpenEXR
 
 OpenEXR sources are included in the appleseed repository in `src\openexr\`.
 
@@ -60,7 +60,7 @@ OpenEXR sources are included in the appleseed repository in `src\openexr\`.
 2. Go to *Build* &rarr; *Batch Build...*
 3. Check all the project configurations corresponding to the target platform (`Win32` or `x64`) then click *Rebuild*.
 
-## Building HDF5
+### Building HDF5
 
 HDF5 sources are included in the appleseed repository in `src\hdf5\`.
 
@@ -73,7 +73,7 @@ HDF5 sources are included in the appleseed repository in `src\hdf5\`.
 6. Click *Select All* then **uncheck all the configurations for the `INSTALL` and `PACKAGE` projects**.
 7. Click *Rebuild*.
 
-## Building Alembic
+### Building Alembic
 
 Alembic sources are included in the appleseed repository in `src\alembic\`.
 
@@ -85,7 +85,7 @@ Alembic sources are included in the appleseed repository in `src\alembic\`.
 5. Go to *Build* &rarr; *Batch Build...*
 6. Click *Select All* then *Rebuild*.
 
-## Building Xerces-C++
+### Building Xerces-C++
 
 Xerces-C++ sources are included in the appleseed repository in `src\xerces-c\`.
 
@@ -96,7 +96,7 @@ Xerces-C++ sources are included in the appleseed repository in `src\xerces-c\`.
    Project `All`, Configuration `Static Release`
 4. Click *Build*, **not *Rebuild***. If you accidentally clicked *Rebuild* or *Clean*, you'll first need to regenerate the `Xerces_autoconf_config.hpp` file. To do this, in the `XercesLib` project, locate the `util/Win32/Xerces_autoconf_config.msvc.hpp` file, right-click on it and select *Compile*.
 
-## Building appleseed
+### Building appleseed
 
 1. Open a command prompt and navigate to the `build\` directory of your appleseed installation.
 2. For a 32-bit build, type `cmake -DBOOST_ROOT=<absolute-path-to-boost> ..\src`
@@ -111,7 +111,7 @@ cmake -DBOOST_ROOT=<absolute-path-to-boost>
       -DQT_QMAKE_EXECUTABLE=<absolute-path-to-qmake-executable> ..\src
 ~~~
 
-## Configuring the Visual Studio solution
+### Configuring the Visual Studio solution
 
 In order to run appleseed.cli or appleseed.studio from within the Visual Studio solution, some things need to be adjusted:
 
@@ -125,6 +125,6 @@ In order to run appleseed.cli or appleseed.studio from within the Visual Studio 
 6. Select appleseed.studio as the startup project (right-click on `appleseed.studio` in the Solution Explorer and select *Set as StartUp Project*).
 7. Press F5 to start appleseed.studio.
 
-## Testing appleseed
+### Testing appleseed
 
 You can now proceed to the [Quick Start](/documentation/quickstart) guide and give your build of appleseed a spin (you can skip the installation part obviously).
