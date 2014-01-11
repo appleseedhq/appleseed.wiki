@@ -8,4 +8,4 @@ appleseed's version strings always follow the pattern `generation.release.patch-
 * `maturity` is the maturity level, for instnace "alpha-16", "beta-1", or "stable". It describes the level of maturity of the *current* version.
 * `tag` is the Git tag, for instance "37-ge138384". It is obtained by executing `git describe --long` in the source tree.
 
-The first stable release of appleseed will be version 1.1.0-stable.  Then there will probably be some minor patches (1.1.1-stable, 1.1.2-stable, etc.), followed by a new release cycle (1.2.0-alpha-1) etc.
+The first stable release of appleseed will be version `1.1.0-stable`.  Then there will probably be some minor patches (`1.1.1-stable`, `1.1.2-stable`, etc.), followed by a new release cycle (`1.2.0-alpha-1`) etc.
