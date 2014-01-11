@@ -1,4 +1,6 @@
-This page will guide you through the process of preparing and releasing a new build of appleseed. The entire process should take between two and three hours.
+This page will guide you through the process of preparing and releasing a new build of appleseed.
+
+The entire process should take between two and three hours.
 
 ### Preparation
 
