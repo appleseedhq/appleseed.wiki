@@ -104,8 +104,41 @@ In appleseed, a material may also emit light. The light emission properties of a
 If a material has no EDF associated, it doesn’t emit light.
 
 Finally, an appleseed material must define a surface shader which will describe how directly visible surfaces (surfaces that are directly visible to the camera) are rendered. For physically-based rendering, a “physical” surface shader must be used: it simply uses the EDF and BSDF of the material to determine the appearance of directly visible surfaces.
+
 <a name="file-structure"/>
 ### 4. File Structure
+
+#### 4.1. General File Structure
+
+A valid project file should start with a XML declaration specifying the version of XML being used and the encoding of the file, [although this is not strictly required by the XML recommendation](http://www.w3.org/TR/REC-xml/#sec-prolog-dtd):
+
+    <?xml version="1.0" encoding="UTF-8"?>
+
+The file should then contain the root element <project>:
+
+    <project>
+    ...
+    </project>
+
+The <project> element must contain exactly three elements, in this order:
+1. A <scene> element containing the description of the scene contents
+2. An <output> element containing the description of the desired outputs
+3. A <configurations> element containing the rendering parameters.
+
+A valid project file thus always adhere to the following structure:
+
+    <?xml version="1.0" encoding="UTF-8"?>
+    <project>
+        <scene>
+            *Description of the scene contents*
+        </scene>
+        <output>
+            *Description of the desired outputs*
+        </output>
+        <configurations>
+            *Rendering parameters organized in configurations*
+        </configurations>
+    </project>
 
 <a name="annexes"/>
 ### 5. Annexes
