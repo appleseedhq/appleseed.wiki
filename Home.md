@@ -1,6 +1,6 @@
 Welcome to the appleseed wiki. You will find here everything you need in order to build appleseed on your machine and to get started with appleseed development.
 
-### External links
+### External Links
 
 * [Home Website](http://appleseedhq.net/)
 * [Twitter Account](https://twitter.com/appleseedhq)
@@ -8,17 +8,17 @@ Welcome to the appleseed wiki. You will find here everything you need in order t
 * [Ohloh Account](https://www.ohloh.net/p/appleseedhq)
 * [Woboq Account](http://code.woboq.org/appleseed/appleseed/)
 
-### Developers documentation
+### Developers Documentation
 
 * [[Building appleseed]]
 * [[Browsing appleseed Source Code]]
 * [[Coding Philosophy and Guidelines]]
 
-### Reference documentation
+### Reference Documentation
 
 * [[Project File Format Reference]]
 
-### Internal documentation
+### Internal Documentation
 
 * [[Version Numbering Scheme]]
 * [[Releasing appleseed]]
