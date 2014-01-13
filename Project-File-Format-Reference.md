@@ -140,31 +140,7 @@ A valid project file thus always adhere to the following structure:
         </configurations>
     </project>
 
-#### 4.2. The `<scene>` Element
-
-###### Description
-
-The `<scene>` element is the root element for the description of the scene contents. All the elements that describes the contents or the appearance of the scene are children of the `<scene>` element. Inside the `<scene>` element, the order of the child elements is irrelevant.
-
-###### Presence
-
-There must be exactly one `<scene>` element in a project file.
-
-###### Child Elements
-
-| Element                 | Description                                         |
-| :---------------------- | :-------------------------------------------------- |
-| `assembly`              | Add a new assembly to the scene.                    |
-| `assembly_instance`     | Instantiate an existing assembly.                   |
-| `camera`                | Add a new camera to the scene.                      |
-| `color`                 | Add a new color to the scene.                       |
-| `environment`           | Add a new environment to the scene.                 |
-| `environment_edf`       | Add a new environment EDF to the scene.             |
-| `environment_shader`    | Add a new environment surface shader to the scene.  |
-| `texture`               | Add a new texture to the scene.                     |
-| `texture_instance`      | Instantiate an existing texture.                    |
-
-#### 4.3. The `<assembly>` Element
+#### 4.x. The `<assembly>` Element
 
 ###### Description
 
@@ -193,6 +169,47 @@ There may be zero, one or many `<assembly>` elements inside a `<scene>` or `<ass
 | `object_instance`       | Instantiate an existing geometric object.           |
 | `surface_shader`        | Add a new surface shader to the assembly.           |
 | `texture`               | Add a new texture to the assembly.                  |
+| `texture_instance`      | Instantiate an existing texture.                    |
+
+#### 4.x. The `<bsdf>` Element
+
+###### Description
+
+The `<bsdf>` element instantiates a new Bidirectional Scattering Distribution Function.
+
+###### Presence
+
+There may be zero, one or many `<bsdf>` elements inside an `<assembly>` element.
+
+###### Attributes
+
+| Attribute               | Description                                         |
+| :---------------------- | :-------------------------------------------------- |
+| `name`                  | *Required attribute.* The name of the BSDF.         |
+| `model`                 | *Required attribute.* The model of the BSDF.        |
+
+#### 4.x. The `<scene>` Element
+
+###### Description
+
+The `<scene>` element is the root element for the description of the scene contents. All the elements that describes the contents or the appearance of the scene are children of the `<scene>` element. Inside the `<scene>` element, the order of the child elements is irrelevant.
+
+###### Presence
+
+There must be exactly one `<scene>` element in a project file.
+
+###### Child Elements
+
+| Element                 | Description                                         |
+| :---------------------- | :-------------------------------------------------- |
+| `assembly`              | Add a new assembly to the scene.                    |
+| `assembly_instance`     | Instantiate an existing assembly.                   |
+| `camera`                | Add a new camera to the scene.                      |
+| `color`                 | Add a new color to the scene.                       |
+| `environment`           | Add a new environment to the scene.                 |
+| `environment_edf`       | Add a new environment EDF to the scene.             |
+| `environment_shader`    | Add a new environment surface shader to the scene.  |
+| `texture`               | Add a new texture to the scene.                     |
 | `texture_instance`      | Instantiate an existing texture.                    |
 
 <a name="annexes"/>
