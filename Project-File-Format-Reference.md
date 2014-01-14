@@ -26,17 +26,23 @@ A quick XML recap:
 * The order of attributes is irrelevant.
 * Comments take the following form:
 
-        <!-- a comment -->
+```xml
+<!-- a comment -->
+```
 
 * Comments can spawn several lines.
 * All XML elements need closing tags.
 * An empty element (an element without text or child element) can be closed as follow:
 
-        <parameter name=”x” value=”42” />
+```xml
+<parameter name=”x” value=”42” />
+```
 
   This is equivalent to:
 
-        <parameter name=”x” value=”42”></parameter>
+```xml
+<parameter name=”x” value=”42”></parameter>
+```
 
 Traditionally, appleseed project files use the `.appleseed` extension.
 
@@ -112,13 +118,17 @@ Finally, an appleseed material must define a surface shader which will describe 
 
 A valid project file should start with a XML declaration specifying the version of XML being used and the encoding of the file, [although this is not strictly required by the XML recommendation](http://www.w3.org/TR/REC-xml/#sec-prolog-dtd):
 
-    <?xml version="1.0" encoding="UTF-8"?>
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+```
 
 The file should then contain the root element <project>:
 
-    <project>
-    ...
-    </project>
+```xml
+<project>
+...
+</project>
+```
 
 The <project> element must contain exactly three elements, in this order:
 1. A <scene> element containing the description of the scene contents
@@ -127,28 +137,70 @@ The <project> element must contain exactly three elements, in this order:
 
 A valid project file thus always adhere to the following structure:
 
-    <?xml version="1.0" encoding="UTF-8"?>
-    <project>
-        <scene>
-            <!-- Description of the scene contents goes here -->
-        </scene>
-        <output>
-            <!-- Description of the desired outputs goes here -->
-        </output>
-        <configurations>
-            <!-- Rendering parameters organized in configurations go here -->
-        </configurations>
-    </project>
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+    <scene>
+        <!-- Description of the scene contents goes here -->
+    </scene>
+    <output>
+        <!-- Description of the desired outputs goes here -->
+    </output>
+    <configurations>
+        <!-- Rendering parameters organized in configurations go here -->
+    </configurations>
+</project>
+```
+
+
+#### 4.1. Element Hierarchy
+
+This section summarizes the allowed parent/child relationships between elements.
+
+```
+project
+    1. scene
+            assembly*
+                assembly*
+                assembly_instance*
+                    transform*
+                bsdf*
+                color*
+                    alpha?
+                    values
+                edf*
+                light*
+                    transform*
+                material*
+                object*
+                object_instance*
+                    transform*
+                surface_shader*
+                texture*
+                texture_instance*
+            assembly_instance*
+                transform*
+            color*
+                alpha?
+                values
+            environment?
+            environment_edf?
+            environment_shader?
+            texture*
+            texture_instance*
+    2. output
+            frame?
+    3. configurations
+            configuration*
+```
+
+
 
 #### 4.x. The `<assembly>` Element
 
 ###### Description
 
-The `<assembly>` element defines a new assembly. Inside the `<assembly>` element, the order of the child elements is irrelevant.
-
-###### Presence
-
-There may be zero, one or many `<assembly>` elements inside a `<scene>` or `<assembly>` element.
+The `<assembly>` element defines a new assembly.
 
 ###### Attributes
 
@@ -158,28 +210,21 @@ There may be zero, one or many `<assembly>` elements inside a `<scene>` or `<ass
 
 ###### Child Elements
 
-| Element                 | Description                                         |
-| :---------------------- | :-------------------------------------------------- |
-| `bsdf`                  | Add a new BSDF to the assembly.                     |
-| `color`                 | Add a new color to the assembly.                    |
-| `edf`                   | Add a new EDF to the assembly.                      |
-| `light`                 | Add a new non-physical light to the assembly.       |
-| `material`              | Add a new material to the assembly.                 |
-| `object`                | Add a new geometric object to the assembly.         |
-| `object_instance`       | Instantiate an existing geometric object.           |
-| `surface_shader`        | Add a new surface shader to the assembly.           |
-| `texture`               | Add a new texture to the assembly.                  |
-| `texture_instance`      | Instantiate an existing texture.                    |
+`bsdf`, `color`, `edf`, `light`, `material`, `object`, `object_instance`, `surface_shader`, `texture`, `texture_instance`.
+
+###### Parent Elements
+
+`assembly`, `scene`.
+
+
 
 #### 4.x. The `<bsdf>` Element
 
 ###### Description
 
-The `<bsdf>` element instantiates a new Bidirectional Scattering Distribution Function.
+The `<bsdf>` element instantiates a new Bidirectional Scattering Distribution Function (BSDF).
 
-###### Presence
-
-There may be zero, one or many `<bsdf>` elements inside an `<assembly>` element.
+See annex 5.x for the list of available built-in BSDF models.
 
 ###### Attributes
 
@@ -188,29 +233,238 @@ There may be zero, one or many `<bsdf>` elements inside an `<assembly>` element.
 | `name`                  | *Required attribute.* The name of the BSDF.         |
 | `model`                 | *Required attribute.* The model of the BSDF.        |
 
+###### Child Elements
+
+None.
+
+###### Parent Elements
+
+`assembly`.
+
+
+
+#### 4.x. The `<color>` Element
+
+###### Description
+
+The `<color>` element defines a new color or spectrum.
+
+In appleseed, colors must be defined before they can be referenced by other entities. The reason is that colors may be large and complex entities, unlike in most other renderers where they are just (red, green, blue) triplets.
+
+###### Attributes
+
+| Attribute               | Description                                         |
+| :---------------------- | :-------------------------------------------------- |
+| `name`                  | *Required attribute.* The name of the color.        |
+
+###### Parameters
+
+| Parameter               | Description                                                    |
+| :---------------------- | :------------------------------------------------------------- |
+| `color_space`           | Set the color space in which the color is defined.             |
+| `wavelength_range`      | Define the range of wavelength covered by the spectrum values. |
+
+The `color_space` parameter must be set to one of the following values:
+
+* `linear_rgb`: the color is defined a linear RGB triplet.
+* `srgb`: the color is defined by a triplet in the sRGB color space.
+* `ciexyz`: the color is defined by a triplet in the CIE XYZ color space.
+* `spectral`: the color is defined by a set of regularly spaced spectral amplitudes over a given wavelength range.
+
+The default value of the `color_space` parameter is `srgb`.
+
+If `color_space` is set to `spectral`, the `wavelength_range` parameter must be set to a pair of values defining the range of wavelengths (in nanometers) covered by the spectral values.
+
+###### Child Elements
+
+`alpha`, `values`.
+
+###### Parent Elements
+
+`assembly`, `scene`.
+
+###### Example
+
+The green reflectance of the Cornell Box scene is defined as a spectrum over the wavelength range 400-700 nm:
+
+```xml
+<color name="green">
+    <parameter name="color_space" value="spectral" />
+    <parameter name="wavelength_range" value="400 700" />
+    <values>
+        0.092000 0.097562 0.095000 0.096188 0.097000 0.098250 0.104000 0.110437
+        0.125000 0.172125 0.285000 0.413625 0.472000 0.472750 0.441000 0.389875
+        0.337000 0.279875 0.250000 0.196000 0.160000 0.138437 0.126000 0.121563
+        0.114000 0.117063 0.120000 0.129937 0.144000 0.150937 0.159000
+    </values>
+    <alpha>
+        1.000000
+    </alpha>
+</color>
+```
+
+
+
+#### 4.x. The `<edf>` Element
+
+###### Description
+
+The `<edf>` element instantiates a new Emission Distribution Function (EDF).
+
+See annex 5.x for the list of available built-in EDF models.
+
+###### Attributes
+
+| Attribute               | Description                                         |
+| :---------------------- | :-------------------------------------------------- |
+| `name`                  | *Required attribute.* The name of the EDF.          |
+| `model`                 | *Required attribute.* The model of the EDF.         |
+
+###### Child Elements
+
+None.
+
+###### Parent Elements
+
+`assembly`.
+
+
+
+#### 4.x. The `<light>` Element
+
+###### Description
+
+The `<light>` element defines and instantiates a new shape-less light.
+
+See annex 5.x for the list of available built-in light models.
+
+###### Attributes
+
+| Attribute               | Description                                         |
+| :---------------------- | :-------------------------------------------------- |
+| `name`                  | *Required attribute.* The name of the light.        |
+| `model`                 | *Required attribute.* The model of the light.       |
+
+###### Child Elements
+
+None.
+
+###### Parent Elements
+
+`assembly`.
+
+
+
+#### 4.x. The `<material>` Element
+
+###### Description
+
+The `<material>` element defines a new material.
+
+See annex 5.x for the list of available built-in material models.
+
+###### Attributes
+
+| Attribute               | Description                                         |
+| :---------------------- | :-------------------------------------------------- |
+| `name`                  | *Required attribute.* The name of the material.     |
+| `model`                 | *Required attribute.* The model of the material.    |
+
+###### Child Elements
+
+None.
+
+###### Parent Elements
+
+`assembly`.
+
+
+
+#### 4.x. The `<object>` Element
+
+###### Description
+
+The `<object>` element defines a new geometric object. The object is not placed ("instantiated") in the assembly; this is done using the `object_instance` element.
+
+See annex 5.x for the list of available built-in object models.
+
+###### Attributes
+
+| Attribute               | Description                                         |
+| :---------------------- | :-------------------------------------------------- |
+| `name`                  | *Required attribute.* The name of the object.       |
+| `model`                 | *Required attribute.* The model of the object.      |
+
+###### Child Elements
+
+None.
+
+###### Parent Elements
+
+`assembly`.
+
+
+
+#### 4.x. The `<object_instance>` Element
+
+###### Description
+
+The `<object_instance>` element places ("instantiates") an existing object into an assembly, defining its pose and its materials.
+
+###### Attributes
+
+| Attribute               | Description                                                  |
+| :---------------------- | :----------------------------------------------------------- |
+| `name`                  | *Required attribute.* The name of the object instance.       |
+| `object`                | *Required attribute.* The name of the object to instantiate. |
+
+###### Child Elements
+
+`assign_material`, `transform`.
+
+###### Parent Elements
+
+`assembly`.
+
+
+
 #### 4.x. The `<scene>` Element
 
 ###### Description
 
 The `<scene>` element is the root element for the description of the scene contents. All the elements that describes the contents or the appearance of the scene are children of the `<scene>` element. Inside the `<scene>` element, the order of the child elements is irrelevant.
 
-###### Presence
+###### Child Elements
 
-There must be exactly one `<scene>` element in a project file.
+`assembly`, `assembly_instance`, `camera`, `color`, `environment`, `environment_edf`, `environment_shader`, `texture`, `texture_instance`.
+
+###### Parent Elements
+
+`project`.
+
+
+
+#### 4.x. The `<value>` Element
+
+###### Description
+
+The `<value>` element is used in various places to define an array of floating point values. For instance, it is used to define matrix coefficients, or spectral amplitudes in color entities.
 
 ###### Child Elements
 
-| Element                 | Description                                         |
-| :---------------------- | :-------------------------------------------------- |
-| `assembly`              | Add a new assembly to the scene.                    |
-| `assembly_instance`     | Instantiate an existing assembly.                   |
-| `camera`                | Add a new camera to the scene.                      |
-| `color`                 | Add a new color to the scene.                       |
-| `environment`           | Add a new environment to the scene.                 |
-| `environment_edf`       | Add a new environment EDF to the scene.             |
-| `environment_shader`    | Add a new environment surface shader to the scene.  |
-| `texture`               | Add a new texture to the scene.                     |
-| `texture_instance`      | Instantiate an existing texture.                    |
+None.
+
+###### Parent Elements
+
+`color`, `matrix`.
+
+###### Example
+
+```xml
+<values>1.0 -2.0 0 3.0004</values>
+```
+
+
 
 <a name="annexes"/>
 ### 5. Annexes
