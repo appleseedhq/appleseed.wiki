@@ -157,42 +157,43 @@ A valid project file thus always adhere to the following structure:
 
 This section summarizes the allowed parent/child relationships between elements.
 
-```
-project
-    1. scene
-            assembly*
-                assembly*
-                assembly_instance*
-                    transform*
-                bsdf*
-                color*
-                    alpha?
-                    values
-                edf*
-                light*
-                    transform*
-                material*
-                object*
-                object_instance*
-                    transform*
-                surface_shader*
-                texture*
-                texture_instance*
-            assembly_instance*
-                transform*
-            color*
-                alpha?
-                values
-            environment?
-            environment_edf?
-            environment_shader?
-            texture*
-            texture_instance*
-    2. output
-            frame?
-    3. configurations
-            configuration*
-```
+~~~
+<project>
+    <scene>!
+        <assembly>*
+            <assembly>*
+            <assembly_instance>*
+                <transform>*
+            <bsdf>*
+            <color>*
+                <alpha>?
+                <values>
+            <edf>*
+            <light>*
+                <transform>*
+            <material>*
+            <object>*
+            <object_instance>*
+                <assign_material>*
+                <transform>*
+            <surface_shader*
+            <texture>*
+            <texture_instance>*
+        <assembly_instance>*
+            <transform>*
+        <color>*
+            <alpha>?
+            <values>
+        <environment>?
+        <environment_edf>?
+        <environment_shader>?
+        <texture>*
+        <texture_instance>*
+    <output>!
+        <frame>?
+    <configurations>!
+        <configuration>*
+~~~
 
 
 
@@ -210,11 +211,50 @@ The `<assembly>` element defines a new assembly.
 
 ###### Child Elements
 
-`bsdf`, `color`, `edf`, `light`, `material`, `object`, `object_instance`, `surface_shader`, `texture`, `texture_instance`.
+`<bsdf>`, `<color>`, `<edf>`, `<light>`, `<material>`, `<object>`, `<object_instance>`, `<surface_shader>`, `<texture>`, `<texture_instance>`.
 
 ###### Parent Elements
 
-`assembly`, `scene`.
+`<assembly>`, `<scene>`.
+
+
+
+#### 4.x. The `<assign_material>` Element
+
+###### Description
+
+The `<assign_material>` element allows to assign an existing material to a given slot of an object, within an object instance. Material assignments are local to an object instance, i.e. distinct instances of the same object may use distinct material assignments.
+
+###### Attributes
+
+| Attribute               | Description                                               |
+| :---------------------- | :-------------------------------------------------------- |
+| `slot`                  | *Required attribute.* The slot to assign the material to. |
+| `side`                  | The side to assign the material to.                       |
+| `material`              | *Required attribute*. The name of the material to assign. |
+
+The `side` attribute must be set to one of the following values:
+
+* `front`: the material will be assigned to the front side of the object's surface.
+* `back`: the material will be assigned to the back side of the object's surface.
+
+The front side of an object's surface is the side seen from the half space pointed by the shading (smooth) normals of that surface.
+
+###### Child Elements
+
+None.
+
+###### Parent Elements
+
+`<object_instance>`.
+
+###### Example
+
+The following declaration assigns the “wood” material to the front side of the "door" slot of the object:
+
+```xml
+<assign_material slot=”door" side=”front” material=”wood” />
+```
 
 
 
@@ -239,7 +279,7 @@ None.
 
 ###### Parent Elements
 
-`assembly`.
+`<assembly>`.
 
 
 
@@ -277,11 +317,11 @@ If `color_space` is set to `spectral`, the `wavelength_range` parameter must be 
 
 ###### Child Elements
 
-`alpha`, `values`.
+`<alpha>`, `<values>`.
 
 ###### Parent Elements
 
-`assembly`, `scene`.
+`<assembly>`, `<scene>`.
 
 ###### Example
 
@@ -326,7 +366,7 @@ None.
 
 ###### Parent Elements
 
-`assembly`.
+`<assembly>`.
 
 
 
@@ -351,7 +391,7 @@ None.
 
 ###### Parent Elements
 
-`assembly`.
+`<assembly>`.
 
 
 
@@ -376,7 +416,7 @@ None.
 
 ###### Parent Elements
 
-`assembly`.
+`<assembly>`.
 
 
 
@@ -384,7 +424,7 @@ None.
 
 ###### Description
 
-The `<object>` element defines a new geometric object. The object is not placed ("instantiated") in the assembly; this is done using the `object_instance` element.
+The `<object>` element defines a new geometric object. The object is not placed ("instantiated") in the assembly; this is done using the `<object_instance>` element.
 
 See annex 5.x for the list of available built-in object models.
 
@@ -401,7 +441,7 @@ None.
 
 ###### Parent Elements
 
-`assembly`.
+`<assembly>`.
 
 
 
@@ -420,11 +460,11 @@ The `<object_instance>` element places ("instantiates") an existing object into 
 
 ###### Child Elements
 
-`assign_material`, `transform`.
+`<assign_material>`, `<transform>`.
 
 ###### Parent Elements
 
-`assembly`.
+`<assembly>`.
 
 
 
@@ -436,11 +476,86 @@ The `<scene>` element is the root element for the description of the scene conte
 
 ###### Child Elements
 
-`assembly`, `assembly_instance`, `camera`, `color`, `environment`, `environment_edf`, `environment_shader`, `texture`, `texture_instance`.
+`<assembly>`, `<assembly_instance>`, `<camera>`, `<color>`, `<environment>`, `<environment_edf>`, `<environment_shader>`, `<texture>`, `<texture_instance>`.
 
 ###### Parent Elements
 
-`project`.
+`<project>`.
+
+
+
+#### 4.x. The `<surface_shader>` Element
+
+###### Description
+
+The `<surface_shader>` element defines a new surface shader.
+
+See annex 5.x for the list of available built-in surface shader models.
+
+###### Attributes
+
+| Attribute               | Description                                            |
+| :---------------------- | :----------------------------------------------------- |
+| `name`                  | *Required attribute.* The name of the surface shader.  |
+| `model`                 | *Required attribute.* The model of the surface shader. |
+
+###### Child Elements
+
+None.
+
+###### Parent Elements
+
+`<assembly>`.
+
+
+
+#### 4.x. The `<texture>` Element
+
+###### Description
+
+The `<texture>` element defines a new texture.
+
+Textures cannot be used directly by other entities; they must first be instantiated with the `<texture_instance>` element.
+
+See annex 5.x for the list of available built-in texture models.
+
+###### Attributes
+
+| Attribute               | Description                                      |
+| :---------------------- | :---------------------------------------------- |
+| `name`                  | *Required attribute.* The name of the texture.  |
+| `model`                 | *Required attribute.* The model of the texture. |
+
+###### Child Elements
+
+None.
+
+###### Parent Elements
+
+`<assembly>`, `<scene>`.
+
+
+
+#### 4.x. The `<texture_instance>` Element
+
+###### Description
+
+The `<texture_instance>` element instantiates an existing texture and gives it additional characteristics.
+
+###### Attributes
+
+| Attribute               | Description                                                   |
+| :---------------------- | :------------------------------------------------------------ |
+| `name`                  | *Required attribute.* The name of the texture instance.       |
+| `texture`               | *Required attribute.* The name of the texture to instantiate. |
+
+###### Child Elements
+
+None.
+
+###### Parent Elements
+
+`<assembly>`, `<scene>`.
 
 
 
@@ -456,7 +571,7 @@ None.
 
 ###### Parent Elements
 
-`color`, `matrix`.
+`<color>`, `<matrix>`.
 
 ###### Example
 
