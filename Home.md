@@ -3,6 +3,7 @@ Welcome to the appleseed wiki. You will find here everything you need in order t
 ### External Links
 
 * [Home Website](http://appleseedhq.net/)
+* [appleseed-dev Google Group](http://groups.google.com/group/appleseed-dev)
 * [Twitter Account](https://twitter.com/appleseedhq)
 * [Vimeo Account](https://vimeo.com/appleseedhq)
 * [Ohloh Account](https://www.ohloh.net/p/appleseedhq)
