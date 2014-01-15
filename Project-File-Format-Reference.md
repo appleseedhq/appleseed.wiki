@@ -157,46 +157,45 @@ A valid project file thus always adhere to the following structure:
 
 This section summarizes the allowed parent/child relationships between elements.
 
-~~~
-<project>
-    <scene>!
-        <assembly>*
-            <assembly>*
-            <assembly_instance>*
-                <transform>*
-            <bsdf>*
-            <color>*
-                <alpha>?
-                <values>
-            <edf>*
-            <light>*
-                <transform>*
-            <material>*
-            <object>*
-            <object_instance>*
-                <assign_material>*
-                <transform>*
-            <surface_shader*
-            <texture>*
-            <texture_instance>*
-        <assembly_instance>*
-            <transform>*
-        <color>*
-            <alpha>?
-            <values>
-        <environment>?
-        <environment_edf>?
-        <environment_shader>?
-        <texture>*
-        <texture_instance>*
-    <output>!
-        <frame>?
-    <configurations>!
-        <configuration>*
-~~~
+* [`<project>`](#file-structure-project)
+    * [`<scene>`](#file-structure-scene)!
+        * [`<assembly>`](#file-structure-assembly)*
+            * [`<assembly>`](#file-structure-assembly)*
+            * [`<assembly_instance>`](#file-structure-assembly-instance)*
+                * [`<transform>`](#file-structure-transform)*
+            * [`<bsdf>`](#file-structure-bsdf)*
+            * [`<color>`](#file-structure-color)*
+                * [`<alpha>`](#file-structure-alpha)?
+                * [`<values>`](#file-structure-values)
+            * [`<edf>`](#file-structure-edf)*
+            * [`<light>`](#file-structure-light)*
+                * [`<transform>`](#file-structure-transform)*
+            * [`<material>`](#file-structure-material)*
+            * [`<object>`](#file-structure-object)*
+            * [`<object_instance>`](#file-structure-object-instance)*
+                * [`<assign_material>`](#file-structure-assign-material)*
+                * [`<transform>`](#file-structure-transform)*
+            * [`<surface_shader>`](#file-structure-surface-shader)*
+            * [`<texture>`](#file-structure-texture)*
+            * [`<texture_instance>`](#file-structure-texture-instance)*
+        * [`<assembly_instance>`](#file-structure-assembly-instance)*
+            * [`<transform>`](#file-structure-transform)*
+        * [`<color>`](#file-structure-color)*
+            * [`<alpha>`](#file-structure-alpha)?
+            * [`<values>`](#file-structure-values)
+        * [`<environment>`](#file-structure-environment)?
+        * [`<environment_edf>`](#file-structure-environment-edf)?
+        * [`<environment_shader>`](#file-structure-environment-shader)?
+        * [`<texture>`](#file-structure-texture)*
+        * [`<texture_instance>`](#file-structure-texture-instance)*
+    * [`<output>`](#file-structure-output)!
+        * [`<frame>`](#file-structure-frame)?
+    * [`<configurations>`](#file-structure-configurations)!
+        * [`<configuration>`](#file-structure-configuration)*
 
 
 
+<a name="file-structure-assembly"/>
 #### 4.x. The `<assembly>` Element
 
 ###### Description
@@ -211,14 +210,15 @@ The `<assembly>` element defines a new assembly.
 
 ###### Child Elements
 
-`<bsdf>`, `<color>`, `<edf>`, `<light>`, `<material>`, `<object>`, `<object_instance>`, `<surface_shader>`, `<texture>`, `<texture_instance>`.
+[`<bsdf>`](#file-structure-bsdf), [`<color>`](#file-structure-color), [`<edf>`](#file-structure-edf), [`<light>`](#file-structure-light), [`<material>`](#file-structure-material), [`<object>`](#file-structure-object), [`<object_instance>`](#file-structure-object-instance), [`<surface_shader>`](#file-structure-surface-shader), [`<texture>`](#file-structure-texture), [`<texture_instance>`](#file-structure-texture-instance).
 
 ###### Parent Elements
 
-`<assembly>`, `<scene>`.
+[`<assembly>`](#file-structure-assembly), [`<scene>`](#file-structure-scene).
 
 
 
+<a name="file-structure-assign-material"/>
 #### 4.x. The `<assign_material>` Element
 
 ###### Description
@@ -246,7 +246,7 @@ None.
 
 ###### Parent Elements
 
-`<object_instance>`.
+[`<object_instance>`](#file-structure-object-instance).
 
 ###### Example
 
@@ -258,6 +258,7 @@ The following declaration assigns the “wood” material to the front side of t
 
 
 
+<a name="file-structure-bsdf"/>
 #### 4.x. The `<bsdf>` Element
 
 ###### Description
@@ -279,10 +280,11 @@ None.
 
 ###### Parent Elements
 
-`<assembly>`.
+[`<assembly>`](#file-structure-assembly).
 
 
 
+<a name="file-structure-color"/>
 #### 4.x. The `<color>` Element
 
 ###### Description
@@ -317,11 +319,11 @@ If `color_space` is set to `spectral`, the `wavelength_range` parameter must be 
 
 ###### Child Elements
 
-`<alpha>`, `<values>`.
+[`<alpha>`](#file-structure-alpha), [`<values>`](#file-structure-values).
 
 ###### Parent Elements
 
-`<assembly>`, `<scene>`.
+[`<assembly>`](#file-structure-assembly), [`<scene>`](#file-structure-scene).
 
 ###### Example
 
@@ -345,6 +347,7 @@ The green reflectance of the Cornell Box scene is defined as a spectrum over the
 
 
 
+<a name="file-structure-edf"/>
 #### 4.x. The `<edf>` Element
 
 ###### Description
@@ -366,10 +369,11 @@ None.
 
 ###### Parent Elements
 
-`<assembly>`.
+[`<assembly>`](#file-structure-assembly).
 
 
 
+<a name="file-structure-light"/>
 #### 4.x. The `<light>` Element
 
 ###### Description
@@ -391,10 +395,11 @@ None.
 
 ###### Parent Elements
 
-`<assembly>`.
+[`<assembly>`](#file-structure-assembly).
 
 
 
+<a name="file-structure-material"/>
 #### 4.x. The `<material>` Element
 
 ###### Description
@@ -416,15 +421,16 @@ None.
 
 ###### Parent Elements
 
-`<assembly>`.
+[`<assembly>`](#file-structure-assembly).
 
 
 
+<a name="file-structure-object"/>
 #### 4.x. The `<object>` Element
 
 ###### Description
 
-The `<object>` element defines a new geometric object. The object is not placed ("instantiated") in the assembly; this is done using the `<object_instance>` element.
+The `<object>` element defines a new geometric object. The object is not placed ("instantiated") in the assembly; this is done using the [`<object_instance>`](#file-structure-object-instance) element.
 
 See annex 5.x for the list of available built-in object models.
 
@@ -441,10 +447,11 @@ None.
 
 ###### Parent Elements
 
-`<assembly>`.
+[`<assembly>`](#file-structure-assembly).
 
 
 
+<a name="file-structure-object-instance"/>
 #### 4.x. The `<object_instance>` Element
 
 ###### Description
@@ -460,14 +467,15 @@ The `<object_instance>` element places ("instantiates") an existing object into 
 
 ###### Child Elements
 
-`<assign_material>`, `<transform>`.
+[`<assign_material>`](#file-structure-assign-material), [`<transform>`](#file-structure-transform).
 
 ###### Parent Elements
 
-`<assembly>`.
+[`<assembly>`](#file-structure-assembly).
 
 
 
+<a name="file-structure-scene"/>
 #### 4.x. The `<scene>` Element
 
 ###### Description
@@ -476,14 +484,15 @@ The `<scene>` element is the root element for the description of the scene conte
 
 ###### Child Elements
 
-`<assembly>`, `<assembly_instance>`, `<camera>`, `<color>`, `<environment>`, `<environment_edf>`, `<environment_shader>`, `<texture>`, `<texture_instance>`.
+[`<assembly>`](#file-structure-assembly), [`<assembly_instance>`](#file-structure-assembly-instance), [`<camera>`](#file-structure-camera), [`<color>`](#file-structure-color), [`<environment>`](#file-structure-environment), [`<environment_edf>`](#file-structure-environment-edf), [`<environment_shader>`](#file-structure-environment-shader), [`<texture>`](#file-structure-texture), [`<texture_instance>`](#file-structure-texture-instance).
 
 ###### Parent Elements
 
-`<project>`.
+[`<project>`](#file-structure-project).
 
 
 
+<a name="file-structure-surface-shader"/>
 #### 4.x. The `<surface_shader>` Element
 
 ###### Description
@@ -505,17 +514,18 @@ None.
 
 ###### Parent Elements
 
-`<assembly>`.
+[`<assembly>`](#file-structure-assembly).
 
 
 
+<a name="file-structure-texture"/>
 #### 4.x. The `<texture>` Element
 
 ###### Description
 
 The `<texture>` element defines a new texture.
 
-Textures cannot be used directly by other entities; they must first be instantiated with the `<texture_instance>` element.
+Textures cannot be used directly by other entities; they must first be instantiated with the [`<texture_instance>`](#file-structure-texture-instance) element.
 
 See annex 5.x for the list of available built-in texture models.
 
@@ -532,10 +542,11 @@ None.
 
 ###### Parent Elements
 
-`<assembly>`, `<scene>`.
+[`<assembly>`](#file-structure-assembly), [`<scene>`](#file-structure-scene).
 
 
 
+<a name="file-structure-texture-instance"/>
 #### 4.x. The `<texture_instance>` Element
 
 ###### Description
@@ -555,15 +566,16 @@ None.
 
 ###### Parent Elements
 
-`<assembly>`, `<scene>`.
+[`<assembly>`](#file-structure-assembly), [`<scene>`](#file-structure-scene).
 
 
 
-#### 4.x. The `<value>` Element
+<a name="file-structure-values"/>
+#### 4.x. The `<values>` Element
 
 ###### Description
 
-The `<value>` element is used in various places to define an array of floating point values. For instance, it is used to define matrix coefficients, or spectral amplitudes in color entities.
+The `<values>` element is used in various places to define an array of floating point values. For instance, it is used to define matrix coefficients, or spectral amplitudes in color entities.
 
 ###### Child Elements
 
@@ -571,7 +583,7 @@ None.
 
 ###### Parent Elements
 
-`<color>`, `<matrix>`.
+[`<color>`](#file-structure-color), `<matrix>`.
 
 ###### Example
 
