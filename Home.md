@@ -4,10 +4,10 @@ Welcome to the appleseed wiki. You will find here everything you need in order t
 
 * [Home Website](http://appleseedhq.net/)
 * [appleseed-dev Google Group](http://groups.google.com/group/appleseed-dev)
-* [Twitter Account](https://twitter.com/appleseedhq)
-* [Vimeo Account](https://vimeo.com/appleseedhq)
-* [Ohloh Account](https://www.ohloh.net/p/appleseedhq)
-* [Woboq Account](http://code.woboq.org/appleseed/appleseed/)
+* [appleseed on Twitter](https://twitter.com/appleseedhq)
+* [appleseed on Vimeo](https://vimeo.com/appleseedhq)
+* [appleseed on Ohloh](https://www.ohloh.net/p/appleseedhq)
+* [appleseed on Woboq](http://code.woboq.org/appleseed/appleseed/)
 
 ### Developers Documentation
 
