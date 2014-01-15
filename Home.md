@@ -1,5 +1,3 @@
-Welcome to the appleseed wiki. You will find here everything you need in order to build appleseed on your machine and to get started with appleseed development.
-
 ### External Links
 
 * [Home Website](http://appleseedhq.net/)
