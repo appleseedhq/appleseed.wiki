@@ -1,8 +1,8 @@
 This document describes the appleseed project file format. It is written to be easy to read and understand, but it also contains enough details to be considered as a reference document.
 
-The appleseed project file format is not cast in stone. Although it is fairly stable, new releases of appleseed often bring small changes to the file format such as new entity models, new parameters or new attributes. Therefore the only version of appleseed that is guaranteed to match this specification exactly is the one stated at the top of this document.
+The appleseed project file format is not cast in stone. Although it is fairly stable, new releases of appleseed often bring small changes to the file format such as new entity models, new parameters or new attributes. Therefore the only version of appleseed that is guaranteed to match this specification exactly is the one stated at the top of this document. Note however that appleseed can always open project files using an older revision of the file format, and can automatically upgrade project files to the latest format revision.
 
-In order to improve the quality of this document, please report errors, typos, omissions as well as incomplete or unclear material.
+In order to improve the quality of this document, please report (or better, fix!) errors, typos, omissions as well as incomplete or unclear material.
 
 ### Table of Contents
 
@@ -35,13 +35,13 @@ A quick XML recap:
 * An empty element (an element without text or child element) can be closed as follow:
 
 ```xml
-<parameter name=”x” value=”42” />
+<parameter name="x" value="42" />
 ```
 
   This is equivalent to:
 
 ```xml
-<parameter name=”x” value=”42”></parameter>
+<parameter name="x" value="42"></parameter>
 ```
 
 Traditionally, appleseed project files use the `.appleseed` extension.
@@ -61,7 +61,7 @@ appleseed is not tied to the use of particular units (e.g. for distance). Any un
 
 Identifiers, such as entity names, are user-defined strings assigned to entities in order to uniquely identify them within a scene and allow entities to reference each other.
 
-Identifiers can use any characters that is allowed by the XML standard, including spaces. Identifiers are case-sensitive: “bunny” and “Bunny” are considered distinct identifiers.
+Identifiers can use any characters that is allowed by the XML standard, including spaces. Identifiers are case-sensitive: “bunny" and “Bunny" are considered distinct identifiers.
 
 #### 2.4. Scopes
 
@@ -78,7 +78,7 @@ For instance, if a BSDF located in an assembly references a color (by name), a c
 
 An assembly is a part of a scene. It can either be fully self-contained, or it can reference elements from the parent scene, but in no circumstances can an assembly reference elements from another assembly.
 
-Assemblies can be loaded on-demand by the renderer (lazy loading). They can also be unloaded (“flushed”) during rendering to free some memory. Finally, an assembly can be rotated, translated or scaled during rendering, at virtually no cost (but rendering will be started again from scratch).
+Assemblies can be loaded on-demand by the renderer (lazy loading). They can also be unloaded (“flushed") during rendering to free some memory. Finally, an assembly can be rotated, translated or scaled during rendering, at virtually no cost (but rendering will be started again from scratch).
 
 Assemblies can also be instantiated multiple times: that is, an assembly can be replicated many times in the scene with a minimal impact on memory usage.
 Assemblies are a relatively heavyweight primitive and should be used sparsely (TODO: measure the real cost of assemblies).
@@ -105,11 +105,11 @@ BSDF fall into two broad categories:
 * BRDF (for Bidirectional Reflection Distribution Functions) define how light is reflected by the surface of opaque materials.
 * BTDF (for Bidirectional Transmission Distribution Functions) define how light is transmitted through the surface of transparent or translucent materials.
 
-In appleseed, a material may also emit light. The light emission properties of a material are defined by Emission Distribution Functions (EDF). An EDF characterizes the amount of light energy (intensity and “color”) emitted in a given direction
+In appleseed, a material may also emit light. The light emission properties of a material are defined by Emission Distribution Functions (EDF). An EDF characterizes the amount of light energy (intensity and “color") emitted in a given direction
 
 If a material has no EDF associated, it doesn’t emit light.
 
-Finally, an appleseed material must define a surface shader which will describe how directly visible surfaces (surfaces that are directly visible to the camera) are rendered. For physically-based rendering, a “physical” surface shader must be used: it simply uses the EDF and BSDF of the material to determine the appearance of directly visible surfaces.
+Finally, an appleseed material must define a surface shader which will describe how directly visible surfaces (surfaces that are directly visible to the camera) are rendered. For physically-based rendering, a “physical" surface shader must be used: it simply uses the EDF and BSDF of the material to determine the appearance of directly visible surfaces.
 
 <a name="file-structure"/>
 ### 4. File Structure
@@ -218,6 +218,30 @@ The `<assembly>` element defines a new assembly.
 
 
 
+<a name="file-structure-assembly-instance"/>
+#### 4.x. The `<assembly_instance>` Element
+
+###### Description
+
+The `<assembly_instance>` element places ("instantiates") an existing assembly into the scene or a parent assembly.
+
+###### Attributes
+
+| Attribute               | Description                                                    |
+| :---------------------- | :------------------------------------------------------------- |
+| `name`                  | *Required attribute.* The name of the assembly instance.       |
+| `assembly`              | *Required attribute.* The name of the assembly to instantiate. |
+
+###### Child Elements
+
+[`<transform>`](#file-structure-transform).
+
+###### Parent Elements
+
+[`<assembly>`](#file-structure-assembly), [`<scene>`](#file-structure-scene).
+
+
+
 <a name="file-structure-assign-material"/>
 #### 4.x. The `<assign_material>` Element
 
@@ -250,10 +274,10 @@ None.
 
 ###### Example
 
-The following declaration assigns the “wood” material to the front side of the "door" slot of the object:
+The following declaration assigns the “wood" material to the front side of the "door" slot of the object:
 
 ```xml
-<assign_material slot=”door" side=”front” material=”wood” />
+<assign_material slot="door" side="front" material="wood" />
 ```
 
 
@@ -281,6 +305,32 @@ None.
 ###### Parent Elements
 
 [`<assembly>`](#file-structure-assembly).
+
+
+
+<a name="file-structure-camera"/>
+#### 4.x. The `<camera>` Element
+
+###### Description
+
+The `<camera>` element defines a new camera.
+
+See annex 5.x for the list of available built-in camera models.
+
+###### Attributes
+
+| Attribute               | Description                                         |
+| :---------------------- | :-------------------------------------------------- |
+| `name`                  | *Required attribute.* The name of the camera.       |
+| `model`                 | *Required attribute.* The model of the camera.      |
+
+###### Child Elements
+
+[`<transform>`](#file-structure-transform).
+
+###### Parent Elements
+
+[`<scene>`](#file-structure-scene).
 
 
 
@@ -347,6 +397,88 @@ The green reflectance of the Cornell Box scene is defined as a spectrum over the
 
 
 
+<a name="file-structure-configuration"/>
+#### 4.x. The `<configuration>` Element
+
+###### Description
+
+The `<configuration>` element defines a new rendering configuration. A configuration is a named collection of parameters.
+
+An arbitrary number of configurations can be defined. The order in which configurations are defined is irrelevant. Like for any entity, the order of the parameters inside a configuration is irrelevant.
+
+A configuration can inherit from another configuration using the `base` attribute.
+
+A valid project file must define at least the following configurations:
+
+* The `final` configuration is used for final frame rendering.
+* The `interactive` configuration is used for interactive rendering.
+
+There are two built-in configurations called `base_final` and `base_interactive` that can be used as convenient starting points for the `final` and `interactive` configurations.
+
+The `base_final` configuration is defined as follow:
+
+```xml
+<configuration name="base_final">
+    <parameter name="frame_renderer" value="generic" />
+    <parameter name="tile_renderer" value="generic" />
+    <parameter name="pixel_renderer" value="uniform" />
+    <parameters name="uniform_pixel_renderer">
+        <parameter name="samples" value="64" />
+    </parameters>
+    <parameter name="sample_renderer" value="generic" />
+    <parameter name="lighting_engine" value="pt" />
+</configuration>
+```
+
+The `base_interactive` configuration is defined as follow:
+
+```xml
+<configuration name="base_interactive">
+    <parameter name="frame_renderer" value="progressive" />
+    <parameter name="sample_generator" value="generic" />
+    <parameter name="sample_renderer" value="generic" />
+    <parameter name="lighting_engine" value="pt" />
+</configuration>
+```
+
+###### Attributes
+
+| Attribute               | Description                                          |
+| :---------------------- | :--------------------------------------------------- |
+| `name`                  | *Required attribute.* The name of the configuration. |
+| `base`                  | The name of the configuration to inherit from.       |
+
+###### Child Elements
+
+None.
+
+###### Parent Elements
+
+[`<configurations>`](#file-structure-configurations).
+
+
+
+<a name="file-structure-configurations"/>
+#### 4.x. The `<configurations>` Element
+
+###### Description
+
+The `<configurations>` element is the root element for [`<configuration>`](#file-structure-configuration) elements.
+
+###### Attributes
+
+None.
+
+###### Child Elements
+
+[`<configuration>`](#file-structure-configuration).
+
+###### Parent Elements
+
+[`<project>`](#file-structure-project).
+
+
+
 <a name="file-structure-edf"/>
 #### 4.x. The `<edf>` Element
 
@@ -370,6 +502,109 @@ None.
 ###### Parent Elements
 
 [`<assembly>`](#file-structure-assembly).
+
+
+
+<a name="file-structure-environment"/>
+#### 4.x. The `<environment>` Element
+
+###### Description
+
+Similarly to how the [`<material>`](#file-structure-material) element defines a material as a collection of a BSDF, an EDF and a surface shader, the `<environment>` element defines an environment as a collection of an environment EDF and an environment shader.
+
+See annex 5.x for the list of available built-in environment models.
+
+###### Attributes
+
+| Attribute               | Description                                         |
+| :---------------------- | :-------------------------------------------------- |
+| `name`                  | *Required attribute.* The name of the environment.  |
+| `model`                 | *Required attribute.* The model of the environment. |
+
+###### Child Elements
+
+None.
+
+###### Parent Elements
+
+[`<scene>`](#file-structure-scene).
+
+
+
+<a name="file-structure-environment-edf"/>
+#### 4.x. The `<environment_edf>` Element
+
+###### Description
+
+The `<environment_edf>` element defines a new environment Emission Distribution Function. An environment EDF is responsible for emitting light from the environment into the scene.
+
+See annex 5.x for the list of available built-in environment EDF models.
+
+###### Attributes
+
+| Attribute               | Description                                             |
+| :---------------------- | :------------------------------------------------------ |
+| `name`                  | *Required attribute.* The name of the environment EDF.  |
+| `model`                 | *Required attribute.* The model of the environment EDF. |
+
+###### Child Elements
+
+None.
+
+###### Parent Elements
+
+[`<scene>`](#file-structure-scene).
+
+
+
+<a name="file-structure-environment-shader"/>
+#### 4.x. The `<environment_shader>` Element
+
+###### Description
+
+The `<environment_shader>` element defines a new environment shader. An environment shader is responsible for shading pixels that are not covered by any geometry and thus belong to the environment.
+
+See annex 5.x for the list of available built-in environment shader models.
+
+###### Attributes
+
+| Attribute               | Description                                                |
+| :---------------------- | :--------------------------------------------------------- |
+| `name`                  | *Required attribute.* The name of the environment shader.  |
+| `model`                 | *Required attribute.* The model of the environment shader. |
+
+###### Child Elements
+
+None.
+
+###### Parent Elements
+
+[`<scene>`](#file-structure-scene).
+
+
+
+<a name="file-structure-frame"/>
+#### 4.x. The `<frame>` Element
+
+###### Description
+
+The `<frame>` element defines a frame that should be produced by the renderer.
+
+A frame is a rectangular array of pixels. A frame is divided into tiles.
+
+###### Attributes
+
+| Attribute               | Description                                         |
+| :---------------------- | :-------------------------------------------------- |
+| `name`                  | *Required attribute.* The name of the frame.        |
+
+###### Child Elements
+
+None.
+
+###### Parent Elements
+
+[`<output>`](#file-structure-output).
 
 
 
@@ -475,12 +710,37 @@ The `<object_instance>` element places ("instantiates") an existing object into 
 
 
 
+<a name="file-structure-output"/>
+#### 4.x. The `<output>` Element
+
+###### Description
+
+The `<output>` element is the root element for elements that describe the outputs the renderer must produce.
+
+###### Attributes
+
+None.
+
+###### Child Elements
+
+[`<frame>`](#file-structure-frame).
+
+###### Parent Elements
+
+[`<project>`](#file-structure-project).
+
+
+
 <a name="file-structure-scene"/>
 #### 4.x. The `<scene>` Element
 
 ###### Description
 
 The `<scene>` element is the root element for the description of the scene contents. All the elements that describes the contents or the appearance of the scene are children of the `<scene>` element. Inside the `<scene>` element, the order of the child elements is irrelevant.
+
+###### Attributes
+
+None.
 
 ###### Child Elements
 
@@ -497,7 +757,7 @@ The `<scene>` element is the root element for the description of the scene conte
 
 ###### Description
 
-The `<surface_shader>` element defines a new surface shader.
+The `<surface_shader>` element defines a new surface shader. A surface shader is responsible for shading pixels covered by geometry. Typically, the Physical surface shader is used to trigger physically-based shading using the BSDFs, EDFs and lights of the scene.
 
 See annex 5.x for the list of available built-in surface shader models.
 
@@ -576,6 +836,10 @@ None.
 ###### Description
 
 The `<values>` element is used in various places to define an array of floating point values. For instance, it is used to define matrix coefficients, or spectral amplitudes in color entities.
+
+###### Attributes
+
+None.
 
 ###### Child Elements
 
