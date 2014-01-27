@@ -165,8 +165,6 @@ This section summarizes the allowed parent/child relationships between elements.
                 * [`<transform>`](#file-structure-transform)*
             * [`<bsdf>`](#file-structure-bsdf)*
             * [`<color>`](#file-structure-color)*
-                * [`<alpha>`](#file-structure-alpha)?
-                * [`<values>`](#file-structure-values)
             * [`<edf>`](#file-structure-edf)*
             * [`<light>`](#file-structure-light)*
                 * [`<transform>`](#file-structure-transform)*
@@ -181,8 +179,6 @@ This section summarizes the allowed parent/child relationships between elements.
         * [`<assembly_instance>`](#file-structure-assembly-instance)*
             * [`<transform>`](#file-structure-transform)*
         * [`<color>`](#file-structure-color)*
-            * [`<alpha>`](#file-structure-alpha)?
-            * [`<values>`](#file-structure-values)
         * [`<environment>`](#file-structure-environment)?
         * [`<environment_edf>`](#file-structure-environment-edf)?
         * [`<environment_shader>`](#file-structure-environment-shader)?
@@ -193,7 +189,16 @@ This section summarizes the allowed parent/child relationships between elements.
     * [`<configurations>`](#file-structure-configurations)!
         * [`<configuration>`](#file-structure-configuration)*
 
+* [`<color>`](#file-structure-color)
+    * [`<alpha>`](#file-structure-alpha)?
+    * [`<values>`](#file-structure-values)
 
+* [`<transform>`](#file-structure-transform)
+    * [`<look_at>`](#file-structure-look-at)*
+    * [`<matrix>`](#file-structure-matrix)*
+    * [`<rotation>`](#file-structure-rotation)*
+    * [`<scaling>`](#file-structure-scaling)*
+    * [`<translation>`](#file-structure-translation)*
 
 <a name="file-structure-assembly"/>
 #### 4.x. The `<assembly>` Element
@@ -626,7 +631,7 @@ See annex 5.x for the list of available built-in light models.
 
 ###### Child Elements
 
-None.
+[`<transform>`](#file-structure-transform).
 
 ###### Parent Elements
 
