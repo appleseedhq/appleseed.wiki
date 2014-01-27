@@ -660,6 +660,53 @@ None.
 
 
 
+<a name="file-structure-matrix"/>
+#### 4.x. The `<matrix>` Element
+
+###### Description
+
+The `<matrix>` element defines a transformation as a 4x4 row-major matrix.
+
+appleseed uses premultiplication: a vector **v** is transformed by a matrix **M** by the left-multiplying the vector by the matrix: **v’** = **M** ∙ **v**.
+
+###### Attributes
+
+None.
+
+###### Child Elements
+
+None.
+
+###### Parent Elements
+
+[`<transform>`](#file-structure-transform).
+
+###### Examples
+
+Identity matrix:
+
+```xml
+<matrix>
+    1.0 0.0 0.0 0.0
+    0.0 1.0 0.0 0.0
+    0.0 0.0 1.0 0.0
+    0.0 0.0 0.0 1.0
+</matrix>
+```
+
+Translation by (3.0, 4.0, 5.0):
+
+```xml
+<matrix>
+    1.0 0.0 0.0 3.0
+    0.0 1.0 0.0 4.0
+    0.0 0.0 1.0 5.0
+    0.0 0.0 0.0 1.0
+</matrix>
+```
+
+
+
 <a name="file-structure-object"/>
 #### 4.x. The `<object>` Element
 
