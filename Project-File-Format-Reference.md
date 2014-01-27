@@ -157,7 +157,15 @@ A valid project file thus always adhere to the following structure:
 
 This section summarizes the allowed parent/child relationships between elements.
 
-* [`<project>`](#file-structure-project)
+The following symbols are used to denote order and cardinality:
+
+* `!`: the element must appear exactly once, at a fixed location in the parent element.
+* `?`: the element may appear at most once, anywhere in the parent element.
+* `*`: the element may appear zero or multiple times anywhere in the parent element.
+
+Here is the main hierarchy:
+
+* [`<project>`](#file-structure-project)!
     * [`<scene>`](#file-structure-scene)!
         * [`<assembly>`](#file-structure-assembly)*
             * [`<assembly>`](#file-structure-assembly)*
@@ -189,10 +197,12 @@ This section summarizes the allowed parent/child relationships between elements.
     * [`<configurations>`](#file-structure-configurations)!
         * [`<configuration>`](#file-structure-configuration)*
 
+Here is the hierarchy for [`<color>`](#file-structure-color) elements:
 * [`<color>`](#file-structure-color)
     * [`<alpha>`](#file-structure-alpha)?
-    * [`<values>`](#file-structure-values)
+    * [`<values>`](#file-structure-values)!
 
+Here is the hierarchy for [`<transform>`](#file-structure-transform) elements:
 * [`<transform>`](#file-structure-transform)
     * [`<look_at>`](#file-structure-look-at)*
     * [`<matrix>`](#file-structure-matrix)*
