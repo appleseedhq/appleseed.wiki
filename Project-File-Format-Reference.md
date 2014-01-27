@@ -904,7 +904,7 @@ None.
 
 ###### Examples
 
-The following defines a scaling by a factor of 2 along the X axis, by a factor 10 along Y and by a factor of 0.1 along Z:
+The following defines a scaling by a factor of 2 along the X axis, by a factor of 10 along Y and by a factor of 0.1 along Z:
 
 ```xml
 <scaling value="2.0 10.0 0.1" />
@@ -1033,6 +1033,37 @@ A `<transform>` element may contain an arbitrary number of transformation primit
 ###### Parent Elements
 
 [`<assembly_instance>`](#file-structure-assembly-instance), [`<camera>`](#file-structure-camera), [`<light>`](#file-structure-light), [`<object_instance>`](#file-structure-object-instance).
+
+
+
+<a name="file-structure-translation"/>
+#### 4.x. The `<translation>` Element
+
+###### Description
+
+The `<translation>` element defines a translation in space.
+
+###### Attributes
+
+| Attribute               | Description                                               |
+| :---------------------- | :-------------------------------------------------------- |
+| `value`                 | *Required attribute.* The translation amount (3D vector). |
+
+###### Child Elements
+
+None.
+
+###### Parent Elements
+
+[`<transform>`](#file-structure-transform).
+
+###### Examples
+
+The following defines a translation of 1 unit along the X axis, 2 units along Y and 3 units along Z:
+
+```xml
+<translation value="1.0 2.0 3.0" />
+```
 
 
 
