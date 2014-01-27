@@ -1105,7 +1105,7 @@ The following defines a translation of 1 unit along the X axis, 2 units along Y 
 
 ###### Description
 
-The `<values>` element is used in various places to define an array of floating point values. For instance, it is used to define matrix coefficients, or spectral amplitudes in color entities.
+The `<values>` element is used to define spectral amplitudes in color entities.
 
 ###### Attributes
 
@@ -1117,7 +1117,7 @@ None.
 
 ###### Parent Elements
 
-[`<color>`](#file-structure-color), [`<matrix>`](#file-structure-matrix).
+[`<color>`](#file-structure-color).
 
 ###### Example
 
