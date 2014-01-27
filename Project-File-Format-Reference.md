@@ -613,6 +613,17 @@ A frame is a rectangular array of pixels. A frame is divided into tiles.
 | :---------------------- | :-------------------------------------------------- |
 | `name`                  | *Required attribute.* The name of the frame.        |
 
+###### Parameters
+
+| Parameter               | Description                                                    |
+| :---------------------- | :------------------------------------------------------------- |
+| `resolution`            | *Required parameter.* The dimensions in pixels of the frame. The syntax is *width height*. |
+| `tile_size`             | The dimensions in pixels of a tile. The syntax is *width height*. The default is 64 64.    |
+| `pixel_format`          | The data type used to represent pixel values. The default value is `float`.                |
+| `color_space`           | The color space in which pixel values are expressed. The default is `linear_rgb`.          |
+| `premultiplied_alpha`   | If `true`, pixel values use premultipled alpha, otherwise they use straight alpha.         |
+| `clamping`              | A boolean parameter indicating whether pixel values should be clamped in the [0, 1] range. This parameter only makes sense when pixel_format is set to `half`, `float` or `double`. The default is `false`. |
+
 ###### Child Elements
 
 None.
@@ -715,7 +726,7 @@ None.
 
 The `<matrix>` element defines a transformation as a 4x4 row-major matrix.
 
-appleseed uses premultiplication: a vector **v** is transformed by a matrix **M** by the left-multiplying the vector by the matrix: **v’** = **M** ∙ **v**.
+appleseed uses premultiplication: a vector **v** is transformed by a matrix **M** by the left-multiplying the vector by the matrix: **v’** = **M** · **v**.
 
 ###### Attributes
 
