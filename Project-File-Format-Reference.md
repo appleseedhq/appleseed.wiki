@@ -649,6 +649,40 @@ See annex 5.x for the list of available built-in light models.
 
 
 
+<a name="file-structure-look-at"/>
+#### 4.x. The `<look_at>` Element
+
+###### Description
+
+The `<look_at>` element provides a convenient way to position an observer (such as a camera) in space and orient it such that it "looks" at a specific point called the point of interest.
+
+###### Attributes
+
+| Attribute               | Description                                                    |
+| :---------------------- | :------------------------------------------------------------- |
+| `origin`                | *Required attribute.* The position of the observer (3D point). |
+| `target`                | *Required attribute.* The point of interest (3D point).        |
+| `up`                    | *Required attribute.* The up vector (3D vector).               |
+
+###### Child Elements
+
+None.
+
+###### Parent Elements
+
+[`<transform>`](#file-structure-transform).
+
+###### Examples
+
+The following defines a transformation such that the observer is at the position (0, 1, -3), is looking toward the origin at (0, 0, 0) and the up vector is Y+ (0, 1, 0):
+
+```xml
+<look_at origin=”0.0 1.0 -3.0” target=”0.0 0.0 0.0” up=”0.0 1.0 0.0” />
+</matrix>
+```
+
+
+
 <a name="file-structure-material"/>
 #### 4.x. The `<material>` Element
 
