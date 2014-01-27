@@ -304,7 +304,7 @@ The following declaration assigns the “wood" material to the front side of the
 
 The `<bsdf>` element instantiates a new Bidirectional Scattering Distribution Function (BSDF).
 
-See the [[Built-in Entities] document for the list of available built-in BSDF models.
+See the [[Built-in Entities]] document for the list of available built-in BSDF models.
 
 ###### Attributes
 
@@ -330,7 +330,7 @@ None.
 
 The `<camera>` element defines a new camera.
 
-See the [[Built-in Entities] document for the list of available built-in camera models.
+See the [[Built-in Entities]] document for the list of available built-in camera models.
 
 ###### Attributes
 
@@ -501,7 +501,7 @@ None.
 
 The `<edf>` element instantiates a new Emission Distribution Function (EDF).
 
-See the [[Built-in Entities] document for the list of available built-in EDF models.
+See the [[Built-in Entities]] document for the list of available built-in EDF models.
 
 ###### Attributes
 
@@ -527,7 +527,7 @@ None.
 
 Similarly to how the [`<material>`](#file-structure-material) element defines a material as a collection of a BSDF, an EDF and a surface shader, the `<environment>` element defines an environment as a collection of an environment EDF and an environment shader.
 
-See the [[Built-in Entities] document for the list of available built-in environment models.
+See the [[Built-in Entities]] document for the list of available built-in environment models.
 
 ###### Attributes
 
@@ -553,7 +553,7 @@ None.
 
 The `<environment_edf>` element defines a new environment Emission Distribution Function. An environment EDF is responsible for emitting light from the environment into the scene.
 
-See the [[Built-in Entities] document for the list of available built-in environment EDF models.
+See the [[Built-in Entities]] document for the list of available built-in environment EDF models.
 
 ###### Attributes
 
@@ -579,7 +579,7 @@ None.
 
 The `<environment_shader>` element defines a new environment shader. An environment shader is responsible for shading pixels that are not covered by any geometry and thus belong to the environment.
 
-See the [[Built-in Entities] document for the list of available built-in environment shader models.
+See the [[Built-in Entities]] document for the list of available built-in environment shader models.
 
 ###### Attributes
 
@@ -670,7 +670,7 @@ None.
 
 The `<light>` element defines and instantiates a new shape-less light.
 
-See the [[Built-in Entities] document for the list of available built-in light models.
+See the [[Built-in Entities]] document for the list of available built-in light models.
 
 ###### Attributes
 
@@ -729,7 +729,7 @@ The following defines a transformation such that the observer is at the position
 
 The `<material>` element defines a new material.
 
-See the [[Built-in Entities] document for the list of available built-in material models.
+See the [[Built-in Entities]] document for the list of available built-in material models.
 
 ###### Attributes
 
@@ -802,7 +802,7 @@ Translation by (3.0, 4.0, 5.0):
 
 The `<object>` element defines a new geometric object. The object is not placed ("instantiated") in the assembly; this is done using the [`<object_instance>`](#file-structure-object-instance) element.
 
-See the [[Built-in Entities] document for the list of available built-in object models.
+See the [[Built-in Entities]] document for the list of available built-in object models.
 
 ###### Attributes
 
@@ -982,7 +982,7 @@ None.
 
 The `<surface_shader>` element defines a new surface shader. A surface shader is responsible for shading pixels covered by geometry. Typically, the Physical surface shader is used to trigger physically-based shading using the BSDFs, EDFs and lights of the scene.
 
-See the [[Built-in Entities] document for the list of available built-in surface shader models.
+See the [[Built-in Entities]] document for the list of available built-in surface shader models.
 
 ###### Attributes
 
@@ -1010,7 +1010,7 @@ The `<texture>` element defines a new texture.
 
 Textures cannot be used directly by other entities; they must first be instantiated with the [`<texture_instance>`](#file-structure-texture-instance) element.
 
-See the [[Built-in Entities] document for the list of available built-in texture models.
+See the [[Built-in Entities]] document for the list of available built-in texture models.
 
 ###### Attributes
 
