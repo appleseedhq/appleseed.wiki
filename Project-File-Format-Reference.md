@@ -366,10 +366,10 @@ In appleseed, colors must be defined before they can be referenced by other enti
 
 ###### Parameters
 
-| Parameter               | Description                                                                 |
-| :---------------------- | :-------------------------------------------------------------------------- |
-| `color_space`           | *Required parameter.* Set the color space in which the color is defined.    |
-| `wavelength_range`      | Define the range of wavelengths covered by the spectrum values (see below). |
+| Parameter               | Description                                                              |
+| :---------------------- | :----------------------------------------------------------------------- |
+| `color_space`           | *Required parameter.* Set the color space in which the color is defined. |
+| `wavelength_range`      | Define the range of wavelengths covered by the spectrum values.          |
 
 The `color_space` parameter must be set to one of the following values:
 
@@ -626,6 +626,23 @@ A frame is a rectangular array of pixels. A frame is divided into tiles.
 | `premultiplied_alpha`   | If `true`, pixel values are expressed using premultipled alpha, otherwise they are expressed using straight alpha. The default is `true`. |
 | `resolution`            | *Required parameter.* The dimensions in pixels of the frame. The syntax is *width height*.                        |
 | `tile_size`             | The dimensions in pixels of a tile. The syntax is *width height*. The default is 64 64.                           |
+
+The `color_space` parameter must be set to one of the following values:
+
+* `linear_rgb`: pixels are expressed in the linear RGB color space.
+* `srgb`: pixels are expressedin the sRGB color space.
+* `ciexyz`: pixels are expressedin the CIE XYZ color space.
+
+The `filter` parameter must be set to one of the following values:
+
+* `box`: a simple box filter.
+* `triangle`: a triangle filter (also called a cone or tent filter).
+* `gaussian`: a Gaussian filter.
+* `mitchell`: a Mitchell-Netravali filter.
+* `bspline`: a cardinal B-Spline filter.
+* `catmull`: a Catmull-Rom filter.
+* `lanczos`: a Lanczos filter.
+* `blackman-harris`: a Blackman-Harris filter.
 
 ###### Child Elements
 
