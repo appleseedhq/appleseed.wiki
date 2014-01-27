@@ -900,6 +900,31 @@ None.
 
 
 
+<a name="file-structure-transform"/>
+#### 4.x. The `<transform>` Element
+
+###### Description
+
+The `<transform>` element allows to define the position, orientation and scaling of entities (assembly and object instances, cameras, lights, etc.) as the composition of multiple transformation primitives.
+
+A `<transform>` element may contain an arbitrary number of transformation primitives. These transformation primitives are applied to the entity in the order of their appearance inside the `<transform>` element. If the `<transform>` element is empty, it represents the identity transformation.
+
+###### Attributes
+
+| Attribute               | Description                                                      |
+| :---------------------- | :--------------------------------------------------------------- |
+| `time`                  | The time at which this transform is defined. The default is 0.0. |
+
+###### Child Elements
+
+[`<look_at>`](#file-structure-look-at), [`<matrix>`](#file-structure-matrix), [`<rotation>`](#file-structure-rotation), [`<scaling>`](#file-structure-scaling), [`<translation>`](#file-structure-translation).
+
+###### Parent Elements
+
+[`<assembly_instance>`](#file-structure-assembly-instance), [`<camera>`](#file-structure-camera), [`<light>`](#file-structure-light), [`<object_instance>`](#file-structure-object-instance).
+
+
+
 <a name="file-structure-values"/>
 #### 4.x. The `<values>` Element
 
