@@ -1,3 +1,5 @@
+(This is a stub.)
+
 The rendering pipeline in appleseed is very modular, and components can be mixed and matched to achieve a particular pipeline.
 
 There are six main components:
