@@ -366,10 +366,10 @@ In appleseed, colors must be defined before they can be referenced by other enti
 
 ###### Parameters
 
-| Parameter               | Description                                                              |
-| :---------------------- | :----------------------------------------------------------------------- |
-| `color_space`           | *Required parameter.* Set the color space in which the color is defined. |
-| `wavelength_range`      | *Required parameter (if `color_space` is set to `spectral`). Define the range of wavelength covered by the spectrum values. The syntax is *low high*, where the low and high bounds are expressed in nanometers. |
+| Parameter               | Description                                                                 |
+| :---------------------- | :-------------------------------------------------------------------------- |
+| `color_space`           | *Required parameter.* Set the color space in which the color is defined.    |
+| `wavelength_range`      | Define the range of wavelengths covered by the spectrum values (see below). |
 
 The `color_space` parameter must be set to one of the following values:
 
