@@ -849,6 +849,69 @@ None.
 
 
 
+<a name="file-structure-rotation"/>
+#### 4.x. The `<rotation>` Element
+
+###### Description
+
+The `<rotation>` element defines a rotation around an arbitrary axis in space.
+
+###### Attributes
+
+| Attribute               | Description                                             |
+| :---------------------- | :------------------------------------------------------ |
+| `axis`                  | *Required attribute.* The axis of rotation (3D vector). |
+| `angle`                 | *Required attribute.* The angle of rotation in degrees. |
+
+###### Child Elements
+
+None.
+
+###### Parent Elements
+
+[`<transform>`](#file-structure-transform).
+
+###### Examples
+
+The following defines a rotation by -45° around the X axis (1, 0, 0):
+
+```xml
+<rotation axis="1.0 0.0 0.0" angle="-45.0" />
+```
+
+
+
+<a name="file-structure-scaling"/>
+#### 4.x. The `<scaling>` Element
+
+###### Description
+
+The `<scaling>` element defines a non-uniform scaling.
+
+###### Attributes
+
+| Attribute               | Description                                           |
+| :---------------------- | :---------------------------------------------------- |
+| `value`                 | *Required attribute.* The scaling factor (3D vector). |
+
+###### Child Elements
+
+None.
+
+###### Parent Elements
+
+[`<transform>`](#file-structure-transform).
+
+###### Examples
+
+The following defines a scaling by a factor of 2 along the X axis, by a factor 10 along Y and by a factor of 0.1 along Z:
+
+```xml
+<scaling value="2.0 10.0 0.1" />
+```
+
+
+
 <a name="file-structure-scene"/>
 #### 4.x. The `<scene>` Element
 
