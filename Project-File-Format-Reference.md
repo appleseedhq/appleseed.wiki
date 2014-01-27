@@ -2,7 +2,7 @@ This document describes the appleseed project file format. It is written to be e
 
 The appleseed project file format is not cast in stone. Although it is fairly stable, new releases of appleseed often bring small changes to the file format such as new entity models, new parameters or new attributes. Therefore the only version of appleseed that is guaranteed to match this specification exactly is the one stated at the top of this document. Note however that appleseed can always open project files using an older revision of the file format, and can automatically upgrade project files to the latest format revision.
 
-In order to improve the quality of this document, please report (or better, fix!) errors, typos, omissions as well as incomplete or unclear material.
+In order to improve the quality of this document, please report (or even better, fix!) errors, typos, omissions as well as incomplete or unclear material.
 
 ### Table of Contents
 
@@ -374,8 +374,8 @@ In appleseed, colors must be defined before they can be referenced by other enti
 The `color_space` parameter must be set to one of the following values:
 
 * `linear_rgb`: the color is defined a linear RGB triplet.
-* `srgb`: the color is defined by a triplet in the sRGB color space.
-* `ciexyz`: the color is defined by a triplet in the CIE XYZ color space.
+* `srgb`: the color is defined by a triplet in the [sRGB color space](http://en.wikipedia.org/wiki/SRGB).
+* `ciexyz`: the color is defined by a triplet in the [CIE XYZ color space](http://en.wikipedia.org/wiki/CIE_1931_color_space).
 * `spectral`: the color is defined by a set of regularly spaced spectral amplitudes over a given wavelength range.
 
 The default value of the `color_space` parameter is `srgb`.
@@ -630,8 +630,8 @@ A frame is a rectangular array of pixels. A frame is divided into tiles.
 The `color_space` parameter must be set to one of the following values:
 
 * `linear_rgb`: pixels are expressed in the linear RGB color space.
-* `srgb`: pixels are expressedin the sRGB color space.
-* `ciexyz`: pixels are expressedin the CIE XYZ color space.
+* `srgb`: pixels are expressedin the [sRGB color space](http://en.wikipedia.org/wiki/SRGB).
+* `ciexyz`: pixels are expressedin the [CIE XYZ color space](http://en.wikipedia.org/wiki/CIE_1931_color_space).
 
 The `filter` parameter must be set to one of the following values:
 
