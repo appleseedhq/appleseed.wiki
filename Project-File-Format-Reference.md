@@ -623,7 +623,7 @@ A frame is a rectangular array of pixels. A frame is divided into tiles.
 | `filter_size`           | The radius in pixels of the reconstruction filter. The default is 2.0.                                            |
 | `gamma_correction`      | The gamma correction applied to pixel values. The default is 1.0.                                                 |
 | `pixel_format`          | The data type used to represent pixel values. The default value is `float`.                                       |
-| `premultiplied_alpha`   | If `true`, pixel values use premultipled alpha, otherwise they use straight alpha. The default is `true`.         |
+| `premultiplied_alpha`   | If `true`, pixel values are expressed using premultipled alpha, otherwise they are expressed using straight alpha. The default is `true`. |
 | `resolution`            | *Required parameter.* The dimensions in pixels of the frame. The syntax is *width height*.                        |
 | `tile_size`             | The dimensions in pixels of a tile. The syntax is *width height*. The default is 64 64.                           |
 
