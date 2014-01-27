@@ -2,7 +2,7 @@ This document describes the appleseed project file format. It is written to be e
 
 The appleseed project file format is not cast in stone. Although it is fairly stable, new releases of appleseed often bring small changes to the file format such as new entity models, new parameters or new attributes. Therefore the only version of appleseed that is guaranteed to match this specification exactly is the one stated at the top of this document. Note however that appleseed can always open project files using an older revision of the file format, and can automatically upgrade project files to the latest format revision.
 
-In order to improve the quality of this document, please report (or even better, fix!) errors, typos, omissions as well as incomplete or unclear material.
+In order to improve the quality of this document, please report (or better, fix!) errors, typos, omissions as well as incomplete or unclear material.
 
 ### Table of Contents
 
@@ -1117,7 +1117,7 @@ None.
 
 ###### Parent Elements
 
-[`<color>`](#file-structure-color), `<matrix>`.
+[`<color>`](#file-structure-color), [`<matrix>`](#file-structure-matrix).
 
 ###### Example
 
