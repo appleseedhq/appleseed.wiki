@@ -16,6 +16,8 @@
 ### Reference Documentation
 
 * [[Project File Format Reference]]
+* [[Built-in Entities]]
+* [[Configurations]]
 
 ### Internal Documentation
 
