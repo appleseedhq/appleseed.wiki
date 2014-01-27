@@ -10,6 +10,7 @@ In order to improve the quality of this document, please report (or better, fix!
 * [2. Conventions](#conventions)
 * [3. Concepts](#conventions)
 * [4. File Structure](#file-structure)
+* [5. Annexes](#annexes)
 
 <a name="introduction"/>
 ### 1. Introduction
