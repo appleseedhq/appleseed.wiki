@@ -615,14 +615,17 @@ A frame is a rectangular array of pixels. A frame is divided into tiles.
 
 ###### Parameters
 
-| Parameter               | Description                                                    |
-| :---------------------- | :------------------------------------------------------------- |
-| `resolution`            | *Required parameter.* The dimensions in pixels of the frame. The syntax is *width height*. |
-| `tile_size`             | The dimensions in pixels of a tile. The syntax is *width height*. The default is 64 64.    |
-| `pixel_format`          | The data type used to represent pixel values. The default value is `float`.                |
-| `color_space`           | The color space in which pixel values are expressed. The default is `linear_rgb`.          |
-| `premultiplied_alpha`   | If `true`, pixel values use premultipled alpha, otherwise they use straight alpha.         |
+| Parameter               | Description                                                                                                       |
+| :---------------------- | :---------------------------------------------------------------------------------------------------------------- |
 | `clamping`              | A boolean parameter indicating whether pixel values should be clamped in the [0, 1] range. This parameter only makes sense when pixel_format is set to `half`, `float` or `double`. The default is `false`. |
+| `color_space`           | The color space in which pixel values are expressed. The default is `linear_rgb`.                                 |
+| `filter`                | The reconstruction filter used to reconstruct the frame from individual point samples. The default is `gaussian`. |
+| `filter_size`           | The radius in pixels of the reconstruction filter. The default is 2.0.                                            |
+| `gamma_correction`      | The gamma correction applied to pixel values. The default is 1.0.                                                 |
+| `pixel_format`          | The data type used to represent pixel values. The default value is `float`.                                       |
+| `premultiplied_alpha`   | If `true`, pixel values use premultipled alpha, otherwise they use straight alpha. The default is `true`.         |
+| `resolution`            | *Required parameter.* The dimensions in pixels of the frame. The syntax is *width height*.                        |
+| `tile_size`             | The dimensions in pixels of a tile. The syntax is *width height*. The default is 64 64.                           |
 
 ###### Child Elements
 
