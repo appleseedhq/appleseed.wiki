@@ -219,9 +219,9 @@ The `<assembly>` element defines a new assembly.
 
 ###### Attributes
 
-| Attribute               | Description                                         |
-| :---------------------- | :-------------------------------------------------- |
-| `name`                  | *Required attribute.* The name of the assembly.     |
+| Attribute               | Presence | Description                   |
+| :---------------------- | :------- | :---------------------------- |
+| `name`                  | Required | The name of the assembly.     |
 
 ###### Child Elements
 
@@ -242,10 +242,10 @@ The `<assembly_instance>` element places ("instantiates") an existing assembly i
 
 ###### Attributes
 
-| Attribute               | Description                                                    |
-| :---------------------- | :------------------------------------------------------------- |
-| `name`                  | *Required attribute.* The name of the assembly instance.       |
-| `assembly`              | *Required attribute.* The name of the assembly to instantiate. |
+| Attribute               | Presence | Description                              |
+| :---------------------- | :------- | :--------------------------------------- |
+| `name`                  | Required | The name of the assembly instance.       |
+| `assembly`              | Required | The name of the assembly to instantiate. |
 
 ###### Child Elements
 
@@ -266,11 +266,11 @@ The `<assign_material>` element allows to assign an existing material to a given
 
 ###### Attributes
 
-| Attribute               | Description                                               |
-| :---------------------- | :-------------------------------------------------------- |
-| `slot`                  | *Required attribute.* The slot to assign the material to. |
-| `side`                  | The side to assign the material to.                       |
-| `material`              | *Required attribute*. The name of the material to assign. |
+| Attribute               | Presence | Description                         |
+| :---------------------- | :------- | :---------------------------------- |
+| `slot`                  | Required | The slot to assign the material to. |
+| `side`                  | Optional | The side to assign the material to. |
+| `material`              | Required | The name of the material to assign. |
 
 The `side` attribute must be set to one of the following values:
 
@@ -308,10 +308,10 @@ See annex 5.x for the list of available built-in BSDF models.
 
 ###### Attributes
 
-| Attribute               | Description                                         |
-| :---------------------- | :-------------------------------------------------- |
-| `name`                  | *Required attribute.* The name of the BSDF.         |
-| `model`                 | *Required attribute.* The model of the BSDF.        |
+| Attribute               | Presence | Description                   |
+| :---------------------- | :------- | :---------------------------- |
+| `name`                  | Required | The name of the BSDF.         |
+| `model`                 | Required | The model of the BSDF.        |
 
 ###### Child Elements
 
@@ -334,10 +334,10 @@ See annex 5.x for the list of available built-in camera models.
 
 ###### Attributes
 
-| Attribute               | Description                                         |
-| :---------------------- | :-------------------------------------------------- |
-| `name`                  | *Required attribute.* The name of the camera.       |
-| `model`                 | *Required attribute.* The model of the camera.      |
+| Attribute               | Presence | Description                   |
+| :---------------------- | :------- | :---------------------------- |
+| `name`                  | Required | The name of the camera.       |
+| `model`                 | Required | The model of the camera.      |
 
 ###### Child Elements
 
@@ -360,16 +360,16 @@ In appleseed, colors must be defined before they can be referenced by other enti
 
 ###### Attributes
 
-| Attribute               | Description                                         |
-| :---------------------- | :-------------------------------------------------- |
-| `name`                  | *Required attribute.* The name of the color.        |
+| Attribute               | Presence | Description                   |
+| :---------------------- | :------- | :---------------------------- |
+| `name`                  | Required | The name of the color.        |
 
 ###### Parameters
 
-| Parameter               | Description                                                              |
-| :---------------------- | :----------------------------------------------------------------------- |
-| `color_space`           | *Required parameter.* Set the color space in which the color is defined. |
-| `wavelength_range`      | Define the range of wavelengths covered by the spectrum values.          |
+| Parameter               | Presence  | Description                                                     |
+| :---------------------- | :-------- | :-------------------------------------------------------------- |
+| `color_space`           | Required  | Set the color space in which the color is defined.              |
+| `wavelength_range`      | See below | Define the range of wavelengths covered by the spectrum values. |
 
 The `color_space` parameter must be set to one of the following values:
 
@@ -458,10 +458,10 @@ The `base_interactive` configuration is defined as follow:
 
 ###### Attributes
 
-| Attribute               | Description                                          |
-| :---------------------- | :--------------------------------------------------- |
-| `name`                  | *Required attribute.* The name of the configuration. |
-| `base`                  | The name of the configuration to inherit from.       |
+| Attribute               | Presence | Description                                    |
+| :---------------------- | :------- | :--------------------------------------------- |
+| `name`                  | Required | The name of the configuration.                 |
+| `base`                  | Optional | The name of the configuration to inherit from. |
 
 ###### Child Elements
 
@@ -505,10 +505,10 @@ See annex 5.x for the list of available built-in EDF models.
 
 ###### Attributes
 
-| Attribute               | Description                                         |
-| :---------------------- | :-------------------------------------------------- |
-| `name`                  | *Required attribute.* The name of the EDF.          |
-| `model`                 | *Required attribute.* The model of the EDF.         |
+| Attribute               | Presence | Description                   |
+| :---------------------- | :------- | :---------------------------- |
+| `name`                  | Required | The name of the EDF.          |
+| `model`                 | Required | The model of the EDF.         |
 
 ###### Child Elements
 
@@ -531,10 +531,10 @@ See annex 5.x for the list of available built-in environment models.
 
 ###### Attributes
 
-| Attribute               | Description                                         |
-| :---------------------- | :-------------------------------------------------- |
-| `name`                  | *Required attribute.* The name of the environment.  |
-| `model`                 | *Required attribute.* The model of the environment. |
+| Attribute               | Presence | Description                   |
+| :---------------------- | :------- | :---------------------------- |
+| `name`                  | Required | The name of the environment.  |
+| `model`                 | Required | The model of the environment. |
 
 ###### Child Elements
 
@@ -557,10 +557,10 @@ See annex 5.x for the list of available built-in environment EDF models.
 
 ###### Attributes
 
-| Attribute               | Description                                             |
-| :---------------------- | :------------------------------------------------------ |
-| `name`                  | *Required attribute.* The name of the environment EDF.  |
-| `model`                 | *Required attribute.* The model of the environment EDF. |
+| Attribute               | Presence | Description                       |
+| :---------------------- | :------- | :-------------------------------- |
+| `name`                  | Required | The name of the environment EDF.  |
+| `model`                 | Required | The model of the environment EDF. |
 
 ###### Child Elements
 
@@ -583,10 +583,10 @@ See annex 5.x for the list of available built-in environment shader models.
 
 ###### Attributes
 
-| Attribute               | Description                                                |
-| :---------------------- | :--------------------------------------------------------- |
-| `name`                  | *Required attribute.* The name of the environment shader.  |
-| `model`                 | *Required attribute.* The model of the environment shader. |
+| Attribute               | Presence | Description                          |
+| :---------------------- | :------- | :----------------------------------- |
+| `name`                  | Required | The name of the environment shader.  |
+| `model`                 | Required | The model of the environment shader. |
 
 ###### Child Elements
 
@@ -609,23 +609,23 @@ A frame is a rectangular array of pixels. A frame is divided into tiles.
 
 ###### Attributes
 
-| Attribute               | Description                                         |
-| :---------------------- | :-------------------------------------------------- |
-| `name`                  | *Required attribute.* The name of the frame.        |
+| Attribute               | Presence | Description            |
+| :---------------------- | :------- | :--------------------- |
+| `name`                  | Required | The name of the frame. |
 
 ###### Parameters
 
-| Parameter               | Description                                                                                                       |
-| :---------------------- | :---------------------------------------------------------------------------------------------------------------- |
-| `clamping`              | A boolean parameter indicating whether pixel values should be clamped in the [0, 1] range. This parameter only makes sense when pixel_format is set to `half`, `float` or `double`. The default is `false`. |
-| `color_space`           | The color space in which pixel values are expressed. The default is `linear_rgb`.                                 |
-| `filter`                | The reconstruction filter used to reconstruct the frame from individual point samples. The default is `gaussian`. |
-| `filter_size`           | The radius in pixels of the reconstruction filter. The default is 2.0.                                            |
-| `gamma_correction`      | The gamma correction applied to pixel values. The default is 1.0.                                                 |
-| `pixel_format`          | The data type used to represent pixel values. The default value is `float`.                                       |
-| `premultiplied_alpha`   | If `true`, pixel values are expressed using premultipled alpha, otherwise they are expressed using straight alpha. The default is `true`. |
-| `resolution`            | *Required parameter.* The dimensions in pixels of the frame. The syntax is *width height*.                        |
-| `tile_size`             | The dimensions in pixels of a tile. The syntax is *width height*. The default is 64 64.                           |
+| Parameter               | Presence | Description                                                                                                       |
+| :---------------------- | :------- | :---------------------------------------------------------------------------------------------------------------- |
+| `clamping`              | Optional | A boolean parameter indicating whether pixel values should be clamped in the [0, 1] range. This parameter only makes sense when pixel_format is set to `half`, `float` or `double`. The default is `false`. |
+| `color_space`           | Optional | The color space in which pixel values are expressed. The default is `linear_rgb`.                                 |
+| `filter`                | Optional | The reconstruction filter used to reconstruct the frame from individual point samples. The default is `gaussian`. |
+| `filter_size`           | Optional | The radius in pixels of the reconstruction filter. The default is 2.0.                                            |
+| `gamma_correction`      | Optional | The gamma correction applied to pixel values. The default is 1.0.                                                 |
+| `pixel_format`          | Optional | The data type used to represent pixel values. The default value is `float`.                                       |
+| `premultiplied_alpha`   | Optional | If `true`, pixel values are expressed using premultipled alpha, otherwise they are expressed using straight alpha. The default is `true`. |
+| `resolution`            | Required | The dimensions in pixels of the frame. The syntax is *width height*.                                              |
+| `tile_size`             | Optional | The dimensions in pixels of a tile. The syntax is *width height*. The default is 64 64.                           |
 
 The `color_space` parameter must be set to one of the following values:
 
@@ -665,10 +665,10 @@ See annex 5.x for the list of available built-in light models.
 
 ###### Attributes
 
-| Attribute               | Description                                         |
-| :---------------------- | :-------------------------------------------------- |
-| `name`                  | *Required attribute.* The name of the light.        |
-| `model`                 | *Required attribute.* The model of the light.       |
+| Attribute               | Presence | Description                   |
+| :---------------------- | :------- | :---------------------------- |
+| `name`                  | Required | The name of the light.        |
+| `model`                 | Required | The model of the light.       |
 
 ###### Child Elements
 
@@ -689,11 +689,11 @@ The `<look_at>` element provides a convenient way to position an observer (such 
 
 ###### Attributes
 
-| Attribute               | Description                                                    |
-| :---------------------- | :------------------------------------------------------------- |
-| `origin`                | *Required attribute.* The position of the observer (3D point). |
-| `target`                | *Required attribute.* The point of interest (3D point).        |
-| `up`                    | *Required attribute.* The up vector (3D vector).               |
+| Attribute               | Presence | Description                              |
+| :---------------------- | :------- | :--------------------------------------- |
+| `origin`                | Required | The position of the observer (3D point). |
+| `target`                | Required | The point of interest (3D point).        |
+| `up`                    | Required | The up vector (3D vector).               |
 
 ###### Child Elements
 
@@ -724,10 +724,10 @@ See annex 5.x for the list of available built-in material models.
 
 ###### Attributes
 
-| Attribute               | Description                                         |
-| :---------------------- | :-------------------------------------------------- |
-| `name`                  | *Required attribute.* The name of the material.     |
-| `model`                 | *Required attribute.* The model of the material.    |
+| Attribute               | Presence | Description                   |
+| :---------------------- | :------- | :---------------------------- |
+| `name`                  | Required | The name of the material.     |
+| `model`                 | Required | The model of the material.    |
 
 ###### Child Elements
 
@@ -797,10 +797,10 @@ See annex 5.x for the list of available built-in object models.
 
 ###### Attributes
 
-| Attribute               | Description                                         |
-| :---------------------- | :-------------------------------------------------- |
-| `name`                  | *Required attribute.* The name of the object.       |
-| `model`                 | *Required attribute.* The model of the object.      |
+| Attribute               | Presence | Description                   |
+| :---------------------- | :------- | :---------------------------- |
+| `name`                  | Required | The name of the object.       |
+| `model`                 | Required | The model of the object.      |
 
 ###### Child Elements
 
@@ -821,10 +821,10 @@ The `<object_instance>` element places ("instantiates") an existing object into 
 
 ###### Attributes
 
-| Attribute               | Description                                                  |
-| :---------------------- | :----------------------------------------------------------- |
-| `name`                  | *Required attribute.* The name of the object instance.       |
-| `object`                | *Required attribute.* The name of the object to instantiate. |
+| Attribute               | Presence | Description                            |
+| :---------------------- | :------- | :------------------------------------- |
+| `name`                  | Required | The name of the object instance.       |
+| `object`                | Required | The name of the object to instantiate. |
 
 ###### Child Elements
 
@@ -866,9 +866,11 @@ The `<project>` element is the root element of an appleseed project file.
 
 ###### Attributes
 
-| Attribute               | Description                                                          |
-| :---------------------- | :------------------------------------------------------------------- |
-| `format_revision`       | The revision number of the file format followed by the project file. |
+| Attribute               | Presence | Description                                                          |
+| :---------------------- | :------- | :------------------------------------------------------------------- |
+| `format_revision`       | Optional | The revision number of the file format followed by the project file. |
+
+If the `format_revision` parameter is omitted, the project file is assumed to follow revision 2 of the project file format.
 
 ###### Child Elements
 
@@ -889,10 +891,10 @@ The `<rotation>` element defines a rotation around an arbitrary axis in space.
 
 ###### Attributes
 
-| Attribute               | Description                                             |
-| :---------------------- | :------------------------------------------------------ |
-| `axis`                  | *Required attribute.* The axis of rotation (3D vector). |
-| `angle`                 | *Required attribute.* The angle of rotation in degrees. |
+| Attribute               | Presence | Description                       |
+| :---------------------- | :------- | :-------------------------------- |
+| `axis`                  | Required | The axis of rotation (3D vector). |
+| `angle`                 | Required | The angle of rotation in degrees. |
 
 ###### Child Elements
 
@@ -921,9 +923,9 @@ The `<scaling>` element defines a non-uniform scaling.
 
 ###### Attributes
 
-| Attribute               | Description                                           |
-| :---------------------- | :---------------------------------------------------- |
-| `value`                 | *Required attribute.* The scaling factor (3D vector). |
+| Attribute               | Presence | Description                     |
+| :---------------------- | :------- | :------------------------------ |
+| `value`                 | Required | The scaling factor (3D vector). |
 
 ###### Child Elements
 
@@ -975,10 +977,10 @@ See annex 5.x for the list of available built-in surface shader models.
 
 ###### Attributes
 
-| Attribute               | Description                                            |
-| :---------------------- | :----------------------------------------------------- |
-| `name`                  | *Required attribute.* The name of the surface shader.  |
-| `model`                 | *Required attribute.* The model of the surface shader. |
+| Attribute               | Presence | Description                      |
+| :---------------------- | :------- | :------------------------------- |
+| `name`                  | Required | The name of the surface shader.  |
+| `model`                 | Required | The model of the surface shader. |
 
 ###### Child Elements
 
@@ -1003,10 +1005,10 @@ See annex 5.x for the list of available built-in texture models.
 
 ###### Attributes
 
-| Attribute               | Description                                      |
-| :---------------------- | :---------------------------------------------- |
-| `name`                  | *Required attribute.* The name of the texture.  |
-| `model`                 | *Required attribute.* The model of the texture. |
+| Attribute               | Presence | Description               |
+| :---------------------- | :------- | :------------------------ |
+| `name`                  | Required | The name of the texture.  |
+| `model`                 | Required | The model of the texture. |
 
 ###### Child Elements
 
@@ -1027,10 +1029,10 @@ The `<texture_instance>` element instantiates an existing texture and gives it a
 
 ###### Attributes
 
-| Attribute               | Description                                                   |
-| :---------------------- | :------------------------------------------------------------ |
-| `name`                  | *Required attribute.* The name of the texture instance.       |
-| `texture`               | *Required attribute.* The name of the texture to instantiate. |
+| Attribute               | Presence | Description                             |
+| :---------------------- | :------- | :-------------------------------------- |
+| `name`                  | Required | The name of the texture instance.       |
+| `texture`               | Required | The name of the texture to instantiate. |
 
 ###### Child Elements
 
@@ -1053,9 +1055,9 @@ A `<transform>` element may contain an arbitrary number of transformation primit
 
 ###### Attributes
 
-| Attribute               | Description                                                      |
-| :---------------------- | :--------------------------------------------------------------- |
-| `time`                  | The time at which this transform is defined. The default is 0.0. |
+| Attribute               | Presence | Description                                                      |
+| :---------------------- | :------- | :--------------------------------------------------------------- |
+| `time`                  | Optional | The time at which this transform is defined. The default is 0.0. |
 
 ###### Child Elements
 
@@ -1076,9 +1078,9 @@ The `<translation>` element defines a translation in space.
 
 ###### Attributes
 
-| Attribute               | Description                                               |
-| :---------------------- | :-------------------------------------------------------- |
-| `value`                 | *Required attribute.* The translation amount (3D vector). |
+| Attribute               | Presence | Description                         |
+| :---------------------- | :------- | :---------------------------------- |
+| `value`                 | Required | The translation amount (3D vector). |
 
 ###### Child Elements
 
