@@ -677,8 +677,7 @@ None.
 The following defines a transformation such that the observer is at the position (0, 1, -3), is looking toward the origin at (0, 0, 0) and the up vector is Y+ (0, 1, 0):
 
 ```xml
-<look_at origin=”0.0 1.0 -3.0” target=”0.0 0.0 0.0” up=”0.0 1.0 0.0” />
-</matrix>
+<look_at origin="0.0 1.0 -3.0" target="0.0 0.0 0.0" up="0.0 1.0 0.0" />
 ```
 
 
