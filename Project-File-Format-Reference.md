@@ -731,6 +731,29 @@ None.
 
 
 
+<a name="file-structure-project"/>
+#### 4.x. The `<project>` Element
+
+###### Description
+
+The `<project>` element is the root element of an appleseed project file.
+
+###### Attributes
+
+| Attribute               | Description                                                          |
+| :---------------------- | :------------------------------------------------------------------- |
+| `format_revision`       | The revision number of the file format followed by the project file. |
+
+###### Child Elements
+
+[`<configurations>`](#file-structure-configurations), [`<output>`](#file-structure-output), [`<scene>`](#file-structure-scene).
+
+###### Parent Elements
+
+None.
+
+
+
 <a name="file-structure-scene"/>
 #### 4.x. The `<scene>` Element
 
