@@ -623,7 +623,7 @@ A frame is a rectangular array of pixels. A frame is divided into tiles.
 | `filter`                | Optional | The reconstruction filter used to reconstruct the frame from individual point samples. The default is `gaussian`. |
 | `filter_size`           | Optional | The radius in pixels of the reconstruction filter. The default is 2.0.                                            |
 | `gamma_correction`      | Optional | The gamma correction applied to pixel values. The default is 1.0.                                                 |
-| `pixel_format`          | Optional | The data type used to represent pixel values. The default is `float`.                                             |
+| `pixel_format`          | Optional | The data type used to represent pixel values. The default is `half`.                                             |
 | `premultiplied_alpha`   | Optional | If `true`, pixel values are expressed using premultipled alpha, otherwise they are expressed using straight alpha. The default is `true`. |
 | `resolution`            | Required | The dimensions in pixels of the frame. The syntax is *width height*.                                              |
 | `tile_size`             | Optional | The dimensions in pixels of a tile. The syntax is *width height*. The default is 64 64.                           |
@@ -644,6 +644,15 @@ The `filter` parameter must be set to one of the following values:
 * `catmull`: a Catmull-Rom filter.
 * `lanczos`: a Lanczos filter.
 * `blackman-harris`: a Blackman-Harris filter.
+
+The `pixel_format` parameter must be set to one of the following values:
+
+* `uint8`: 8-bit unsigned integer per channel.
+* `uint16`: 16-bit unsigned integer per channel.
+* `uint32`: 32-bit unsigned integer per channel.
+* `half`: 16-bit floating point value per channel.
+* `float`: 32-bit floating point value per channel.
+* `double`: 64-bit floating point value per channel.
 
 ###### Child Elements
 
