@@ -220,6 +220,35 @@ Here is the hierarchy for [`<transform>`](#file-structure-transform) elements:
     * [`<scaling>`](#file-structure-scaling)*
     * [`<translation>`](#file-structure-translation)*
 
+
+
+<a name="file-structure-alpha"/>
+#### 4.32. The `<alpha>` Element
+
+###### Description
+
+The `<alpha>` element is used to define the alpha channel in color entities.
+
+###### Attributes
+
+None.
+
+###### Child Elements
+
+None.
+
+###### Parent Elements
+
+[`<color>`](#file-structure-color).
+
+###### Example
+
+```xml
+<alpha>1.0</alpha>
+```
+
+
+
 <a name="file-structure-assembly"/>
 #### 4.1. The `<assembly>` Element
 
