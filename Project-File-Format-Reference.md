@@ -922,7 +922,7 @@ None.
 
 The `<render_layer_rule>` element defines a rule to assign entities to render layers.
 
-See the [[Built-in Entities]] document for the list of available built-in render layer rules.
+See the [[Built-in Entities]] document for the list of available built-in render layer rule models.
 
 ###### Attributes
 
