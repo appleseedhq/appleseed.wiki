@@ -132,12 +132,12 @@ The file should then contain the root element <project>:
 </project>
 ```
 
-The <project> element must contain, in this order:
+The [`<project>`](#file-structure-project) element must contain, in this order:
 
-1. A <scene> element containing the description of the scene contents
-2. An <output> element containing the description of the desired outputs
-3. An optional <render_layers> element containing rules for render layers assignment.
-4. A <configurations> element containing the rendering parameters.
+1. A [`<scene>`](#file-structure-scene) element containing the description of the scene contents
+2. An optional [`<render_layers>`](#file-structure-render-layers) element containing rules for render layers assignment.
+3. An [`<output>`](#file-structure-output) element containing the description of the desired outputs
+4. A [`<configurations>`](#file-structure-configurations) element containing the rendering parameters.
 
 A valid project file thus always adheres to the following structure:
 
@@ -147,12 +147,12 @@ A valid project file thus always adheres to the following structure:
     <scene>
         <!-- Description of the scene contents goes here -->
     </scene>
-    <output>
-        <!-- Description of the desired outputs goes here -->
-    </output>
     <render_layers>
         <!-- Optional rules for render layers assignment. -->
     </render_layers>
+    <output>
+        <!-- Description of the desired outputs goes here -->
+    </output>
     <configurations>
         <!-- Rendering parameters organized in configurations go here -->
     </configurations>
