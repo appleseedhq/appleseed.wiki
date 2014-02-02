@@ -133,6 +133,7 @@ The file should then contain the root element <project>:
 ```
 
 The <project> element must contain, in this order:
+
 1. A <scene> element containing the description of the scene contents
 2. An <output> element containing the description of the desired outputs
 3. An optional <render_layers> element containing rules for render layers assignment.
