@@ -186,12 +186,15 @@ Here is the main hierarchy:
             * [`<texture_instance>`](#file-structure-texture-instance)*
         * [`<assembly_instance>`](#file-structure-assembly-instance)*
             * [`<transform>`](#file-structure-transform)*
+        * [`<camera>`](#file-structure-camera)*
         * [`<color>`](#file-structure-color)*
         * [`<environment>`](#file-structure-environment)?
         * [`<environment_edf>`](#file-structure-environment-edf)?
         * [`<environment_shader>`](#file-structure-environment-shader)?
         * [`<texture>`](#file-structure-texture)*
         * [`<texture_instance>`](#file-structure-texture-instance)*
+    * [`<render_layers>`](#file-structure-render-layers)!
+        * [`<render_layer_rule>`](#file-structure-render-layer-rule)?
     * [`<output>`](#file-structure-output)!
         * [`<frame>`](#file-structure-frame)?
     * [`<configurations>`](#file-structure-configurations)!
@@ -211,7 +214,7 @@ Here is the hierarchy for [`<transform>`](#file-structure-transform) elements:
     * [`<translation>`](#file-structure-translation)*
 
 <a name="file-structure-assembly"/>
-#### 4.x. The `<assembly>` Element
+#### 4.1. The `<assembly>` Element
 
 ###### Description
 
@@ -234,7 +237,7 @@ The `<assembly>` element defines a new assembly.
 
 
 <a name="file-structure-assembly-instance"/>
-#### 4.x. The `<assembly_instance>` Element
+#### 4.2. The `<assembly_instance>` Element
 
 ###### Description
 
@@ -258,7 +261,7 @@ The `<assembly_instance>` element places ("instantiates") an existing assembly i
 
 
 <a name="file-structure-assign-material"/>
-#### 4.x. The `<assign_material>` Element
+#### 4.3. The `<assign_material>` Element
 
 ###### Description
 
@@ -298,7 +301,7 @@ The following declaration assigns the “wood" material to the front side of the
 
 
 <a name="file-structure-bsdf"/>
-#### 4.x. The `<bsdf>` Element
+#### 4.4. The `<bsdf>` Element
 
 ###### Description
 
@@ -324,7 +327,7 @@ None.
 
 
 <a name="file-structure-camera"/>
-#### 4.x. The `<camera>` Element
+#### 4.5. The `<camera>` Element
 
 ###### Description
 
@@ -350,7 +353,7 @@ See the [[Built-in Entities]] document for the list of available built-in camera
 
 
 <a name="file-structure-color"/>
-#### 4.x. The `<color>` Element
+#### 4.6. The `<color>` Element
 
 ###### Description
 
@@ -413,7 +416,7 @@ The green reflectance of the Cornell Box scene is defined as a spectrum over the
 
 
 <a name="file-structure-configuration"/>
-#### 4.x. The `<configuration>` Element
+#### 4.7. The `<configuration>` Element
 
 ###### Description
 
@@ -474,7 +477,7 @@ None.
 
 
 <a name="file-structure-configurations"/>
-#### 4.x. The `<configurations>` Element
+#### 4.8. The `<configurations>` Element
 
 ###### Description
 
@@ -495,7 +498,7 @@ None.
 
 
 <a name="file-structure-edf"/>
-#### 4.x. The `<edf>` Element
+#### 4.9. The `<edf>` Element
 
 ###### Description
 
@@ -521,7 +524,7 @@ None.
 
 
 <a name="file-structure-environment"/>
-#### 4.x. The `<environment>` Element
+#### 4.10. The `<environment>` Element
 
 ###### Description
 
@@ -547,7 +550,7 @@ None.
 
 
 <a name="file-structure-environment-edf"/>
-#### 4.x. The `<environment_edf>` Element
+#### 4.11. The `<environment_edf>` Element
 
 ###### Description
 
@@ -573,7 +576,7 @@ None.
 
 
 <a name="file-structure-environment-shader"/>
-#### 4.x. The `<environment_shader>` Element
+#### 4.12. The `<environment_shader>` Element
 
 ###### Description
 
@@ -599,7 +602,7 @@ None.
 
 
 <a name="file-structure-frame"/>
-#### 4.x. The `<frame>` Element
+#### 4.13. The `<frame>` Element
 
 ###### Description
 
@@ -664,7 +667,7 @@ None.
 
 
 <a name="file-structure-light"/>
-#### 4.x. The `<light>` Element
+#### 4.14. The `<light>` Element
 
 ###### Description
 
@@ -690,7 +693,7 @@ See the [[Built-in Entities]] document for the list of available built-in light 
 
 
 <a name="file-structure-look-at"/>
-#### 4.x. The `<look_at>` Element
+#### 4.15. The `<look_at>` Element
 
 ###### Description
 
@@ -723,7 +726,7 @@ The following defines a transformation such that the observer is at the position
 
 
 <a name="file-structure-material"/>
-#### 4.x. The `<material>` Element
+#### 4.16. The `<material>` Element
 
 ###### Description
 
@@ -749,7 +752,7 @@ None.
 
 
 <a name="file-structure-matrix"/>
-#### 4.x. The `<matrix>` Element
+#### 4.17. The `<matrix>` Element
 
 ###### Description
 
@@ -796,7 +799,7 @@ Translation by (3.0, 4.0, 5.0):
 
 
 <a name="file-structure-object"/>
-#### 4.x. The `<object>` Element
+#### 4.18. The `<object>` Element
 
 ###### Description
 
@@ -822,7 +825,7 @@ None.
 
 
 <a name="file-structure-object-instance"/>
-#### 4.x. The `<object_instance>` Element
+#### 4.19. The `<object_instance>` Element
 
 ###### Description
 
@@ -846,7 +849,7 @@ The `<object_instance>` element places ("instantiates") an existing object into 
 
 
 <a name="file-structure-output"/>
-#### 4.x. The `<output>` Element
+#### 4.20. The `<output>` Element
 
 ###### Description
 
@@ -867,7 +870,7 @@ None.
 
 
 <a name="file-structure-project"/>
-#### 4.x. The `<project>` Element
+#### 4.21. The `<project>` Element
 
 ###### Description
 
@@ -883,7 +886,7 @@ If the `format_revision` parameter is omitted, the project file is assumed to fo
 
 ###### Child Elements
 
-[`<configurations>`](#file-structure-configurations), [`<output>`](#file-structure-output), [`<scene>`](#file-structure-scene).
+[`<configurations>`](#file-structure-configurations), [`<output>`](#file-structure-output), [`<render_layers>`](#file-structure-render-layers), [`<scene>`](#file-structure-scene).
 
 ###### Parent Elements
 
@@ -891,8 +894,55 @@ None.
 
 
 
+<a name="file-structure-render-layers"/>
+#### 4.22. The `<render_layers>` Element
+
+###### Description
+
+The `<render_layers>` element is the root element for the elements defining the render layer assignment rules.
+
+###### Attributes
+
+None.
+
+###### Child Elements
+
+[`<render_layer_rule>`](#file-structure-render-layer-rule).
+
+###### Parent Elements
+
+[`<project>`](#file-structure-project).
+
+
+
+<a name="file-structure-render-layer-rule"/>
+#### 4.23. The `<render_layer_rule>` Element
+
+###### Description
+
+The `<render_layer_rule>` element defines a rule to assign entities to render layers.
+
+See the [[Built-in Entities]] document for the list of available built-in render layer rules.
+
+###### Attributes
+
+| Attribute               | Presence | Description            |
+| :---------------------- | :------- | :--------------------- |
+| `name`                  | Required | The name of the rule.  |
+| `model`                 | Required | The model of the rule. |
+
+###### Child Elements
+
+None.
+
+###### Parent Elements
+
+[`<render_layers>`](#file-structure-render-layers).
+
+
+
 <a name="file-structure-rotation"/>
-#### 4.x. The `<rotation>` Element
+#### 4.24. The `<rotation>` Element
 
 ###### Description
 
@@ -924,7 +974,7 @@ The following defines a rotation by -45° around the X axis (1, 0, 0):
 
 
 <a name="file-structure-scaling"/>
-#### 4.x. The `<scaling>` Element
+#### 4.25. The `<scaling>` Element
 
 ###### Description
 
@@ -955,7 +1005,7 @@ The following defines a scaling by a factor of 2 along the X axis, by a factor o
 
 
 <a name="file-structure-scene"/>
-#### 4.x. The `<scene>` Element
+#### 4.26. The `<scene>` Element
 
 ###### Description
 
@@ -976,7 +1026,7 @@ None.
 
 
 <a name="file-structure-surface-shader"/>
-#### 4.x. The `<surface_shader>` Element
+#### 4.27. The `<surface_shader>` Element
 
 ###### Description
 
@@ -1002,7 +1052,7 @@ None.
 
 
 <a name="file-structure-texture"/>
-#### 4.x. The `<texture>` Element
+#### 4.28. The `<texture>` Element
 
 ###### Description
 
@@ -1030,7 +1080,7 @@ None.
 
 
 <a name="file-structure-texture-instance"/>
-#### 4.x. The `<texture_instance>` Element
+#### 4.29. The `<texture_instance>` Element
 
 ###### Description
 
@@ -1054,7 +1104,7 @@ None.
 
 
 <a name="file-structure-transform"/>
-#### 4.x. The `<transform>` Element
+#### 4.30. The `<transform>` Element
 
 ###### Description
 
@@ -1079,7 +1129,7 @@ A `<transform>` element may contain an arbitrary number of transformation primit
 
 
 <a name="file-structure-translation"/>
-#### 4.x. The `<translation>` Element
+#### 4.31. The `<translation>` Element
 
 ###### Description
 
@@ -1110,7 +1160,7 @@ The following defines a translation of 1 unit along the X axis, 2 units along Y 
 
 
 <a name="file-structure-values"/>
-#### 4.x. The `<values>` Element
+#### 4.32. The `<values>` Element
 
 ###### Description
 
