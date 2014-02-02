@@ -20,30 +20,7 @@ For convenience, appleseed includes a number of built-in entity models, providin
 <a name="render-layer-rules"/>
 ### 10. Built-in Render Layer Rule Models
 
-#### 10.1. Common Parameters
-
-| Parameter               | Presence  | Description                                               |
-| :---------------------- | :-------- | :-------------------------------------------------------- |
-| `render_layer`          | Required  | The name of the render layer entities will be assigned to. This name is also used to construct the name of the render layer file. |
-| `entity_type`           | Optional  | If specified, restrict the rule to entities of this type. |
-| `order`                 | Required  | A positive or negative integer which defines the precedence of this rule with respect to the other rules. Rules are applied in increasing order. The order of application of rules with identical order values is undefined. |
-
-If defined, the `entity_type` parameter must be set to one of the following values:
-
-* `assembly`
-* `assembly_instance`
-* `edf`
-* `environment_edf`
-* `environment_shader`
-* `light`
-* `material`
-* `object`
-* `object_instance`
-* `surface_shader`
-
-
-
-#### 10.2. The `regex` Model
+#### 10.1. The `regex` Model
 
 ###### Description
 
