@@ -36,3 +36,11 @@ We have an [issue](https://github.com/appleseedhq/appleseed/issues/220) to track
 * Difficulty: very difficult
 * Requirements: C++, rendering, ray tracing
 
+### Project 5: Add support for OpenColorIO
+
+[OpenColorIO](http://opensource.imageworks.com/?p=opencolorio) is an open source project from Sony Pictures Imageworks. Support OIIO in appleseed.studio would allow the user to adjust gamma, exposure, and to transform colors of the rendered images using 3D LUT in real time.
+
+More details can be found in this [issue](https://github.com/appleseedhq/appleseed/issues/186).
+
+* Difficulty: medium
+* Requirements: C++, Qt
