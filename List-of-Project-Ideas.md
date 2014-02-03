@@ -30,7 +30,15 @@ More details can be found in this [issue](https://github.com/appleseedhq/applese
 * **Difficulty**: Medium
 * **Primary Mentor**: Franz
 
-### Project 4: Add support for curve rendering
+### Project 4: Add support for IES light profiles
+
+IES light profiles describe the distribution of light of luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information.
+
+* **Required Skills**: C++, Rendering
+* **Difficulty**: Medium
+* **Primary Mentor**: Franz
+
+### Project 5: Add support for curve rendering
 
 The corresponding [issue](https://github.com/appleseedhq/appleseed/issues/221) has many details about what this feature encompasses. This project could be limited to a subset of these features.
 
@@ -38,7 +46,7 @@ The corresponding [issue](https://github.com/appleseedhq/appleseed/issues/221) h
 * **Difficulty**: Hard
 * **Primary Mentor**: Franz
 
-### Project 5: Implement the QBVH acceleration data structure
+### Project 6: Implement the QBVH acceleration data structure
 
 Ray tracing is currently the bottleneck for the majority of the scenes. Better ray tracing acceleration structures have the potential to significantly speed up rendering.
 
