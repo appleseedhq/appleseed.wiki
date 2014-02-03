@@ -15,3 +15,13 @@ See http://ptex.us/ for more details about Ptex. We also have an [issue](https:/
 
 * Difficulty: medium
 * Requirements: C++, rendering
+
+### Project 3: Add support for curve rendering
+
+The corresponding [issue](https://github.com/appleseedhq/appleseed/issues/221) has many details about what this feature encompasses. This project could be limited to a subset of these features.
+
+* Difficulty: difficult
+* Requirements: C++, rendering
+
+### Project 4: Implement the QBVH algorithm
+
