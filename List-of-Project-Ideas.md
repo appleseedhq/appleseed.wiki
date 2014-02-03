@@ -9,7 +9,7 @@ Creating materials in appleseed.studio is currently a tedious process as the use
 We need a single panel user interface to create and edit materials in appleseed.studio. Behind the hood this interface will automatically create, edit and connect the internal entities of the scene. The material editor should also feature a live preview of the material.
 
 * **Difficulty**: medium
-* **Requirements**: C++, Qt
+* **Required Skills**: C++, Qt
 * **Mentor**: Franz
 
 ### Project 2: Add support for the Ptex texture mapping system
