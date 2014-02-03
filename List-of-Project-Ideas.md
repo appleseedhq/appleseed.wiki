@@ -21,7 +21,16 @@ See http://ptex.us/ for more details about Ptex. We also have an [issue](https:/
 The corresponding [issue](https://github.com/appleseedhq/appleseed/issues/221) has many details about what this feature encompasses. This project could be limited to a subset of these features.
 
 * Difficulty: difficult
-* Requirements: C++, rendering
+* Requirements: C++, rendering, maths
 
-### Project 4: Implement the QBVH algorithm
+### Project 4: Implement the QBVH acceleration data structure
+
+Ray tracing is currently the bottleneck for the majority of the scenes. Better ray tracing acceleration structures have the potential to significantly speed up rendering.
+
+The QBVH acceleration data structure is a 4-ary Bounding Volume Hierarchy (BVH) designed for fast traversal using SIMD instructions. [This paper](ftp://134.169.37.4/pub/public/people/eisemann/Students/JakobGarbe/RayTracing/Dammertz08ShallowBVH.pdf) describes the data structure in details.
+
+We have an [issue](https://github.com/appleseedhq/appleseed/issues/220) to track this feature.
+
+* Difficulty: very difficult
+* Requirements: C++, rendering, ray tracing
 
