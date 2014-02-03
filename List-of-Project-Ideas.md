@@ -20,15 +20,25 @@ See http://ptex.us/ for more details about Ptex. We also have an [issue](https:/
 * **Difficulty**: Medium
 * **Mentor**: Franz
 
-### Project 3: Add support for curve rendering
+### Project 3: Add support for OpenColorIO
+
+[OpenColorIO](http://opensource.imageworks.com/?p=opencolorio) is an open source project from Sony Pictures Imageworks. Support OIIO in appleseed.studio would allow the user to adjust gamma, exposure, and to transform colors of the rendered images using 3D LUT in real time.
+
+More details can be found in this [issue](https://github.com/appleseedhq/appleseed/issues/186).
+
+* **Required Skills**: C++, Qt
+* **Difficulty**: Medium
+* **Mentor**: Franz
+
+### Project 4: Add support for curve rendering
 
 The corresponding [issue](https://github.com/appleseedhq/appleseed/issues/221) has many details about what this feature encompasses. This project could be limited to a subset of these features.
 
 * **Required Skills**: C++, Rendering, Maths
-* **Difficulty**: Difficult
+* **Difficulty**: Hard
 * **Mentor**: Franz
 
-### Project 4: Implement the QBVH acceleration data structure
+### Project 5: Implement the QBVH acceleration data structure
 
 Ray tracing is currently the bottleneck for the majority of the scenes. Better ray tracing acceleration structures have the potential to significantly speed up rendering.
 
@@ -37,15 +47,5 @@ The QBVH acceleration data structure is a 4-ary Bounding Volume Hierarchy (BVH) 
 We have an [issue](https://github.com/appleseedhq/appleseed/issues/220) to track this feature.
 
 * **Required Skills**: Advanced C++, SSE Instructions, Rendering, Ray Tracing
-* **Difficulty**: Very Difficult
-* **Mentor**: Franz
-
-### Project 5: Add support for OpenColorIO
-
-[OpenColorIO](http://opensource.imageworks.com/?p=opencolorio) is an open source project from Sony Pictures Imageworks. Support OIIO in appleseed.studio would allow the user to adjust gamma, exposure, and to transform colors of the rendered images using 3D LUT in real time.
-
-More details can be found in this [issue](https://github.com/appleseedhq/appleseed/issues/186).
-
-* **Required Skills**: C++, Qt
-* **Difficulty**: Medium
+* **Difficulty**: Very Hard
 * **Mentor**: Franz
