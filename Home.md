@@ -19,6 +19,10 @@
 * [[Built-in Entities]]
 * [[Configurations]]
 
+### Google Summer of Code 2014
+
+* [[List of Project Ideas]]
+
 ### Internal Documentation
 
 * [[Version Numbering Scheme]]
