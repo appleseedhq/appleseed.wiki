@@ -1,5 +1,7 @@
 This page lists a number of project ideas for Google Summer of Code 2014.
 
+## Core appleseed Projects
+
 ### Project 1: Add a material editor in appleseed.studio
 
 Creating materials in appleseed.studio is currently a tedious process as the users needs to create a myriad of small entities and connect them together. This tedious workflow is due to the fact that appleseed.studio let the user directly manipulates the internal entities that constitute a scene in appleseed; however these entities were never meant to be directly manipulated.
