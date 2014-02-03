@@ -8,3 +8,10 @@ We need a single panel user interface to create and edit materials in appleseed.
 
 * Difficulty: medium
 * Requirements: C++, Qt
+
+### Project 2: Add support for the Ptex texture mapping system
+
+See http://ptex.us/ for more details about Ptex. We also have an [issue](https://github.com/appleseedhq/appleseed/issues/237) to track this feature.
+
+* Difficulty: medium
+* Requirements: C++, rendering
