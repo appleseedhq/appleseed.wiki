@@ -22,8 +22,8 @@ See http://ptex.us/ for more details about Ptex. We also have an [issue](https:/
 
 The corresponding [issue](https://github.com/appleseedhq/appleseed/issues/221) has many details about what this feature encompasses. This project could be limited to a subset of these features.
 
-* Difficulty: difficult
-* Requirements: C++, rendering, maths
+* **Difficulty**: difficult
+* **Requirements**: C++, rendering, maths
 
 ### Project 4: Implement the QBVH acceleration data structure
 
@@ -33,8 +33,8 @@ The QBVH acceleration data structure is a 4-ary Bounding Volume Hierarchy (BVH) 
 
 We have an [issue](https://github.com/appleseedhq/appleseed/issues/220) to track this feature.
 
-* Difficulty: very difficult
-* Requirements: C++, rendering, ray tracing
+* **Difficulty**: very difficult
+* **Requirements**: C++, rendering, ray tracing
 
 ### Project 5: Add support for OpenColorIO
 
@@ -42,5 +42,5 @@ We have an [issue](https://github.com/appleseedhq/appleseed/issues/220) to track
 
 More details can be found in this [issue](https://github.com/appleseedhq/appleseed/issues/186).
 
-* Difficulty: medium
-* Requirements: C++, Qt
+* **Difficulty**: medium
+* **Requirements**: C++, Qt
