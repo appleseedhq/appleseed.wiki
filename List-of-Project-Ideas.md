@@ -1,6 +1,6 @@
 This page lists a number of project ideas for Google Summer of Code 2014.
 
-## Core appleseed Projects
+## Core appleseed Development Projects
 
 ### Project 1: Add a material editor in appleseed.studio
 
