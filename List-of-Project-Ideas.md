@@ -10,6 +10,7 @@ We need a single panel user interface to create and edit materials in appleseed.
 
 * **Difficulty**: medium
 * **Requirements**: C++, Qt
+* **Mentor**: Franz
 
 ### Project 2: Add support for the Ptex texture mapping system
 
@@ -17,6 +18,7 @@ See http://ptex.us/ for more details about Ptex. We also have an [issue](https:/
 
 * **Difficulty**: medium
 * **Requirements**: C++, rendering
+* **Mentor**: Franz
 
 ### Project 3: Add support for curve rendering
 
@@ -24,6 +26,7 @@ The corresponding [issue](https://github.com/appleseedhq/appleseed/issues/221) h
 
 * **Difficulty**: difficult
 * **Requirements**: C++, rendering, maths
+* **Mentor**: Franz
 
 ### Project 4: Implement the QBVH acceleration data structure
 
@@ -35,6 +38,7 @@ We have an [issue](https://github.com/appleseedhq/appleseed/issues/220) to track
 
 * **Difficulty**: very difficult
 * **Requirements**: C++, rendering, ray tracing
+* **Mentor**: Franz
 
 ### Project 5: Add support for OpenColorIO
 
@@ -44,3 +48,4 @@ More details can be found in this [issue](https://github.com/appleseedhq/applese
 
 * **Difficulty**: medium
 * **Requirements**: C++, Qt
+* **Mentor**: Franz
