@@ -68,4 +68,11 @@ We have an [issue](https://github.com/appleseedhq/appleseed/issues/220) to track
 
 * Support of subdivision surfaces via the integration of OpenSubDiv
 * Support for displacement
-* Add diagnostic modes (e.g. time/pixel)
+* Add more diagnostic modes (e.g. time/pixel)
+* Support for entity plugins (entities such as BSDF, surface shaders, implemented as shared libraries)
+* Support for I/O plugins to support more image/mesh file formats
+* Importer for Arnold scene files (.ass files)
+* Implement shutter efficiency / "shutter shapes"
+* Implement ray differentials, and select mip map level based on ray differentials
+* Support for particle rendering
+
