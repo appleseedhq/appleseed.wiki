@@ -11,7 +11,6 @@ Creating materials in appleseed.studio is currently a tedious process as the use
 We need a single panel user interface to create and edit materials in appleseed.studio. Behind the hood this interface will automatically create, edit and connect the internal entities of the scene. The material editor should also feature a live preview of the material.
 
 * **Required Skills**: C++, Qt
-* **Difficulty**: Medium
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
 
@@ -20,7 +19,6 @@ We need a single panel user interface to create and edit materials in appleseed.
 See http://ptex.us/ for more details about Ptex. We also have an [issue](https://github.com/appleseedhq/appleseed/issues/237) to track this feature.
 
 * **Required Skills**: C++, Rendering
-* **Difficulty**: Moderate
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
 
@@ -31,7 +29,6 @@ See http://ptex.us/ for more details about Ptex. We also have an [issue](https:/
 More details can be found in this [issue](https://github.com/appleseedhq/appleseed/issues/186).
 
 * **Required Skills**: C++, Qt, OpenGL
-* **Difficulty**: Moderate
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
 
@@ -40,7 +37,6 @@ More details can be found in this [issue](https://github.com/appleseedhq/applese
 IES light profiles describe the distribution of light of luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information.
 
 * **Required Skills**: C++, Rendering
-* **Difficulty**: Moderate
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
 
@@ -51,7 +47,6 @@ IES light profiles describe the distribution of light of luminaires. [This page]
 The corresponding [issue](https://github.com/appleseedhq/appleseed/issues/221) has many details about what this feature encompasses. This project could be limited to a subset of these features.
 
 * **Required Skills**: C++, Rendering, Maths
-* **Difficulty**: Hard
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
 
@@ -66,6 +61,5 @@ The QBVH acceleration data structure is a 4-ary Bounding Volume Hierarchy (BVH) 
 We have an [issue](https://github.com/appleseedhq/appleseed/issues/220) to track this feature.
 
 * **Required Skills**: Advanced C++, SSE Instructions, Rendering, Ray Tracing
-* **Difficulty**: Very Hard
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
