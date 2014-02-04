@@ -2,6 +2,19 @@ This page lists a number of project ideas for Google Summer of Code 2014.
 
 ## Core appleseed Development Projects
 
+### Easy Difficulty
+
+#### Project X: Add many smaller features
+
+Many important features are by themselves too small to constitute a Google Summer of Code project, however a project could be made out of implementing many of these smaller features, with the additional bonus of increased variety and easier to track progress.
+
+Our issue tracker has a special GSoC label that makes it easy to find smaller tasks suitable for a GSoC project:
+https://github.com/appleseedhq/appleseed/issues?labels=GSoC&state=open
+
+* **Required Skills** (depending on the feature): C++, Qt, Rendering
+* **Primary Mentor**: Franz
+* **Secondary Mentor**: Esteban
+
 ### Moderate Difficulty
 
 #### Project 1: Add a material editor in appleseed.studio
@@ -68,7 +81,6 @@ We have an [issue](https://github.com/appleseedhq/appleseed/issues/220) to track
 
 * Support of subdivision surfaces via the integration of OpenSubDiv
 * Support for displacement
-* Add more diagnostic modes (e.g. time/pixel)
 * Support for entity plugins (entities such as BSDF, surface shaders, implemented as shared libraries)
 * Implement I/O plugins to support more image/mesh file formats
 * Importer for Arnold scene files (.ass files)
