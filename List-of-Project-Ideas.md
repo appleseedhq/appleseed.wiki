@@ -1,4 +1,10 @@
-This page lists a number of project ideas for Google Summer of Code 2014.
+We are applying to Google Summer of Code 2014!
+
+This page lists a number of tasks we think would be perfect as GSoC projects; however, feel free to come up with your own project if there's something that you would really like to work on but that isn't listed here.
+
+If you are interested in applying to GSoC to work on appleseed, please get in touch with us! The easiest way is to join the [appleseed-dev mailing list](https://groups.google.com/forum/#!forum/appleseed-dev). We're all there, and everyone is very welcoming and reactive.
+
+You can also join me (Franz) by email at dictoon@gmail.com.
 
 ## Core appleseed Development Projects
 
@@ -51,8 +57,8 @@ See http://ptex.us/ for more details about Ptex. We also have an [issue](https:/
 More details can be found in this [issue](https://github.com/appleseedhq/appleseed/issues/186).
 
 * **Required Skills**: C++, Qt, OpenGL
-* **Primary Mentor**: Franz
-* **Secondary Mentor**: Esteban
+* **Primary Mentor**: Esteban
+* **Secondary Mentor**: Franz
 
 #### Project 5: Add support for IES light profiles
 
