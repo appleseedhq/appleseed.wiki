@@ -62,7 +62,14 @@ More details can be found in this [issue](https://github.com/appleseedhq/applese
 
 #### Project 5: Add support for IES light profiles
 
-IES light profiles describe the distribution of light in luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information.
+IES light profiles describe the distribution of light in luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information about IES light profiles.
+
+This project will require:
+
+* to learn about IES profiles and understand the concepts involved;
+* to investigate whether some libraries exist to parse IES files;
+* if no suitable library can be found, to implement our own parsing code (IES profiles are text files with a *mostly* parsable structure);
+* and to add a new light type that implements sampling of IES profiles.
 
 * **Required Skills**: C++, Rendering
 * **Primary Mentor**: Franz
