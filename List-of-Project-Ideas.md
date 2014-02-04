@@ -34,7 +34,7 @@ More details can be found in this [issue](https://github.com/appleseedhq/applese
 
 #### Project 4: Add support for IES light profiles
 
-IES light profiles describe the distribution of light of luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information.
+IES light profiles describe the distribution of light in luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information.
 
 * **Required Skills**: C++, Rendering
 * **Primary Mentor**: Franz
