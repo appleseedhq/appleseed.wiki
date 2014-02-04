@@ -22,11 +22,11 @@ See http://ptex.us/ for more details about Ptex. We also have an [issue](https:/
 
 ### Project 3: Add support for OpenColorIO
 
-[OpenColorIO](http://opensource.imageworks.com/?p=opencolorio) is an open source project from Sony Pictures Imageworks. Support OIIO in appleseed.studio would allow the user to adjust gamma, exposure, and to transform colors of the rendered images using 3D LUT in real time.
+[OpenColorIO](http://opensource.imageworks.com/?p=opencolorio) is an open source project from Sony Pictures Imageworks. Support for OpenColorIO in appleseed.studio would allow the user to adjust gamma, exposure, and to transform colors of the rendered images using 3D LUT in real time.
 
 More details can be found in this [issue](https://github.com/appleseedhq/appleseed/issues/186).
 
-* **Required Skills**: C++, Qt
+* **Required Skills**: C++, Qt, OpenGL
 * **Difficulty**: Medium
 * **Primary Mentor**: Franz
 
