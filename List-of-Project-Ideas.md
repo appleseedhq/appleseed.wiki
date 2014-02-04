@@ -69,7 +69,10 @@ This project will require:
 * to learn about IES profiles and understand the concepts involved;
 * to investigate whether some libraries exist to parse IES files;
 * if no suitable library can be found, to implement our own parsing code (IES profiles are text files with a *mostly* parsable structure);
-* and to add a new light type that implements sampling of IES profiles.
+* to add a new light type that implements sampling of IES profiles;
+* and to create a few test scenes demonstrating the results.
+
+There are no particular difficulties. The parsing code can be a bit hairy but there are many open source implementations that can be leveraged or peeked at in case of ambiguity. The sampling code is probably the most interesting part but it shouldn't be difficult.
 
 * **Required Skills**: C++, Rendering
 * **Primary Mentor**: Franz
