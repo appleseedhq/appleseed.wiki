@@ -11,6 +11,8 @@ Many important features are by themselves too small to constitute a Google Summe
 Our issue tracker has a special GSoC label that makes it easy to find smaller tasks suitable for a GSoC project:
 https://github.com/appleseedhq/appleseed/issues?labels=GSoC&state=open
 
+We chose tasks that are small in scope, relatively self-contained, yet interesting and of high value to users.
+
 * **Required Skills** (depending on the feature): C++, Qt, Rendering
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
