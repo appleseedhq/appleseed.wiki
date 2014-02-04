@@ -63,3 +63,9 @@ We have an [issue](https://github.com/appleseedhq/appleseed/issues/220) to track
 * **Required Skills**: Advanced C++, SSE Instructions, Rendering, Ray Tracing
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
+
+### Unsorted Ideas
+
+* Support of subdivision surfaces via the integration of OpenSubDiv
+* Support for displacement
+* Add diagnostic modes (e.g. time/pixel)
