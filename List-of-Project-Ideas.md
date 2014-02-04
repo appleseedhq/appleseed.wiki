@@ -4,7 +4,7 @@ This page lists a number of tasks we think would be perfect as GSoC projects; ho
 
 If you are interested in applying to GSoC to work on appleseed, please get in touch with us! The easiest way is to join the [appleseed-dev mailing list](https://groups.google.com/forum/#!forum/appleseed-dev). We're all there, and everyone is very welcoming and reactive.
 
-You can also join me (Franz) by email at dictoon@gmail.com.
+You can also join me (Franz, project lead) directly by email at dictoon@gmail.com.
 
 ## Core appleseed Development Projects
 
