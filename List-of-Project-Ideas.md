@@ -4,7 +4,7 @@ This page lists a number of project ideas for Google Summer of Code 2014.
 
 ### Easy Difficulty
 
-#### Project X: Add many smaller features
+#### Project 1: Add many smaller features
 
 Many important features are by themselves too small to constitute a Google Summer of Code project, however a project could be made out of implementing many of these smaller features, with the additional bonus of increased variety and easier to track progress.
 
@@ -19,7 +19,7 @@ We chose tasks that are small in scope, relatively self-contained, yet interesti
 
 ### Moderate Difficulty
 
-#### Project 1: Add a material editor in appleseed.studio
+#### Project 2: Add a material editor in appleseed.studio
 
 Creating materials in appleseed.studio is currently a tedious process as the users needs to create a myriad of small entities and connect them together. This tedious workflow is due to the fact that appleseed.studio let the user directly manipulates the internal entities that constitute a scene in appleseed; however these entities were never meant to be directly manipulated.
 
@@ -29,7 +29,7 @@ We need a single panel user interface to create and edit materials in appleseed.
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
 
-#### Project 2: Add support for the Ptex texture mapping system
+#### Project 3: Add support for the Ptex texture mapping system
 
 See http://ptex.us/ for more details about Ptex. We also have an [issue](https://github.com/appleseedhq/appleseed/issues/237) to track this feature.
 
@@ -37,7 +37,7 @@ See http://ptex.us/ for more details about Ptex. We also have an [issue](https:/
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
 
-#### Project 3: Add support for OpenColorIO
+#### Project 4: Add support for OpenColorIO
 
 [OpenColorIO](http://opensource.imageworks.com/?p=opencolorio) is an open source project from Sony Pictures Imageworks. Support for OpenColorIO in appleseed.studio would allow the user to adjust gamma, exposure, and to transform colors of the rendered images using 3D LUT in real time.
 
@@ -47,7 +47,7 @@ More details can be found in this [issue](https://github.com/appleseedhq/applese
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
 
-#### Project 4: Add support for IES light profiles
+#### Project 5: Add support for IES light profiles
 
 IES light profiles describe the distribution of light in luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information.
 
@@ -57,7 +57,7 @@ IES light profiles describe the distribution of light in luminaires. [This page]
 
 ### Hard Difficulty
 
-#### Project 5: Add support for curve rendering
+#### Project 6: Add support for curve rendering
 
 The corresponding [issue](https://github.com/appleseedhq/appleseed/issues/221) has many details about what this feature encompasses. This project could be limited to a subset of these features.
 
@@ -67,7 +67,7 @@ The corresponding [issue](https://github.com/appleseedhq/appleseed/issues/221) h
 
 ### Very Hard Difficulty
 
-#### Project 6: Implement the QBVH acceleration data structure
+#### Project 7: Implement the QBVH acceleration data structure
 
 Ray tracing is currently the bottleneck for the majority of the scenes. Better ray tracing acceleration structures have the potential to significantly speed up rendering.
 
