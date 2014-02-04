@@ -75,4 +75,4 @@ We have an [issue](https://github.com/appleseedhq/appleseed/issues/220) to track
 * Implement shutter efficiency / "shutter shapes"
 * Implement ray differentials, and select mip map level based on ray differentials
 * Support for particle rendering
-
+* Add an API for procedurally-defined geometry
