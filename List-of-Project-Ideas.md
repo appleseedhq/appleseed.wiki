@@ -32,7 +32,26 @@ We chose tasks that are small in scope, relatively self-contained, yet interesti
 
 ### Moderate Difficulty
 
-#### Project 2: Add a material editor in appleseed.studio
+#### Project 2: Design a procedural geometry API
+
+appleseed is currently lacking a way to generate geometry at render-time. This ability is central to many other features to come: particle rendering, support for custom mesh formats via plugins, etc. This is one of the most highly anticipated feature.
+
+This project will require:
+
+* to gather requirements from the different parties;
+* to design the actual C++ API to create polygonal meshes and to instantiate objects, together with the involved parties;
+* to expose this API through appleseed's Python API;
+* to extend the concept of assemblies to support procedurally-defined assemblies;
+* to document the API;
+* and to create a few example plugins.
+
+The biggest difficulty is probably to extend the assembly system to support procedural-defined assemblies; however this need was anticipated from the start and the current design should support these changes without pain.
+
+* **Required Skills**: C++, API Design, Rendering
+* **Primary Mentor**: Franz
+* **Secondary Mentor**: Esteban
+
+#### Project 3: Add a material editor in appleseed.studio
 
 Creating materials in appleseed.studio is currently a tedious process as the users needs to create a myriad of small entities and connect them together. This tedious workflow is due to the fact that appleseed.studio let the user directly manipulates the internal entities that constitute a scene in appleseed; however these entities were never meant to be directly manipulated.
 
@@ -42,7 +61,7 @@ We need a single panel user interface to create and edit materials in appleseed.
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
 
-#### Project 3: Add support for the Ptex texture mapping system
+#### Project 4: Add support for the Ptex texture mapping system
 
 See http://ptex.us/ for more details about Ptex. We also have an [issue](https://github.com/appleseedhq/appleseed/issues/237) to track this feature.
 
@@ -50,7 +69,7 @@ See http://ptex.us/ for more details about Ptex. We also have an [issue](https:/
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
 
-#### Project 4: Add support for OpenColorIO
+#### Project 5: Add support for OpenColorIO
 
 [OpenColorIO](http://opensource.imageworks.com/?p=opencolorio) is an open source project from Sony Pictures Imageworks. Support for OpenColorIO in appleseed.studio would allow the user to adjust gamma, exposure, and to transform colors of the rendered images using 3D LUT in real time.
 
@@ -60,7 +79,7 @@ More details can be found in this [issue](https://github.com/appleseedhq/applese
 * **Primary Mentor**: Esteban
 * **Secondary Mentor**: Franz
 
-#### Project 5: Add support for IES light profiles
+#### Project 6: Add support for IES light profiles
 
 IES light profiles describe the distribution of light in luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information about IES light profiles.
 
@@ -80,7 +99,7 @@ There are no particular difficulties. The parsing code can be a bit hairy but th
 
 ### Hard Difficulty
 
-#### Project 6: Add support for curve rendering
+#### Project 7: Add support for curve rendering
 
 The corresponding [issue](https://github.com/appleseedhq/appleseed/issues/221) has many details about what this feature encompasses. This project could be limited to a subset of these features.
 
@@ -90,7 +109,7 @@ The corresponding [issue](https://github.com/appleseedhq/appleseed/issues/221) h
 
 ### Very Hard Difficulty
 
-#### Project 7: Implement the QBVH acceleration data structure
+#### Project 8: Implement the QBVH acceleration data structure
 
 Ray tracing is currently the bottleneck for the majority of the scenes. Better ray tracing acceleration structures have the potential to significantly speed up rendering.
 
@@ -112,4 +131,3 @@ We have an [issue](https://github.com/appleseedhq/appleseed/issues/220) to track
 * Implement shutter efficiency / "shutter shapes"
 * Implement ray differentials, and select mip map level based on ray differentials
 * Support for particle rendering
-* Add an API for procedurally-defined geometry
