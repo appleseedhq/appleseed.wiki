@@ -36,14 +36,14 @@ We chose tasks that are small in scope, relatively self-contained, yet interesti
 
 appleseed is currently lacking a way to generate geometry at render-time. This ability is central to many other features to come: particle rendering, support for custom mesh formats via plugins, etc. This is one of the most highly anticipated feature.
 
-This project will require:
+This project will require to:
 
-* to gather requirements from the different parties;
-* to design the actual C++ API to create polygonal meshes and to instantiate objects, together with the involved parties;
-* to expose this API through appleseed's Python API;
-* to extend the concept of assemblies to support procedurally-defined assemblies;
-* to document the API;
-* and to create a few example plugins.
+* gather requirements from the different parties;
+* design, in cooperation with the involved parties, the actual C++ API to create polygonal meshes and to instantiate objects;
+* expose this API through appleseed's Python API;
+* extend the concept of assemblies to support procedurally-defined assemblies;
+* document the API using [Doxygen](http://www.doxygen.org/);
+* and create example plugins.
 
 The biggest difficulty is probably to extend the assembly system to support procedural-defined assemblies; however this need was anticipated from the start and the current design should support these changes without pain.
 
@@ -71,7 +71,15 @@ See http://ptex.us/ for more details about Ptex. We also have an [issue](https:/
 
 #### Project 5: Add support for OpenColorIO
 
-[OpenColorIO](http://opensource.imageworks.com/?p=opencolorio) is an open source project from Sony Pictures Imageworks. Support for OpenColorIO in appleseed.studio would allow the user to adjust gamma, exposure, and to transform colors of the rendered images using 3D LUT in real time.
+[OpenColorIO](http://opensource.imageworks.com/?p=opencolorio) (OCIO) is an open source project from Sony Pictures Imageworks. Support for OCIO in appleseed.studio would allow the user to adjust gamma, exposure, and to transform colors of the rendered images using 3D LUT in real time.
+
+This project will require to:
+
+* integrate the OpenColorIO library into appleseed;
+* make sure it builds properly on all supported platforms (64-bit Windows, Linux and OS X);
+* refactor the render widget to allow color transformations via OCIO;
+* add UI widgets to appleseed.studio to allow gamma and exposure adjustments of the rendered image;
+* optionally expose in appleseed.studio a way to load a 3D LUT and apply it to the rendered image.
 
 More details can be found in this [issue](https://github.com/appleseedhq/appleseed/issues/186).
 
@@ -83,13 +91,13 @@ More details can be found in this [issue](https://github.com/appleseedhq/applese
 
 IES light profiles describe the distribution of light in luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information about IES light profiles.
 
-This project will require:
+This project will require to:
 
-* to learn about IES profiles and understand the concepts involved;
-* to investigate whether some libraries exist to parse IES files;
-* if no suitable library can be found, to implement our own parsing code (IES profiles are text files with a *mostly* parsable structure);
-* to add a new light type that implements sampling of IES profiles;
-* and to create a few test scenes demonstrating the results.
+* learn about IES profiles and understand the concepts involved;
+* investigate whether some libraries exist to parse IES files;
+* if no suitable library can be found, implement our own parsing code (IES profiles are text files with a *mostly* parsable structure);
+* add a new light type that implements sampling of IES profiles;
+* and create a few test scenes demonstrating the results.
 
 There are no particular difficulties. The parsing code can be a bit hairy but there are many open source implementations that can be leveraged or peeked at in case of ambiguity. The sampling code is probably the most interesting part but it shouldn't be difficult.
 
