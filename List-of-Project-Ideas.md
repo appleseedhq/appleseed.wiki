@@ -61,15 +61,7 @@ We need a single panel user interface to create and edit materials in appleseed.
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
 
-#### Project 4: Add support for the Ptex texture mapping system
-
-See http://ptex.us/ for more details about Ptex. We also have an [issue](https://github.com/appleseedhq/appleseed/issues/237) to track this feature.
-
-* **Required Skills**: C++, Rendering
-* **Primary Mentor**: Franz
-* **Secondary Mentor**: Esteban
-
-#### Project 5: Add support for OpenColorIO
+#### Project 4: Add support for OpenColorIO
 
 [OpenColorIO](http://opensource.imageworks.com/?p=opencolorio) (OCIO) is an open source project from Sony Pictures Imageworks. Support for OCIO in appleseed.studio would allow the user to adjust gamma, exposure, and to transform colors of the rendered images using 3D LUT in real time.
 
@@ -87,7 +79,7 @@ More details can be found in this [issue](https://github.com/appleseedhq/applese
 * **Primary Mentor**: Esteban
 * **Secondary Mentor**: Franz
 
-#### Project 6: Add support for IES light profiles
+#### Project 5: Add support for IES light profiles
 
 IES light profiles describe the distribution of light in luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information about IES light profiles.
 
@@ -107,11 +99,19 @@ There are no particular difficulties. The parsing code can be a bit hairy but th
 
 ### Hard Difficulty
 
-#### Project 7: Add support for curve rendering
+#### Project 6: Add support for curve rendering
 
 The corresponding [issue](https://github.com/appleseedhq/appleseed/issues/221) has many details about what this feature encompasses. This project could be limited to a subset of these features.
 
 * **Required Skills**: C++, Rendering, Maths
+* **Primary Mentor**: Franz
+* **Secondary Mentor**: Esteban
+
+#### Project 7: Add support for the Ptex texture mapping system
+
+See http://ptex.us/ for more details about Ptex. We also have an [issue](https://github.com/appleseedhq/appleseed/issues/237) to track this feature.
+
+* **Required Skills**: C++, Rendering
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
 
