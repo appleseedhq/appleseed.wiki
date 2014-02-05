@@ -26,7 +26,7 @@ https://github.com/appleseedhq/appleseed/issues?labels=GSoC&state=open
 
 We chose tasks that are small in scope, relatively self-contained, yet interesting and of high value to users.
 
-* **Required Skills** (depending on the feature): C++, Qt, Rendering
+* **Required Skills** (depending on features): C++, Qt, Rendering
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
 
