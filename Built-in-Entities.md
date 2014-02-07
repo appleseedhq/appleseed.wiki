@@ -11,20 +11,20 @@ For convenience, appleseed includes a number of built-in entity models, providin
 * [7. Built-in Light Models](#lights)
 * [8. Built-in Material Models](#materials)
 * [9. Built-in Object Models](#objects)
-* [10. Built-in Render Layer Rule Models](#render-layer-rules)
+* [10. Built-in Render Layer Assignment Rule Models](#render-layer-assignment-rules)
 * [11. Built-in Surface Shader Models](#surface-shaders)
 * [12. Built-in Texture Models](#textures)
 
 
 
-<a name="render-layer-rules"/>
-### 10. Built-in Render Layer Rule Models
+<a name="render-layer-assignment-rules"/>
+### 10. Built-in Render Layer Assignment Rule Models
 
 #### 10.1. The `regex` Model
 
 ###### Description
 
-A `regex` render layer rule allows to assign one or multiple entities whose *path* matches a given Perl regular expression ([cheat sheet](http://www.cs.tut.fi/~jkorpela/perl/regexp.html), [examples](http://www.cs.tut.fi/~jkorpela/perl/regexp.html#ex)) to a given render layer.
+A `regex` render layer assignment rule allows to assign one or multiple entities whose *path* matches a given Perl regular expression ([cheat sheet](http://www.cs.tut.fi/~jkorpela/perl/regexp.html), [examples](http://www.cs.tut.fi/~jkorpela/perl/regexp.html#ex)) to a given render layer.
 
 The path of an entity is built by concatenating the names of all its parents, starting from the scene (whose name is always `scene`) and going down until the entity itself is reached. Entity names are separated by `/` characters. For instance, a sub-assembly "wheel" inside an assembly "truck" will have the following path: `scene/truck/wheel`.
 
@@ -39,10 +39,10 @@ The path of an entity is built by concatenating the names of all its parents, st
 The following rule, called "rule1", assigns all object instances from the "truck" assembly to a render layer called "truck_layer":
 
 ```xml
-<render_layer_rule name="rule1" model="regex">
+<render_layer_assignment name="rule1" model="regex">
     <parameter name="render_layer" value="truck_layer" />
     <parameter name="entity_type" value="object_instance" />
     <parameter name="order" value="1" />
     <parameter name="pattern" value="scene/truck/.*" />
-</render_layer_rule>
+</render_layer_assignment>
 ```
