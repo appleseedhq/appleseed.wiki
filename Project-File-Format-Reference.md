@@ -167,6 +167,7 @@ This section summarizes the allowed parent/child relationships between elements.
 The following symbols are used to denote order and cardinality:
 
 * `!`: the element must appear exactly once, at a fixed location in the parent element.
+* `+`: the element may appear at most once, at a fixed location in the parent element.
 * `?`: the element may appear at most once, anywhere in the parent element.
 * `*`: the element may appear zero or multiple times anywhere in the parent element.
 
@@ -200,7 +201,7 @@ Here is the main hierarchy:
         * [`<environment_shader>`](#file-structure-environment-shader)?
         * [`<texture>`](#file-structure-texture)*
         * [`<texture_instance>`](#file-structure-texture-instance)*
-    * [`<rules>`](#file-structure-rules)!
+    * [`<rules>`](#file-structure-rules)+
         * [`<render_layer_assignment>`](#file-structure-render-layer-assignment)?
     * [`<output>`](#file-structure-output)!
         * [`<frame>`](#file-structure-frame)?
