@@ -134,9 +134,9 @@ The file should then contain the root element <project>:
 
 The [`<project>`](#file-structure-project) element must contain, in this order:
 
-1. A [`<scene>`](#file-structure-scene) element containing the description of the scene contents
-2. An optional [`<render_layers>`](#file-structure-render-layers) element containing rules for render layers assignment.
-3. An [`<output>`](#file-structure-output) element containing the description of the desired outputs
+1. A [`<scene>`](#file-structure-scene) element containing the description of the scene contents.
+2. An optional [`<rules>`](#file-structure-rules) element containing various "rules" to modify the scene.
+3. An [`<output>`](#file-structure-output) element containing the description of the desired outputs.
 4. A [`<configurations>`](#file-structure-configurations) element containing the rendering parameters.
 
 A valid project file thus always adheres to the following structure:
@@ -147,9 +147,9 @@ A valid project file thus always adheres to the following structure:
     <scene>
         <!-- Description of the scene contents goes here -->
     </scene>
-    <render_layers>
-        <!-- Optional rules for render layers assignment. -->
-    </render_layers>
+    <rules>
+        <!-- Scene modification rules go here (this whole block is optional). -->
+    </rules>
     <output>
         <!-- Description of the desired outputs goes here -->
     </output>
@@ -200,8 +200,8 @@ Here is the main hierarchy:
         * [`<environment_shader>`](#file-structure-environment-shader)?
         * [`<texture>`](#file-structure-texture)*
         * [`<texture_instance>`](#file-structure-texture-instance)*
-    * [`<render_layers>`](#file-structure-render-layers)!
-        * [`<render_layer_rule>`](#file-structure-render-layer-rule)?
+    * [`<rules>`](#file-structure-rules)!
+        * [`<render_layer_assignment>`](#file-structure-render-layer-assignment)?
     * [`<output>`](#file-structure-output)!
         * [`<frame>`](#file-structure-frame)?
     * [`<configurations>`](#file-structure-configurations)!
@@ -922,7 +922,7 @@ If the `format_revision` parameter is omitted, the project file is assumed to fo
 
 ###### Child Elements
 
-[`<configurations>`](#file-structure-configurations), [`<output>`](#file-structure-output), [`<render_layers>`](#file-structure-render-layers), [`<scene>`](#file-structure-scene).
+[`<configurations>`](#file-structure-configurations), [`<output>`](#file-structure-output), [`<rules>`](#file-structure-rules), [`<scene>`](#file-structure-scene).
 
 ###### Parent Elements
 
@@ -930,12 +930,12 @@ None.
 
 
 
-<a name="file-structure-render-layers"/>
-#### 4.22. The `<render_layers>` Element
+<a name="file-structure-rules"/>
+#### 4.22. The `<rules>` Element
 
 ###### Description
 
-The `<render_layers>` element is the root element for the elements defining the render layer assignment rules.
+The `<rules>` element is the root element for scene modification rules such as render layer assignment rules, etc.
 
 ###### Attributes
 
@@ -943,7 +943,7 @@ None.
 
 ###### Child Elements
 
-[`<render_layer_rule>`](#file-structure-render-layer-rule).
+[`<render_layer_assignment>`](#file-structure-render-layer-assignment).
 
 ###### Parent Elements
 
@@ -951,12 +951,12 @@ None.
 
 
 
-<a name="file-structure-render-layer-rule"/>
-#### 4.23. The `<render_layer_rule>` Element
+<a name="file-structure-render-layer-assignment"/>
+#### 4.23. The `<render_layer_assignment>` Element
 
 ###### Description
 
-The `<render_layer_rule>` element defines a rule to assign entities to render layers. Multiple rules can be defined: all rules will be applied, in the order defined by the value of their `order` parameters.
+The `<render_layer_assignment>` element defines a rule to assign entities to render layers. Multiple rules can be defined: all rules will be applied, in the order defined by the value of their `order` parameters.
 
 See the [[Built-in Entities]] document for the list of available built-in render layer rule models.
 
@@ -996,7 +996,7 @@ None.
 
 ###### Parent Elements
 
-[`<render_layers>`](#file-structure-render-layers).
+[`<rules>`](#file-structure-rules).
 
 
 
