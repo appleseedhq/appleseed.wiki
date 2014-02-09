@@ -29,6 +29,7 @@ We chose tasks that are small in scope, relatively self-contained, yet interesti
 * **Required Skills** (depending on features): C++, Qt, Rendering
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
+* **Feature Specialist**: Jonathan
 
 ### Moderate Difficulty
 
@@ -50,6 +51,7 @@ The biggest difficulty is probably to extend the assembly system to support proc
 * **Required Skills**: C++, API Design, Rendering
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
+* **Feature Specialists**: Nicholas, Dorian
 
 #### Project 3: Add a material editor in appleseed.studio
 
