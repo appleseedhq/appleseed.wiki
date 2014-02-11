@@ -4,11 +4,13 @@ This page will guide you through the steps required to build appleseed on Window
 
 You need to have a working Qt development environment installed on your machine.
 
-1. Download the source code for Qt libraries 4.8.x from [qt-project.org/downloads](http://qt-project.org/downloads). ![](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/qt-sources-download.png)
+1. Download the source code for Qt libraries 4.8.x from [qt-project.org/downloads](http://qt-project.org/downloads): ![](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/qt-sources-download.png)
 2. Unzip the source code in the directory of your choice.
 3. Open a **Visual Studio** command prompt in that directory and type:
-    `configure -platform win32-msvc2012 -opensource`
-    `nmake`
+~~~
+configure -platform win32-msvc2012 -opensource
+nmake
+~~~
 
 **Note about building Qt for 64-bit Windows**: out of the box, some early versions of Qt 4.8 (such as 4.8.0, Qt 4.8.1 and possibly even newer versions) fail to build properly on 64-bit Windows. [This blog post](http://blog.inventic.eu/2011/01/problem-with-qt-compilation-under-windows-64-bit/) explains how to fix this.
 
