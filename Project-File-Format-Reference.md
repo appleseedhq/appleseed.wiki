@@ -430,7 +430,17 @@ If `color_space` is set to `spectral`, the `wavelength_range` parameter must be 
 
 [`<assembly>`](#file-structure-assembly), [`<scene>`](#file-structure-scene).
 
-###### Example
+###### Examples
+
+A 30% opaque red color in the [sRGB color space](http://en.wikipedia.org/wiki/SRGB):
+
+```xml
+<color name="green">
+    <parameter name="color_space" value="srgb" />
+    <values>1.0 0.0 0.0</values>
+    <alpha>0.3</alpha>
+</color>
+```
 
 The green reflectance of the Cornell Box scene is defined as a spectrum over the wavelength range 400-700 nm:
 
@@ -445,7 +455,7 @@ The green reflectance of the Cornell Box scene is defined as a spectrum over the
         0.114000 0.117063 0.120000 0.129937 0.144000 0.150937 0.159000
     </values>
     <alpha>
-        1.000000
+        1.0
     </alpha>
 </color>
 ```
