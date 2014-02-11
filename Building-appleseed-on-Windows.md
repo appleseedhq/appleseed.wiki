@@ -1,4 +1,4 @@
-This page will guide you through the steps required to build appleseed on Windows using **Microsoft Visual Studio 2012** (internally version 11.0).
+This page will guide you through the steps required to build appleseed on Windows using **Microsoft&nbsp;Visual&nbsp;Studio&nbsp;2012** (internally version&nbsp;11.0).
 
 ### Installing/Building Qt (4.8 or later)
 
