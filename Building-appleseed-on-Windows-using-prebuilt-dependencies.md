@@ -4,11 +4,11 @@ You will still need working installations of Qt and Boost; see our guide [[Build
 
 ### Building Qt
 
-See [this section](https://github.com/appleseedhq/appleseed/wiki/Building-appleseed-on-Windows#wiki-building-qt-48-or-later) of the guide [[Building appleseed on Windows]].
+See the [Building Qt](https://github.com/appleseedhq/appleseed/wiki/Building-appleseed-on-Windows#wiki-building-qt-48-or-later) of the guide [[Building appleseed on Windows]].
 
 ### Building Boost C++ Libraries
 
-See [this section](https://github.com/appleseedhq/appleseed/wiki/Building-appleseed-on-Windows#wiki-building-boost-c-libraries-1470-or-later) of the guide [[Building appleseed on Windows]].
+See [Building Boost C++ Libraries](https://github.com/appleseedhq/appleseed/wiki/Building-appleseed-on-Windows#wiki-building-boost-c-libraries-1470-or-later) of the guide [[Building appleseed on Windows]].
 
 ### Downloading and installing dependencies
 
@@ -19,8 +19,8 @@ See [this section](https://github.com/appleseedhq/appleseed/wiki/Building-apples
 
 ### Building appleseed
 
-See [this section](https://github.com/appleseedhq/appleseed/wiki/Building-appleseed-on-Windows#wiki-building-appleseed) of the guide [[Building appleseed on Windows]].
+See [Building appleseed](https://github.com/appleseedhq/appleseed/wiki/Building-appleseed-on-Windows#wiki-building-appleseed) of the guide [[Building appleseed on Windows]].
 
 ### Configuring the Visual Studio solution
 
-See [this section](https://github.com/appleseedhq/appleseed/wiki/Building-appleseed-on-Windows#wiki-configuring-the-visual-studio-solution) of the guide [[Building appleseed on Windows]].
+See [Configuring the Visual Studio solution](https://github.com/appleseedhq/appleseed/wiki/Building-appleseed-on-Windows#wiki-configuring-the-visual-studio-solution) of the guide [[Building appleseed on Windows]].
