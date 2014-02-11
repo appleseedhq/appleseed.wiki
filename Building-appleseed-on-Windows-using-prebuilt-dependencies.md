@@ -8,3 +8,7 @@ You will still need working installations of Qt and Boost; see our guide [[Build
 2. Download **both** the binaries and the sources: ![](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/prebuilt-deps-download.png)
 3. Extract the **binaries** inside a `build\` directory in your appleseed source directory.
 4. Extract the `3rdparty` directory (**not** its contents!) of the source archive into your appleseed source directory. It should look like that: ![](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/prebuilt-deps-directory-hierarchy.png)
+
+### Building appleseed
+
+Continue with the [standard Windows build guide](https://github.com/appleseedhq/appleseed/wiki/Building-appleseed-on-Windows#wiki-building-appleseed) to build appleseed and configure the Visual Studio solution.
