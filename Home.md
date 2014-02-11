@@ -1,4 +1,4 @@
-### Developers Documentation
+### Developer Documentation
 
 * [[Building appleseed]]
 * [[Browsing appleseed Source Code]]
