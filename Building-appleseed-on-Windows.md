@@ -16,7 +16,7 @@ nmake
 
 ### Building Boost C++ Libraries (1.47.0 or later)
 
-1. Download the latest stable version of the Boost libraries from http://www.boost.org/users/download/:
+1. Download the latest stable version of the Boost libraries from [www.boost.org/users/download/](http://www.boost.org/users/download/):
 ![](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/boost-libraries-download.png)
 2. Unzip the libraries in the directory of your choice.
 3. Open a **Visual Studio** command prompt in that directory and type:
