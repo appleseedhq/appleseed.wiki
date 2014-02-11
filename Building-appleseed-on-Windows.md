@@ -100,7 +100,7 @@ In order to run appleseed.cli or appleseed.studio from within the Visual Studio 
 3. Select *All Configurations*.
 4. In *Configuration Properties* -> *Debugging*:
    set *Command* to `$(SolutionDir)..\sandbox\bin\$(Configuration)\$(TargetFileName)`
-   set *Working Directory* to `$(SolutionDir)..\sandbox\`
+   set *Working Directory* to `$(SolutionDir)..\sandbox\`. You should have something like this: ![](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/vs-solution-configuration.png)
 5. Click OK to close the *Property Pages* window.
 6. Select appleseed.studio as the startup project (right-click on `appleseed.studio` in the Solution Explorer and select *Set as StartUp Project*).
 7. Press F5 to start appleseed.studio.
