@@ -1,18 +1,17 @@
-This page will guide you through the steps required to build appleseed on Windows using **Microsoft Visual Studio 2010** (internally version 10.0).
+This page will guide you through the steps required to build appleseed on Windows using **Microsoft Visual Studio 2012** (internally version 11.0).
 
-### Installing/Building Qt (4.7 or later)
+### Installing/Building Qt (4.8 or later)
 
-You need to have a working Qt development environment installed on your machine. You can download the Qt development environment from [qt-project.org/downloads](http://qt-project.org/downloads). Scroll down and download the binary package called "Qt&nbsp;libraries&nbsp;&lt;version&gt; for Windows&nbsp;(VS&nbsp;2010)".
+You need to have a working Qt development environment installed on your machine.
 
+1. Download the source code for Qt libraries 4.8.x from [qt-project.org/downloads](http://qt-project.org/downloads). ![](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/qt-sources-download.png)
+2. Unzip the source code in the directory of your choice.
+3. Open a **Visual Studio** command prompt in that directory and type:
+    `configure -platform win32-msvc2012 -opensource`
+    `nmake`
 Alternatively, you can download the Qt libraries source code and compile it yourself. Assuming that Qt resides in the default location `C:\Qt\2010.05\`:
 
-1. **IMPORTANT**: delete all `tmp` subdirectories in `C:\Qt\2010.05\qt\src\`, even before the first build, otherwise you'll get build or link errors.
-2. Open a **Visual Studio** prompt.
-3. Go to `C:\Qt\2010.05\qt\` and type
-    `configure -opensource`
-    `nmake`
-
-**Note about building Qt for 64-bit Windows**: out of the box, Qt 4.8.0, Qt 4.8.1 and probably many other versions as well fail to build properly on 64-bit Windows. [This blog post](http://blog.inventic.eu/2011/01/problem-with-qt-compilation-under-windows-64-bit/) explains how to fix this.
+**Note about building Qt for 64-bit Windows**: out of the box, some early versions of Qt 4.8 (such as 4.8.0, Qt 4.8.1 and possibly even newer versions) fail to build properly on 64-bit Windows. [This blog post](http://blog.inventic.eu/2011/01/problem-with-qt-compilation-under-windows-64-bit/) explains how to fix this.
 
 ### Installing/Building Boost C++ Libraries (1.47.0 or later)
 
