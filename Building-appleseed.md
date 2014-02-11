@@ -6,7 +6,7 @@ Regardless on the platform you are using, you will need the following tools:
 * [Git](http://git-scm.com/). On Windows, we recommend [SourceTree](http://www.sourcetreeapp.com/) or [Git Extensions](https://code.google.com/p/gitextensions/).
 * [CMake](http://www.cmake.org/) 2.8.12 or later.
 
-Important: make sure Git is in the path as it is used by our CMake-based build system.
+**Important**: make sure Git is in the path as it is invoked by our CMake-based build system.
 
 ### Getting the Source Code
 
