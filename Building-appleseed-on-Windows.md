@@ -1,4 +1,6 @@
-This page will guide you through the steps required to build appleseed and all its dependencies on Windows using **Microsoft&nbsp;Visual&nbsp;Studio&nbsp;2012** (internally version&nbsp;11.0). If you are using a newer version of Visual Studio, make sure to adapt the commands to match that version.
+This page will guide you through the steps required to build appleseed and all its dependencies on Windows using **Microsoft&nbsp;Visual&nbsp;Studio&nbsp;2012** (internally version&nbsp;11.0).
+
+If you are using a newer version of Visual Studio, make sure to adapt the commands to match that version.
 
 ### Building Qt (4.8 or later)
 
