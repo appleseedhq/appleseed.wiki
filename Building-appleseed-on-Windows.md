@@ -1,8 +1,6 @@
 This page will guide you through the steps required to build appleseed on Windows using **Microsoft&nbsp;Visual&nbsp;Studio&nbsp;2012** (internally version&nbsp;11.0).
 
-### Installing/Building Qt (4.8 or later)
-
-You need to have a working Qt development environment installed on your machine.
+### Building Qt (4.8 or later)
 
 1. Download the source code for Qt libraries 4.8.x from [qt-project.org/downloads](http://qt-project.org/downloads): ![](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/qt-sources-download.png)
 2. Unzip the source code in the directory of your choice.
@@ -14,26 +12,15 @@ nmake
 
 **Note about building Qt for 64-bit Windows**: out of the box, some early versions of Qt 4.8 (such as 4.8.0, Qt 4.8.1 and possibly even newer versions) fail to build properly on 64-bit Windows. [This blog post](http://blog.inventic.eu/2011/01/problem-with-qt-compilation-under-windows-64-bit/) explains how to fix this.
 
-### Installing/Building Boost C++ Libraries (1.47.0 or later)
+### Building Boost C++ Libraries (1.47.0 or later)
 
-#### 32-bit Binaries
-
-The easiest way to get the Boost libraries is to download them from [*boostpro computing*](http://www.boostpro.com/download/). Choose *BoostPro 1.47.0 Installer* or later, and run the installation program. When prompted which variants to download, choose the Visual Studio 2010 multithreaded static libraries:
-
-<img src="http://appleseedhq.net/system/files/images/boostpro.png"/>
-
-Alternatively, if you want to build Boost yourself, download Boost's sources from [here](http://www.boost.org/users/download/), then open a command prompt in the directory where you unpacked them and type:
+1. Download the latest stable version of the Boost libraries:
+![](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/boost-libraries-download.png)
+2. Unzip the libraries in the directory of your choice.
+3. Open a **Visual Studio** command prompt in that directory and type:
 ~~~
 bootstrap
-bjam
-~~~
-
-#### 64-bit Binaries
-
-boostpro computing does not provide 64-bit binaries so you will need to build Boost yourself. Download Boost's sources from [here](http://www.boost.org/users/download/), then open a command prompt in the directory where you unpacked them and type:
-~~~
-bootstrap
-bjam address-model=64
+b2 address-model=64 toolset=msvc-11.0
 ~~~
 
 ### Building zlib
