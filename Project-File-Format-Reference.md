@@ -435,7 +435,7 @@ If `color_space` is set to `spectral`, the `wavelength_range` parameter must be 
 A 30% opaque red color in the [sRGB color space](http://en.wikipedia.org/wiki/SRGB):
 
 ```xml
-<color name="green">
+<color name="transparent_red">
     <parameter name="color_space" value="srgb" />
     <values>1.0 0.0 0.0</values>
     <alpha>0.3</alpha>
