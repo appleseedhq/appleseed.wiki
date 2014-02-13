@@ -7,10 +7,11 @@ If you are using a newer version of Visual Studio, make sure to adapt the comman
 1. Download the source code for Qt libraries 4.8.x from [qt-project.org/downloads](http://qt-project.org/downloads): ![](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/qt-sources-download.png)
 2. Unzip the source code in the directory of your choice.
 3. Open a **Visual Studio** command prompt in that directory and type:
-~~~
+
+  ```
 configure -platform win32-msvc2012 -opensource
 nmake
-~~~
+  ```
 
 **Note about building Qt for 64-bit Windows**: out of the box, some early versions of Qt 4.8 (such as 4.8.0, Qt 4.8.1 and possibly even newer versions) fail to build properly on 64-bit Windows. [This blog post](http://blog.inventic.eu/2011/01/problem-with-qt-compilation-under-windows-64-bit/) explains how to fix this.
 
@@ -20,10 +21,11 @@ nmake
 ![](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/boost-libraries-download.png)
 2. Unzip the libraries in the directory of your choice.
 3. Open a **Visual Studio** command prompt in that directory and type:
-~~~
+
+  ```
 bootstrap
 b2 address-model=64 toolset=msvc-11.0
-~~~
+  ```
 
 ### Building zlib
 
@@ -55,7 +57,15 @@ HDF5 sources are included in the appleseed repository in `src\hdf5\`.
 
 1. Open a command prompt and navigate to the `src\hdf5\` directory of your appleseed installation.
 2. Type `mkdir build` followed by `cd build`.
-3. Type `cmake -G "Visual Studio 11 Win64" -DHDF5_BUILD_HL_LIB=1 -DCMAKE_ARCHIVE_OUTPUT_DIRECTORY=..\..\..\build\win-vs110\hdf5 ..`
+3. Type
+
+  ```
+cmake -G "Visual Studio 11 Win64"
+      -DHDF5_BUILD_HL_LIB=1
+      -DCMAKE_ARCHIVE_OUTPUT_DIRECTORY=..\..\..\build\win-vs110\hdf5
+      ..
+  ```
+
 4. Open the solution file `src\hdf5\build\HDF5.sln`.
 5. Go to *Build* &rarr; *Batch Build...*
 6. Click *Select All* then **uncheck all the configurations for the `INSTALL` and `PACKAGE` projects**.
