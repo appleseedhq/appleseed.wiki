@@ -89,9 +89,9 @@ Xerces-C++ sources are included in the appleseed repository in `src\xerces-c\`.
 1. Open the solution file in `src\xerces-c\Projects\Win32\VC11.appleseed\xerces-all\`.
 2. Go to *Build* &rarr; *Batch Build...*
 3. Check the following two configurations for the `x64` platform:
-   Project `All`, Configuration `Static Debug`
-   Project `All`, Configuration `Static Release`
-4. Click *Build*, **not *Rebuild***. If you accidentally clicked *Rebuild* or *Clean*, you'll first need to regenerate the `Xerces_autoconf_config.hpp` file. To do this, in the `XercesLib` project, locate the `util/Win32/Xerces_autoconf_config.msvc.hpp` file in the solution, right-click on it and select *Compile*.
+   * Project `All`, Configuration `Static Debug`
+   * Project `All`, Configuration `Static Release`
+4. Click *Build*, **not _Rebuild_**. If you accidentally clicked *Rebuild* or *Clean*, you'll first need to regenerate the `Xerces_autoconf_config.hpp` file. To do this, in the `XercesLib` project, locate the `util/Win32/Xerces_autoconf_config.msvc.hpp` file in the solution, right-click on it and select *Compile*.
 
 ### Building appleseed
 
