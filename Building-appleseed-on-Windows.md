@@ -106,8 +106,7 @@ cmake -G "Visual Studio 11 Win64"
   ```
 
 3. Open the solution file `build\appleseed.sln`.
-4. Go to *Build* &rarr; *Batch Build...*
-5. Click *Select All* then *Rebuild*.
+4. Go to *Build* and select *Rebuild Solution*.
 
 ### Configuring the Visual Studio solution
 
