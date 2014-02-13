@@ -86,7 +86,15 @@ Xerces-C++ sources are included in the appleseed repository in `src\xerces-c\`.
 ### Building appleseed
 
 1. Open a command prompt and navigate to the `build\` directory of your appleseed installation.
-2. Type `cmake -G "Visual Studio 11 Win64" -DBOOST_ROOT=<absolute-path-to-boost> -DQT_QMAKE_EXECUTABLE=<absolute-path-to-qmake-executable> ..\src`
+2. Type
+
+  ```
+cmake -G "Visual Studio 11 Win64"
+      -DBOOST_ROOT=<absolute-path-to-boost>
+      -DQT_QMAKE_EXECUTABLE=<absolute-path-to-qmake-executable>
+      ..\src
+  ```
+
 3. Open the solution file `build\appleseed.sln`.
 4. Go to *Build* &rarr; *Batch Build...*
 5. Click *Select All* then *Rebuild*.
