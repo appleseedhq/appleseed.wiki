@@ -19,7 +19,7 @@ This will put everything inside an `appleseed/` directory.
 
 ### Building appleseed and its Dependencies
 
-* [[Building appleseed on Windows using prebuilt dependencies]]
+* [[Building appleseed on Windows using prebuilt dependencies]] (easiest)
 * [[Building appleseed on Windows]]
 * [[Building appleseed on Linux]]
 * [[Building appleseed on OS X]]
