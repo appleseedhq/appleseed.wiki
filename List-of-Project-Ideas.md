@@ -155,6 +155,8 @@ This would be a natural cutting point for this project. Possible extensions incl
 
 The corresponding [issue](https://github.com/appleseedhq/appleseed/issues/221) has additional details.
 
+Interesting Link: https://support.solidangle.com/display/AFMUG/Render+Curves
+
 * **Required Skills**: advanced C++, Rendering, Maths
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
