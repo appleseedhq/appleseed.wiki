@@ -145,6 +145,8 @@ This project will require to:
 
 This would be a natural cutting point for this project. Possible extensions include:
 
+* add support for "caps" at the tip(s) of the curve;
+* add support for flat, ribbon-like curves;
 * add support for motion blurred curves;
 * implement a basic shading model such as the Marschner model;
 * develop test scenes designed to check correctness and track performance;
