@@ -20,6 +20,7 @@ Here are some tasks that would fit perfectly for this project:
 * Add support for texture transforms (allowing to translate/rotate/scale/mirror textures)
 * Implement local caching of asset files that may otherwise reside on file servers on the network
 * Add a "watch mode" to appleseed.studio that would let it reload the current project if it has changed on disk
+* Implement I/O plugins to support external image/mesh file formats (using Boost to load shared libraries)
 
 Our issue tracker has a special GSoC label that makes it easy to find more small tasks suitable for this GSoC project:
 https://github.com/appleseedhq/appleseed/issues?labels=GSoC&state=open
@@ -183,7 +184,6 @@ We have many other project ideas that aren't detailed yet. If you are interested
 
 * Support of subdivision surfaces via the integration of OpenSubDiv
 * Support for entity plugins (entities such as BSDF, surface shaders, implemented as shared libraries)
-* Implement I/O plugins to support more image/mesh file formats
 * Importer for Arnold scene files (.ass files)
 * Implement shutter efficiency / "shutter shapes"
 * Implement ray differentials, and select mip map level based on ray differentials
