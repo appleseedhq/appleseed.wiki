@@ -110,9 +110,25 @@ There are no particular difficulties. The parsing code can be a bit hairy but th
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
 
+### Project 6: Add support for displacement
+
+Displacement is a way to add details to a surface by refining it and displacing it based on a texture or a shader. Together with motion blur and programmable shading, displacement is one of the pillar of production rendering.
+
+The idea behind this project is to implement displacement as a three-step procedure:
+
+1. Refine the input surface by splitting the triangles based on world space splitting criteria (i.e. we do not split the surface based on screen space criteria).
+2. Move the vertices of the refined surface based on the low-frequency components of the input texture or shader.
+3. Build a normal map to represent the high-frequency components of the input texture/shader.
+
+Step 1 could optionally take into account the displacement texture/shader to find where splitting is necessary and where it would be redundant.
+
+* **Required Skills**: C++, Rendering, Maths
+* **Primary Mentor**: Franz
+* **Secondary Mentor**: Esteban
+
 ### Hard Difficulty
 
-#### Project 6: Add support for curve rendering
+#### Project 7: Add support for curve rendering
 
 Curves are the geometric primitive behind many other features, the most important of which is hair/fur rendering. This is a vast subject: this project will only be a starting point.
 
@@ -139,7 +155,7 @@ The corresponding [issue](https://github.com/appleseedhq/appleseed/issues/221) h
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
 
-#### Project 7: Add support for the Ptex texture mapping system
+#### Project 8: Add support for the Ptex texture mapping system
 
 See http://ptex.us/ for more details about Ptex. We also have an [issue](https://github.com/appleseedhq/appleseed/issues/237) to track this feature.
 
@@ -149,7 +165,7 @@ See http://ptex.us/ for more details about Ptex. We also have an [issue](https:/
 
 ### Very Hard Difficulty
 
-#### Project 8: Implement the QBVH acceleration data structure
+#### Project 9: Implement the QBVH acceleration data structure
 
 Ray tracing is currently the bottleneck for the majority of the scenes. Better ray tracing acceleration structures have the potential to significantly speed up rendering.
 
@@ -161,10 +177,11 @@ We have an [issue](https://github.com/appleseedhq/appleseed/issues/220) to track
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
 
-### Unsorted Ideas
+### Other Ideas
+
+We have many other project ideas that aren't detailed yet. If you are interested in any of the following project, let us know on [appleseed-dev](https://groups.google.com/forum/#!forum/appleseed-dev) and we'll give you plenty of additional details:
 
 * Support of subdivision surfaces via the integration of OpenSubDiv
-* Support for displacement
 * Support for entity plugins (entities such as BSDF, surface shaders, implemented as shared libraries)
 * Implement I/O plugins to support more image/mesh file formats
 * Importer for Arnold scene files (.ass files)
