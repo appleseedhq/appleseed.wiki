@@ -114,7 +114,25 @@ There are no particular difficulties. The parsing code can be a bit hairy but th
 
 #### Project 6: Add support for curve rendering
 
-The corresponding [issue](https://github.com/appleseedhq/appleseed/issues/221) has many details about what this feature encompasses. This project could be limited to a subset of these features.
+Curves are the geometric primitive behind many other features, the most important of which is hair/fur rendering. This is a vast subject: this project will only be a starting point.
+
+This project will require to:
+
+* read the literature about analytical intersection of Bézier curves (and B-splines?);
+* if analytical intersection seems like a viable option, implement ray-curve intersection function;
+* implement a function to tessellate a curve into a series of segments;
+* write a ray-tessellated curve intersection function;
+* compare the performances of ray-analytical curve vs. ray-tessellated curve functions;
+* develop an acceleration structure for curves using our generic (S)(M)BVH code, and plug it into the ray-assembly intersection code;
+* adapt the `renderer::ShadingPoint` class to allow the representation of ray-curves intersection.
+
+This would be a natural cutting point for this project. Possible extensions include:
+
+* add support for motion blurred curves;
+* implement a basic shading model such as the Marschner model;
+* develop test scenes designed to check correctness and track performance;
+* compare performances with [Arnold](https://www.solidangle.com/arnold/).
+The corresponding [issue](https://github.com/appleseedhq/appleseed/issues/221) has many additional details about what this feature encompasses.
 
 * **Required Skills**: C++, Rendering, Maths
 * **Primary Mentor**: Franz
