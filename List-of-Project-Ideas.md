@@ -59,6 +59,15 @@ Creating materials in appleseed.studio is currently a tedious process as the use
 
 We need a single panel user interface to create and edit materials in appleseed.studio. Behind the hood this interface will automatically create, edit and connect the internal entities of the scene. The material editor should also feature a live preview of the material.
 
+This project will require to:
+
+* create the Material Editor dialog using [Qt Designer](http://qt-project.org/doc/qt-4.8/designer-manual.html);
+* create the graph of appleseed entities to represent the material as configured in the editor;
+* configure the editor when editing an existing graph of appleseed entities;
+* create a small test scene (possibly just a sphere with a couple light sources) to use in the live preview;
+* integrate and wire the live preview into the editor;
+* if time allows, make a video demo of the new material editor.
+
 * **Required Skills**: C++, Qt
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
