@@ -110,6 +110,8 @@ There are no particular difficulties. The parsing code can be a bit hairy but th
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
 
+### Hard Difficulty
+
 #### Project 6: Add support for displacement
 
 Displacement is a way to add details to a surface by refining it and displacing it based on a texture or a shader. Together with motion blur and programmable shading, displacement is one of the pillar of production rendering.
@@ -125,8 +127,6 @@ Step 1 could optionally take into account the displacement texture/shader to fin
 * **Required Skills**: C++, Rendering, Maths
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
-
-### Hard Difficulty
 
 #### Project 7: Add support for curve rendering
 
