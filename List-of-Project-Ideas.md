@@ -68,6 +68,8 @@ This project will require to:
 * integrate and wire the live preview into the editor;
 * if time allows, make a video demo of the new material editor.
 
+<!-- Separate consecutive bullet lists -->
+
 * **Required Skills**: C++, Qt
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
