@@ -110,7 +110,7 @@ There are no particular difficulties. The parsing code can be a bit hairy but th
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
 
-### Project 6: Add support for displacement
+#### Project 6: Add support for displacement
 
 Displacement is a way to add details to a surface by refining it and displacing it based on a texture or a shader. Together with motion blur and programmable shading, displacement is one of the pillar of production rendering.
 
