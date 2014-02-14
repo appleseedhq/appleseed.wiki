@@ -1,6 +1,6 @@
 We are applying to Google Summer of Code 2014!
 
-This page lists a number of tasks we think would be perfect as GSoC projects; however, feel free to come up with your own project if there's something that you would really like to work on but that isn't listed here.
+This page lists a number of tasks we think would be appropriate as GSoC projects; however, feel free to come up with your own project if there's something that you would really like to work on but that isn't listed here.
 
 If you are interested in applying to GSoC to work on appleseed, please get in touch with us! The easiest way is to join the [appleseed-dev mailing list](https://groups.google.com/forum/#!forum/appleseed-dev). We're all there, and everyone is very welcoming and reactive.
 
@@ -22,7 +22,7 @@ Here are some tasks that would fit perfectly for this project:
 * Add a "watch mode" to appleseed.studio that would let it reload the current project if it has changed on disk
 * Add plugin support, for instance to support external image/mesh file formats (using Boost to load shared libraries)
 
-Our issue tracker has a special GSoC label that makes it easy to find more small tasks suitable for this GSoC project:
+Our issue tracker has a special **GSoC label** that makes it easy to find more small tasks suitable for this GSoC project:
 https://github.com/appleseedhq/appleseed/issues?labels=GSoC&state=open
 
 We chose tasks that are small in scope, relatively self-contained, yet interesting and of high value to users.
