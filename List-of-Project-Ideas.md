@@ -132,9 +132,10 @@ This would be a natural cutting point for this project. Possible extensions incl
 * implement a basic shading model such as the Marschner model;
 * develop test scenes designed to check correctness and track performance;
 * compare performances with [Arnold](https://www.solidangle.com/arnold/).
-The corresponding [issue](https://github.com/appleseedhq/appleseed/issues/221) has many additional details about what this feature encompasses.
 
-* **Required Skills**: C++, Rendering, Maths
+The corresponding [issue](https://github.com/appleseedhq/appleseed/issues/221) has additional details.
+
+* **Required Skills**: advanced C++, Rendering, Maths
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
 
