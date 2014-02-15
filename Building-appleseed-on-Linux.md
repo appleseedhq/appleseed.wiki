@@ -37,8 +37,6 @@ Est from Jupiter Jazz has improved the build system to allow using the libraries
 
 ### Building zlib
 
-zlib sources are included in the appleseed repository in `3rdparty/zlib/`.
-
 Open a terminal in `3rdparty/zlib/` and type:
 ~~~
 CFLAGS="-fPIC" ./configure --static
@@ -49,8 +47,6 @@ make clean
 ~~~
 
 ### Building libpng
-
-libpng sources are included in the appleseed repository in `3rdparty/libpng/`.
 
 Open a terminal in `3rdparty/libpng/` and type:
 ~~~
@@ -64,8 +60,6 @@ Don't do `make clean` at the end since this would delete `pnglibconf.h` which is
 
 ### Building OpenEXR
 
-OpenEXR sources are included in the appleseed repository in `3rdparty/openexr/`.
-
 Open a terminal in `3rdparty/openexr/` and type:
 ~~~
 ./configure --with-pic --prefix=<appleseed-path>/3rdparty/openexr
@@ -78,8 +72,6 @@ make clean
 
 ### Building HDF5
 
-HDF5 sources are included in the appleseed repository in `3rdparty/hdf5/`.
-
 Open a terminal in `3rdparty/hdf5/` and type:
 ~~~
 mkdir build; cd build
@@ -90,8 +82,6 @@ make
 
 ### Building Alembic
 
-Alembic sources are included in the appleseed repository in `3rdparty/alembic/`.
-
 Open a terminal in `3rdparty/alembic/` and type:
 ~~~
 mkdir build; cd build
@@ -100,8 +90,6 @@ make
 ~~~
 
 ### Building Xerces-C++
-
-Xerces-C++ sources are included in the appleseed repository in `3rdparty/xerces-c/`.
 
 Open a terminal in `3rdparty/xerces-c/` and type:
 ~~~
