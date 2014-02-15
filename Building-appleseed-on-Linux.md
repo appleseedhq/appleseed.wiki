@@ -74,7 +74,8 @@ make clean
 
 Open a terminal in `3rdparty/hdf5/` and type:
 ~~~
-mkdir build; cd build
+mkdir build
+cd build
 cmake -DCMAKE_C_FLAGS="-fPIC" -DHDF5_BUILD_HL_LIB=1
       -DCMAKE_ARCHIVE_OUTPUT_DIRECTORY=../../../build/linux-gcc4/hdf5 ..
 make
@@ -84,7 +85,8 @@ make
 
 Open a terminal in `3rdparty/alembic/` and type:
 ~~~
-mkdir build; cd build
+mkdir build
+cd build
 cmake -DCMAKE_CXX_FLAGS="-fPIC" -DBOOST_ROOT=<absolute-path-to-boost> ..
 make
 ~~~
