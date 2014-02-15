@@ -31,7 +31,22 @@ b2 address-model=64 toolset=msvc-11.0
 
 1. Locate the latest release of the dependency package in https://github.com/appleseedhq/appleseed-deps/releases.
 2. Download the sources: ![](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/deps-sources-download.png)
-3. Extract the `3rdparty` directory (**not** its contents!) of the source archive into your appleseed source directory. It should look like that: ![](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/prebuilt-deps-directory-hierarchy.png)
+3. Extract the `3rdparty` directory (**not** its contents!) of the source archive into your appleseed source directory.
+
+Your appleseed directory should look like that:
+
+    <root>
+        3rdparty
+            alembic
+            hdf5
+            libpng
+            openexr
+            xerces-c
+            zlib
+        resources
+        sandbox
+        scripts
+        src
 
 ### Building zlib
 
