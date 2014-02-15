@@ -13,7 +13,8 @@ To build appleseed, the following packages are required:
 The following packages are optional:
 * HDF5
 * Alembic
-* Qt 4.8 or later
+* Qt 4.8 or later, if you want to build appleseed.studio (the graphical user interface)
+* python 2 or 3, if you wanto to build appleseed.python (the Python bindings)
 
 ### Building appleseed
 
