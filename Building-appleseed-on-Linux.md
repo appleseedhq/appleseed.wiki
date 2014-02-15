@@ -22,9 +22,7 @@ Open a terminal in the root directory of your appleseed installation and type:
 ~~~
 mkdir build
 cd build
-cmake -DBOOST_ROOT=<absolute-path-to-boost>
-      -DQT_QMAKE_EXECUTABLE=<absolute-path-to-qmake-executable>
-      -DUSE_STATIC_BOOST=OFF
+cmake -DUSE_STATIC_BOOST=OFF
       -DUSE_EXTERNAL_ZLIB=ON
       -DUSE_EXTERNAL_PNG=ON
       -DUSE_EXTERNAL_EXR=ON
