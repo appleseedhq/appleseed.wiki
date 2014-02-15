@@ -38,6 +38,8 @@ Your appleseed directory should look like that:
 
 ### Building zlib
 
+Skip this section if you want to use the zlib shared library from your system.
+
 Open a terminal in `3rdparty/zlib/` and type:
 ~~~
 ./configure --static
@@ -48,6 +50,8 @@ make clean
 ~~~
 
 ### Building libpng
+
+Skip this section if you want to use the libpng shared library from your system.
 
 Open a terminal in `3rdparty/libpng/` and type:
 ~~~
@@ -60,6 +64,8 @@ cp libpng.a ../../build/mac-gcc4/libpng/
 Don't do `make clean` at the end since this would delete `pnglibconf.h` which is required by `png.h`.
 
 ### Building OpenEXR
+
+Skip this section if you want to use the OpenEXR shared libraries from your system.
 
 Open a terminal in `3rdparty/openexr/` and type:
 ~~~
@@ -88,6 +94,8 @@ and proceed with the instructions above (starting with `configure`).
 
 ### Building HDF5
 
+Skip this section if you want to use the Alembic shared library from your system.
+
 Open a terminal in `3rdparty/hdf5/` and type:
 ~~~
 mkdir build
@@ -98,6 +106,8 @@ make
 
 ### Building Alembic
 
+Skip this section if you want to use the Alembic shared library from your system.
+
 Open a terminal in `3rdparty/alembic/` and type:
 ~~~
 mkdir build
@@ -107,6 +117,8 @@ make
 ~~~
 
 ### Building Xerces-C++
+
+Skip this section if you want to use the Xerces-C++ shared library from your system.
 
 Open a terminal in `3rdparty/xerces-c/` and type:
 ~~~
@@ -129,4 +141,11 @@ cmake -DBOOST_ROOT=<absolute-path-to-boost>
 make
 ~~~
 
-Add `-DUSE_STATIC_BOOST=OFF` if you want to use the Boost shared libraries present in your system.
+Add the following flags as appropriate:
+
+* `-DUSE_STATIC_BOOST=OFF` if you want to use the Boost shared libraries present in your system.
+* `-DUSE_EXTERNAL_ZLIB=ON` if you want to use the zlib shared library present in your system.
+* `-DUSE_EXTERNAL_PNG=ON` if you want to use the libpng shared library present in your system.
+* `-DUSE_EXTERNAL_EXR=ON` if you want to use the OpenEXR shared libraries present in your system.
+* `-DUSE_EXTERNAL_ALEMBIC=ON` if you want to use the Alembic shared library present in your system.
+* `-DUSE_EXTERNAL_XERCES=ON` if you want to use the Xerces-C++ shared library present in your system.
