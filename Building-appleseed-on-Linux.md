@@ -15,7 +15,7 @@ By default, appleseed is configured to link against a static build of Boost C++ 
 ./b2 -a link=static cxxflags=-fPIC --disable-icu boost.locale.icu=off
 ~~~
 
-### Downloading dependencies
+### Downloading third party library sources
 
 1. Locate the latest release of the dependency package in https://github.com/appleseedhq/appleseed-deps/releases.
 2. Download the sources: ![](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/deps-sources-download.png)
