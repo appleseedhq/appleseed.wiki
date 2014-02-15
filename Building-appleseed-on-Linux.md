@@ -37,9 +37,9 @@ Est from Jupiter Jazz has improved the build system to allow using the libraries
 
 ### Building zlib
 
-zlib sources are included in the appleseed repository in `src/zlib/`.
+zlib sources are included in the appleseed repository in `3rdparty/zlib/`.
 
-Open a terminal in `src/zlib/` and type:
+Open a terminal in `3rdparty/zlib/` and type:
 ~~~
 CFLAGS="-fPIC" ./configure --static
 make
@@ -50,9 +50,9 @@ make clean
 
 ### Building libpng
 
-libpng sources are included in the appleseed repository in `src/libpng/`.
+libpng sources are included in the appleseed repository in `3rdparty/libpng/`.
 
-Open a terminal in `src/libpng/` and type:
+Open a terminal in `3rdparty/libpng/` and type:
 ~~~
 cmake -DCMAKE_C_FLAGS="-fPIC" .
 make
@@ -64,11 +64,11 @@ Don't do `make clean` at the end since this would delete `pnglibconf.h` which is
 
 ### Building OpenEXR
 
-OpenEXR sources are included in the appleseed repository in `src/openexr/`.
+OpenEXR sources are included in the appleseed repository in `3rdparty/openexr/`.
 
-Open a terminal in `src/openexr/` and type:
+Open a terminal in `3rdparty/openexr/` and type:
 ~~~
-./configure --with-pic --prefix=<appleseed-path>/src/openexr
+./configure --with-pic --prefix=<appleseed-path>/3rdparty/openexr
 make
 make install
 mkdir -p ../../build/linux-gcc4/openexr/
@@ -78,9 +78,9 @@ make clean
 
 ### Building HDF5
 
-HDF5 sources are included in the appleseed repository in `src/hdf5/`.
+HDF5 sources are included in the appleseed repository in `3rdparty/hdf5/`.
 
-Open a terminal in `src/hdf5/` and type:
+Open a terminal in `3rdparty/hdf5/` and type:
 ~~~
 mkdir build; cd build
 cmake -DCMAKE_C_FLAGS="-fPIC" -DHDF5_BUILD_HL_LIB=1
@@ -90,9 +90,9 @@ make
 
 ### Building Alembic
 
-Alembic sources are included in the appleseed repository in `src/alembic/`.
+Alembic sources are included in the appleseed repository in `3rdparty/alembic/`.
 
-Open a terminal in `src/alembic/` and type:
+Open a terminal in `3rdparty/alembic/` and type:
 ~~~
 mkdir build; cd build
 cmake -DCMAKE_CXX_FLAGS="-fPIC" -DBOOST_ROOT=<absolute-path-to-boost> ..
@@ -101,14 +101,14 @@ make
 
 ### Building Xerces-C++
 
-Xerces-C++ sources are included in the appleseed repository in `src/xerces-c/`.
+Xerces-C++ sources are included in the appleseed repository in `3rdparty/xerces-c/`.
 
-Open a terminal in `src/xerces-c/` and type:
+Open a terminal in `3rdparty/xerces-c/` and type:
 ~~~
 ./configure --with-pic --disable-network --without-icu
 make
 mkdir -p ../../build/linux-gcc4/xerces-c/
-cp src/.libs/libxerces-c.a ../../build/linux-gcc4/xerces-c/
+cp 3rdparty/.libs/libxerces-c.a ../../build/linux-gcc4/xerces-c/
 make clean
 ~~~
 
