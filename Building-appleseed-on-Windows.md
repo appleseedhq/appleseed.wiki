@@ -27,7 +27,7 @@ bootstrap
 b2 address-model=64 toolset=msvc-11.0
   ```
 
-### Downloading dependencies
+### Downloading third party library sources
 
 1. Locate the latest release of the dependency package in https://github.com/appleseedhq/appleseed-deps/releases.
 2. Download the sources: ![](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/deps-sources-download.png)
