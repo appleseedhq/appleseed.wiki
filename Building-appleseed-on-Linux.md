@@ -36,13 +36,9 @@ Your appleseed directory should look like that:
         scripts
         src
 
-### **New**: Using external libraries
-
-Est from Jupiter Jazz has improved the build system to allow using the libraries installed in the system rather than the ones that ship with appleseed. Here is some guidance from Est:
-
-> I use cmake-gui to set options and paths. I check `USE_EXTERNAL_ALEMBIC` and `USE_EXTERNAL_PNG`. I also uncheck `USE_STATIC_BOOST` as I use dynamic boost libs. After that, I press Configure, set the paths to Alembic, libpng and other dependencies if needed. Lastly I press Generate and build as usual.
-
 ### Building zlib
+
+Skip this section if you want to use the zlib shared library from your system.
 
 Open a terminal in `3rdparty/zlib/` and type:
 ~~~
@@ -54,6 +50,8 @@ make clean
 ~~~
 
 ### Building libpng
+
+Skip this section if you want to use the libpng shared library from your system.
 
 Open a terminal in `3rdparty/libpng/` and type:
 ~~~
@@ -67,6 +65,8 @@ Don't do `make clean` at the end since this would delete `pnglibconf.h` which is
 
 ### Building OpenEXR
 
+Skip this section if you want to use the OpenEXR shared library from your system.
+
 Open a terminal in `3rdparty/openexr/` and type:
 ~~~
 ./configure --with-pic --prefix=<appleseed-path>/3rdparty/openexr
@@ -79,6 +79,8 @@ make clean
 
 ### Building HDF5
 
+Skip this section if you want to use the HDF5 shared library from your system.
+
 Open a terminal in `3rdparty/hdf5/` and type:
 ~~~
 mkdir build
@@ -90,6 +92,8 @@ make
 
 ### Building Alembic
 
+Skip this section if you want to use the Alembic shared library from your system.
+
 Open a terminal in `3rdparty/alembic/` and type:
 ~~~
 mkdir build
@@ -99,6 +103,8 @@ make
 ~~~
 
 ### Building Xerces-C++
+
+Skip this section if you want to use the Xerces-C++ shared library from your system.
 
 Open a terminal in `3rdparty/xerces-c/` and type:
 ~~~
@@ -119,4 +125,11 @@ cmake -DBOOST_ROOT=<absolute-path-to-boost>
 make
 ~~~
 
-Add `-DUSE_STATIC_BOOST=OFF` if you want to use the Boost shared libraries present in your system.
+Add the following flags as appropriate:
+
+* `-DUSE_STATIC_BOOST=OFF` if you want to use the Boost shared libraries present in your system.
+* `-DUSE_EXTERNAL_ZLIB=ON` if you want to use the zlib shared library present in your system.
+* `-DUSE_EXTERNAL_PNG=ON` if you want to use the libpng shared library present in your system.
+* `-DUSE_EXTERNAL_EXR=ON` if you want to use the OpenEXR shared libraries present in your system.
+* `-DUSE_EXTERNAL_ALEMBIC=ON` if you want to use the Alembic shared library present in your system.
+* `-DUSE_EXTERNAL_XERCES=ON` if you want to use the Xerces-C++ shared library present in your system.
