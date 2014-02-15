@@ -118,3 +118,5 @@ cmake -DBOOST_ROOT=<absolute-path-to-boost>
       ../src
 make
 ~~~
+
+Add `-DUSE_STATIC_BOOST=OFF` if you want to use the Boost shared libraries present in your system.
