@@ -6,19 +6,11 @@ Download the Qt development environment from [qt-project.org/downloads](http://q
 
 ### Downloading and building the Boost C++ libraries (1.47.0 or later)
 
-One option is to build Boost as static libraries. To do this, download the latest stable Boost package [here](http://www.boost.org/) (prefer `.tar.gz` archives as these preserve file permissions) and unpack it in the directory of your choice. Then open a terminal in that directory and type:
+1. If you have Boost shared libraries available on your system, skip this section.
+2. Otherwise, download the latest stable Boost package [here](http://www.boost.org/) (prefer `.tar.gz` archives as these preserve file permissions) and unpack it in the directory of your choice. Then open a terminal in that directory and type:
 ~~~
 ./bootstrap.sh
 ./b2 link=static
-~~~
-
-The other option is to use the shared libraries present in your system. To do this, **when it will come to build appleseed**, replace
-~~~
-cmake -DBOOST_ROOT=<absolute-path-to-boost> ../src
-~~~
-by
-~~~
-cmake -DUSE_STATIC_BOOST=OFF ../src
 ~~~
 
 ### Downloading dependencies
@@ -134,3 +126,5 @@ cmake -DBOOST_ROOT=<absolute-path-to-boost>
       ../src
 make
 ~~~
+
+Add `-DUSE_STATIC_BOOST=OFF` if you want to use the Boost shared libraries present in your system.
