@@ -9,7 +9,7 @@ Download the Qt development environment from [qt-project.org/downloads](http://q
 By default, appleseed is configured to link against a static build of Boost C++ libraries. If you have the Boost libraries already installed on your system, it's most likely as shared (dynamic) libraries.
 
 1. If you have Boost shared libraries available on your system, skip this section.
-2. Otherwise, download the latest stable Boost package [here](http://www.boost.org/users/download/) (prefer `.tar.gz` archives as these preserve file permissions) and unpack it in the directory of your choice. Then open a terminal in that directory and type:
+2. Otherwise, download the latest stable Boost package from [www.boost.org/users/download/](http://www.boost.org/users/download/) (prefer `.tar.gz` archives as these preserve file permissions) and unpack it in the directory of your choice. Then open a terminal in that directory and type:
 ~~~
 ./bootstrap.sh
 ./b2 -a link=static cxxflags=-fPIC --disable-icu boost.locale.icu=off
