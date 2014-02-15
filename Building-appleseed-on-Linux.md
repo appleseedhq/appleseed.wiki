@@ -1,6 +1,6 @@
 This page will guide you through the steps required to build appleseed on Linux.
 
-### Installing Qt (4.7 or later)
+### Installing Qt (4.8 or later)
 
 Download the Qt development environment from [qt-project.org/downloads](http://qt-project.org/downloads) and install it on your system.
 
@@ -106,12 +106,8 @@ make clean
 
 Open a terminal in the `build/` directory of your appleseed installation and type:
 ~~~
-cmake -DBOOST_ROOT=<absolute-path-to-boost> ../src
-make
-~~~
-
-In case you want to use a specific version of Qt, replace the first line with
-~~~
 cmake -DBOOST_ROOT=<absolute-path-to-boost>
-      -DQT_QMAKE_EXECUTABLE=<absolute-path-to-qmake-executable> ../src
+      -DQT_QMAKE_EXECUTABLE=<absolute-path-to-qmake-executable>
+      ../src
+make
 ~~~
