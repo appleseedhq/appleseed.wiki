@@ -65,7 +65,7 @@ Don't do `make clean` at the end since this would delete `pnglibconf.h` which is
 
 ### Building OpenEXR
 
-Skip this section if you want to use the OpenEXR shared library from your system.
+Skip this section if you want to use the OpenEXR shared libraries from your system.
 
 Open a terminal in `3rdparty/openexr/` and type:
 ~~~
@@ -79,7 +79,7 @@ make clean
 
 ### Building HDF5
 
-Skip this section if you want to use the HDF5 shared library from your system.
+Skip this section if you want to use the Alembic shared library from your system.
 
 Open a terminal in `3rdparty/hdf5/` and type:
 ~~~
