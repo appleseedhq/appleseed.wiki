@@ -50,33 +50,25 @@ Your appleseed directory should look like that:
 
 ### Building zlib
 
-zlib sources are included in the appleseed repository in `src\zlib\`.
-
-1. Open the solution file in `src\zlib\contrib\vstudio\vc11.appleseed\`.
+1. Open the solution file in `3rdparty\zlib\contrib\vstudio\vc11.appleseed\`.
 2. Go to *Build* &rarr; *Batch Build...*
 3. Check all the project configurations for the `x64` platform then click *Rebuild*.
 
 ### Building libpng
 
-libpng sources are included in the appleseed repository in `src\libpng\`.
-
-1. Open the solution file in `src\libpng\projects\vstudio11.appleseed\`.
+1. Open the solution file in `3rdparty\libpng\projects\vstudio11.appleseed\`.
 2. Go to *Build* &rarr; *Batch Build...*
 3. Check all the project configurations for the `x64` platform then click *Rebuild*.
 
 ### Building OpenEXR
 
-OpenEXR sources are included in the appleseed repository in `src\openexr\`.
-
-1. Open the solution file in `src\openexr\vc\vc11.appleseed\`.
+1. Open the solution file in `3rdparty\openexr\vc\vc11.appleseed\`.
 2. Go to *Build* &rarr; *Batch Build...*
 3. Check all the project configurations for the `x64` platform then click *Rebuild*.
 
 ### Building HDF5
 
-HDF5 sources are included in the appleseed repository in `src\hdf5\`.
-
-1. Open a command prompt and navigate to the `src\hdf5\` directory of your appleseed installation.
+1. Open a command prompt and navigate to the `3rdparty\hdf5\` directory of your appleseed installation.
 2. Type `mkdir build` followed by `cd build`.
 3. Type
 
@@ -87,27 +79,23 @@ cmake -G "Visual Studio 11 Win64"
       ..
   ```
 
-4. Open the solution file `src\hdf5\build\HDF5.sln`.
+4. Open the solution file `3rdparty\hdf5\build\HDF5.sln`.
 5. Go to *Build* &rarr; *Batch Build...*
 6. Click *Select All* then **uncheck all the configurations for the `INSTALL` and `PACKAGE` projects**.
 7. Click *Rebuild*.
 
 ### Building Alembic
 
-Alembic sources are included in the appleseed repository in `src\alembic\`.
-
-1. Open a command prompt and navigate to the `src\alembic\` directory of your appleseed installation.
+1. Open a command prompt and navigate to the `3rdparty\alembic\` directory of your appleseed installation.
 2. Type `mkdir build` followed by `cd build`.
 3. Type `cmake -G "Visual Studio 11 Win64" -DBOOST_ROOT=<absolute-path-to-boost> ..`
-4. Open the solution file `src\alembic\build\alembic.sln`.
+4. Open the solution file `3rdparty\alembic\build\alembic.sln`.
 5. Go to *Build* &rarr; *Batch Build...*
 6. Click *Select All* then *Rebuild*.
 
 ### Building Xerces-C++
 
-Xerces-C++ sources are included in the appleseed repository in `src\xerces-c\`.
-
-1. Open the solution file in `src\xerces-c\Projects\Win32\VC11.appleseed\xerces-all\`.
+1. Open the solution file in `3rdparty\xerces-c\Projects\Win32\VC11.appleseed\xerces-all\`.
 2. Go to *Build* &rarr; *Batch Build...*
 3. Check the following two configurations for the `x64` platform:
    * Project `All`, Configuration `Static Debug`
