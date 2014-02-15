@@ -29,8 +29,6 @@ cmake -DUSE_STATIC_BOOST=OFF ../src
 
 ### Building zlib
 
-zlib sources are included in the appleseed repository in `3rdparty/zlib/`.
-
 Open a terminal in `3rdparty/zlib/` and type:
 ~~~
 ./configure --static
@@ -41,8 +39,6 @@ make clean
 ~~~
 
 ### Building libpng
-
-libpng sources are included in the appleseed repository in `3rdparty/libpng/`.
 
 Open a terminal in `3rdparty/libpng/` and type:
 ~~~
@@ -55,8 +51,6 @@ cp libpng.a ../../build/mac-gcc4/libpng/
 Don't do `make clean` at the end since this would delete `pnglibconf.h` which is required by `png.h`.
 
 ### Building OpenEXR
-
-OpenEXR sources are included in the appleseed repository in `3rdparty/openexr/`.
 
 Open a terminal in `3rdparty/openexr/` and type:
 ~~~
@@ -85,29 +79,25 @@ and proceed with the instructions above (starting with `configure`).
 
 ### Building HDF5
 
-HDF5 sources are included in the appleseed repository in `3rdparty/hdf5/`.
-
 Open a terminal in `3rdparty/hdf5/` and type:
 ~~~
-mkdir build; cd build
+mkdir build
+cd build
 cmake -DHDF5_BUILD_HL_LIB=1 -DCMAKE_ARCHIVE_OUTPUT_DIRECTORY=../../../build/mac-gcc4/hdf5 ..
 make
 ~~~
 
 ### Building Alembic
 
-Alembic sources are included in the appleseed repository in `3rdparty/alembic/`.
-
 Open a terminal in `3rdparty/alembic/` and type:
 ~~~
-mkdir build; cd build
+mkdir build
+cd build
 cmake -DBOOST_ROOT=<absolute-path-to-boost> ..
 make
 ~~~
 
 ### Building Xerces-C++
-
-Xerces-C++ sources are included in the appleseed repository in `3rdparty/xerces-c/`.
 
 Open a terminal in `3rdparty/xerces-c/` and type:
 ~~~
@@ -124,12 +114,8 @@ make clean
 
 Open a terminal in the `build/` directory of your appleseed installation and type:
 ~~~
-cmake -DBOOST_ROOT=<absolute-path-to-boost> ../src
-make
-~~~
-
-In case you want to use a specific version of Qt, replace the first line with
-~~~
 cmake -DBOOST_ROOT=<absolute-path-to-boost>
-      -DQT_QMAKE_EXECUTABLE=<absolute-path-to-qmake-executable> ../src
+      -DQT_QMAKE_EXECUTABLE=<absolute-path-to-qmake-executable>
+      ../src
+make
 ~~~
