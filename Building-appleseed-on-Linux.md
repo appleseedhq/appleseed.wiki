@@ -11,8 +11,8 @@ To build appleseed, the following packages are required:
 * xerces-c++
 
 The following packages are optional:
-* HDF5
-* Alembic
+* HDF5, if you want appleseed to support the Alembic file format
+* Alembic, if you want appleseed to support the Alembic file format
 * Qt 4.8 or later, if you want to build appleseed.studio (the graphical user interface)
 * python 2 or 3, if you wanto to build appleseed.python (the Python bindings)
 
