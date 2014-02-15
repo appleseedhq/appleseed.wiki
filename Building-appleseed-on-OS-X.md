@@ -21,6 +21,12 @@ by
 cmake -DUSE_STATIC_BOOST=OFF ../src
 ~~~
 
+### Downloading dependencies
+
+1. Locate the latest release of the dependency package in https://github.com/appleseedhq/appleseed-deps/releases.
+2. Download the sources: ![](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/deps-sources-download.png)
+3. Extract the `3rdparty` directory (**not** its contents!) of the source archive into your appleseed source directory. It should look like that: ![](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/prebuilt-deps-directory-hierarchy.png)
+
 ### Building zlib
 
 zlib sources are included in the appleseed repository in `src/zlib/`.
