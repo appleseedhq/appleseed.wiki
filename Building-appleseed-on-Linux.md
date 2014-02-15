@@ -30,6 +30,11 @@ cmake -DBOOST_ROOT=<absolute-path-to-boost>
       -DUSE_EXTERNAL_EXR=ON
       -DUSE_EXTERNAL_ALEMBIC=ON
       -DUSE_EXTERNAL_XERCES=ON
+      -DWITH_CLI=ON
+      -DWITH_STUDIO=ON
+      -DWITH_TOOLS=ON
+      -DWITH_PYTHON=ON
+      -DWITH_ALEMBIC=ON
       ../src
 make
 ~~~
