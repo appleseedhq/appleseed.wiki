@@ -2,15 +2,18 @@ This page will guide you through the steps required to build appleseed on Linux.
 
 ### Required dependencies
 
-To build appleseed, you will need to have the following packages installed in your system:
-* Boost
-* Qt 4.8 or later
+To build appleseed, the following packages are required:
+* boost
 * zlib
 * libpng
-* OpenEXR
+* imath
+* openexr
+* xerces-c++
+
+The following packages are optional:
 * HDF5
 * Alembic
-* xerces-c++
+* Qt 4.8 or later
 
 ### Building appleseed
 
