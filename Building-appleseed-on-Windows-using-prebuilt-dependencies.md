@@ -10,7 +10,7 @@ See the [Building Qt](https://github.com/appleseedhq/appleseed/wiki/Building-app
 
 See [Building Boost C++ Libraries](https://github.com/appleseedhq/appleseed/wiki/Building-appleseed-on-Windows#wiki-building-boost-c-libraries-1470-or-later) of the guide [[Building appleseed on Windows]].
 
-### Downloading and installing dependencies
+### Downloading and installing third party libraries
 
 1. Locate the latest release of the dependency package in https://github.com/appleseedhq/appleseed-deps/releases.
 2. Download **both** the binaries and the sources: ![](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/deps-binaries-download.png)
