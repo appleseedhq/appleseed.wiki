@@ -17,8 +17,10 @@ The following packages are optional:
 
 ### Building appleseed
 
-Open a terminal in the `build/` directory of your appleseed installation and type:
+Open a terminal in the root directory of your appleseed installation and type:
 ~~~
+mkdir build
+cd build
 cmake -DBOOST_ROOT=<absolute-path-to-boost>
       -DQT_QMAKE_EXECUTABLE=<absolute-path-to-qmake-executable>
       -DUSE_STATIC_BOOST=OFF
