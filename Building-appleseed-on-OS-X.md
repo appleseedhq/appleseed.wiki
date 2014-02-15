@@ -29,9 +29,9 @@ cmake -DUSE_STATIC_BOOST=OFF ../src
 
 ### Building zlib
 
-zlib sources are included in the appleseed repository in `src/zlib/`.
+zlib sources are included in the appleseed repository in `3rdparty/zlib/`.
 
-Open a terminal in `src/zlib/` and type:
+Open a terminal in `3rdparty/zlib/` and type:
 ~~~
 ./configure --static
 make
@@ -42,9 +42,9 @@ make clean
 
 ### Building libpng
 
-libpng sources are included in the appleseed repository in `src/libpng/`.
+libpng sources are included in the appleseed repository in `3rdparty/libpng/`.
 
-Open a terminal in `src/libpng/` and type:
+Open a terminal in `3rdparty/libpng/` and type:
 ~~~
 cp scripts/makefile.darwin makefile
 make
@@ -56,11 +56,11 @@ Don't do `make clean` at the end since this would delete `pnglibconf.h` which is
 
 ### Building OpenEXR
 
-OpenEXR sources are included in the appleseed repository in `src/openexr/`.
+OpenEXR sources are included in the appleseed repository in `3rdparty/openexr/`.
 
-Open a terminal in `src/openexr/` and type:
+Open a terminal in `3rdparty/openexr/` and type:
 ~~~
-./configure --prefix=<appleseed-path>/src/openexr
+./configure --prefix=<appleseed-path>/3rdparty/openexr
 make
 make install
 mkdir -p ../../build/mac-gcc4/openexr/
@@ -73,7 +73,7 @@ Note: gcc 4.2 and later will complain about `-Wno-long-double` not being a recog
 error: unrecognized command line option "-Wno-long-double"
 ~~~
 
-To fix this problem, edit the `configure` file in `src/openexr/` and, on line 20744, replace
+To fix this problem, edit the `configure` file in `3rdparty/openexr/` and, on line 20744, replace
 ~~~
 CXXFLAGS="$CXXFLAGS -Wno-long-double"
 ~~~
@@ -85,9 +85,9 @@ and proceed with the instructions above (starting with `configure`).
 
 ### Building HDF5
 
-HDF5 sources are included in the appleseed repository in `src/hdf5/`.
+HDF5 sources are included in the appleseed repository in `3rdparty/hdf5/`.
 
-Open a terminal in `src/hdf5/` and type:
+Open a terminal in `3rdparty/hdf5/` and type:
 ~~~
 mkdir build; cd build
 cmake -DHDF5_BUILD_HL_LIB=1 -DCMAKE_ARCHIVE_OUTPUT_DIRECTORY=../../../build/mac-gcc4/hdf5 ..
@@ -96,9 +96,9 @@ make
 
 ### Building Alembic
 
-Alembic sources are included in the appleseed repository in `src/alembic/`.
+Alembic sources are included in the appleseed repository in `3rdparty/alembic/`.
 
-Open a terminal in `src/alembic/` and type:
+Open a terminal in `3rdparty/alembic/` and type:
 ~~~
 mkdir build; cd build
 cmake -DBOOST_ROOT=<absolute-path-to-boost> ..
@@ -107,16 +107,16 @@ make
 
 ### Building Xerces-C++
 
-Xerces-C++ sources are included in the appleseed repository in `src/xerces-c/`.
+Xerces-C++ sources are included in the appleseed repository in `3rdparty/xerces-c/`.
 
-Open a terminal in `src/xerces-c/` and type:
+Open a terminal in `3rdparty/xerces-c/` and type:
 ~~~
 chmod +x config/install-sh
-export XERCESCROOT=<appleseed-path>/src/xerces-c
+export XERCESCROOT=<appleseed-path>/3rdparty/xerces-c
 ./configure
 make
 mkdir -p ../../build/mac-gcc4/xerces-c/
-cp src/.libs/*.a ../../build/mac-gcc4/xerces-c/
+cp 3rdparty/.libs/*.a ../../build/mac-gcc4/xerces-c/
 make clean
 ~~~
 
