@@ -39,8 +39,8 @@ cmake -DBOOST_ROOT=<absolute-path-to-boost>
 make
 ~~~
 
-* `WITH_CLI=ON`: build appleseed.cli, the command line version of appleseed.
-* `WITH_STUDIO=ON`: build appleseed.studio, the graphical user interface version of appleseed.
-* `WITH_TOOLS=ON`: build the various tools that come with appleseed.
-* `WITH_PYTHON=ON`: build appleseed.python, the Python 2 or Python 3 bindings for appleseed.
-* `WITH_ALEMBIC=ON`: enable Alembic support in appleseed.
+* `WITH_CLI=ON` : build appleseed.cli, the command line version of appleseed.
+* `WITH_STUDIO=ON` : build appleseed.studio, the graphical user interface version of appleseed.
+* `WITH_TOOLS=ON` : build the various tools that come with appleseed.
+* `WITH_PYTHON=ON` : build appleseed.python, the Python 2 or Python 3 bindings for appleseed.
+* `WITH_ALEMBIC=ON` : enable Alembic support in appleseed.
