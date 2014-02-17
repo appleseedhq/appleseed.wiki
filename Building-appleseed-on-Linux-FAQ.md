@@ -18,7 +18,7 @@ C++ is almost surely the largest and most complex programming language ever devi
 
 ### How use every possible libraries available on my system? (2014/02/17)
 
-Put to ON every USE_EXTERNAL_(LIBNAME). Ensure you have the libraries available on your system.
+Put to ON every `USE_EXTERNAL_(LIBNAME)`. Ensure you have the libraries available on your system.
 
 ### Do I really need CMake 2.8.12 to compile? I only have 2.8.7 shipped with my system. (2014/02/17)
 
