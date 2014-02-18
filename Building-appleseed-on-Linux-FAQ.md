@@ -6,7 +6,7 @@ There are two ways to build appleseed on Linux:
 
 * You can use the third party libraries that ship with appleseed (available in the appleseed-deps repository)
 
-* You can install the required libraries using your linux distribution package manager.
+* You can install the required libraries using your distribution package manager.
 
 The first case is _supposed_ to work on every Linux system as we freeze dependency versions to limit possible incompatibilities and problems. The downside of this is that you will have to compile each dependency yourself.
 
