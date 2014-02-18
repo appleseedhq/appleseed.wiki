@@ -45,8 +45,8 @@ The best place to get support is the [appleseed-dev](https://groups.google.com/d
 
 Please provide us with as much information as you can, in particular:
 
-* the distro name;
-* the gcc version you are using (`gcc --version`);
+* the name and version of your Linux distro;
+* the name and version of your compiler (with gcc: `gcc --version`);
 * CMake flags you have enabled/disabled;
 * if appleseed doesn't compile, the first few error messages;
 * if appleseed crashes, the sequence of actions that led to the crash.
