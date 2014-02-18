@@ -22,7 +22,7 @@ Set every `USE_EXTERNAL_(LIBNAME)` CMake option to `ON`. Make sure the libraries
 
 ### Do I really need CMake 2.8.12? My system only ships with CMake 2.8.7. (2014/02/17)
 
-The current Ubuntu LTS (12.04) ships with CMake 2.8.7. appleseed requires CMake 2.8.12 mainly for building the Python bindings. You should be able to use CMake 2.8.7 if you disable the Python bindings by setting the `WITH_PYTHON` CMake option to `OFF`.
+Yes, CMake 2.8.12 or later is required to build appleseed.studio. You will **not** be able to build appleseed.studio with earlier versions of CMake.
 
 ### Can I build appleseed without Alembic support? (2014/02/17)
 
