@@ -40,7 +40,7 @@ If you have this kind of messages when you run appleseed.studio:
 
 ### I still have troubles compiling appleseed on my distro. (2014/02/17)
 
-The best place to get support is the [appleseed-dev]](https://groups.google.com/d/forum/appleseed-dev) mailing list.
+The best place to get support is the [appleseed-dev](https://groups.google.com/d/forum/appleseed-dev) mailing list.
 
 Please provide us with as much information as you can, in particular:
 
