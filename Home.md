@@ -1,6 +1,6 @@
 ### Developer Documentation
 
-* [[Building appleseed]]
+* **[[Building appleseed]]**
 * [[Browsing appleseed Source Code]]
 * [[Coding Philosophy and Guidelines]]
 
