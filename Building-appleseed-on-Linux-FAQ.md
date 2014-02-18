@@ -4,16 +4,15 @@ This page answers some of the questions you might have when building appleseed o
 
 There are two ways to build appleseed on Linux:
 
-* You can use the third party libraries that ship with appleseed (available in the appleseed-deps repository)
-
-* You can install the required libraries using your distribution package manager.
+* you can use the third party libraries that ship with appleseed (available in the appleseed-deps repository);
+* or you can install the required libraries using your distribution package manager.
 
 The first case is _supposed_ to work on every Linux system as we freeze dependency versions to limit possible incompatibilities and problems. The downside of this is that you will have to compile each dependency yourself.
 
 The second case is the preferred and easiest method but you could encounter specific problems related to your configuration.
 
-appleseed builds cleanly (zero error, zero warning) on all platforms we support (64-bit Windows with VS 2012 or VS 2013; 64-bit linux with gcc 4.5+; 64-bit OS X with clang 3+), and we always fix any error or warning that gets reported for platforms we don't officially support.
-On linux, the latest Fedora and Ubuntu 64-bits releases are specially well tested.
+appleseed builds cleanly (zero error, zero warning) on all platforms we support (64-bit Windows with VS 2012 or VS 2013; 64-bit Linux with gcc 4.5+; 64-bit OS X with clang 3+), and we always fix any error or warning that gets reported for platforms we don't officially support.
+On Linux, the latest Fedora and Ubuntu 64-bits releases are specially well tested.
 
 C++ is almost surely the largest and most complex programming language ever devised. It's pretty well known that no existing C++ compiler supports the whole language: each compiler supports a slightly, subtly different subset of C++. That means that each time someone is trying to build appleseed on a platform / compiler / compiler version combo that we never used ourselves, he or she will probably hit a handful of new warnings or errors. This is the case on Linux just like on any other platform.
 
