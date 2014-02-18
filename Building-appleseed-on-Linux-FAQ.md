@@ -35,6 +35,7 @@ If you have this kind of messages when you run appleseed.studio:
     Connected to accessibility bus at:  "unix:abstract=/tmp/dbus-1lVDjtDkEZ,guid=b71f94bf3f1e0feca84bc25d0000077f"
     Registered DEC:  true
     Registered event listener change listener:  true
+    ...
 
 [This is a bug](https://bugs.launchpad.net/ubuntu/+source/qtiplot/+bug/997462) in `qt-at-spi`. Removing the `qt-at-spi` package should solve the problem.
 
