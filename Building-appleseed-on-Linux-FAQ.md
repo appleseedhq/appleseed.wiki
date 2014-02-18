@@ -1,14 +1,14 @@
-This page intent to gather informations / problems you could encounter while you try to compile on Linux.
+This page intent to gather informations / problems you could encounter while you try to compile and use appleseed on your custom Linux.
 
 ### Notes
 
 There is multiples CMake options to compile appleseed on Linux.
 
 Roughly:
-* You can choose to use internal libraries appleseed is shipped with (avaible in the appleseed-deps repository)
+* You can choose to use internal libraries appleseed is shipped with (available in the appleseed-deps repository)
 * You can choose to use your system's libraries.
 
-The first case is _supposed_ to work on every Linux system as we _freeze_ dependency versions to limit possible incompatibility. The con of this is you will have to compile each dependency yourself.
+The first case is _supposed_ to work on every Linux system as we _freeze_ dependency versions to limit possible incompatibilities and problems. The con of this is you will have to compile each dependency yourself.
 
 The second case should also work but you could encounter specific problems related to your configuration.
 
@@ -29,6 +29,17 @@ Of course, you will not have appleseed.python.
 ### Can I build appleseed without Alembic support? (2014/02/17)
 
 Alembic is not easy to compile from scratch and is not shipped with most Linux distro. If you don't need it, you can skip it disabling `WITH_ALEMBIC` CMake flag.
+
+### I have weird messages when I run appleseed.studio.
+
+If you have this kind of messages when you run appleseed.studio:
+
+    Got bus address:  "unix:abstract=/tmp/dbus-1lVDjtDkEZ,guid=b71f94bf3f1e0feca84bc25d0000077f"
+    Connected to accessibility bus at:  "unix:abstract=/tmp/dbus-1lVDjtDkEZ,guid=b71f94bf3f1e0feca84bc25d0000077f"
+    Registered DEC:  true
+    Registered event listener change listener:  true
+
+This [is a bug](https://bugs.launchpad.net/ubuntu/+source/qtiplot/+bug/997462) in `qt-at-spi`. Remove the `qt-at-spi` package solve the problem.
 
 ### I still have problems trying to compile appleseed on my distro.
 
