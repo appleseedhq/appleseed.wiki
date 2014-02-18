@@ -18,6 +18,13 @@ For convenience, appleseed includes a number of built-in entity models, providin
 
 
 <a name="render-layer-assignment-rules"/>
+### 2. Built-in Camera Models
+
+#### 2.1. The `pinhole_camera` Model
+#### 2.2. The `thinlens_camera` Model
+#### 2.3. The `spherical_camera` Model
+
+<a name="render-layer-assignment-rules"/>
 ### 10. Built-in Render Layer Assignment Rule Models
 
 #### 10.1. The `regex` Model
