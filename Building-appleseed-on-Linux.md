@@ -1,5 +1,7 @@
 This page will guide you through the steps required to build appleseed on Linux.
 
+In case of troubles, make sure to have a look at [[Building appleseed on Linux FAQ]].
+
 ### Required dependencies
 
 To build appleseed, the following packages are required:
