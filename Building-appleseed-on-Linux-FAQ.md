@@ -1,4 +1,4 @@
-This page answers some of the questions you might have when building appleseed on Linux.n your custom Linux.
+This page answers some of the questions you might have when building appleseed on Linux.
 
 ### Notes
 
