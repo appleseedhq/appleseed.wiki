@@ -43,7 +43,7 @@ If you have this kind of messages when you run appleseed.studio:
 
 The best place to get support is the [appleseed-dev](https://groups.google.com/d/forum/appleseed-dev) mailing list.
 
-Please provide us with as much information as you can, in particular:
+Please provide us with as much relevant information as you can, in particular:
 
 * the name and version of your Linux distro;
 * the name and version of your compiler (with gcc: `gcc --version`);
