@@ -5,6 +5,7 @@ The entire process usually takes between two and three hours.
 ### Preparation
 
 * **Make sure that QMC sampling is disabled!**
+* **Make sure the `-march=native` compilation flag is commented out on Linux and OS X!**
 * Make sure all local changes are committed and pushed to GitHub.
 * Make sure the contents of the `sandbox/extras/` folder is up-to-date (Blenderseed, mayaseed, etc.).
 
