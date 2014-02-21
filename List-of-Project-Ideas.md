@@ -70,6 +70,13 @@ This project will require to:
 * integrate and wire the live preview into the editor;
 * if time allows, make a video demo of the new material editor.
 
+Some references:
+
+* [Softimage Render Tree](http://download.autodesk.com/global/docs/softimage2014/en_us/userguide/files/rendertree501.htm#)
+* [Maya Hypershade](http://download.autodesk.com/global/docs/maya2013/en_us/files/GUID-FDE2E010-B733-4CE3-A6AD-C9438D5C7E91.htm#)
+* [Maya Node editor](http://download.autodesk.com/global/docs/maya2013/en_us/index.html?url=files/Node_Editor_help.htm,topicNumber=d30e100683)
+* Cinema 4D has an interactive windows that directly use the renderer to display what the material look like: [Video 1](https://vimeo.com/9640177) and [Video 2](https://vimeo.com/49441046)
+
 <!-- Separate consecutive bullet lists -->
 
 * **Required Skills**: C++, Qt
