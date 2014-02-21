@@ -5,7 +5,7 @@ The entire process usually takes between two and three hours.
 ### Preparation
 
 * **Make sure that QMC sampling is disabled.**
-* **Make sure the `-march=native` compilation flag is commented out on Linux and OS X.**
+* **Make sure that SSE instruction sets are enabled.**
 * **Make sure all local changes are committed and pushed to GitHub.**
 
 ### Tagging
