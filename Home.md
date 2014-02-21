@@ -9,6 +9,7 @@
 * [[Project File Format Reference]]
 * [[Built-in Entities]]
 * [[Configurations]]
+* [[appleseed Log Format]]
 
 ### Google Summer of Code 2014
 
