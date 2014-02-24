@@ -60,9 +60,12 @@ Build OpenImageIO.
 Build LLVM. Using configure is recommended as it's easier to get it working.
 After running configure, but before running make, make sure to enable RTTI.
 
-> configure [options]
-> export REQUIRES_RTTI=1
-> make
+configure [options]
+
+export REQUIRES_RTTI=1
+
+make
 
 Build OSL. To enable RTTI, pass -DENABLERTTI=ON to cmake.
-Enable the WITH_OSL option when building appleseed.
+
+Build appleseed. Enable the WITH_OSL option when building.
