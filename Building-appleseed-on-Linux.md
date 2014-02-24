@@ -17,6 +17,9 @@ The following packages are optional:
 * Alembic, if you want appleseed to support the Alembic file format
 * Qt 4.8 or later, if you want to build appleseed.studio (the graphical user interface)
 * python 2 or 3, if you wanto to build appleseed.python (the Python bindings)
+* OpenImageIO, if you want to build OSL support
+* LLVM 3.3 or later, if you want to build OSL support
+* OpenShadingLanguage, if you want to build OSL support
 
 ### Building appleseed
 
@@ -35,6 +38,7 @@ cmake -DUSE_STATIC_BOOST=OFF
       -DWITH_TOOLS=ON
       -DWITH_PYTHON=ON
       -DWITH_ALEMBIC=ON
+      -DWITH_OSL=OFF
       ../src
 make
 ~~~
@@ -44,3 +48,21 @@ make
 * `WITH_TOOLS=ON` : build the various tools that come with appleseed.
 * `WITH_PYTHON=ON` : build appleseed.python, the Python 2 or Python 3 bindings for appleseed.
 * `WITH_ALEMBIC=ON` : enable Alembic support in appleseed.
+* `WITH_OSL=OFF` : enable OSL support in appleseed.
+
+### Building appleseed with OSL support
+
+OSL support in appleseed requires a custom build of LLVM and OSL with RTTI enabled.
+The steps required to enable OSL support are:
+
+Build OpenImageIO.
+
+Build LLVM. Using configure is recommended as it's easier to get it working.
+After running configure, but before running make, make sure to enable RTTI.
+
+> configure [options]
+> export REQUIRES_RTTI=1
+> make
+
+Build OSL. To enable RTTI, pass -DENABLERTTI=ON to cmake.
+Enable the WITH_OSL option when building appleseed.
