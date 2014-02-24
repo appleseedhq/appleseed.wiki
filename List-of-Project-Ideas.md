@@ -1,4 +1,4 @@
-We are applying to Google Summer of Code 2014!
+We are participating to Google Summer of Code 2014!
 
 This page lists a number of tasks we think would be appropriate as GSoC projects; however, feel free to come up with your own project if there's something that you would really like to work on but that isn't listed here.
 
