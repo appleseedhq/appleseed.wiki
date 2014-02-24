@@ -60,11 +60,11 @@ Build OpenImageIO.
 Build LLVM. Using configure is recommended as it's easier to get it working.
 After running configure, but before running make, make sure to enable RTTI.
 
-configure [options]
+`configure [options]`
 
-export REQUIRES_RTTI=1
+`export REQUIRES_RTTI=1`
 
-make
+`make`
 
 Build OSL. To enable RTTI, pass -DENABLERTTI=ON to cmake.
 
