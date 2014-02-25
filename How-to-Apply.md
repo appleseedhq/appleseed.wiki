@@ -1,20 +1,21 @@
 You are a student, and you would like to participate to this year's Google Summer of Code by working on appleseed. Here is an outline of how to proceed from here.
 
-### 1. Get in touch
+### 1. Get in Touch
 
-Join [appleseed-dev](https://groups.google.com/forum/#!forum/appleseed-dev), the mailing list dedicated to the development of appleseed. This is the central place for all discussions related to the development of appleseed at large. We also occasionally discuss more general rendering topics such as new techniques, other renderers, etc. Everyone is pretty relaxed, but we all act in a civilized, professional manner (and we expect the same from everyone, including you).
+Join [appleseed-dev](https://groups.google.com/forum/#!forum/appleseed-dev), the mailing list dedicated to the development of appleseed. This is the central place for all discussions related to the development of appleseed at large. We also occasionally discuss more general rendering topics such as new techniques, other renderers, etc. Everyone is pretty relaxed, but we all act in a civilized, professional manner (and we expect the same from everyone, including you of course).
 
 We have put two measures in place to prevent spam: you will need to apply for membership (which we will grant unconditionally), and your first post will be moderated. After that you'll be free to post.
 
-### 2. Introduce yourself
+### 2. Introduce Yourself
 
-Use your first post on appleseed-dev to introduce yourself. Here are some things we would love to know:
+Use your first post on appleseed-dev to introduce yourself. Don't be shy, and be honest. Here are some things we would love to know:
 
 About yourself:
 * What is your first name?
 * Where are you from?
 * What are you studying?
 * Where are your interests in general? In programming?
+* Do you already know what you would like to do after your studies?
 
 About open source:
 * What open source projects did you contribute to, if any?
@@ -30,11 +31,39 @@ About rendering:
 About appleseed:
 * Did you know of appleseed before this year's GSoC? If so, where did you first hear about it?
 * Have you ever used appleseed?
+* Have you ever wanted to use appleseed but found out it was inadequate or missing an essential feature?
 
 About coding:
 * Which language(s) are you proficient with?
 * How would you rate your proficiency with C++? With the STL?
+* Do you know how to use Git? GitHub?
 * Did you ever have to follow coding guidelines that weren't yours?
 * Did you ever have to work on a large code base that wasn't yours? How did that feel?
+* Did you ever have your code reviewed by a peer?
+* Did you ever do a review of someone else's code?
+* Would you be OK if we ask you to fix a minor bug or do a minor change to appleseed before GSoC?
 
-### 3. Tell us about your project
+If you are interested in one of the project from our [[List of Project Ideas]]:
+* Why did you pick this project in particular?
+* Do you understand everything in the description of the project?
+* Do you feel that the scope and difficulty of the project matches your skills?
+
+If you have your own project idea, please describe it with as many details as possible.
+
+Assuming your participation to GSoC this year is a success:
+* Would you be interested in continuing to contribute to appleseed after the summer?
+* Would you like to become responsible for a module or a particular area of the code?
+* Would you like to become a mentor if we participate to GSoC next year?
+
+Finally:
+* Is there anything else you would like to tell us?
+* Do you have any question about appleseed or about the team?
+
+### 3. Get Ready
+
+At this point, we should know each other a bit better, and we should be able to tell you whether or not you would be a great fit for the project. In preparation for the next phase of the program, we recommend that you get comfy with the appleseed contribution process:
+* Clone appleseed repository.
+* Build appleseed on your machine: [[Building appleseed]].
+* Read our [[Coding Philosophy and Guidelines]].
+
+Don't hesitate to ask questions on appleseed-dev if you encounter any difficulty or have any question. We are all here to help.
