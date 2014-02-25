@@ -1004,7 +1004,7 @@ If defined, the `entity_type` parameter must be set to one of the following valu
 The render layer name may contain variables that will be susbtituted with their value at render time. The known variables are:
 
 * `{entity-name}` : the name of the entity assigned to this render layer.
-* `{entity-path}` : the full path of the entity assigned to this render layer.
+* `{entity-path}` : the [path](Terminology#wiki-entity-path) of the entity assigned to this render layer.
 
 ###### Child Elements
 
