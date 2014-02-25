@@ -2,7 +2,7 @@ This page will guide you through the steps required to build appleseed on Linux.
 
 In case of troubles, make sure to have a look at our [[Building appleseed on Linux FAQ]].
 
-### Required dependencies
+### Dependencies
 
 To build appleseed, the following packages are required:
 * boost
