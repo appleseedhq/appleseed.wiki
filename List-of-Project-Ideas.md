@@ -108,6 +108,7 @@ IES light profiles describe the distribution of light in luminaires. [This page]
 This project will require to:
 
 * learn about IES profiles and understand the concepts involved;
+* determine what subset of the IES-NA specification needs to be supported;
 * investigate whether some libraries exist to parse IES files;
 * if no suitable library can be found, implement our own parsing code (IES profiles are text files with a *mostly* parsable structure);
 * add a new light type that implements sampling of IES profiles;
