@@ -984,7 +984,7 @@ These parameters are common to all render layer rule models.
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
-| `render_layer`          | Required  | The name of the render layer entities will be assigned to. This name is also used to construct the name of the render layer file. |
+| `render_layer`          | Required  | The name of the render layer entities will be assigned to. This name is also used to construct the name of the render layer file. Variable substitution is supported, see below for the list of known variables. |
 | `entity_type`           | Optional  | If specified, restrict the rule to entities of this type. |
 | `order`                 | Required  | A positive or negative integer which defines the precedence of this rule with respect to the other rules. Rules are applied in increasing order. The order of application of rules with identical order values is undefined. |
 
@@ -1000,6 +1000,11 @@ If defined, the `entity_type` parameter must be set to one of the following valu
 * `object`
 * `object_instance`
 * `surface_shader`
+
+The render layer name may contain variables that will be susbtituted with their value at render time. The known variables are:
+
+* `{entity-name}` : the name of the entity assigned to this render layer.
+* `{entity-path}` : the full path of the entity assigned to this render layer.
 
 ###### Child Elements
 
