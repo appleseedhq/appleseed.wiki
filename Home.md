@@ -6,6 +6,7 @@
 
 ### Reference Documentation
 
+* [[Terminology]]
 * [[Project File Format Reference]]
 * [[Built-in Entities]]
 * [[Configurations]]
