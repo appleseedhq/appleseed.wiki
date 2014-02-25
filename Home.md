@@ -7,7 +7,7 @@
 ### Reference Documentation
 
 * [[Terminology]]
-* [[Project File Format Reference]]
+* [[Project File Format]]
 * [[Built-in Entities]]
 * [[Configurations]]
 * [[Log Format]]
