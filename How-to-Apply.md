@@ -62,7 +62,7 @@ Finally:
 ### 3. Get Ready
 
 At this point, we should know each other a bit better, and we should be able to tell you whether or not you would be a great fit for the project. In preparation for the next phase of the program, we recommend that you get comfy with the appleseed contribution process:
-* Clone appleseed's [repository](https://github.com/appleseedhq/appleseed).
+* Fork appleseed's [repository](https://github.com/appleseedhq/appleseed).
 * Build appleseed on your machine: [[Building appleseed]].
 * Read our [[Coding Philosophy and Guidelines]].
 
