@@ -46,7 +46,7 @@ About coding:
 If you are interested in one of the project from our [[List of Project Ideas]]:
 * Why did you pick this project in particular?
 * Do you understand everything in the description of the project?
-* Do you feel that the scope and difficulty of the project matches your skills?
+* Do you feel that the scope and difficulty of the project match your skills?
 
 If you have your own project idea, please describe it with as many details as possible.
 
