@@ -38,7 +38,6 @@ cmake -DUSE_STATIC_BOOST=OFF
       -DWITH_TOOLS=ON
       -DWITH_PYTHON=ON
       -DWITH_ALEMBIC=ON
-      -DWITH_OSL=ON
       ../src
 make
 ~~~
@@ -48,22 +47,20 @@ make
 * `WITH_TOOLS=ON` : build the various tools that come with appleseed.
 * `WITH_PYTHON=ON` : build appleseed.python, the Python 2 or Python 3 bindings for appleseed.
 * `WITH_ALEMBIC=ON` : enable Alembic support in appleseed.
-* `WITH_OSL=ON` : enable OSL support in appleseed.
 
 ### Building appleseed with OSL support
 
 OSL support in appleseed requires a custom build of LLVM and OSL with RTTI enabled.
 The steps required to enable OSL support are:
 
-Build OpenImageIO.
+1. Build OpenImageIO.
+2. Build LLVM. Using `configure` is recommended as it's easier to get it working. After running `configure`, but before running `make`, make sure to enable RTTI:
 
-Build LLVM. Using configure is recommended as it's easier to get it working.
-After running configure, but before running make, make sure to enable RTTI.
+  ```
+configure [options]
+export REQUIRES_RTTI=1
+make
+  ```
 
-    configure [options]
-    export REQUIRES_RTTI=1
-    make
-
-Build OSL. To enable RTTI, pass `-DENABLERTTI=ON` to CMake.
-
-Build appleseed. Enable OSL by passing `-DWITH_OSL=ON` to CMake.
+3. Build OSL. To enable RTTI, pass `-DENABLERTTI=ON` to CMake.
+4. Build appleseed. Enable OSL by passing `-DWITH_OSL=ON` to CMake.
