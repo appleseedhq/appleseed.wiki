@@ -103,7 +103,7 @@ More details can be found in this [issue](https://github.com/appleseedhq/applese
 
 #### Project 5: Add support for IES light profiles
 
-IES light profiles describe the distribution of light in luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information about IES light profiles.
+IES light profiles describe the distribution of light in luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information about IES light profiles. The specification for IES light profiles can be found on [this page](http://www.ltblight.com/English.lproj/LTBLhelp/pages/iesformat.html). Many IES profiles can be downloaded from [this page](http://www.americanelectriclighting.com/Library/Photometry/default.asp).
 
 This project will require to:
 
