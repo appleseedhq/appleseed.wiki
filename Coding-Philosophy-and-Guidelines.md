@@ -59,15 +59,15 @@ This document summarizes the coding guidelines in appleseed. This is a perpetual
 
 #### `#include` statements
 
-Keep all `#include` statements ordered alphabetically.
-
-`#include` statements must be grouped by category:
+Group `#include` statements by category (in this order):
 
 1. In `.cpp` files, start by including the matching header file.
 2. Then comes appleseed.renderer header files, if any.
 3. Then appleseed.foundation header files, if any.
 4. Then header files from third party libraries, if any.
 5. Then standard header files.
+
+Within each category, keep all `#include` statements ordered alphabetically.
 
 #### Usage of `struct` and `class`
 
