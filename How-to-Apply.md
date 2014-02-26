@@ -41,7 +41,6 @@ About coding:
 * Did you ever have to work on a large code base that wasn't yours? How did that feel?
 * Did you ever have your code reviewed by a peer?
 * Did you ever do a review of someone else's code?
-* Would you be OK if we ask you to fix a minor bug or do a minor change to appleseed before GSoC?
 
 If you are interested in one of the project from our [[List of Project Ideas]]:
 * Why did you pick this project in particular?
@@ -61,9 +60,20 @@ Finally:
 
 ### 3. Get Ready
 
-At this point, we should know each other a bit better, and we should be able to tell you whether or not you would be a great fit for the project. In preparation for the next phase of the program, we recommend that you get comfy with the appleseed contribution process:
-* Fork appleseed's [repository](https://github.com/appleseedhq/appleseed).
-* Build appleseed on your machine: [[Building appleseed]].
-* Read our [[Coding Philosophy and Guidelines]].
+Beside introducing yourself, we will ask you to build appleseed on your machine and fix a small bug or implement a small feature. These are supposed to be very easy: it would take someone used to the code base mere minutes to complete. However it will undoubtly require a bit more effort on your side, so don't panic if it seems difficult at first.
 
-Don't hesitate to ask questions on appleseed-dev if you encounter any difficulty or have any question. We are all here to help.
+#### Build appleseed on your machine
+
+We have detailed, step-by-step instructions in our wiki: [[Building appleseed]]. Please follow them closely. If something goes wrong or seems incorrect, get in touch on appleseed-dev.
+
+#### Find a small bug/feature
+
+These small coding tasks are tagged with the "Easy" label in our issue tracker: https://github.com/appleseedhq/appleseed/issues?labels=Easy&page=1&state=open.
+
+Let us know which you would like to tackle so that we can explain what it is about.
+
+#### Complete the task
+
+Start by reading our [[Coding Philosophy and Guidelines]]. We will ask you to follow them closely.
+
+We will help you find your way through the code base and complete the task. **However we kindly ask you to investigate on your own first.** Questions are best asked on appleseed-dev.
