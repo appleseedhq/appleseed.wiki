@@ -64,7 +64,9 @@ Beside introducing yourself, we will ask you to build appleseed on your machine 
 
 #### Build appleseed on your machine
 
-We have [detailed, step-by-step instructions](Building-appleseed) in our wiki: please follow them closely. If something goes wrong or seems incorrect, get in touch on [appleseed-dev](https://groups.google.com/forum/#!forum/appleseed-dev).
+We have [detailed, step-by-step instructions](Building-appleseed) in our wiki: please follow them closely. 
+
+If something goes wrong or seems incorrect, get in touch on [appleseed-dev](https://groups.google.com/forum/#!forum/appleseed-dev).
 
 #### Find a small bug/feature
 
