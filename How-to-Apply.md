@@ -1,12 +1,12 @@
 You are a student, and you would like to participate to this year's Google Summer of Code by working on appleseed. Here is an outline of how to proceed from here.
 
-### 1. Get in Touch
+### 1. Get in touch
 
 Join [appleseed-dev](https://groups.google.com/forum/#!forum/appleseed-dev), the mailing list dedicated to the development of appleseed. This is the central place for all discussions related to the development of appleseed at large. We also occasionally discuss more general rendering topics such as new techniques, other renderers, etc. Everyone is pretty relaxed, but we all act in a civilized, professional manner (and we expect the same from everyone, including you of course).
 
 We have put two measures in place to prevent spam: you will need to apply for membership (which we will grant unconditionally), and your first post will be moderated. After that you'll be free to post.
 
-### 2. Introduce Yourself
+### 2. Introduce yourself
 
 Use your first post on appleseed-dev to introduce yourself. Don't be shy, and be honest. Here are some things we would love to know:
 
