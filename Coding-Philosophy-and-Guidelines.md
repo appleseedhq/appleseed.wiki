@@ -16,25 +16,21 @@ This document summarizes the coding guidelines in appleseed. This is a perpetual
 
 * Know when to **[break these rules](/stuff/bird-breaking-the-rules.png)**. Software development cannot be reduced to a strict set of rules. Be measured and reasonable.
 
-### Naming Conventions
-
-* Namespaces: a single (preferably short) word in lower case
-  - excepted for namespaces hiding implementation details in header files: in this case, add a `_impl` suffix: `namespace thread_impl`
-* Types, enums, unions, structs, classes, public constants: CamelCaps
-* Functions, variables, class methods and members:
-  - lower case, words separated with underscores
-  - global variables: `g_` prefix
-  - class members: `m_` prefix
-    - excepted in the following classes: `foundation::Vector`, `foundation::Matrix`, `foundation::Color` and `foundation::AABB`
-    - excepted for private implementation (`impl`)
-
 ### Formatting
+
+#### Source Files
+
+* Header files must have a `.h` extension and source files must have a `.cpp` extension.
+* All header and source files must begin and end with an empty line.
+* All header and source files must contain an up-to-date licensing information.
+* Right after the licensing information, header files must start with a header guard.
 
 #### Indentation
 
 * Tab size 4, indent 4, tabs as spaces
 * Curly braces on their own line
-* Keywords public, protected and private indented with two spaces
+* Keywords `public`, `protected` and `private` indented with two spaces
+* Preprocessor directives such as `#ifdef`, `#endif`, `#pragma`, etc. must be left-aligned (no indentation)
 
 #### Spacing
 
@@ -47,7 +43,19 @@ This document summarizes the coding guidelines in appleseed. This is a perpetual
 * No space before commas, one space after commas
 * During definition, `template <...>` statements go on their one line
 
-### Style
+### Naming Conventions
+
+* Namespaces: a single (preferably short) word in lower case
+  - excepted for namespaces hiding implementation details in header files: in this case, add a `_impl` suffix: `namespace thread_impl`
+* Types, enums, unions, structs, classes, public constants: CamelCaps
+* Functions, variables, class methods and members:
+  - lower case, words separated with underscores
+  - global variables: `g_` prefix
+  - class members: `m_` prefix
+    - excepted in the following classes: `foundation::Vector`, `foundation::Matrix`, `foundation::Color` and `foundation::AABB`
+    - excepted for private implementation (`impl`)
+
+### Coding Style
 
 #### Usage of `struct` and `class`
 
