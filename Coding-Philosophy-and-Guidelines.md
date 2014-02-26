@@ -57,6 +57,18 @@ This document summarizes the coding guidelines in appleseed. This is a perpetual
 
 ### Coding Style
 
+#### `#include` statements
+
+Keep all `#include` statements ordered alphabetically.
+
+`#include` statements must be grouped by category:
+
+1. In `.cpp` files, start by including the matching header file.
+2. Then comes appleseed.renderer header files, if any.
+3. Then appleseed.foundation header files, if any.
+4. Then header files from third party libraries, if any.
+5. Then standard header files.
+
 #### Usage of `struct` and `class`
 
 Use `struct` only for trivial classes, otherwise stick to `class`, even if all members are public. The goal is to simplify forward declarations, where it is mandatory to use the same keyword (`struct` or `class`) as in the definition.
