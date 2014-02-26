@@ -23,7 +23,6 @@ This document summarizes the coding guidelines in appleseed. This is a perpetual
 * Header files must have a `.h` extension and source files must have a `.cpp` extension.
 * All header and source files must begin and end with an empty line.
 * All header and source files must contain an up-to-date licensing information.
-* Right after the licensing information, header files must start with a header guard.
 
 #### Indentation
 
