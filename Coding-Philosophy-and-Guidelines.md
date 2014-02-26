@@ -27,33 +27,33 @@ This document summarizes the coding guidelines in appleseed. This is a perpetual
 
 #### Indentation
 
-* Tab size 4, indent 4, tabs as spaces
-* Curly braces on their own line
-* Keywords `public`, `protected` and `private` indented with two spaces
-* Preprocessor directives such as `#ifdef`, `#endif`, `#pragma`, etc. must be left-aligned (no indentation)
+* Tab size 4, indent 4, tabs as spaces.
+* Curly braces on their own line.
+* Keywords `public`, `protected` and `private` indented with two spaces.
+* Preprocessor directives such as `#ifdef`, `#endif`, `#pragma`, etc. must be left-aligned (no indentation).
 
 #### Spacing
 
 * Operators `+` `-` `*` `/` `%` `=` `==` `!=` `<` `>` `<=` `>=`
   - surrounded by spaces
-  - excepted after 'operator' keyword
-* References and pointers: `int& x`, `int* p`
-* No spaces around brackets
-* No spaces around parenthesis, excepted after control flow keywords (if for while do)
-* No space before commas, one space after commas
-* During definition, `template <...>` statements go on their one line
+  - excepted after 'operator' keyword.
+* References and pointers: `int& x`, `int* p`.
+* No spaces around brackets.
+* No spaces around parentheses, excepted after control flow keywords (`if` `for` `while` `do`).
+* No space before commas, one space after commas.
+* During definition, `template <...>` statements go on their one line.
 
 ### Naming Conventions
 
 * Namespaces: a single (preferably short) word in lower case
-  - excepted for namespaces hiding implementation details in header files: in this case, add a `_impl` suffix: `namespace thread_impl`
-* Types, enums, unions, structs, classes, public constants: CamelCaps
+  - excepted for namespaces hiding implementation details in header files: in this case, add a `_impl` suffix: `namespace thread_impl`.
+* Types, enums, unions, structs, classes, public constants: CamelCaps.
 * Functions, variables, class methods and members:
   - lower case, words separated with underscores
   - global variables: `g_` prefix
   - class members: `m_` prefix
     - excepted in the following classes: `foundation::Vector`, `foundation::Matrix`, `foundation::Color` and `foundation::AABB`
-    - excepted for private implementation (`impl`)
+    - excepted for private implementation (`impl`).
 
 ### Coding Style
 
