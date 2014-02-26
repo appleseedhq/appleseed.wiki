@@ -78,4 +78,6 @@ Let us know which you would like to tackle so that we can explain what it is abo
 
 Start by reading our [[Coding Philosophy and Guidelines]]. We will ask you to follow them closely.
 
-We will help you find your way through the code base and complete the task. **However we kindly ask you to investigate on your own first.** Questions are best asked on appleseed-dev.
+We will help you find your way through the code base and complete the task. **However we kindly ask you to investigate on your own first.**
+
+As usual, questions are best asked on [appleseed-dev](https://groups.google.com/forum/#!forum/appleseed-dev).
