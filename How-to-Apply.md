@@ -64,11 +64,11 @@ Beside introducing yourself, we will ask you to build appleseed on your machine 
 
 #### Build appleseed on your machine
 
-We have detailed, step-by-step instructions in our wiki: [[Building appleseed]]. Please follow them closely. If something goes wrong or seems incorrect, get in touch on appleseed-dev.
+We have [detailed, step-by-step instructions](Building-appleseed) in our wiki: please follow them closely. If something goes wrong or seems incorrect, get in touch on [appleseed-dev](https://groups.google.com/forum/#!forum/appleseed-dev).
 
 #### Find a small bug/feature
 
-These small coding tasks are tagged with the "Easy" label in our issue tracker: https://github.com/appleseedhq/appleseed/issues?labels=Easy&page=1&state=open.
+These small coding tasks are tagged with the "Easy" label in our issue tracker: <br/>https://github.com/appleseedhq/appleseed/issues?labels=Easy&page=1&state=open.
 
 Let us know which you would like to tackle so that we can explain what it is about.
 
