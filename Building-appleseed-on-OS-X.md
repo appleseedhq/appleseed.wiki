@@ -127,7 +127,7 @@ export XERCESCROOT=<appleseed-path>/3rdparty/xerces-c
 ./configure
 make
 mkdir -p ../../build/mac-gcc4/xerces-c/
-cp 3rdparty/.libs/*.a ../../build/mac-gcc4/xerces-c/
+cp src/.libs/*.a ../../build/mac-gcc4/xerces-c/
 make clean
 ~~~
 
