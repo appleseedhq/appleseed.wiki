@@ -38,7 +38,7 @@ cmake -DUSE_STATIC_BOOST=OFF
       -DWITH_TOOLS=ON
       -DWITH_PYTHON=ON
       -DWITH_ALEMBIC=ON
-      ../src
+      ..
 make
 ~~~
 
