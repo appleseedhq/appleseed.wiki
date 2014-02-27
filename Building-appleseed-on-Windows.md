@@ -111,7 +111,7 @@ cmake -G "Visual Studio 11 Win64"
 cmake -G "Visual Studio 11 Win64"
       -DBOOST_ROOT=<absolute-path-to-boost>
       -DQT_QMAKE_EXECUTABLE=<absolute-path-to-qmake-executable>
-      ..\src
+      ..
   ```
 
 3. Open the solution file `build\appleseed.sln`.
