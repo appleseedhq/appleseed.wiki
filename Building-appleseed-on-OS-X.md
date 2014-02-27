@@ -137,7 +137,7 @@ Open a terminal in the `build/` directory of your appleseed installation and typ
 ~~~
 cmake -DBOOST_ROOT=<absolute-path-to-boost>
       -DQT_QMAKE_EXECUTABLE=<absolute-path-to-qmake-executable>
-      ../src
+      ..
 make
 ~~~
 
