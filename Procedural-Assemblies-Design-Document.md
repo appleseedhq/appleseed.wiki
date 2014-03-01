@@ -6,6 +6,10 @@ This is a DRAFT for the design of procedural assemblies. Comments and feedback a
 
 The program attached to an assembly is executed as soon as the renderer requires to know what this assembly contains, typically when a ray hit the assembly.
 
+There are two kinds of programs:
+1. Those that *populate* the assembly or *alter* its contents.
+2. Those that manufacture ray-assembly intersection points.
+
 The program bound to the assembly is typically written in C++ and packaged as a shared library (a DLL on Windows).
 
 Here is how a program could be bound to an assembly:
