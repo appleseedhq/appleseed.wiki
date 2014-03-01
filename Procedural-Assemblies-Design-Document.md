@@ -9,9 +9,9 @@ The program bound to the assembly is typically written in C++ and packaged as a 
 Here is how a program could be bound to an assembly:
 
 ```xml
-    <assembly name="myAssembly">
-        <parameter name="program" value="path/to/procedural.so" />
-    </assembly>
+<assembly name="myAssembly">
+    <parameter name="program" value="path/to/procedural.so" />
+</assembly>
 ```
 
 ### A procedural assembly has an initial bounding box.
@@ -19,10 +19,10 @@ Here is how a program could be bound to an assembly:
 The bounding box is defined as an assembly parameter:
 
 ```xml
-    <assembly name="myAssembly">
-        <parameter name="program" value="path/to/procedural.so" />
-        <parameter name="bounding_box" value="-1.0 -3.0 1.0 3.0" />
-    </assembly>
+<assembly name="myAssembly">
+    <parameter name="program" value="path/to/procedural.so" />
+    <parameter name="bounding_box" value="-1.0 -3.0 1.0 3.0" />
+</assembly>
 ```
 
 If no bounding box is specified, it is assumed to be infinite (the assembly is assumed to cover the entire space). This implies that the program of this assembly will be executed as soon as rendering starts.
