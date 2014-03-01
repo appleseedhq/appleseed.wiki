@@ -65,8 +65,25 @@ This is a valid procedural assembly:
 
 In that case, it must be marked as such so that the renderer can collect its light emitters:
 
+```xml
 <assembly name="myAssembly">
     <parameter name="program" value="path/to/procedural" />
     <parameter name="bounding_box" value="-1.0 -3.0 1.0 3.0" />
     <parameter name="has_light_emitters" value="true" />
 </assembly>
+```xml
+
+### The program of a procedural assembly can update the bounding box initially defined in the project file.
+
+Imagine an Alembic procedural:
+
+```xml
+<assembly name=”myAssembly”>
+    <parameter name="program" value="path/to/alembicProcedural" />
+    <parameter name="bounding_box" value="-1.0 -3.0 1.0 3.0" />
+    <parameter name=”filepath” value=”/path/to/animatedOctopus.abc” />
+    <parameter name=”frame” value=”27” />
+</assembly>
+```xml
+
+There is no way to know the actual bounding box of the assembly in advance. The program has an entry point to update the bounding box initially set in the assembly with the actual bounds.
