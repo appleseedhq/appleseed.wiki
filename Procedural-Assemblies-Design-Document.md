@@ -68,7 +68,7 @@ This is a valid procedural assembly:
 
 ### A procedural assembly may contain light emitters.
 
-In that case, it must be marked as such so that the renderer can collect its light emitters:
+In that case, it must be marked as such so that the renderer can collect its light emitters before rendering starts:
 
 ```xml
 <assembly name="myAssembly">
