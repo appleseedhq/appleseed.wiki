@@ -24,7 +24,7 @@ Set every `USE_EXTERNAL_(LIBNAME)` CMake option to `ON`. Make sure the libraries
 
 Yes, CMake 2.8.12 or later is required to build appleseed.studio. You will **not** be able to build appleseed.studio with earlier versions of CMake.
 
-### I have hard time with Alembic compilation? (2014/03/01)
+### I have hard time with Alembic compilation (2014/03/01)
 
 Alembic is not included in linux distributions yet and there are no prebuilt packages for linux or other OS. This means that you have to build Alembic on your own.
 
