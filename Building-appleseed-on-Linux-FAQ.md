@@ -24,9 +24,24 @@ Set every `USE_EXTERNAL_(LIBNAME)` CMake option to `ON`. Make sure the libraries
 
 Yes, CMake 2.8.12 or later is required to build appleseed.studio. You will **not** be able to build appleseed.studio with earlier versions of CMake.
 
-### Can I build appleseed without Alembic support? (2014/02/17)
+### I have hard time with Alembic compilation? (2014/03/01)
 
-Alembic is not easy to compile from scratch and is not shipped with most Linux distros. If you don't need it, you can skip it by setting `WITH_ALEMBIC` to `OFF`.
+Alembic is not included in linux distributions yet and there are no prebuilt packages for linux or other OS. This means that you have to build Alembic on your own.
+
+You can build Alembic using the [3rd party library sources](https://github.com/appleseedhq/appleseed-deps/releases).
+
+Alternatively, you can build Alembic using the official repository and use the `USE_EXTERNAL_ALEMBIC` option.
+The option is meant for advanced users. Building Alembic from the official releases is not easy for a number of reasons:
+
+* All options are enabled by default. CMake fails if any dependency is not found. One has to read the CMakeLists files to find how to disable some options like building the python bindings or the OpenGL support.
+* The CMake files assume you are using python 2.6 and look for it in some hardcoded locations. It does not work with standard linux distributions that normally bundle version 2.7. You need to edit them to make them work with your python install.
+* Building the python bindings require ILMBase from OpenEXR 2.1 and PyIlmBase. Linux distributions normally include OpenEXR 1.7. So you need to build 2.1 too.
+* In addition, our FindAlembic module is a bit old. It was written when AbcOgawa and AbcMaterial 
+were not part of Alembic, so it's not looking for those libraries. While the module works with newer Alembic versions, we don't use any of the new features yet.
+* Finally, appleseed's support for Alembic will be improved in the future, probably using the 
+procedural geometry project. But right now our implementation is quite basic.
+
+So, if Alembic is giving you problems when building appleseed, we recommend to disable it, at least for now. This can be done by setting `WITH_ALEMBIC` to `OFF`.
 
 ### I have weird messages when I run appleseed.studio. (2014/02/17)
 
