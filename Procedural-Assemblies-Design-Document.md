@@ -55,7 +55,7 @@ This is a valid procedural assembly:
     <object name="myObject" model="mesh_object">
         <parameter name="filename" value="myObject.abc" />
     </object>
-    [many more entities such as object instances, BSDFs, etc.]
+    <!-- Many more entities such as object instances, BSDFs, etc. -->
 </assembly>
 ```
 
