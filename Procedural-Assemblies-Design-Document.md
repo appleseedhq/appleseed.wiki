@@ -2,6 +2,8 @@ A highly anticipated feature of appleseed is the support for procedurally genera
 
 This is a DRAFT for the design of procedural assemblies. Comments and feedback are welcome.
 
+## Design
+
 ### A procedural assembly is an assembly with a program bound to it.
 
 The program attached to an assembly is executed as soon as the renderer requires to know what this assembly contains, typically when a ray hit the assembly.
@@ -93,3 +95,7 @@ Imagine an Alembic procedural:
 ```
 
 There is no way to know the actual bounding box of the assembly in advance. The program has an entry point to update the bounding box initially set in the assembly with the actual bounds.
+
+## API of a procedural assembly shared library
+
+To be defined.
