@@ -1,4 +1,4 @@
-### Developer Documentation
+### Contributor Documentation
 
 * **[[Building appleseed]]**
 * [[Browsing appleseed Source Code]]
@@ -16,6 +16,10 @@
 
 * [[List of Project Ideas]]
 * [[How to Apply]]
+
+### R&D and Design Documents
+
+* [[Procedural Assemblies Design Document]]
 
 ### Internal Documentation
 
