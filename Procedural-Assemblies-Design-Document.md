@@ -1,0 +1,28 @@
+A highly anticipated feature of appleseed is the support for procedurally generated geometry and on-the-fly, on-demand generation of scene data. appleseed was designed from the ground up to support this workflow via the concept of [assemblies](Project-File-Format#wiki-31-assemblies).
+
+### A procedural assembly is an assembly with a program bound to it.
+
+The program attached to an assembly is executed as soon as the renderer requires to know what this assembly contains, typically when a ray hit the assembly.
+
+The program bound to the assembly is typically written in C++ and packaged as a shared library (a DLL on Windows).
+
+Here is how a program could be bound to an assembly:
+
+```xml
+    <assembly name="myAssembly">
+        <parameter name="program" value="path/to/procedural.so" />
+    </assembly>
+```
+
+### A procedural assembly has an initial bounding box.
+
+The bounding box is defined as an assembly parameter:
+
+```xml
+    <assembly name="myAssembly">
+        <parameter name="program" value="path/to/procedural.so" />
+        <parameter name="bounding_box" value="-1.0 -3.0 1.0 3.0" />
+    </assembly>
+```
+
+If no bounding box is specified, it is assumed to be infinite (the assembly is assumed to cover the entire space). This implies that the program of this assembly will be executed as soon as rendering starts.
