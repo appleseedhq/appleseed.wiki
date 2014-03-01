@@ -26,3 +26,17 @@ The bounding box is defined as an assembly parameter:
 ```
 
 If no bounding box is specified, it is assumed to be infinite (the assembly is assumed to cover the entire space). This implies that the program of this assembly will be executed as soon as rendering starts.
+
+### A procedural assembly can have arbitrarily many user parameters.
+
+Just like any appleseed entity:
+
+```xml
+<assembly name="myAssembly">
+    <parameter name="program" value="path/to/procedural.so" />
+    <parameter name="bounding_box" value="-1.0 -3.0 1.0 3.0" />
+    <parameter name="color_variation" value="0.7" />
+</assembly>
+```
+
+The program has full access to the parameters set on the assembly.
