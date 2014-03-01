@@ -58,7 +58,6 @@ This is a valid procedural assembly:
 <assembly name="myAssembly">
     <parameter name="program" value="path/to/procedural" />
     <parameter name="bounding_box" value="-1.0 -3.0 1.0 3.0" />
-    <parameter name="color_variation" value="0.7" />
     <object name="myObject" model="mesh_object">
         <parameter name="filename" value="myObject.abc" />
     </object>
