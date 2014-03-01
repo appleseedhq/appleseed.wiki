@@ -50,7 +50,7 @@ Just like any appleseed entity:
 
 The program has full access to the parameters set on the assembly.
 
-### A procedural assembly may not be intially empty.
+### A procedural assembly need not be initially empty.
 
 This is a valid procedural assembly:
 
