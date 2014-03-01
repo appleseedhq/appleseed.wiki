@@ -78,6 +78,8 @@ In that case, it must be marked as such so that the renderer can collect its lig
 </assembly>
 ```
 
+If the renderer finds light emitters in an assembly that was not marked as such, it will emit a warning message.
+
 ### The program of a procedural assembly can update the bounding box initially defined in the project file.
 
 Imagine an Alembic procedural:
