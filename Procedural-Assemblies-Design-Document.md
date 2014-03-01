@@ -12,9 +12,11 @@ Here is how a program could be bound to an assembly:
 
 ```xml
 <assembly name="myAssembly">
-    <parameter name="program" value="path/to/procedural.so" />
+    <parameter name="program" value="path/to/procedural" />
 </assembly>
 ```
+
+`path/to/procedural` is the path to a shared library (extension `.so` on Linux, `.dylib` on OS X and `.dll` on Windows). The extension is omitted for the sake of portability of project files across platforms.
 
 ### A procedural assembly has an initial bounding box.
 
@@ -22,7 +24,7 @@ The bounding box is defined as an assembly parameter:
 
 ```xml
 <assembly name="myAssembly">
-    <parameter name="program" value="path/to/procedural.so" />
+    <parameter name="program" value="path/to/procedural" />
     <parameter name="bounding_box" value="-1.0 -3.0 1.0 3.0" />
 </assembly>
 ```
@@ -35,7 +37,7 @@ Just like any appleseed entity:
 
 ```xml
 <assembly name="myAssembly">
-    <parameter name="program" value="path/to/procedural.so" />
+    <parameter name="program" value="path/to/procedural" />
     <parameter name="bounding_box" value="-1.0 -3.0 1.0 3.0" />
     <parameter name="color_variation" value="0.7" />
 </assembly>
@@ -49,7 +51,7 @@ This is a valid procedural assembly:
 
 ```xml
 <assembly name="myAssembly">
-    <parameter name="program" value="path/to/procedural.so" />
+    <parameter name="program" value="path/to/procedural" />
     <parameter name="bounding_box" value="-1.0 -3.0 1.0 3.0" />
     <parameter name="color_variation" value="0.7" />
     <object name="myObject" model="mesh_object">
@@ -64,7 +66,7 @@ This is a valid procedural assembly:
 In that case, it must be marked as such so that the renderer can collect its light emitters:
 
 <assembly name="myAssembly">
-    <parameter name="program" value="path/to/procedural.so" />
+    <parameter name="program" value="path/to/procedural" />
     <parameter name="bounding_box" value="-1.0 -3.0 1.0 3.0" />
     <parameter name="has_light_emitters" value="true" />
 </assembly>
