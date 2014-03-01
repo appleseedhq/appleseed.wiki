@@ -85,11 +85,11 @@ If the renderer finds light emitters in an assembly that was not marked as such,
 Imagine an Alembic procedural:
 
 ```xml
-<assembly name=”myAssembly”>
+<assembly name="myAssembly">
     <parameter name="program" value="path/to/alembicProcedural" />
     <parameter name="bounding_box" value="-1.0 -3.0 1.0 3.0" />
-    <parameter name=”filepath” value=”/path/to/animatedOctopus.abc” />
-    <parameter name=”frame” value=”27” />
+    <parameter name="filepath" value="/path/to/animatedOctopus.abc" />
+    <parameter name="frame" value="27" />
 </assembly>
 ```
 
