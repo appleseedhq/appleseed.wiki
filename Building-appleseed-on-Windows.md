@@ -1,6 +1,6 @@
 This page will guide you through the steps required to build appleseed and all its dependencies on Windows using **Microsoft&nbsp;Visual&nbsp;Studio&nbsp;2012** (internally version&nbsp;11.0).
 
-If you are using a newer version of Visual Studio, make sure to adapt the commands to match that version.
+**Important:** if you are using a newer version of Visual Studio, make sure to adapt the commands to match that version.
 
 **Important:** when asked to open a Visual Studio command prompt, make sure to open an **x64** command prompt if you are making a 64-bit appleseed build, or an **x86** command prompt if you are making a 32-bit appleseed build.
 
