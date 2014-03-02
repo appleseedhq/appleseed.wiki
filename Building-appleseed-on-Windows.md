@@ -6,6 +6,8 @@ If you are using a newer version of Visual Studio, make sure to adapt the comman
 
 ### Building Qt (4.8 or later in the 4.x series)
 
+**Important:** appleseed will not build using Qt 5.x or later, you do need a 4.x version of Qt.
+
 1. Download the source code for Qt libraries 4.8.x from [qt-project.org/downloads](http://qt-project.org/downloads): ![](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/qt-sources-download.png)
 2. Unzip the source code in the directory of your choice.
 3. Open a **Visual Studio** command prompt in that directory and type:
