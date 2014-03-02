@@ -1,14 +1,6 @@
 If you are using **Visual Studio 2012**, it is much quicker to build appleseed using our prebuilt dependencies.
 
-You will still need working installations of Qt and Boost; see our guide [[Building appleseed on Windows]] for directions.
-
-### Building Qt
-
-See the [Building Qt](https://github.com/appleseedhq/appleseed/wiki/Building-appleseed-on-Windows#wiki-building-qt-48-or-later) of the guide [[Building appleseed on Windows]].
-
-### Building Boost C++ Libraries
-
-See [Building Boost C++ Libraries](https://github.com/appleseedhq/appleseed/wiki/Building-appleseed-on-Windows#wiki-building-boost-c-libraries-1470-or-later) of the guide [[Building appleseed on Windows]].
+**You will still need working installations of Qt and Boost; see our guide [[Building appleseed on Windows]] for directions.**
 
 ### Downloading and installing third party libraries
 
