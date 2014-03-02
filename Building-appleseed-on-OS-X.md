@@ -1,8 +1,10 @@
 This page will guide you through the steps required to build appleseed on Mac OS X.
 
-### Installing Qt (4.8 or later)
+### Installing Qt (4.8 or later in the 4.x series)
 
 Download the Qt development environment from [qt-project.org/downloads](http://qt-project.org/downloads) and install it on your system.
+
+**Important:** appleseed will not build using Qt 5.x or later, you do need a 4.x version of Qt.
 
 ### Downloading and building the Boost C++ libraries (1.47.0 or later)
 
