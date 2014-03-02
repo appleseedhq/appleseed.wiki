@@ -6,7 +6,7 @@ We have tried to be as detailed and as explicit as possible about what steps nee
 
 Regardless on the platform you are using, you will need the following tools:
 * [Git](http://git-scm.com/). On Windows, we recommend [SourceTree](http://www.sourcetreeapp.com/) or [Git Extensions](https://code.google.com/p/gitextensions/).
-* [CMake](http://www.cmake.org/) 2.8.12 or later.
+* [CMake](http://www.cmake.org/) 2.8.12 or later. Some people reported that they were successful in building appleseed with slightly older versions. It may or may not work. In any case, 2.8.12 is the earliest version we officially support.
 
 **Important:** make sure Git is in the path as it is invoked by our CMake-based build system.
 
