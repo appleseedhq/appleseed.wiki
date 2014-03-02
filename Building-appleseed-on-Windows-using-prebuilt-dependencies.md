@@ -32,6 +32,10 @@ Your appleseed directory should look like that:
         scripts
         src
 
+### Building Alembic
+
+Our prebuilt Alembic binaries were compiled against Boost 1.54. Unless you are using exactly this version, you will need to rebuild Alembic. See [Building Alembic](Building-appleseed-on-Windows#wiki-building-alembic) of the guide [[Building appleseed on Windows]].
+
 ### Building appleseed
 
 See [Building appleseed](https://github.com/appleseedhq/appleseed/wiki/Building-appleseed-on-Windows#wiki-building-appleseed) of the guide [[Building appleseed on Windows]].
