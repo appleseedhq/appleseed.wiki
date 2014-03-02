@@ -15,11 +15,13 @@ To build appleseed, the following packages are required:
 The following packages are optional:
 * HDF5, if you want appleseed to support the Alembic file format
 * Alembic, if you want appleseed to support the Alembic file format
-* Qt 4.8 or later, if you want to build appleseed.studio (the graphical user interface)
+* Qt 4.8 or later in the 4.x series, if you want to build appleseed.studio (the graphical user interface)
 * Python 2 or 3, if you want to build appleseed.python (the Python bindings)
 * OpenImageIO, if you want appleseed to support OSL
 * LLVM 3.3 or later, if you want appleseed to support OSL
 * OpenShadingLanguage, if you want appleseed to support OSL
+
+**Important:** appleseed will not build using Qt 5.x or later, you do need a 4.x version of Qt.
 
 ### Building appleseed
 
