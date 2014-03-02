@@ -34,12 +34,12 @@ Your appleseed directory should look like that:
 
 ### Building Alembic
 
-Our prebuilt Alembic binaries were compiled against Boost 1.54. Unless you are using exactly this version, you will need to rebuild Alembic. Follow the instructions from the [Building Alembic](Building-appleseed-on-Windows#wiki-building-alembic) section of the [[Building appleseed on Windows]] guide.
+Our prebuilt Alembic binaries were compiled against Boost 1.54. Unless you are using exactly this version, you will need to rebuild Alembic. Follow the instructions from the section [Building Alembic](Building-appleseed-on-Windows#wiki-building-alembic) of the guide [[Building appleseed on Windows]].
 
 ### Building appleseed
 
-Follow the instructions from the [Building appleseed](https://github.com/appleseedhq/appleseed/wiki/Building-appleseed-on-Windows#wiki-building-appleseed) section of the [[Building appleseed on Windows]] guide.
+Follow the instructions from the section [Building appleseed](https://github.com/appleseedhq/appleseed/wiki/Building-appleseed-on-Windows#wiki-building-appleseed) section of the guide [[Building appleseed on Windows]].
 
 ### Configuring the Visual Studio solution
 
-Follow the instructions from the [Configuring the Visual Studio solution](https://github.com/appleseedhq/appleseed/wiki/Building-appleseed-on-Windows#wiki-configuring-the-visual-studio-solution) section of the [[Building appleseed on Windows]] guide.
+Follow the instructions from the section [Configuring the Visual Studio solution](https://github.com/appleseedhq/appleseed/wiki/Building-appleseed-on-Windows#wiki-configuring-the-visual-studio-solution) of the guide [[Building appleseed on Windows]].
