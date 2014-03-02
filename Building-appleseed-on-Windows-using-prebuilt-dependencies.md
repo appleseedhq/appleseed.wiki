@@ -1,4 +1,4 @@
-If you are using **Visual Studio 2012**, it is much quicker to build appleseed using our prebuilt dependencies.
+If you are using **Microsoft Visual Studio 2012 (internally version 11.0)**, it is much quicker to build appleseed using our prebuilt dependencies.
 
 **You will still need working installations of Qt and Boost; see our guide [[Building appleseed on Windows]] for directions.**
 
