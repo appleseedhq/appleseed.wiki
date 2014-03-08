@@ -1,4 +1,4 @@
-###### File Format Revision 7 -- appleseed 1.1.0 alpha-21
+###### File Format Revision 8 -- appleseed 1.1.0 alpha-21
 
 This document describes the appleseed project file format. It is written to be easy to read and understand, but it also contains enough details to be considered as a reference document.
 
@@ -316,6 +316,7 @@ The `side` attribute must be set to one of the following values:
 
 * `front`: the material will be assigned to the front side of the object's surface.
 * `back`: the material will be assigned to the back side of the object's surface.
+* `both`: the material will be assigned to both sides of the object's surface.
 
 The front side of an object's surface is the side seen from the half space pointed by the shading (smooth) normals of that surface.
 
