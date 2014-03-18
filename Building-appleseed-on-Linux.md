@@ -90,7 +90,8 @@ Open a terminal in `3rdparty/hdf5/` and type:
 mkdir build
 cd build
 cmake -DCMAKE_C_FLAGS="-fPIC" -DHDF5_BUILD_HL_LIB=1
- -DCMAKE_ARCHIVE_OUTPUT_DIRECTORY=../../../build/linux-gcc4/hdf5 ..
+      -DCMAKE_ARCHIVE_OUTPUT_DIRECTORY=../../../build/linux-gcc4/hdf5
+      ..
 make
 ~~~
 
@@ -124,8 +125,8 @@ make clean
 Open a terminal in the `build/` directory of your appleseed installation and type:
 ~~~
 cmake -DBOOST_ROOT=<absolute-path-to-boost>
--DQT_QMAKE_EXECUTABLE=<absolute-path-to-qmake-executable>
-../src
+      -DQT_QMAKE_EXECUTABLE=<absolute-path-to-qmake-executable>
+      ..
 make
 ~~~
 
