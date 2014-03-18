@@ -6,6 +6,8 @@ In case of troubles, make sure to have a look at our [[Building appleseed on Lin
 
 Download the Qt development environment from [qt-project.org/downloads](http://qt-project.org/downloads) and install it on your system.
 
+**Important:** appleseed will not build using Qt 5.x or later, you do need a 4.x version of Qt.
+
 ### Downloading and building the Boost C++ libraries (1.47.0 or later)
 
 By default, appleseed is configured to link against a static build of Boost C++ libraries. If you have the Boost libraries already installed on your system, it's most likely as shared (dynamic) libraries.
