@@ -116,7 +116,7 @@ Open a terminal in `3rdparty/xerces-c/` and type:
 ./configure --with-pic --disable-network --without-icu
 make
 mkdir -p ../../build/linux-gcc4/xerces-c/
-cp 3rdparty/.libs/libxerces-c.a ../../build/linux-gcc4/xerces-c/
+cp src/.libs/libxerces-c.a ../../build/linux-gcc4/xerces-c/
 make clean
 ~~~
 
