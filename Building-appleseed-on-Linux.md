@@ -1,5 +1,7 @@
 This page will guide you through the steps required to build appleseed on Linux.
 
+In case of troubles, make sure to have a look at our [[Building appleseed on Linux FAQ]].
+
 ### Installing Qt (4.8 or later)
 
 Download the Qt development environment from [qt-project.org/downloads](http://qt-project.org/downloads) and install it on your system.
