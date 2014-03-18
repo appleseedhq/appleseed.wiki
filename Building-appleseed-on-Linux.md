@@ -27,18 +27,18 @@ By default, appleseed is configured to link against a static build of Boost C++ 
 
 Your appleseed directory should look like that:
 
- <root>
- 3rdparty
- alembic
- hdf5
- libpng
- openexr
- xerces-c
- zlib
- resources
- sandbox
- scripts
- src
+    <root>
+        3rdparty
+            alembic
+            hdf5
+            libpng
+            openexr
+            xerces-c
+            zlib
+        resources
+        sandbox
+        scripts
+        src
 
 ### Building zlib
 
