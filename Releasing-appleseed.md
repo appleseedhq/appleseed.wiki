@@ -20,7 +20,7 @@ On each supported platform:
 2. Do `git describe --long` and check the version string.
 3. On OS X / Linux, edit `build/CMakeCache.txt`, look for `CMAKE_BUILD_TYPE` and make sure it is set to `Ship`.
 4. Build from scratch:
-   - On OS X / Linux, in `build/`: `cmake ../src ; make clean ; make`
+   - On OS X / Linux, in `build/`: `cmake .. ; make clean ; make`
    - On Windows, build the whole solution in all configurations (Batch Build in Visual Studio).
 5. Make sure there is no compilation warning. If there are any, fix them and resume at step 1.
 
