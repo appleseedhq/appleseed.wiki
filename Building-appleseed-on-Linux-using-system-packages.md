@@ -67,10 +67,9 @@ export REQUIRES_RTTI=1
 make
 make install
   ```
-passing --enable-targets=x86_64 as one of the options will skip building all the other targets (assuming you use a 64 bits OS).
+passing `--enable-targets=x86_64` as one of the options will skip building all the other targets (assuming you use a 64-bit OS).
 
 3. Build OSL. To enable RTTI, pass `-DENABLERTTI=ON` to CMake.
 4. Build appleseed. Enable OSL by passing `-DWITH_OSL=ON` to CMake.
 
-If you find linking errors like: undefined reference to `typeinfo for [classname]', 
-please check the RTTI settings for both LLVM and OSL.
+If you find linking errors like: undefined reference to `typeinfo for [classname]', please check the RTTI settings for both LLVM and OSL.
