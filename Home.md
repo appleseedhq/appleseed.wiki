@@ -20,7 +20,7 @@
 ### R&D and Design Documents
 
 * [[Procedural Assemblies Design Document]]
-* [[OSL support status]]
+* [[OSL Support Status]]
 
 ### Internal Documentation
 
