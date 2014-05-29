@@ -1,3 +1,5 @@
+![](http://opensource.imageworks.com/images/large/osl.jpg)
+
 ### Missing
 
 - There's a tricky bug when using transformations to object coordinate systems with hierarchical instancing
