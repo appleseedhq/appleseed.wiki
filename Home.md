@@ -1,3 +1,5 @@
+### User Documentation
+
 ### Contributor Documentation
 
 * **[[Building appleseed]]**
