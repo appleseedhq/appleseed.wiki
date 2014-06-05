@@ -1,5 +1,7 @@
 ### User Documentation
 
+* [[Installation and Quick Start Guide]]
+
 ### Contributor Documentation
 
 * **[[Building appleseed]]**
