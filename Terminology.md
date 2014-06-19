@@ -7,3 +7,7 @@ For instance, a sub-assembly `wheel` inside an assembly `truck` will have the fo
 ### Normalized Device Coordinates (NDC)
 
 Normalized Device Coordinates are device-independent and resolution-independent coordinates to address points on an image or any other 2D display device. In NDC, points on an image belong to [0,1)^2 where [0,0] is at the top-left corner of the image.
+
+### Continuous Image Space
+
+Continuous Image Space is the set of real-valued points in [0,W)x[0,H) where W and H are the width and height of the image in pixels.
