@@ -1,6 +1,7 @@
 ### User Documentation
 
 * [[Installation and Quick Start Guide]]
+* [[Quick Render Layer Assignment Rules Tutorial]]
 
 ### Contributor Documentation
 
