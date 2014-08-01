@@ -2,7 +2,7 @@
 
 ### Missing
 
-- There's a tricky bug when using transformations to object coordinate systems with hierarchical instancing
+- There's a tricky bug when using transformations to object coordinate systems with hierarchical instancing (Simple instancing, as used in other renderers, works)
 - Camera, NDC and screen coordinate transforms
 - Emission
 - Support for standard OSL microfacet closures is work-in-progress
