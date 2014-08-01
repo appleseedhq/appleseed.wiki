@@ -7,13 +7,14 @@
 - Emission
 - Support for standard OSL microfacet closures is work-in-progress
 - Background closure, for IBL, is ignored right now, but it shouldn't be too difficult to add
-- `get_attribute` and `get_user_data` (easy)
-- Trace and `get_message` calls (easy)
+- `get_attribute` (work-in-progress)
+- Trace and `get_message` calls (work-in-progress)
 - Holdout and debug closure are ignored (we need some refactors to support it)
-- Bump and normal maps (easy)
 
 ### Missing and not yet supported by appleseed
 
 - `ShaderGlobal` members that depend on ray differentials are set to 0 (we don't have ray differentials in appleseed yet)
+- `get_user_data` (appleseed does not have geometry user data, yet)
+- Bump mapping (requires ray differentials)
 - Displacement
 - Subsurface scattering
