@@ -1,6 +1,10 @@
+### Introduction
+
 Starting with version 1.1.0 alpha-22, appleseed ships with a new command line tool called `makefluffy`. The purpose of this tool is to grow hair ("fluff") on any appleseed scene or part of a scene. It is useful to quickly generate a lot of curves in order to test performances and robustness of appleseed's curve rendering.
 
 We call *fluffification* the process of applying `makefluffy` on an object.
+
+### Command Line Arguments
 
 `makefluffy` has a number of required and optional command line arguments. The general syntax is as follow:
 
@@ -46,4 +50,9 @@ Optional. Grow curves for a subset of the object instances in the scene, as defi
 
 Optional. Exclude object instances who names match a given regular expression from fluffification. The default value is such that no object instance is excluded (technically the default value is `/(?!)/`, which is [designed to never match anything](http://stackoverflow.com/a/4589566/393756)).
 
-You will probably want to exclude a number of object instances from fluffification, such as mesh lights. For instance, if the mesh lights of your input scene are named `light1`, `key light`, `ceiling_light`, etc. you can exclude them all by doing `--exclude light`.
+You will probably want to exclude a number of object instances from fluffification, such as mesh lights. For instance, if the mesh lights of your input scene are named `light1`, `key light`, `ceiling_light`, etc. you can exclude them all by doing
+
+    `--exclude light`
+
+### Example: Fluffy Cornell Box
+
