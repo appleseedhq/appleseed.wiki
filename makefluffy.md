@@ -1,10 +1,10 @@
-### Introduction
+## Introduction
 
 Starting with version 1.1.0 alpha-22, appleseed ships with a new command line tool called `makefluffy`. The purpose of this tool is to grow hair ("fluff") on any appleseed scene or part of a scene. It is useful to quickly generate a lot of curves in order to test performances and robustness of appleseed's curve rendering.
 
 We call *fluffification* the process of applying `makefluffy` on an object.
 
-### Command Line Arguments
+## Command Line Arguments
 
 `makefluffy` has a number of required and optional command line arguments. The general syntax is as follow:
 
@@ -27,6 +27,8 @@ In addition to the usual command line options shared by all appleseed command li
     --tip-width, -tw
 
 **Required**. Set the width of the curves at the tips. This value is expressed in object space. One will usually want the tip width to be smaller than the root width. A good starting point is having `tip width = 1/10 * root width`.
+
+---
 
     --length-fuzziness, -lf
 
@@ -54,5 +56,12 @@ You will probably want to exclude a number of object instances from fluffificati
 
     `--exclude light`
 
-### Example: Fluffy Cornell Box
+## Example: Fluffy Cornell Box
 
+Let's fluffify the [famous](http://en.wikipedia.org/wiki/Cornell_box) [Cornell Box](http://www.graphics.cornell.edu/online/box/):
+
+![Fluffy Cornell Box](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/images/fluffycornellbox.png)
+
+The scene that produced this image was generated using the following command line:
+
+    makefluffy -n 100000 -l 15 -rw 0.001 -tw 0.0001 -p 2 -e light builtin:cornell_box fluffycornellbox.appleseed
