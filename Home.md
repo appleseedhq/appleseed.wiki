@@ -4,7 +4,7 @@
 * [[Quick Render Layer Assignment Rules Tutorial]]
 * [[Log Format]]
 
-#### appleseed Tools
+#### Tools
 
 * [[makefluffy]]
 
