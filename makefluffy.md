@@ -26,12 +26,16 @@ In addition to the usual command line options shared by all appleseed command li
 
     --length-fuzziness, -lf
 
-**Optional**. Set the amount of fuzziness in the curves length. A value of 0 will result in all curves having exactly the same length. A value of 0.5 means that curves length will vary between 50% shorter and 50% longer. The default value is 0.6. Values greater than 1.0 are allowed.
+Optional. Set the amount of fuzziness in the curves length. A value of 0 will result in all curves having exactly the same length. A value of 0.5 means that curves length will vary between 50% shorter and 50% longer. The default value is 0.6. Values greater than 1.0 are allowed.
 
     --curliness, -c
 
-**Optional**. Set the amount of curliness of the curves. A value of 0 will result in perfectly straight curves. The default value is 1.5. Values greater than 1.0 are allowed.
+Optional. Set the amount of curliness of the curves. A value of 0 will result in perfectly straight curves. The default value is 1.5. Values greater than 1.0 are allowed.
 
-**Optional**. Set the number of *presplits*, i.e. the number the times curves should be split (in half) when inserted into the object. Splitting curves will result in a larger memory footprint but potentially faster rendering. The default value is 0 (no presplits). It can be useful to increase this value when generating long, highly overlapping curves. Start with low values (1, 2, etc.) and check memory usage and performance increase. Values above 5 or 6 are suspicious.
+    --presplits, -p
 
+Optional. Set the number of *presplits*, i.e. the number the times curves should be split (in half) when inserted into the object. Splitting curves will result in a larger memory footprint but potentially faster rendering. The default value is 0 (no presplits). It can be useful to increase this value when generating long, highly overlapping curves. Start with low values (1, 2, etc.) and check memory usage and performance increase. Values above 5 or 6 are suspicious.
 
+    --include, -i
+
+Optional. This parameter must be followed by a regular expression in Perl format.
