@@ -38,4 +38,10 @@ Optional. Set the number of *presplits*, i.e. the number the times curves should
 
     --include, -i
 
-Optional. This parameter must be followed by a regular expression in Perl format.
+Optional. Grow curves for a subset of the object instances in the scene, as defined by a regular expression following the Perl syntax ([cheat sheet](http://www.cs.tut.fi/~jkorpela/perl/regexp.html), [examples](http://www.cs.tut.fi/~jkorpela/perl/regexp.html#ex)). The default value is `.*` (all objects are included).
+
+    --exclude, -e
+
+Optional. Exclude object instances who names match a given regular expression from fluffification. The default value is such that no object instance is excluded (technically the default value is `/(?!)/`, which is [designed to never match anything](http://stackoverflow.com/a/4589566/393756)).
+
+You will probably want to exclude a number of objects from fluffification, such as mesh lights. For instance, if the mesh lights of your input scene are named `light1`, `key light`, `ceiling_light`, etc. you can exclude them all by doing `--exclude light`.
