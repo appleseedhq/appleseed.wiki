@@ -26,7 +26,7 @@ In addition to the usual command line options shared by all appleseed command li
 
     --length-fuzziness, -lf
 
-Optional. Set the amount of fuzziness in the curves length. A value of 0 will result in all curves having exactly the same length. A value of 0.5 means that curves length will vary between 50% shorter and 50% longer. The default value is 0.6. Values greater than 1.0 are allowed.
+Optional. Set the amount of fuzziness in the curves length. A value of 0 will result in all curves having exactly the same length. A value of 0.5 means that curves lengths will vary between 50% shorter and 50% longer than the base length. The default value is 0.6. Values greater than 1.0 are allowed.
 
     --curliness, -c
 
