@@ -30,7 +30,7 @@ Optional. Set the amount of fuzziness in the curves length. A value of 0 will re
 
     --curliness, -c
 
-Optional. Set the amount of curliness of the curves. A value of 0 will result in perfectly straight curves. The default value is 1.5. Values greater than 1.0 are allowed.
+Optional. Set the amount of curliness of the curves. A value of 0 will result in perfectly straight curves. The default value is 1.5. Values greater than 1.0 are then obviously allowed.
 
     --presplits, -p
 
