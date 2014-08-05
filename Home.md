@@ -2,6 +2,11 @@
 
 * [[Installation and Quick Start Guide]]
 * [[Quick Render Layer Assignment Rules Tutorial]]
+* [[Log Format]]
+
+#### appleseed Tools
+
+* [[makefluffy]]
 
 ### Contributor Documentation
 
@@ -15,7 +20,6 @@
 * [[Project File Format]]
 * [[Built-in Entities]]
 * [[Configurations]]
-* [[Log Format]]
 
 ### Google Summer of Code 2014
 
