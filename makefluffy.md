@@ -38,7 +38,7 @@ Optional. Set the number of *presplits*, i.e. the number the times curves should
 
     --include, -i
 
-Optional. Grow curves for a subset of the object instances in the scene, as defined by a regular expression following the Perl syntax ([cheat sheet](http://www.cs.tut.fi/~jkorpela/perl/regexp.html), [examples](http://www.cs.tut.fi/~jkorpela/perl/regexp.html#ex)). The default value is `.*` (all objects are included).
+Optional. Grow curves for a subset of the object instances in the scene, as defined by a regular expression following the Perl syntax ([cheat sheet](http://www.cs.tut.fi/~jkorpela/perl/regexp.html), [examples](http://www.cs.tut.fi/~jkorpela/perl/regexp.html#ex)). The default value is `.*` (all object instances are included).
 
     --exclude, -e
 
