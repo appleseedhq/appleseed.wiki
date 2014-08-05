@@ -62,6 +62,20 @@ Let's fluffify the [famous](http://en.wikipedia.org/wiki/Cornell_box) [Cornell B
 
 ![Fluffy Cornell Box](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/images/fluffycornellbox.png)
 
+This image contains 2.8 million curves and was rendered with [spectral rendering](http://en.wikipedia.org/wiki/Spectral_rendering) using measured data of the Cornell Box.
+
 The scene that produced this image was generated using the following command line:
 
     makefluffy -n 100000 -l 15 -rw 0.001 -tw 0.0001 -p 2 -e light builtin:cornell_box fluffycornellbox.appleseed
+
+Note how we use `builtin:cornell_box` (the Cornell Box scene built into appleseed) as an input project.
+
+We did the following adjustements on the scene before rendering:
+
+- We increased the light's radiance by a factor of 3 (using a Radiance Multiplier on `light_material_edf`).
+- We limited the number of bounces to 3 (by default appleseed with simulate an infinite number of bounces).
+- We used a Max Ray Intensity of 0.4 to get rid of the fireflies.
+
+## Conclusion
+
+This is it for this silly tool. Make sure to post your images on the [forum](https://forum.appleseedhq.net/)!
