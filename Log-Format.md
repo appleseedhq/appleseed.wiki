@@ -13,4 +13,4 @@ The third part is the amount of virtual memory used by the process at this momen
 
 The fourth part is the message category. From lowest severity to highest severity, valid values are: `debug`, `info`, `warning`, `error`, `fatal`.
 
-The fifth part, after the | delimiter, is the actual message.
+The fifth part, after the `|` delimiter, is the actual message.
