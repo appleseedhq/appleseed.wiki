@@ -34,7 +34,9 @@ Optional. Set the amount of curliness of the curves. A value of 0 will result in
 
     --presplits, -p
 
-Optional. Set the number of *presplits*, i.e. the number the times curves should be split (in half) when inserted into the object. Splitting curves will result in a larger memory footprint but potentially faster rendering. The default value is 0 (no presplits). It can be useful to increase this value when generating long, highly overlapping curves. Start with low values (1, 2, etc.) and check memory usage and performance increase. Values above 5 or 6 are suspicious.
+Optional. Set the number of *presplits*, i.e. the number the times curves should be split (in half) when inserted into the object. Splitting curves will result in a larger memory footprint but potentially faster rendering. The default value is 0 (no presplits).
+
+It can be useful to increase this value when generating long, highly overlapping curves. Start with low values (1, 2, etc.) and check memory usage and performance increase. Values above 5 or 6 are suspicious.
 
     --include, -i
 
