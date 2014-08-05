@@ -72,7 +72,7 @@ Note how we use `builtin:cornell_box` (the Cornell Box scene built into applesee
 
 We did the following adjustements on the scene before rendering:
 
-- We increased the light's radiance by a factor of 3 (using a Radiance Multiplier on `light_material_edf`).
+- We increased the light's radiance by a factor of 3 (by setting the Radiance Multiplier parameter to 3 on `light_material_edf`).
 - We limited the number of bounces to 3 (by default appleseed with simulate an infinite number of bounces).
 - We used a Max Ray Intensity of 0.4 to get rid of the fireflies.
 
