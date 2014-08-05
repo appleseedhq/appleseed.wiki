@@ -18,11 +18,11 @@ In addition to the usual command line options shared by all appleseed command li
 
     --root-width, -rw
 
-**Required**. Set the width of curves at the roots. This value is expressed in object space.
+**Required**. Set the width of the curves at the roots. This value is expressed in object space.
 
     --tip-width, -tw
 
-**Required**. Set the width of curves at the tips. This value is expressed in object space. One will usually want the tip width to be smaller than the root width. A good starting point is having `tip width = 1/10 * root width`.
+**Required**. Set the width of the curves at the tips. This value is expressed in object space. One will usually want the tip width to be smaller than the root width. A good starting point is having `tip width = 1/10 * root width`.
 
     --length-fuzziness, -lf
 
