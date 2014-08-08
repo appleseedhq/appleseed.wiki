@@ -1,14 +1,20 @@
 ![](http://opensource.imageworks.com/images/large/osl.jpg)
 
+### Supported
+
+- Diffuse, translucent, reflection, refraction, microfacet reflection standard closures
+- oren_nayar, ashikhmin_shirley and disney appleseed specific closures
+- Transparency
+- `trace` calls
+- Object coordinate systems (when not using hierarchical instancing)
+- `get_attribute` calls (work-in-progress)
+
 ### Missing
 
-- There's a tricky bug when using transformations to object coordinate systems with hierarchical instancing (Simple instancing, as used in other renderers, works)
 - Camera, NDC and screen coordinate transforms
 - Emission
 - Support for standard OSL microfacet refraction closures is work-in-progress
 - Background closure, for IBL, is ignored right now, but it shouldn't be too difficult to add
-- `get_attribute` (work-in-progress)
-- `trace` and `get_message` calls (work-in-progress)
 - Holdout and debug closure are ignored (we need some refactors to support it)
 
 ### Not yet supported by appleseed
@@ -22,3 +28,4 @@
 ### Would be nice to have
 
 - Named coordinate systems
+- More closures
