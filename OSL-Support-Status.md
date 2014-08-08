@@ -6,7 +6,7 @@
 - oren_nayar, ashikhmin_shirley and disney appleseed specific closures
 - Texture lookups
 - Transparency
-- Object coordinate systems (when not using **hierarchical instancing**)
+- Object coordinate systems and instancing (when not using **hierarchical** instancing)
 - `get_attribute` calls (work-in-progress)
 - `trace` calls
 
@@ -29,7 +29,7 @@
 - Bump mapping (requires ray differentials)
 - Displacement
 - Subsurface scattering
-- Arbitrary AOVs
+- Arbitrary AOVs from shadergroups
 
 ### Would be nice to have
 
