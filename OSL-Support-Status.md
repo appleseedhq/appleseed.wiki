@@ -2,7 +2,7 @@
 
 ### Supported
 
-- Diffuse, translucent, reflection, refraction, microfacet reflection standard closures
+- Diffuse, translucent, reflection, refraction and microfacet reflection standard closures
 - oren_nayar, ashikhmin_shirley and disney appleseed specific closures
 - Transparency
 - `trace` calls
