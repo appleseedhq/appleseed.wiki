@@ -7,12 +7,8 @@
 - Texture lookups
 - Transparency
 - Object coordinate systems and instancing (when not using **hierarchical** instancing)
-- `get_attribute` calls (work-in-progress)
+- `get_attribute` calls
 - `trace` calls
-
-### Should work but untested
-
-- Point clouds (using partio)
 
 ### Missing
 
@@ -35,3 +31,7 @@
 
 - Named coordinate systems
 - More closures
+
+### Should work but untested
+
+- Point clouds (using partio)
