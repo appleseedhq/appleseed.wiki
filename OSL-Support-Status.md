@@ -4,17 +4,22 @@
 
 - Diffuse, translucent, reflection, refraction and microfacet reflection standard closures
 - oren_nayar, ashikhmin_shirley and disney appleseed specific closures
+- Texture lookups
 - Transparency
-- `trace` calls
-- Object coordinate systems (when not using hierarchical instancing)
+- Object coordinate systems (when not using **hierarchical instancing**)
 - `get_attribute` calls (work-in-progress)
+- `trace` calls
+
+### Should work but untested
+
+- Point clouds (using partio)
 
 ### Missing
 
 - Camera, NDC and screen coordinate transforms
 - Emission
 - Support for standard OSL microfacet refraction closures is work-in-progress
-- Background closure, for IBL, is ignored right now, but it shouldn't be too difficult to add
+- Background closure, for IBL, is ignored right now. It shouldn't be too difficult to add
 - Holdout and debug closure are ignored (we need some refactors to support it)
 
 ### Not yet supported by appleseed
@@ -24,6 +29,7 @@
 - Bump mapping (requires ray differentials)
 - Displacement
 - Subsurface scattering
+- Arbitrary AOVs
 
 ### Would be nice to have
 
