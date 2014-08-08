@@ -8,7 +8,7 @@
 - Support for standard OSL microfacet refraction closures is work-in-progress
 - Background closure, for IBL, is ignored right now, but it shouldn't be too difficult to add
 - `get_attribute` (work-in-progress)
-- Trace and `get_message` calls (work-in-progress)
+- `trace` and `get_message` calls (work-in-progress)
 - Holdout and debug closure are ignored (we need some refactors to support it)
 
 ### Not yet supported by appleseed
