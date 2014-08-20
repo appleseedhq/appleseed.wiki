@@ -3,7 +3,7 @@
 ### Supported
 
 - Diffuse, translucent, reflection, refraction and microfacet standard closures
-- oren_nayar, ashikhmin_shirley and disney appleseed specific closures
+- oren_nayar, ashikhmin_shirley and disney principled brdf appleseed specific closures
 - Texture lookups
 - Transparency
 - Object coordinate systems and instancing (when not using **hierarchical** instancing)
@@ -14,7 +14,6 @@
 
 - Camera, NDC and screen coordinate transforms
 - Emission
-- Support for standard OSL microfacet refraction closures is work-in-progress
 - Background closure, for IBL, is ignored right now. It shouldn't be too difficult to add
 - Holdout and debug closure are ignored (we need some refactors to support it)
 
