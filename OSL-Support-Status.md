@@ -13,8 +13,7 @@
 ### Missing
 
 - Camera, NDC and screen coordinate transforms
-- Emission
-- Light attenuation shaders
+- Emission (work in progress)
 - Background closure, for IBL, is ignored right now. It shouldn't be too difficult to add
 - Holdout and debug closure are ignored (we need some refactors to support it)
 - Add OSL scenes to unit tests
@@ -30,6 +29,7 @@
 
 ### Would be nice to have
 
+- Light attenuation shaders
 - Named coordinate systems
 - More closures
 
