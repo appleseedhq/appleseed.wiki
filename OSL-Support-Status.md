@@ -6,9 +6,8 @@
 - oren_nayar, ashikhmin_shirley and disney principled brdf appleseed specific closures
 - Texture lookups
 - Transparency
-- Object coordinate systems and instancing (when not using **hierarchical** instancing)
-- `get_attribute` calls
-- `trace` calls
+- Object coordinate system (when not using **hierarchical** instancing)
+- `get_attribute` and `trace` calls
 
 ### Missing
 
@@ -36,3 +35,4 @@
 ### Should work but untested
 
 - Point clouds (using partio)
+- Texture3d (using Field3D)
