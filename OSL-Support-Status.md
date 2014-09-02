@@ -17,6 +17,7 @@
 - Light attenuation shaders
 - Background closure, for IBL, is ignored right now. It shouldn't be too difficult to add
 - Holdout and debug closure are ignored (we need some refactors to support it)
+- Add OSL scenes to unit tests
 
 ### Not yet supported by appleseed
 
