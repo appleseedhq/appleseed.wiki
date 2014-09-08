@@ -4,6 +4,7 @@
 
 - Diffuse, translucent, reflection, refraction and microfacet standard closures
 - oren_nayar, ashikhmin_shirley and disney principled brdf appleseed specific closures
+- Emission
 - Texture lookups
 - Transparency
 - Object coordinate systems (when not using **hierarchical** instancing)
@@ -11,12 +12,11 @@
 
 ### Missing
 
-- Emission (under review)
+- dtime and dPdtime (work in progress)
 - Camera, NDC and screen coordinate transforms
 - Bump mapping (requires ray differentials)
 - Background closure, is ignored right now. It shouldn't be too difficult to add
 - Holdout and debug closure are ignored (we need some refactors to support it)
-- dtime and dPdtime (should be easy)
 - Add OSL scenes to unit tests
 
 ### Not yet supported by appleseed
