@@ -7,12 +7,12 @@
 - Emission
 - Texture lookups
 - Transparency
-- Object coordinate systems (when not using **hierarchical** instancing)
+- Object coordinate systems
 - `get_attribute` and `trace` calls
+- dtime and dPdtime globals
 
 ### Missing
 
-- dtime and dPdtime (work in progress)
 - Camera, NDC and screen coordinate transforms
 - Bump mapping (requires ray differentials)
 - Background closure, is ignored right now. It shouldn't be too difficult to add
