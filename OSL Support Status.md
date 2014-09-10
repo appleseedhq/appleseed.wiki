@@ -15,8 +15,8 @@
 
 - Camera, NDC and screen coordinate transforms
 - Bump mapping (requires ray differentials)
-- Background closure, is ignored right now. It shouldn't be too difficult to add
-- Holdout and debug closure are ignored (we need some refactors to support it)
+- The background closure is ignored right now
+- Holdout and debug closures are ignored (we need to do some refactorings to support them)
 - Add OSL scenes to unit tests
 
 ### Not yet supported by appleseed
@@ -35,5 +35,5 @@
 
 ### Should work but untested
 
-- Point clouds (using partio)
-- Texture3d (using Field3D)
+- Point clouds (using [partio](http://www.disneyanimation.com/technology/partio.html))
+- Texture3d (using [Field3D](https://sites.google.com/site/field3d/))
