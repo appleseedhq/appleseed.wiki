@@ -2,14 +2,14 @@
 
 ### Supported
 
-- Diffuse, translucent, reflection, refraction and microfacet standard closures
-- oren_nayar, ashikhmin_shirley and disney principled brdf appleseed specific closures
+- Standard diffuse, translucent, reflection, refraction and microfacet closures
+- appleseed-specific Oren Nayar, Ashikhmin-Shirley and Disney's principled BRDF closures
 - Emission
 - Texture lookups
 - Transparency
 - Object coordinate systems
 - `get_attribute` and `trace` calls
-- dtime and dPdtime globals
+- `dtime` and `dPdtime` globals
 
 ### Missing
 
