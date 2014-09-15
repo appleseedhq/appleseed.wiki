@@ -13,7 +13,7 @@
 
 ### Missing
 
-- Camera, NDC and screen coordinate transforms
+- Camera, NDC and screen coordinate transforms (work in progress)
 - Bump mapping (requires ray differentials)
 - The background closure is ignored right now
 - Holdout and debug closures are ignored
