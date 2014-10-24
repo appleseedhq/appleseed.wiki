@@ -39,25 +39,22 @@ On each supported platform:
    3. Render the built-in Cornell Box project.
    4. Check that there is no warning or error messages in the Log panel.
 
+### Publishing
+
+1. Create a new release on GitHub: https://github.com/appleseedhq/appleseed/releases/new
+2. Upload the binaries to the GitHub release.
+3. Update the [download page](http://appleseedhq.net/download.html) on appleseedhq.net.
+4. Update the download links on the [front page](http://appleseedhq.net/) of appleseedhq.net.
+
 ### Windows Devkits
 
 1. Make sure both the Debug and Ship configurations of appleseed were freshly built.
 2. In `sandbox\extras\devkit`, run `recreate-and-package-vs110.bat` to build a new devkit package.
 3. Rename the devkit package to match the name of the appleseed package.
-4. Upload the devkit package to Google Drive.
-5. Update the [appleseed Devkits](http://appleseedhq.net/dev/devkits) page.
-
-### Publishing
-
-1. Create a new release on GitHub: https://github.com/appleseedhq/appleseed/releases/new
-2. Upload the binaries to the GitHub release.
-3. Edit the [Downloads](http://appleseedhq.net/downloads) page:
-   1. Move the links from "Latest Release" to a new section in "Previous Releases".
-   2. Update the links in "Latest Release".
-4. Update the download links on the front page.
+4. Upload the devkit package to the corresponding GitHub release.
 
 ### Announcing
 
-1. Announce the new release in a post on http://appleseedhq.net/.
+1. Announce the release in a new post on appleseedhq.net.
 2. Post a note on [Twitter](https://twitter.com/appleseedhq).
-3. Optionally, send a mail to the [appleseed-dev mailing list](http://groups.google.com/group/appleseed-dev).
+3. Announce milestone releases on the [appleseed-dev mailing list](http://groups.google.com/group/appleseed-dev).
