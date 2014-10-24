@@ -49,22 +49,15 @@ On each supported platform:
 
 ### Publishing
 
-1. Upload all the packages (currently to Google Drive).
-2. Create a new wiki page titled "appleseed &lt;VERSION&gt; &lt;MATURITY&gt; Release Notes".
-3. Copy the release notes from the [Next Build](http://appleseedhq.net/dev/next-build) page.
-   1. Update the introduction paragraphs.
-   2. Change "What's new in the next release" to "What's new in this release".
-   3. Change "What's fixed in the next release" to "What's fixed in this release".
-4. Once the page is ready, publish it.
-5. Edit the [Downloads](http://appleseedhq.net/downloads) page:
+1. Create a new release on GitHub: https://github.com/appleseedhq/appleseed/releases/new
+2. Upload the binaries to the GitHub release.
+3. Edit the [Downloads](http://appleseedhq.net/downloads) page:
    1. Move the links from "Latest Release" to a new section in "Previous Releases".
    2. Update the links in "Latest Release".
-6. Log out and verify that the new links in the "Latest Release" section are working properly.
-7. Clear the [Next Build](http://appleseedhq.net/dev/next-build) page.
+4. Update the download links on the front page.
 
 ### Announcing
 
-1. Write an announcement for the new release, as a Story page.
-2. Publish the announcement on the home page of http://appleseedhq.net/.
-3. Post a note on [Twitter](https://twitter.com/appleseedhq).
-4. Send a mail to the [appleseed-dev mailing list](http://groups.google.com/group/appleseed-dev).
+1. Announce the new release in a post on http://appleseedhq.net/.
+2. Post a note on [Twitter](https://twitter.com/appleseedhq).
+3. Optionally, send a mail to the [appleseed-dev mailing list](http://groups.google.com/group/appleseed-dev).
