@@ -5,6 +5,7 @@
 * [[Log Format]]
 * [[Disney BRDF]]
 * [[Disney Material]]
+* [[OSL Support Status]]
 
 ##### Tools
 
@@ -31,7 +32,6 @@
 ### R&D and Design Documents
 
 * [[Procedural Assemblies Design Document]]
-* [[OSL Support Status]]
 
 ### Internal Documentation
 
