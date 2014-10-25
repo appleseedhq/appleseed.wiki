@@ -2,7 +2,7 @@
 
 ### Supported
 
-- Standard diffuse, oren_nayar, translucent, reflection, refraction and microfacet closures
+- Standard `diffuse`, `oren_nayar`, `translucent`, `reflection`, `refraction` and `microfacet` closures
 - appleseed-specific Ashikhmin-Shirley and Disney's principled BRDF closures
 - Emission
 - Texture lookups
