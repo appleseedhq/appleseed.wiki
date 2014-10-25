@@ -2,18 +2,19 @@
 
 ### Supported
 
-- Standard diffuse, translucent, reflection, refraction and microfacet closures
-- appleseed-specific Oren Nayar, Ashikhmin-Shirley and Disney's principled BRDF closures
+- Standard diffuse, oren_nayar, translucent, reflection, refraction and microfacet closures
+- appleseed-specific Ashikhmin-Shirley and Disney's principled BRDF closures
 - Emission
 - Texture lookups
 - Transparency
 - Object coordinate systems
+- Camera coordinate system
 - `get_attribute` and `trace` calls
 - `dtime` and `dPdtime` globals
 
 ### Missing
 
-- Camera, NDC and screen coordinate transforms (work in progress)
+- NDC and screen coordinate transforms (work in progress)
 - Bump mapping (requires ray differentials)
 - The background closure is ignored right now
 - Holdout and debug closures are ignored
