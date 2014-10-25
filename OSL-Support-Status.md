@@ -17,8 +17,7 @@
 - NDC and screen coordinate transforms (work in progress)
 - Bump mapping (requires ray differentials)
 - The background closure is ignored right now
-- Holdout and debug closures are ignored
-- Add OSL scenes to the test suite
+- `holdout` and `debug` closures are ignored
 
 ### Not yet supported by appleseed
 
