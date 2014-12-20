@@ -6,7 +6,7 @@ For convenience, appleseed includes a number of built-in entity models, providin
 * [2. Built-in Camera Models](#cameras)
 * [3. Built-in EDF Models](#edfs)
 * [4. Built-in Environment Models](#environments)
-* [5. Built-in Environment EDF Models](#edfs)
+* [5. Built-in Environment EDF Models](#environment-edfs)
 * [6. Built-in Environment Shader Models](#environment-shaders)
 * [7. Built-in Light Models](#lights)
 * [8. Built-in Material Models](#materials)
@@ -393,6 +393,9 @@ A `regex` render layer assignment rule allows to assign one or multiple entities
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
+| `render_layer         ` | required  | Render Layer                                              |
+| `entity_type          ` | optional  | Entity Type. None by default.                             |
+| `order                ` | required  | Order                                                     |
 | `pattern`               | Required  | The regular expression pattern used to select entities.   |
 
 ###### Example
@@ -407,3 +410,86 @@ The following rule, called "rule1", assigns all object instances from the "truck
     <parameter name="pattern" value="scene/truck/.*" />
 </render_layer_assignment>
 ```
+
+
+
+<a name="surface-shaders"/>
+### 11. Built-in Surface Shader Models
+
+#### 11.1. The `ao_surface_shader` Model
+
+###### Parameters
+
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `sampling_method      ` | required  | Sampling Method                                           |
+| `samples              ` | required  | Samples                                                   |
+| `max_distance         ` | required  | Maximum Occlusion Distance                                |
+
+#### 11.2. The `constant_surface_shader` Model
+
+###### Parameters
+
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `color                ` | required  | Color                                                     |
+| `alpha_source         ` | optional  | Alpha Source. The default value is `color`.               |
+| `color_multiplier     ` | optional  | Color Multiplier. The default value is 1.0.               |
+| `alpha_multiplier     ` | optional  | Alpha Multiplier. The default value is 1.0.               |
+
+#### 11.3. The `diagnostic_surface_shader` Model
+
+###### Parameters
+
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `mode                 ` | required  | Mode                                                      |
+
+#### 11.4. The `physical_surface_shader` Model
+
+###### Parameters
+
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `color_multiplier     ` | optional  | Color Multiplier. The default value is 1.0.               |
+| `alpha_multiplier     ` | optional  | Alpha Multiplier. The default value is 1.0.               |
+| `translucency         ` | optional  | Translucency. The default value is 0.0.                   |
+| `front_lighting_samples` | optional  | Front Lighting Samples. The default value is 1.           |
+| `back_lighting_samples` | optional  | Back Lighting Samples. The default value is 1.            |
+| `aerial_persp_mode    ` | optional  | Aerial Perspective Mode. The default value is `none`.     |
+| `aerial_persp_sky_color` | optional  | Aerial Perspective Sky Color. The default value is 0.5.   |
+| `aerial_persp_distance` | optional  | Aerial Perspective Distance. The default value is 1000.0. |
+| `aerial_persp_intensity` | optional  | Aerial Perspective Intensity. The default value is 0.01.  |
+
+#### 11.5. The `surface_shader_collection` Model
+
+###### Parameters
+
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `surface_shader1      ` | required  | Surface Shader 1                                          |
+| `surface_shader2      ` | optional  | Surface Shader 2. None by default.                        |
+| `surface_shader3      ` | optional  | Surface Shader 3. None by default.                        |
+| `surface_shader4      ` | optional  | Surface Shader 4. None by default.                        |
+| `surface_shader5      ` | optional  | Surface Shader 5. None by default.                        |
+| `surface_shader6      ` | optional  | Surface Shader 6. None by default.                        |
+| `surface_shader7      ` | optional  | Surface Shader 7. None by default.                        |
+| `surface_shader8      ` | optional  | Surface Shader 8. None by default.                        |
+
+
+
+<a name="textures"/>
+### 12. Built-in Texture Models
+
+#### 12.1. The `disk_texture_2d` Model
+
+###### Parameters
+
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `filename             ` | required  | File Path                                                 |
+| `color_space          ` | required  | Color Space                                               |
+
+#### 12.2. The `writable_texture_2d` Model
+
+No parameters.
