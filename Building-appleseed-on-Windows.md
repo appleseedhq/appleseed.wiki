@@ -31,6 +31,8 @@ bootstrap
 b2 address-model=64 toolset=msvc-11.0
   ```
 
+If you see the message `link.jam: No such file or directory` when running the last command, do not worry: it is a benign diagnostic message.
+
 ### Downloading third party library sources
 
 1. Locate the latest release of the dependency package in https://github.com/appleseedhq/appleseed-deps/releases.
