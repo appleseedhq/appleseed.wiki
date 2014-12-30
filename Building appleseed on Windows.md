@@ -12,7 +12,7 @@ The following tools are required to build the third-party libraries and applesee
 
 * [Python](https://www.python.org/) 2.x. Python is required by LLVM's build system. We recommend using the Python 2.x series, version 2.7 or later. It may or may not work with earlier versions, or with the Python 3.x series.
 
-**Important:** make sure both Python and Git are in your PATH.
+**Important:** Make sure both Python and Git are in your PATH.
 
 #### Libraries
 
@@ -21,6 +21,8 @@ The following libraries are also required:
 * [Boost C++ Libraries](http://www.boost.org/) 1.47 or later. We recommend using Boost 1.55 in order to match the version used in the [CY2015 VFX Reference Platform](http://www.vfxplatform.com/). You can download Boost 1.55 from the  [Boost Version History](http://www.boost.org/users/history/).
 
 * [Qt](http://qt-project.org/) 4.8.x. We do not support Qt 5.x at this time. You can download the latest Qt 4.8.x from the [Qt Downloads archive](http://download.qt.io/archive/qt/4.8/).
+
+**Important:** Visual Studio 2013 and ealier have [a bug](https://connect.microsoft.com/VisualStudio/feedback/details/750951/std-locale-implementation-in-crt-assumes-all-facets-to-be-allocated-on-crt-heap-and-crashes-in-destructor-in-debug-mode-if-a-facet-was-allocated-by-a-custom-allocator) that will cause appleseed to crash when exiting. A temporary solution is to patch Boost according to the instructions in [this ticket](https://svn.boost.org/trac/boost/ticket/8388).
 
 #### Disk Space
 
