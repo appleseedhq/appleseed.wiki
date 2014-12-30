@@ -39,13 +39,13 @@ OSL support in appleseed requires a custom build of LLVM and OSL with RTTI enabl
    mkdir build
    cd build
    cmake -DWITH_OSL=ON
-         -DWITH_DISNEY_MATERIAL=ON
-         -DUSE_STATIC_BOOST=OFF
-         -DUSE_EXTERNAL_ZLIB=ON
-         -DUSE_EXTERNAL_PNG=ON
-         -DUSE_EXTERNAL_EXR=ON
-         -DUSE_EXTERNAL_XERCES=ON
-         ..
+          -DWITH_DISNEY_MATERIAL=ON
+          -DUSE_STATIC_BOOST=OFF
+          -DUSE_EXTERNAL_ZLIB=ON
+          -DUSE_EXTERNAL_PNG=ON
+          -DUSE_EXTERNAL_EXR=ON
+          -DUSE_EXTERNAL_XERCES=ON
+          ..
    make
    ```
 
