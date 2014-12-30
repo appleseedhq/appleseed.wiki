@@ -90,7 +90,8 @@ Finally, you will need a lot of free disk space on your machine. Space requireme
 4. Type:
    ```
    cmake -G "Visual Studio 11 Win64" ..
-     -DWITH_OSL=ON -DWITH_DISNEY_MATERIAL=ON
+     -DWITH_OSL=ON
+     -DWITH_DISNEY_MATERIAL=ON
      -DBOOST_ROOT=C:\path\to\boost
      -DQT_QMAKE_EXECUTABLE=C:\path\to\qmake.exe
      -DAPPLESEED_DEPS_STAGE_DIR=C:\path\to\appleseed-deps\stage
