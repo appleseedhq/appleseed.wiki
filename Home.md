@@ -19,7 +19,7 @@
 * [[Terminology]]
 * [[Project File Format]]
 * [[Built-in Entities]]
-* [[Configurations]]
+* [[Renderer Components]]
 * [[Log Format]]
 
 ### Google Summer of Code 2014
