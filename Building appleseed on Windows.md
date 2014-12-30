@@ -22,7 +22,7 @@ The following libraries are also required:
 
 * [Qt](http://qt-project.org/) 4.8.x. We do not support Qt 5.x at this time. You can download the latest Qt 4.8.x from the [Qt Downloads archive](http://download.qt.io/archive/qt/4.8/).
 
-**Important:** Visual Studio 2013 and ealier have [a bug](https://connect.microsoft.com/VisualStudio/feedback/details/750951/std-locale-implementation-in-crt-assumes-all-facets-to-be-allocated-on-crt-heap-and-crashes-in-destructor-in-debug-mode-if-a-facet-was-allocated-by-a-custom-allocator) that will cause appleseed to crash when exiting. A temporary solution is to patch Boost according to the instructions in [this ticket](https://svn.boost.org/trac/boost/ticket/8388).
+**Important:** the runtime library of Visual Studio 2013 and ealier has [a bug](https://connect.microsoft.com/VisualStudio/feedback/details/750951/std-locale-implementation-in-crt-assumes-all-facets-to-be-allocated-on-crt-heap-and-crashes-in-destructor-in-debug-mode-if-a-facet-was-allocated-by-a-custom-allocator) that will cause appleseed to crash when exiting. A temporary solution is to patch Boost according to the instructions in [this ticket](https://svn.boost.org/trac/boost/ticket/8388).
 
 #### Disk Space
 
