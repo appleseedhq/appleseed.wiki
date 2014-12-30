@@ -49,4 +49,4 @@ OSL support in appleseed requires a custom build of LLVM and OSL with RTTI enabl
    make
    ```
 
-If you get linking errors like `undefined reference to typeinfo for [classname]', please check the RTTI settings for both LLVM and OSL.
+If you get linking errors like `undefined reference to typeinfo for [class name]`, please check the RTTI settings for both LLVM and OSL.
