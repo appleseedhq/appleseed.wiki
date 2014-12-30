@@ -30,7 +30,7 @@ OSL support in appleseed requires a custom build of LLVM and OSL with RTTI enabl
    make
    make install
    ```
-   passing `--enable-targets=x86_64` as one of the options will skip building all the other targets (assuming you use a 64-bit OS).
+   Passing `--enable-targets=x86_64` as one of the options will skip building all the other targets (assuming you use a 64-bit OS).
 
 3. Build OSL. To enable RTTI, pass `-DENABLERTTI=ON` to CMake.
 
