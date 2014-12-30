@@ -5,6 +5,6 @@ We have tried to be as detailed and as explicit as possible about what steps nee
 If something goes wrong or could use some adjustement, don't hesitate to contact us on the [appleseed-dev](https://groups.google.com/forum/#!forum/appleseed-dev) mailing list. All feedback is welcome.
 
 Please proceed to the instructions corresponding to your platform:
-* [[Building appleseed on Windows (New)]]
-* [[Building appleseed on Linux (New)]]
-* [[Building appleseed on OS X (New)]]
+* [[Building appleseed on Windows]]
+* [[Building appleseed on Linux]]
+* [[Building appleseed on OS X]]
