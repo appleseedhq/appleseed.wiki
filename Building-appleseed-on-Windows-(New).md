@@ -34,7 +34,7 @@ Finally, you will need a lot of free disk space on your machine. Space requireme
   | Qt 4.8         | 4.1 GB                  |
   | appleseed-deps | 18.1 GB                 |
   | appleseed      | 10.9 GB                 |
-  | **Total **     | **36.5 GB**             |
+  | **Total**      | **36.5 GB**             |
 
 * If you choose to use a prebuilt appleseed-deps package:
 
@@ -44,7 +44,7 @@ Finally, you will need a lot of free disk space on your machine. Space requireme
   | Qt 4.8         | 4.1 GB                  |
   | appleseed-deps | 4.5 GB                  |
   | appleseed      | 10.9 GB                 |
-  | **Total **     | **22.9 GB**             |
+  | **Total**      | **22.9 GB**             |
 
 (*) Total maximum disk space, including source code, Git repository when applicable, intermediate build files and binaries for all build configurations.
 
