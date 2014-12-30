@@ -3,8 +3,6 @@
 * [[Installation and Quick Start Guide]]
 * [[Quick Render Layer Assignment Rules Tutorial]]
 * [[Log Format]]
-* [[Disney BRDF]]
-* [[Disney Material]]
 * [[OSL Support Status]]
 
 ##### Tools
