@@ -65,7 +65,7 @@ Finally, you will need a lot of free disk space on your machine. Space requireme
 
 4. Wait a couple hours. You're done.
 
-### Alternative 2: Downloading Prebuilt Third-Party Libraries
+### Alternative 2: Using Prebuilt Third-Party Libraries
 
 1. Download the latest version of the prebuilt third-party libraries package from the [Releases](https://github.com/appleseedhq/appleseed-deps/releases) page.
 
