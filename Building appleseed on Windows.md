@@ -48,7 +48,7 @@ Finally, you will need a lot of free disk space on your machine. Space requireme
 
 (*) Total maximum disk space, including source code, Git repository when applicable, intermediate build files and binaries for all build configurations.
 
-### Alternative 1: Building Third-Party Libraries From Source
+### Alternative 1: Building Third-Party Libraries
 
 1. Clone this repository on your machine:
    ```
