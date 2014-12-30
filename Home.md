@@ -2,7 +2,6 @@
 
 * [[Installation and Quick Start Guide]]
 * [[Quick Render Layer Assignment Rules Tutorial]]
-* [[Log Format]]
 * [[OSL Support Status]]
 
 ##### Tools
@@ -21,6 +20,7 @@
 * [[Project File Format]]
 * [[Built-in Entities]]
 * [[Configurations]]
+* [[Log Format]]
 
 ### Google Summer of Code 2014
 
