@@ -4,10 +4,45 @@ The inspiration for this patch comes directly from [this Boost ticket](https://s
 
 You will need to edit two files:
 
-`libs\filesystem\src\windows_file_codecvt.hpp`
+##### `libs\filesystem\src\windows_file_codecvt.hpp`
 
-[![Patching windows_file_codecvt.hpp file from Boost 1.55](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/images/patching-boost/patching-boost-2.png)](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/images/patching-boost/patching-boost-2.png)
+```diff
+--- windows_file_codecvt.hpp.original	Fri Jan  2 13:03:40 2015
++++ windows_file_codecvt.hpp	Tue Dec 30 19:14:19 2014
+@@ -26,8 +26,8 @@
+     : public std::codecvt< wchar_t, char, std::mbstate_t >  
+   {
+   public:
+-    explicit windows_file_codecvt()
+-        : std::codecvt<wchar_t, char, std::mbstate_t>() {}
++    explicit windows_file_codecvt(size_t refs = 0)
++        : std::codecvt<wchar_t, char, std::mbstate_t>(refs) {}
+   protected:
+ 
+     virtual bool do_always_noconv() const throw() { return false; }
+```
 
-`libs\filesystem\src\path.cpp`
+##### `libs\filesystem\src\path.cpp`
 
-[![Patching path.cpp file from Boost 1.55](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/images/patching-boost/patching-boost-1.png)](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/images/patching-boost/patching-boost-1.png)
+```diff
+--- path.cpp.original	Fri Jan  2 13:12:39 2015
++++ path.cpp	Wed Dec 31 09:21:10 2014
+@@ -801,7 +801,7 @@
+   inline std::locale default_locale()
+   {
+     std::locale global_loc = std::locale();
+-    std::locale loc(global_loc, new windows_file_codecvt);
++    std::locale loc(global_loc, new windows_file_codecvt(1));
+     return loc;
+   }
+ 
+@@ -822,7 +822,7 @@
+ 
+ #elif defined(BOOST_WINDOWS_API) && !defined(BOOST_FILESYSTEM_STATIC_LINK)
+ 
+-  std::locale path_locale(std::locale(), new windows_file_codecvt); 
++  std::locale path_locale(std::locale(), new windows_file_codecvt(1)); 
+ 
+   const std::codecvt<wchar_t, char, std::mbstate_t>*
+     codecvt_facet_ptr(&std::use_facet<std::codecvt<wchar_t, char, std::mbstate_t> >
+```
