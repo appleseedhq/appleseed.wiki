@@ -6,8 +6,8 @@ You will need to edit two files:
 
 `libs\filesystem\src\windows_file_codecvt.hpp`:
 
-![Patching windows_file_codecvt.hpp file from Boost 1.55](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/images/patching-boost/patching-boost-2.png)
+[![Patching windows_file_codecvt.hpp file from Boost 1.55](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/images/patching-boost/patching-boost-2.png)](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/images/patching-boost/patching-boost-2.png)
 
 `libs\filesystem\src\path.cpp`:
 
-![Patching path.cpp file from Boost 1.55](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/images/patching-boost/patching-boost-1.png)
+[![Patching path.cpp file from Boost 1.55](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/images/patching-boost/patching-boost-1.png)](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/images/patching-boost/patching-boost-1.png)
