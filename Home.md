@@ -13,6 +13,7 @@
 * **[[Building appleseed]]**
 * [[Browsing appleseed Source Code]]
 * [[Coding Philosophy and Guidelines]]
+* [[Copyright Notices]]
 
 ### Reference Documentation
 
