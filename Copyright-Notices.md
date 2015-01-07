@@ -4,7 +4,7 @@ The general rule is as follow: **every source file and textual data file that we
 
     // Copyright (c) 2010-YYYY <Author>, The appleseedhq Organization
 
-There are two copyright holders here, `<Author>` and `The appleseedhq Organization`: the comma between `<Author>` and `The appleseedhq Organization` is a "and", not a "from".
+There are two copyright holders here, `<Author>` and `The appleseedhq Organization`. The comma between `<Author>` and `The appleseedhq Organization` is a "and", not a "from".
 
 Now, there is a special case to this rule for pre-2014 files: the organization switched from "Jupiter Jazz Limited" to "The appleseedhq Organization" in January 2014. Pre-2014 files must retain the original copyright notice and add the new one, so those files end up with two successive notices:
 
