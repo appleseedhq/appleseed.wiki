@@ -161,12 +161,12 @@ This would be a natural cutting point for this project. Possible extensions incl
 * develop test scenes designed to check correctness and track performance;
 * compare performances with [Arnold](https://www.solidangle.com/arnold/).
 
-The corresponding [issue](https://github.com/appleseedhq/appleseed/issues/221) has additional details.
-
 Interesting Links:
 
 * https://support.solidangle.com/display/AFMUG/Curves
 * http://wscg.zcu.cz/wscg2002/Papers_2002/A83.pdf
+
+The corresponding [issue](https://github.com/appleseedhq/appleseed/issues/221) has additional details.
 
 * **Required Skills**: advanced C++, Rendering, Maths
 * **Primary Mentor**: Franz
