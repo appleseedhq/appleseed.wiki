@@ -163,7 +163,10 @@ This would be a natural cutting point for this project. Possible extensions incl
 
 The corresponding [issue](https://github.com/appleseedhq/appleseed/issues/221) has additional details.
 
-Interesting Link: https://support.solidangle.com/display/AFMUG/Render+Curves
+Interesting Links:
+
+* https://support.solidangle.com/display/AFMUG/Curves
+* http://wscg.zcu.cz/wscg2002/Papers_2002/A83.pdf
 
 * **Required Skills**: advanced C++, Rendering, Maths
 * **Primary Mentor**: Franz
