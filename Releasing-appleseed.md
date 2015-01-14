@@ -46,13 +46,6 @@ On each supported platform:
 3. Update the [download page](http://appleseedhq.net/download.html) on appleseedhq.net.
 4. Update the download links on the [front page](http://appleseedhq.net/) of appleseedhq.net.
 
-### Windows Devkits
-
-1. Make sure both the Debug and Ship configurations of appleseed were freshly built.
-2. In `sandbox\extras\devkit`, run `recreate-and-package-vs110.bat` to build a new devkit package.
-3. Rename the devkit package to match the name of the appleseed package.
-4. Upload the devkit package to the corresponding GitHub release.
-
 ### Announcing
 
 1. Announce the release in a new post on appleseedhq.net.
