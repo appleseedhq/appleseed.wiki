@@ -10,6 +10,7 @@ The entire process usually takes between two and three hours.
 
 ### Tagging
 
+Make sure that the version variables in the top level CMakeLists.txt are correct.
 In the Git repository, tag the last revision that is part of the release and push the tag to GitHub. Make sure to follow the naming convention used for the previous tags.
 
 ### Building
