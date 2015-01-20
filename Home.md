@@ -1,8 +1,3 @@
-### User Documentation
-
-* [[Quick Render Layer Assignment Rules Tutorial]]
-* [[OSL Support Status]]
-
 ### Contributor Documentation
 
 * **[[Building appleseed]]**
