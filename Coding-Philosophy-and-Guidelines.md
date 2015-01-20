@@ -82,9 +82,9 @@ Use `const` copiously. Everything that can be `const` should be `const`, includi
 
 #### `override` keyword
 
-Just like `const`, use `OVERRIDE` (our portable version of C++11's [`override`](http://en.wikipedia.org/wiki/C%2B%2B11#Explicit_overrides_and_final)) every time it makes sense.
+Just like `const`, use `APPLESEED_OVERRIDE` (our portable version of C++11's [`override`](http://en.wikipedia.org/wiki/C%2B%2B11#Explicit_overrides_and_final)) every time it makes sense.
 
-You will need to include `foundation/platform/compiler.h` to make sure `OVERRIDE` is properly defined on all platforms.
+You will need to include `foundation/platform/compiler.h` to make sure `APPLESEED_OVERRIDE` is properly defined on all platforms.
 
 #### Comments
 
