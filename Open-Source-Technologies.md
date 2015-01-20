@@ -1,5 +1,3 @@
-## Open Source Technologies
-
 appleseed is built using a number of well established, open source libraries:
 
 - [Alembic](http://alembic.io/)
