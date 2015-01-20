@@ -7,10 +7,10 @@ The entire process usually takes between two and three hours.
 * **Make sure that QMC sampling is disabled.**
 * **Make sure that SSE instruction sets are enabled.**
 * **Make sure all local changes are committed and pushed to GitHub.**
+* **Make sure that the version variables in the top level CMakeLists.txt are correct.**
 
 ### Tagging
 
-Make sure that the version variables in the top level CMakeLists.txt are correct.
 In the Git repository, tag the last revision that is part of the release and push the tag to GitHub. Make sure to follow the naming convention used for the previous tags.
 
 ### Building
