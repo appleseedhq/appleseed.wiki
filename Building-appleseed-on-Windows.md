@@ -24,6 +24,20 @@ The following libraries are also required:
 
 **Important:** you may need to [patch Boost](https://github.com/appleseedhq/appleseed/wiki/Patching-Boost-1.55-on-Windows) to work around a bug in Visual Studio's runtime library that will cause debug builds of appleseed to crash on exit.
 
+For full instructions on how to build Boost and Qt, please refer to the library's respective documentation. In a nutshell:
+
+- To build Boost, open a Visual Studio **x64 Native Tools** Command Prompt and type:
+  ```
+  bootstrap.bat
+  b2 address-model=64 toolset=msvc-11.0
+  ```
+
+- To build Qt, open a Visual Studio **x64 Native Tools** Command Prompt and type:
+  ```
+  configure -platform win32-msvc2012 -opensource
+  nmake
+  ```
+
 #### Disk Space
 
 Finally, you will need a lot of free disk space on your machine. Space requirements are as follow:
