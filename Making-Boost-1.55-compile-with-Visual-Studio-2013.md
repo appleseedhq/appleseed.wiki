@@ -1,4 +1,6 @@
-Apply the following patch to allow compiling Boost 1.55 with Visual Studio 2013:
+This patch was inspired by [this answer on Stack Overflow](http://stackoverflow.com/a/20815896/393756).
+
+Here is the patch, to apply with `patch -p0 < thispatch`:
 
 ```diff
 --- boost/archive/iterators/transform_width.hpp
