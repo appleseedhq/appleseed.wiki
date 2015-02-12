@@ -2,13 +2,11 @@ The runtime library of Visual Studio 2013 and earlier [has a bug](https://connec
 
 The inspiration for this patch comes directly from [this Boost ticket](https://svn.boost.org/trac/boost/ticket/7211).
 
-You will need to edit two files:
-
-##### `libs\filesystem\src\windows_file_codecvt.hpp`
+Apply the following patch:
 
 ```diff
---- windows_file_codecvt.hpp.original	Fri Jan  2 13:03:40 2015
-+++ windows_file_codecvt.hpp	Tue Dec 30 19:14:19 2014
+--- libs/filesystem/src/windows_file_codecvt.hpp
++++ libs/filesystem/src/windows_file_codecvt.hpp
 @@ -26,8 +26,8 @@
      : public std::codecvt< wchar_t, char, std::mbstate_t >  
    {
@@ -18,15 +16,10 @@ You will need to edit two files:
 +    explicit windows_file_codecvt(size_t refs = 0)
 +        : std::codecvt<wchar_t, char, std::mbstate_t>(refs) {}
    protected:
- 
+
      virtual bool do_always_noconv() const throw() { return false; }
-```
-
-##### `libs\filesystem\src\path.cpp`
-
-```diff
---- path.cpp.original	Fri Jan  2 13:12:39 2015
-+++ path.cpp	Wed Dec 31 09:21:10 2014
+--- libs/filesystem/src/path.cpp
++++ libs/filesystem/src/path.cpp
 @@ -801,7 +801,7 @@
    inline std::locale default_locale()
    {
@@ -35,14 +28,14 @@ You will need to edit two files:
 +    std::locale loc(global_loc, new windows_file_codecvt(1));
      return loc;
    }
- 
+
 @@ -822,7 +822,7 @@
- 
+
  #elif defined(BOOST_WINDOWS_API) && !defined(BOOST_FILESYSTEM_STATIC_LINK)
- 
+
 -  std::locale path_locale(std::locale(), new windows_file_codecvt); 
 +  std::locale path_locale(std::locale(), new windows_file_codecvt(1)); 
- 
+
    const std::codecvt<wchar_t, char, std::mbstate_t>*
      codecvt_facet_ptr(&std::use_facet<std::codecvt<wchar_t, char, std::mbstate_t> >
 ```
