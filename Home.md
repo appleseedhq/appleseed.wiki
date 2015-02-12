@@ -15,6 +15,7 @@
 
 ### Google Summer of Code 2015
 
+* [[List of Project Ideas for GSoC 2015]]
 * [[How to Apply]]
 
 ### Google Summer of Code 2014
