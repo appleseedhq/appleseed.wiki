@@ -13,6 +13,10 @@
 * [[Renderer Components]]
 * [[Log Format]]
 
+### Google Summer of Code 2015
+
+* [[How to Apply]]
+
 ### Google Summer of Code 2014
 
 * [[List of Project Ideas]]
