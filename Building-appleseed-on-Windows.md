@@ -22,7 +22,7 @@ The following libraries are also required:
 
 * [Qt](http://qt-project.org/) 4.8.x. We do not support Qt 5.x at this time. You can download the latest Qt 4.8.x from the [Qt Downloads archive](http://download.qt.io/archive/qt/4.8/).
 
-If you are planning to compile Boost 1.55 with Visual Studio 2013, you will first need to fix a few known compilation errors by following these instructions: [[Making Boost 1.55 compile with Visual Studio 2013]].
+If you are planning to compile Boost 1.55 with Visual Studio 2013, you will first need to fix compilation by following these instructions: [[Making Boost 1.55 compile with Visual Studio 2013]].
 
 **Important:** you may need to [patch Boost](https://github.com/appleseedhq/appleseed/wiki/Patching-Boost-1.55-on-Windows) to work around a bug in Visual Studio's runtime library that will cause debug builds of appleseed to crash on exit.
 
