@@ -8,7 +8,22 @@ This page lists a number of tasks we think would be appropriate as GSoC projects
 
 ### Moderate Difficulty
 
-#### Project 1: Design a procedural geometry API
+#### Project 1: Curves rendering improvements
+
+SIMD optimizations, binary file format, support for color and alpha attributes,
+API improvements, hair shading, ...
+
+This project will require to:
+
+* requirements here;
+
+
+* **Required Skills**: Python, C++, boost python, Qt
+* **Primary Mentor**:
+* **Secondary Mentor**:
+* **Feature Specialists**:
+
+#### Project 2: Design a procedural geometry API
 
 appleseed is currently lacking a way to generate geometry at render-time. This ability is central to many other features to come: particle rendering, support for custom mesh formats via plugins, etc. **This is one of the most highly anticipated feature.**
 
@@ -27,7 +42,7 @@ The biggest difficulty is probably to extend the assembly system to support proc
 * **Secondary Mentor**:
 * **Feature Specialists**:
 
-#### Project 2: Integrate a Python interpreter in appleseed.studio
+#### Project 3: Integrate a Python interpreter in appleseed.studio
 
 Description here...
 
@@ -44,5 +59,17 @@ This project will require to:
 ### Hard Difficulty
 
 ### Very Hard Difficulty
+
+#### Project 9: Implement the QBVH acceleration data structure
+
+Ray tracing is currently the bottleneck for the majority of the scenes. Better ray tracing acceleration structures have the potential to significantly speed up rendering.
+
+The QBVH acceleration data structure is a 4-ary Bounding Volume Hierarchy (BVH) designed for fast traversal using SIMD instructions. [This paper](ftp://134.169.37.4/pub/public/people/eisemann/Students/JakobGarbe/RayTracing/Dammertz08ShallowBVH.pdf) describes the data structure in details.
+
+We have an [issue](https://github.com/appleseedhq/appleseed/issues/220) to track this feature.
+
+* **Required Skills**: Advanced C++, SSE Instructions, Rendering, Ray Tracing
+* **Primary Mentor**:
+* **Secondary Mentor**:
 
 ### Other Ideas
