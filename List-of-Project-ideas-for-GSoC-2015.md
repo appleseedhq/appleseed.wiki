@@ -7,8 +7,9 @@ This page lists a number of tasks we think would be appropriate as GSoC projects
 
 ### Moderate Difficulty
 
-#### Project X: Curves rendering improvements
+#### Project X: Curve rendering improvements
 
+Continuation of last year's GSoC project.
 SIMD optimizations, binary file format, support for color and alpha attributes,
 API improvements, hair shading, ...
 
@@ -16,7 +17,7 @@ This project will require to:
 
 * requirements here...
 
-* **Required Skills**: Python, C++, boost python, Qt
+* **Required Skills**:
 * **Primary Mentor**:
 * **Secondary Mentor**:
 * **Feature Specialists**:
