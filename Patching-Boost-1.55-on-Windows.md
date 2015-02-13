@@ -2,7 +2,7 @@ The runtime library of Visual Studio 2013 and earlier [has a bug](https://connec
 
 The inspiration for this patch comes directly from [this Boost ticket](https://svn.boost.org/trac/boost/ticket/7211).
 
-Here is the patch, to apply with `patch -p0 < thispatch`:
+Apply the following patch with `patch -p0 < thispatch`:
 
 ```diff
 --- libs/filesystem/src/windows_file_codecvt.hpp
