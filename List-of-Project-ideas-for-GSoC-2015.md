@@ -43,11 +43,15 @@ The biggest difficulty is probably to extend the assembly system to support proc
 
 #### Project X: Integrate a Python interpreter in appleseed.studio
 
-Description here...
+Integrating a Python interpreter will allow users of appleseed.studio to use scripting to generate, inspect and edit scenes, write custom tools and customize the application for their specific needs.
+In addition it will allow future parts of appleseed.studio to be written in Python, speeding the development process and making it easier to contribute.
 
 This project will require to:
 
-* requirements here;
+* Integrate a Python interpreter in appleseed.studio
+* Import appleseed.python at application startup and write the code to make the currently open scene in appleseed.studio accessible from python
+* Add a basic script editor and console widgets to appleseed.studio using Qt
+* Limited customization of appleseed.studio in Python?, custom menu items?, ...
 
 * **Required Skills**: Python, C++, boost python, Qt
 * **Primary Mentor**:
