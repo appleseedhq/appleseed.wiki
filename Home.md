@@ -20,7 +20,7 @@
 
 ### Google Summer of Code 2014
 
-* [[List of Project Ideas]]
+* [[List of Project Ideas for GSoC 2014]]
 
 ### R&D and Design Documents
 
