@@ -4,7 +4,7 @@
 
 The following tools are required to build the third-party libraries and appleseed itself:
 
-* [Microsoft Visual Studio](http://www.visualstudio.com/) 2012 or later. The free Visual Studio Community 2013 is fully supported. It may or may not work with earlier versions or with the Express edition of Visual Studio. Unless stated explicitely, the instructions below assume Visual Studio 2012 (internally version 11.0): if you are using Visual Studio 2013 or later, you will need to adapt the instructions accordingly.
+* [Microsoft Visual Studio](http://www.visualstudio.com/) 2013 or later. The free Visual Studio Community 2013 is fully supported. It may or may not work with earlier versions or with the Express edition of Visual Studio. Unless stated explicitely, the instructions below assume Visual Studio 2013 (internally version 12.0): if you are using another version of Visual Studio, you will need to adapt the instructions accordingly.
 
 * [Git](http://git-scm.com/). Not only is Git required to retrieve the source code from GitHub, it is also invoked by appleseed's build system to generate a version string from the Git repository. On Windows, we recommend [Git Extensions](https://code.google.com/p/gitextensions/) or [SourceTree](http://www.sourcetreeapp.com/).
 
@@ -37,12 +37,12 @@ In a nutshell:
 - To build Boost, open a Visual Studio **x64 Native Tools** Command Prompt and type:
   ```
   bootstrap.bat
-  b2 address-model=64 toolset=msvc-11.0
+  b2 address-model=64 toolset=msvc-12.0
   ```
 
 - To build Qt, open a Visual Studio **x64 Native Tools** Command Prompt and type:
   ```
-  configure -platform win32-msvc2012 -opensource
+  configure -platform win32-msvc2013 -opensource
   nmake
   ```
 
@@ -84,10 +84,10 @@ Finally, you will need a lot of free disk space on your machine. Space requireme
 
 3. Type:
    ```
-   BuildAll.bat "Visual Studio 11 Win64" C:\path\to\boost
+   BuildAll.bat "Visual Studio 12 Win64" C:\path\to\boost C:\path\to\qt\bin\qmake.exe C:\path\to\python\include C:\path\to\python.lib
    ```
 
-4. Wait a couple hours. You're done.
+4. Wait for a while. You're done.
 
 ### Alternative 2: Using Prebuilt Third-Party Libraries
 
@@ -113,11 +113,11 @@ Finally, you will need a lot of free disk space on your machine. Space requireme
 
 4. Type:
    ```
-   cmake -G "Visual Studio 11 Win64"
+   cmake -G "Visual Studio 12 Win64"
           -DWITH_OSL=ON
           -DWITH_DISNEY_MATERIAL=ON
           -DBOOST_ROOT=C:\path\to\boost
-          -DQT_QMAKE_EXECUTABLE=C:\path\to\qmake.exe
+          -DQT_QMAKE_EXECUTABLE=C:\path\to\qt\bin\qmake.exe
           -DAPPLESEED_DEPS_STAGE_DIR=C:\path\to\appleseed-deps\stage
           ..
    ```
