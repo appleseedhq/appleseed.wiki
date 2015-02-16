@@ -144,8 +144,10 @@ In order to run the various appleseed tools from within the Visual Studio soluti
    
    [![Configuring the Visual Studio solution](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/vs-solution-configuration.png)](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/vs-solution-configuration.png)
 
-5. Click OK to close the *Property Pages* window.
+5. You may also want to set *Environment* to `PATH=<path-to-qt-lib-directory>` in order for the Qt DLLs to be found when starting appleseed.studio from Visual Studio.
 
-6. Right-click on the `appleseed.studio` project in the Solution Explorer and select *Set as StartUp Project*.
+6. Click OK to close the *Property Pages* window.
 
-7. Press F5 to start appleseed.studio.
+7. Right-click on the `appleseed.studio` project in the Solution Explorer and select *Set as StartUp Project*.
+
+8. Press F5 to start appleseed.studio.
