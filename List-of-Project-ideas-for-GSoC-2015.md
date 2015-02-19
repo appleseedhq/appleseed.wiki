@@ -6,7 +6,7 @@ This page lists a number of tasks we think would be appropriate as GSoC projects
 
 ### Moderate Difficulty
 
-#### Project 1: Curve rendering improvements
+#### Project 1: Improve curve rendering
 
 Continuation of last year's GSoC project.
 SIMD optimizations, binary file format, support for color and alpha attributes,
@@ -60,9 +60,11 @@ This project will require to:
 
 ### Hard Difficulty
 
-#### Project 4: Subdivision surfaces (using OpenSubdiv) + Displacement
+#### Project 4: Add support for subdivision surfaces
 
-#### Project 5: Subsurface scattering
+Using Pixar's OpenSubdiv. Optionally add support for displacement as well?
+
+#### Project 5: Add support for subsurface scattering
 
 ### Very Hard Difficulty
 
