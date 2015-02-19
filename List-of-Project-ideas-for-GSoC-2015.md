@@ -4,7 +4,24 @@ This page lists a number of tasks we think would be appropriate as GSoC projects
 
 ### Easy Difficulty
 
-#### Project 1: Add support for IES light profiles
+#### Project 1: Implement several small features
+
+Many important features are by themselves too small to constitute a Google Summer of Code project, however a project could be made out of implementing many of these smaller features, with the additional bonus of increased variety and easier to track progress.
+
+Here are some tasks that would fit perfectly for this project:
+
+* Implement some missing features in our support for OpenShadingLanguage.
+
+Our issue tracker has a special **GSoC label** that makes it easy to find more small tasks suitable for this GSoC project:
+https://github.com/appleseedhq/appleseed/issues?labels=GSoC&state=open
+
+We chose tasks that are small in scope, relatively self-contained, yet interesting and of high value to users.
+
+* **Required Skills** (depending on features): C++, Qt, Rendering
+* **Primary Mentor**: Esteban
+* **Secondary Mentor**: Franz
+
+#### Project 2: Add support for IES light profiles
 
 IES light profiles describe the distribution of light in luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information about IES light profiles. The specification for IES light profiles can be found on [this page](http://www.ltblight.com/English.lproj/LTBLhelp/pages/iesformat.html). Many IES profiles can be downloaded from [this page](http://www.americanelectriclighting.com/Library/Photometry/default.asp).
 
@@ -25,7 +42,7 @@ There are no particular difficulties. The parsing code can be a bit hairy but th
 
 ### Moderate Difficulty
 
-#### Project 2: Improve curve rendering
+#### Project 3: Improve curve rendering
 
 Continuation of last year's GSoC project.
 While appleseed has support for rendering curves,
@@ -46,7 +63,7 @@ This project will require to:
 * **Secondary Mentor**: Esteban
 * **Feature Specialists**:
 
-#### Project 3: Design a procedural geometry API
+#### Project 4: Design a procedural geometry API
 
 appleseed is currently lacking a way to generate geometry at render-time. This ability is central to many other features to come: particle rendering, support for custom mesh formats via plugins, etc. **This is one of the most highly anticipated feature.**
 
@@ -65,7 +82,19 @@ The biggest difficulty is probably to extend the assembly system to support proc
 * **Secondary Mentor**: Esteban
 * **Feature Specialists**:
 
-#### Project 4: Add support for OpenColorIO
+#### Project 5: Rendering distance fields.
+
+description
+
+This project will require to:
+
+* integrate the OpenColorIO library into appleseed;
+
+* **Required Skills**: C++
+* **Primary Mentor**: Esteban
+* **Secondary Mentor**: Franz
+
+#### Project 6: Add support for OpenColorIO
 
 [OpenColorIO](http://opensource.imageworks.com/?p=opencolorio) (OCIO) is an open source project from Sony Pictures Imageworks. Support for OCIO in appleseed.studio would allow the user to adjust gamma, exposure, and to transform colors of the rendered images using 3D LUT in real time.
 
@@ -83,7 +112,7 @@ More details can be found in this [issue](https://github.com/appleseedhq/applese
 * **Primary Mentor**: Esteban
 * **Secondary Mentor**: Franz
 
-#### Project 5: Integrate a Python interpreter in appleseed.studio
+#### Project 7: Integrate a Python interpreter in appleseed.studio
 
 Integrating a Python interpreter will allow users of appleseed.studio to use scripting to generate, inspect and edit scenes and to customize the application for their specific needs.
 
@@ -104,7 +133,7 @@ This project will require to:
 
 ### Hard Difficulty
 
-#### Project 6: Add support for catmull clark subdivision surfaces
+#### Project 8: Add support for catmull clark subdivision surfaces
 
 The goal of this problem is to add support for subdivision surfaces to appleseed using [Pixar's OpenSubdiv library](http://graphics.pixar.com/opensubdiv). Optionally add support for displacement as well?
 
@@ -123,7 +152,7 @@ This project will require to:
 
 ### Very Hard Difficulty
 
-#### Project 7: Implement the QBVH acceleration data structure
+#### Project 9: Implement the QBVH acceleration data structure
 
 Ray tracing is currently the bottleneck for the majority of the scenes. Better ray tracing acceleration structures have the potential to significantly speed up rendering.
 
