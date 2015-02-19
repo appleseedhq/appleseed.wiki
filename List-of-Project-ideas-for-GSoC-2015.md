@@ -95,9 +95,8 @@ This project will require to:
 <!-- Separate consecutive bullet lists -->
 
 * **Required Skills**: C++, Python, Boost.Python, Qt
-* **Primary Mentor**:
-* **Secondary Mentor**:
-* **Feature Specialists**:
+* **Primary Mentor**: Esteban
+* **Secondary Mentor**: Franz
 
 ### Hard Difficulty
 
