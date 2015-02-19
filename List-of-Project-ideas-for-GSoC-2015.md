@@ -28,12 +28,16 @@ There are no particular difficulties. The parsing code can be a bit hairy but th
 #### Project 2: Improve curve rendering
 
 Continuation of last year's GSoC project.
-SIMD optimizations, binary file format, support for color and alpha attributes,
-API improvements, hair shading...
+While appleseed has support for rendering curves,
+there are a few 
 
 This project will require to:
 
-* Requirements here...
+* add support for per vertex color and transparency attributes for curves;
+* improve the curves related API (should use splines instead of beziers);
+* implement an efficient binary file format to store curves based on the existing binarymesh format;
+* optimize the ray - curves intersection code using SIMD (SSE);
+* implement a hair shading model;
 
 <!-- Separate consecutive bullet lists -->
 
@@ -81,7 +85,7 @@ More details can be found in this [issue](https://github.com/appleseedhq/applese
 
 #### Project 5: Integrate a Python interpreter in appleseed.studio
 
-Integrating a Python interpreter will allow users of appleseed.studio to use scripting to generate, inspect and edit scenes, write custom tools and customize the application for their specific needs.
+Integrating a Python interpreter will allow users of appleseed.studio to use scripting to generate, inspect and edit scenes and to customize the application for their specific needs.
 
 In addition it will allow future parts of appleseed.studio to be written in Python, speeding up the development process and making it easier to contribute.
 
@@ -100,23 +104,26 @@ This project will require to:
 
 ### Hard Difficulty
 
-#### Project 6: Add support for subdivision surfaces
+#### Project 6: Add support for catmull clark subdivision surfaces
 
 The goal of this problem is to add support for subdivision surfaces to appleseed using [Pixar's OpenSubdiv library](http://graphics.pixar.com/opensubdiv). Optionally add support for displacement as well?
+
+This project will require to:
+
+* integrate the OpenSubdiv library into appleseed;
+* use OpenSubdiv to convert the subdivision surface to a collection of patches;
+* write code to intersect rays with bilinear, triangular and bicubic patches;
+* optionally, add support for displacement mapping.
+
+<!-- Separate consecutive bullet lists -->
 
 * **Required Skills**: C++, Rendering, Ray Tracing
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
 
-#### Project 7: Add support for subsurface scattering
-
-* **Required Skills**: C++, Rendering, Ray Tracing
-* **Primary Mentor**: Esteban
-* **Secondary Mentor**: Franz
-
 ### Very Hard Difficulty
 
-#### Project 8: Implement the QBVH acceleration data structure
+#### Project 7: Implement the QBVH acceleration data structure
 
 Ray tracing is currently the bottleneck for the majority of the scenes. Better ray tracing acceleration structures have the potential to significantly speed up rendering.
 
