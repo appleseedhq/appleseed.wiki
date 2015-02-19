@@ -1,4 +1,3 @@
-
 This page lists a number of tasks we think would be appropriate as GSoC projects; however, feel free to come up with your own project if there's something that you would really like to work on but that isn't listed here.
 
 ## Core appleseed Development Projects
@@ -11,7 +10,7 @@ This page lists a number of tasks we think would be appropriate as GSoC projects
 
 Continuation of last year's GSoC project.
 SIMD optimizations, binary file format, support for color and alpha attributes,
-API improvements, hair shading, ...
+API improvements, hair shading...
 
 This project will require to:
 
@@ -44,14 +43,15 @@ The biggest difficulty is probably to extend the assembly system to support proc
 #### Project X: Integrate a Python interpreter in appleseed.studio
 
 Integrating a Python interpreter will allow users of appleseed.studio to use scripting to generate, inspect and edit scenes, write custom tools and customize the application for their specific needs.
-In addition it will allow future parts of appleseed.studio to be written in Python, speeding the development process and making it easier to contribute.
+
+In addition it will allow future parts of appleseed.studio to be written in Python, speeding up the development process and making it easier to contribute.
 
 This project will require to:
 
 * Integrate a Python interpreter in appleseed.studio
-* Import appleseed.python at application startup and write the code to make the currently open scene in appleseed.studio accessible from python
+* Import appleseed.python at application startup and write the code to make the currently open scene in appleseed.studio accessible from Python
 * Add a basic script editor and console widgets to appleseed.studio using Qt
-* Limited customization of appleseed.studio in Python?, custom menu items?, ...
+* Limited customization of appleseed.studio in Python?, custom menu items? ...
 
 * **Required Skills**: Python, C++, boost python, Qt
 * **Primary Mentor**:
