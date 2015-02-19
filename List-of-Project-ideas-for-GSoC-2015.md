@@ -37,7 +37,7 @@ This project will require to:
 
 <!-- Separate consecutive bullet lists -->
 
-* **Required Skills**:
+* **Required Skills**: C++, Rendering
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
 * **Feature Specialists**:
