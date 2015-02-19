@@ -42,7 +42,7 @@ About coding:
 * Did you ever have your code reviewed by a peer?
 * Did you ever do a review of someone else's code?
 
-If you are interested in one of the project from our [[List of Project Ideas]]:
+If you are interested in one of the project from our [[List of Project ideas for GSoC 2015]]:
 * Why did you pick this project in particular?
 * Do you understand everything in the description of the project?
 * Do you feel that the scope and difficulty of the project match your skills?
