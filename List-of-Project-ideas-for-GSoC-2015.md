@@ -117,8 +117,8 @@ The QBVH acceleration data structure is a 4-ary Bounding Volume Hierarchy (BVH) 
 We have an [issue](https://github.com/appleseedhq/appleseed/issues/220) to track this feature.
 
 * **Required Skills**: Advanced C++, SSE Instructions, Rendering, Ray Tracing
-* **Primary Mentor**:
-* **Secondary Mentor**:
+* **Primary Mentor**: Franz
+* **Secondary Mentor**: Esteban
 
 ### Other Ideas
 
