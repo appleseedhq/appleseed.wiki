@@ -57,8 +57,8 @@ This project will require to:
 The biggest difficulty is probably to extend the assembly system to support procedural-defined assemblies; however this need was anticipated from the start and the current design should support these changes without pain.
 
 * **Required Skills**: C++, API Design, Rendering
-* **Primary Mentor**:
-* **Secondary Mentor**:
+* **Primary Mentor**: Franz
+* **Secondary Mentor**: Esteban
 * **Feature Specialists**:
 
 #### Project 4: Add support for OpenColorIO
@@ -104,7 +104,13 @@ This project will require to:
 
 Using Pixar's OpenSubdiv. Optionally add support for displacement as well?
 
+* **Primary Mentor**: Franz
+* **Secondary Mentor**: Esteban
+
 #### Project 7: Add support for subsurface scattering
+
+* **Primary Mentor**: Esteban
+* **Secondary Mentor**: Franz
 
 ### Very Hard Difficulty
 
