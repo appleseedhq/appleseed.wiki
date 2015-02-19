@@ -19,8 +19,8 @@ This project will require to:
 <!-- Separate consecutive bullet lists -->
 
 * **Required Skills**:
-* **Primary Mentor**:
-* **Secondary Mentor**:
+* **Primary Mentor**: Franz
+* **Secondary Mentor**: Esteban
 * **Feature Specialists**:
 
 #### Project 2: Design a procedural geometry API
