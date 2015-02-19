@@ -134,4 +134,5 @@ We have many other project ideas that aren't detailed yet. If you are interested
 
 * Importer for Arnold scene files (.ass files)
 * Implement shutter efficiency / "shutter shapes"
-* Support for particle rendering
+* Implement particle rendering
+* Add more camera options (orthographic camera, screen windows, tilt shift, distortion...)
