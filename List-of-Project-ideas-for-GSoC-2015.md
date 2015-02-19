@@ -4,9 +4,28 @@ This page lists a number of tasks we think would be appropriate as GSoC projects
 
 ### Easy Difficulty
 
+#### Project 1: Add support for IES light profiles
+
+IES light profiles describe the distribution of light in luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information about IES light profiles. The specification for IES light profiles can be found on [this page](http://www.ltblight.com/English.lproj/LTBLhelp/pages/iesformat.html). Many IES profiles can be downloaded from [this page](http://www.americanelectriclighting.com/Library/Photometry/default.asp).
+
+This project will require to:
+
+* learn about IES profiles and understand the concepts involved;
+* determine what subset of the IES-NA specification needs to be supported;
+* investigate whether some libraries exist to parse IES files;
+* if no suitable library can be found, implement our own parsing code (IES profiles are text files with a *mostly* parsable structure);
+* add a new light type that implements sampling of IES profiles;
+* and create a few test scenes demonstrating the results.
+
+There are no particular difficulties. The parsing code can be a bit hairy but there are many open source implementations that can be leveraged or peeked at in case of ambiguity. The sampling code is probably the most interesting part but it shouldn't be difficult.
+
+* **Required Skills**: C++, Rendering
+* **Primary Mentor**: Franz
+* **Secondary Mentor**: Esteban
+
 ### Moderate Difficulty
 
-#### Project 1: Improve curve rendering
+#### Project 2: Improve curve rendering
 
 Continuation of last year's GSoC project.
 SIMD optimizations, binary file format, support for color and alpha attributes,
@@ -23,7 +42,7 @@ This project will require to:
 * **Secondary Mentor**: Esteban
 * **Feature Specialists**:
 
-#### Project 2: Design a procedural geometry API
+#### Project 3: Design a procedural geometry API
 
 appleseed is currently lacking a way to generate geometry at render-time. This ability is central to many other features to come: particle rendering, support for custom mesh formats via plugins, etc. **This is one of the most highly anticipated feature.**
 
@@ -42,7 +61,7 @@ The biggest difficulty is probably to extend the assembly system to support proc
 * **Secondary Mentor**:
 * **Feature Specialists**:
 
-#### Project 3: Add support for OpenColorIO
+#### Project 4: Add support for OpenColorIO
 
 [OpenColorIO](http://opensource.imageworks.com/?p=opencolorio) (OCIO) is an open source project from Sony Pictures Imageworks. Support for OCIO in appleseed.studio would allow the user to adjust gamma, exposure, and to transform colors of the rendered images using 3D LUT in real time.
 
@@ -59,25 +78,6 @@ More details can be found in this [issue](https://github.com/appleseedhq/applese
 * **Required Skills**: C++, Qt, OpenGL
 * **Primary Mentor**: Esteban
 * **Secondary Mentor**: Franz
-
-#### Project 4: Add support for IES light profiles
-
-IES light profiles describe the distribution of light in luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information about IES light profiles. The specification for IES light profiles can be found on [this page](http://www.ltblight.com/English.lproj/LTBLhelp/pages/iesformat.html). Many IES profiles can be downloaded from [this page](http://www.americanelectriclighting.com/Library/Photometry/default.asp).
-
-This project will require to:
-
-* learn about IES profiles and understand the concepts involved;
-* determine what subset of the IES-NA specification needs to be supported;
-* investigate whether some libraries exist to parse IES files;
-* if no suitable library can be found, implement our own parsing code (IES profiles are text files with a *mostly* parsable structure);
-* add a new light type that implements sampling of IES profiles;
-* and create a few test scenes demonstrating the results.
-
-There are no particular difficulties. The parsing code can be a bit hairy but there are many open source implementations that can be leveraged or peeked at in case of ambiguity. The sampling code is probably the most interesting part but it shouldn't be difficult.
-
-* **Required Skills**: C++, Rendering
-* **Primary Mentor**: Franz
-* **Secondary Mentor**: Esteban
 
 #### Project 5: Integrate a Python interpreter in appleseed.studio
 
