@@ -104,11 +104,13 @@ This project will require to:
 
 Using Pixar's OpenSubdiv. Optionally add support for displacement as well?
 
+* **Required Skills**: C++, Rendering, Ray Tracing
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
 
 #### Project 7: Add support for subsurface scattering
 
+* **Required Skills**: C++, Rendering, Ray Tracing
 * **Primary Mentor**: Esteban
 * **Secondary Mentor**: Franz
 
