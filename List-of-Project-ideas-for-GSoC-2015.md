@@ -87,10 +87,10 @@ In addition it will allow future parts of appleseed.studio to be written in Pyth
 
 This project will require to:
 
-* Integrate a Python interpreter in appleseed.studio
-* Import appleseed.python at application startup and write the code to make the currently open scene in appleseed.studio accessible from Python
-* Add a basic script editor and console widgets to appleseed.studio using Qt
-* Limited customization of appleseed.studio in Python?, custom menu items? ...
+* integrate a Python interpreter in appleseed.studio;
+* import appleseed.python at application startup and write the code to make the currently open scene in appleseed.studio accessible from Python;
+* add a basic script editor and console widget to appleseed.studio using Qt;
+* allow limited customization of appleseed.studio (such as custom menu items) in Python.
 
 <!-- Separate consecutive bullet lists -->
 
