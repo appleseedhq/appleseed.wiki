@@ -14,7 +14,9 @@ API improvements, hair shading...
 
 This project will require to:
 
-* requirements here...
+* Requirements here...
+
+<!-- Separate consecutive bullet lists -->
 
 * **Required Skills**:
 * **Primary Mentor**:
@@ -90,7 +92,9 @@ This project will require to:
 * Add a basic script editor and console widgets to appleseed.studio using Qt
 * Limited customization of appleseed.studio in Python?, custom menu items? ...
 
-* **Required Skills**: Python, C++, boost python, Qt
+<!-- Separate consecutive bullet lists -->
+
+* **Required Skills**: C++, Python, Boost.Python, Qt
 * **Primary Mentor**:
 * **Secondary Mentor**:
 * **Feature Specialists**:
