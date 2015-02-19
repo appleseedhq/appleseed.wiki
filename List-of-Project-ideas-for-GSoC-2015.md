@@ -102,7 +102,7 @@ This project will require to:
 
 #### Project 6: Add support for subdivision surfaces
 
-Using Pixar's OpenSubdiv. Optionally add support for displacement as well?
+The goal of this problem is to add support for subdivision surfaces to appleseed using [Pixar's OpenSubdiv library](http://graphics.pixar.com/opensubdiv). Optionally add support for displacement as well?
 
 * **Required Skills**: C++, Rendering, Ray Tracing
 * **Primary Mentor**: Franz
