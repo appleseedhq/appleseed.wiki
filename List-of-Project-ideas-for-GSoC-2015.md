@@ -6,7 +6,7 @@ This page lists a number of tasks we think would be appropriate as GSoC projects
 
 ### Moderate Difficulty
 
-#### Project X: Curve rendering improvements
+#### Project 1: Curve rendering improvements
 
 Continuation of last year's GSoC project.
 SIMD optimizations, binary file format, support for color and alpha attributes,
@@ -21,7 +21,7 @@ This project will require to:
 * **Secondary Mentor**:
 * **Feature Specialists**:
 
-#### Project X: Design a procedural geometry API
+#### Project 2: Design a procedural geometry API
 
 appleseed is currently lacking a way to generate geometry at render-time. This ability is central to many other features to come: particle rendering, support for custom mesh formats via plugins, etc. **This is one of the most highly anticipated feature.**
 
@@ -40,7 +40,7 @@ The biggest difficulty is probably to extend the assembly system to support proc
 * **Secondary Mentor**:
 * **Feature Specialists**:
 
-#### Project X: Integrate a Python interpreter in appleseed.studio
+#### Project 3: Integrate a Python interpreter in appleseed.studio
 
 Integrating a Python interpreter will allow users of appleseed.studio to use scripting to generate, inspect and edit scenes, write custom tools and customize the application for their specific needs.
 
@@ -60,13 +60,13 @@ This project will require to:
 
 ### Hard Difficulty
 
-#### Project X: Subdivision surfaces (using OpenSubdiv) + Displacement
+#### Project 4: Subdivision surfaces (using OpenSubdiv) + Displacement
 
-#### Project X: Subsurface scattering
+#### Project 5: Subsurface scattering
 
 ### Very Hard Difficulty
 
-#### Project X: Implement the QBVH acceleration data structure
+#### Project 6: Implement the QBVH acceleration data structure
 
 Ray tracing is currently the bottleneck for the majority of the scenes. Better ray tracing acceleration structures have the potential to significantly speed up rendering.
 
