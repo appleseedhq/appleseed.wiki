@@ -44,7 +44,6 @@ There are no particular difficulties. The parsing code can be a bit hairy but th
 
 #### Project 3: Improve curve rendering
 
-The curve rendering project was kicked off in last year's Google Summer of Code by Srinath Ravichandran. 
 During last year's Google Summer of Code, Srinath Ravichandran kicked off the curve rendering project by implementing storage and tessellation-free ray tracing of Bézier curves.
 
 This project is the continuation of last year's GSoC project. We propose to extend the curve rendering functionality of appleseed in several ways:
