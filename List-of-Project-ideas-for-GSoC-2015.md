@@ -10,14 +10,18 @@ Many important features are by themselves too small to constitute a Google Summe
 
 Here are some tasks that would fit perfectly for this project:
 
-* Implement some missing features in our support for OpenShadingLanguage.
+* Implement some missing features in our support for OpenShadingLanguage;
+* Do improvements to our camera classes;
+* Implement some simple shading models;
+* Help document appleseed python bindings.
+* Contribute to appleseed's OSL shaders library.
 
 Our issue tracker has a special **GSoC label** that makes it easy to find more small tasks suitable for this GSoC project:
 https://github.com/appleseedhq/appleseed/issues?labels=GSoC&state=open
 
 We chose tasks that are small in scope, relatively self-contained, yet interesting and of high value to users.
 
-* **Required Skills** (depending on features): C++, Qt, Rendering
+* **Required Skills** (depending on features): C++, Python, OSL, Rendering
 * **Primary Mentor**: Esteban
 * **Secondary Mentor**: Franz
 
@@ -51,6 +55,7 @@ there are a few
 This project will require to:
 
 * add support for per vertex color and transparency attributes for curves;
+* add support for motion blur;
 * improve the curves related API (should use splines instead of beziers);
 * implement an efficient binary file format to store curves based on the existing binarymesh format;
 * optimize the ray - curves intersection code using SIMD (SSE);
@@ -84,13 +89,23 @@ The biggest difficulty is probably to extend the assembly system to support proc
 
 #### Project 5: Rendering distance fields.
 
-description
+Fractals, implicit surfaces and many other interesting classes of objects can be 
+represented as distance fields.
+Extending appleseed to render distance fields would be a very interesting project 
+and a unique feature compared to other renderers.
+
+This series of blog posts explain well the basic ideas for this project:
+http://blog.hvidtfeldts.net/index.php/2011/06/distance-estimated-3d-fractals-part-i
 
 This project will require to:
 
-* integrate the OpenColorIO library into appleseed;
+* add a distance field primitive to appleseed;
+* add the ability to write distance fields as plugins and OSL shaders.
+* implement a ray marcher;
+* create some sample distance fields that can be used as a reference by users;
+* documentation;
 
-* **Required Skills**: C++
+* **Required Skills**: C++, API design.
 * **Primary Mentor**: Esteban
 * **Secondary Mentor**: Franz
 
