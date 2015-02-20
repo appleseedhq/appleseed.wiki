@@ -97,6 +97,8 @@ This project will require to:
 * create some sample distance fields that can be used as a reference by users;
 * write documentation.
 
+<!-- Separate consecutive bullet lists -->
+
 * **Required Skills**: C++, API design.
 * **Primary Mentor**: Esteban
 * **Secondary Mentor**: Franz
