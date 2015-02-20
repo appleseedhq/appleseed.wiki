@@ -64,7 +64,7 @@ This project is the continuation of last year's GSoC project. Here are some of t
 
 #### Project 4: Design a procedural geometry API
 
-appleseed is currently lacking a way to generate geometry at render-time. This ability is central to many other features to come: particle rendering, support for custom mesh formats via plugins, etc. **This is one of the most highly anticipated feature.**
+appleseed is currently lacking a way to generate geometry at render-time. This ability is central to many other features to come: particle rendering, support for custom mesh formats via plugins, etc. **This is one of the most highly anticipated features.**
 
 This project will require to:
 
