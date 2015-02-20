@@ -13,8 +13,8 @@ Here are some tasks that would fit perfectly for this project:
 * Implement some missing features in our support for OpenShadingLanguage;
 * Do improvements to our camera classes;
 * Implement some simple shading models;
-* Help document appleseed python bindings.
-* Contribute to appleseed's OSL shaders library.
+* Help document appleseed python bindings;
+* Contribute to appleseed's OSL shaders library;
 
 Our issue tracker has a special **GSoC label** that makes it easy to find more small tasks suitable for this GSoC project:
 https://github.com/appleseedhq/appleseed/issues?labels=GSoC&state=open
@@ -92,7 +92,7 @@ The biggest difficulty is probably to extend the assembly system to support proc
 Fractals, implicit surfaces and many other interesting classes of objects can be 
 represented as distance fields.
 Extending appleseed to render distance fields would be a very interesting project 
-and a unique feature compared to other renderers.
+and a unique feature compared to other open source and commercial renderers.
 
 This series of blog posts explain well the basic ideas for this project:
 http://blog.hvidtfeldts.net/index.php/2011/06/distance-estimated-3d-fractals-part-i
@@ -101,7 +101,7 @@ This project will require to:
 
 * add a distance field primitive to appleseed;
 * add the ability to write distance fields as plugins and OSL shaders.
-* implement a ray marcher;
+* implement a ray marcher inside appleseed;
 * create some sample distance fields that can be used as a reference by users;
 * documentation;
 
@@ -186,4 +186,3 @@ We have many other project ideas that aren't detailed yet. If you are interested
 * Importer for Arnold scene files (.ass files)
 * Implement shutter efficiency / "shutter shapes"
 * Implement particle rendering
-* Add more camera options (orthographic camera, screen windows, tilt shift, distortion...)
