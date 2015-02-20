@@ -48,7 +48,7 @@ During last year's Google Summer of Code, Srinath Ravichandran kicked off the cu
 
 This project is the continuation of last year's GSoC project. We propose to extend the curve rendering functionality of appleseed in several ways:
 
-* support definition of curves as B-splines (convert them to Bézier primitives at loading-time);
+* support B-splines (convert them to Bézier primitives at loading-time);
 * support per-vertex color and transparency attributes;
 * support curve motion blur;
 * implement an efficient binary file format to store curves, similarly to the existing BinaryMesh format;
