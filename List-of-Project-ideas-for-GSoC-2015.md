@@ -48,25 +48,24 @@ There are no particular difficulties. The parsing code can be a bit hairy but th
 
 #### Project 3: Improve curve rendering
 
-Continuation of last year's GSoC project.
-While appleseed has support for rendering curves,
-there are a few 
+The curve rendering project was kicked off in last year's Google Summer of Code by Srinath Ravichandran. 
+During last year's Google Summer of Code, Srinath Ravichandran kicked off the curve rendering project by implementing storage and tessellation-free ray tracing of Bézier curves.
 
-This project will require to:
+This project is the continuation of last year's GSoC project. We propose to extend the curve rendering functionality of appleseed in several ways:
 
-* add support for per vertex color and transparency attributes for curves;
-* add support for motion blur;
-* improve the curves related API (should use splines instead of beziers);
-* implement an efficient binary file format to store curves based on the existing binarymesh format;
-* optimize the ray - curves intersection code using SIMD (SSE);
-* implement a hair shading model.
+* support definition of curves as B-splines (convert them to Bézier primitives at loading-time);
+* support per-vertex color and transparency attributes;
+* support curve motion blur;
+* implement an efficient binary file format to store curves, similarly to the existing BinaryMesh format;
+* optimize curve ray tracing using SIMD (SSE);
+* implement a physically-based hair shading model.
 
 <!-- Separate consecutive bullet lists -->
 
-* **Required Skills**: C++, Rendering
+* **Required Skills**: C++, Rendering, Math
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
-* **Feature Specialists**:
+* **Feature Specialists**: TBD
 
 #### Project 4: Design a procedural geometry API
 
@@ -87,12 +86,10 @@ The biggest difficulty is probably to extend the assembly system to support proc
 * **Secondary Mentor**: Esteban
 * **Feature Specialists**:
 
-#### Project 5: Rendering distance fields.
+#### Project 5: Rendering distance fields
 
-Fractals, implicit surfaces and many other interesting classes of objects can be 
-represented as distance fields.
-Extending appleseed to render distance fields would be a very interesting project 
-and a unique feature compared to other open source and commercial renderers.
+Fractals, implicit surfaces and many other interesting classes of objects can be represented as distance fields.
+Extending appleseed to render distance fields would be a very interesting project and a unique feature compared to other open source and commercial renderers.
 
 This series of blog posts explain well the basic ideas for this project:
 http://blog.hvidtfeldts.net/index.php/2011/06/distance-estimated-3d-fractals-part-i
@@ -100,7 +97,7 @@ http://blog.hvidtfeldts.net/index.php/2011/06/distance-estimated-3d-fractals-par
 This project will require to:
 
 * add a distance field primitive to appleseed;
-* add the ability to write distance fields as plugins and OSL shaders.
+* add the ability to write distance fields as plugins and OSL shaders;
 * implement a ray marcher inside appleseed;
 * create some sample distance fields that can be used as a reference by users;
 * write documentation.
@@ -148,9 +145,9 @@ This project will require to:
 
 ### Hard Difficulty
 
-#### Project 8: Add support for catmull clark subdivision surfaces
+#### Project 8: Add support for Catmull-Clark subdivision surfaces
 
-The goal of this problem is to add support for subdivision surfaces to appleseed using [Pixar's OpenSubdiv library](http://graphics.pixar.com/opensubdiv). Optionally add support for displacement as well?
+The goal of this project is to add support for subdivision surfaces to appleseed using [Pixar's OpenSubdiv library](http://graphics.pixar.com/opensubdiv).
 
 This project will require to:
 
