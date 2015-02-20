@@ -6,20 +6,17 @@ This page lists a number of tasks we think would be appropriate as GSoC projects
 
 #### Project 1: Implement several small features
 
-Many important features are by themselves too small to constitute a Google Summer of Code project, however a project could be made out of implementing many of these smaller features, with the additional bonus of increased variety and easier to track progress.
+Many important features are by themselves too small to constitute a Google Summer of Code project, however a project could be made out of implementing many of these smaller features, with the additional bonus of increased variety and easier-to-track progress.
 
-Here are some tasks that would fit perfectly for this project:
+Here are some tasks that are sufficiently small in scope, self-contained and interesting to fit this project:
 
-* Implement some missing features in our support for OpenShadingLanguage;
-* Do improvements to our camera classes;
-* Implement some simple shading models;
-* Help document appleseed python bindings;
+* Implement some of the missing features in our support for OpenShadingLanguage;
+* Improve our camera models;
+* Add new shading models;
 * Contribute to appleseed's OSL shaders library.
 
-Our issue tracker has a special **GSoC label** that makes it easy to find more small tasks suitable for this GSoC project:
+Our issue tracker also has a **GSoC label** that makes it easy to find more small tasks suitable for this project:
 https://github.com/appleseedhq/appleseed/issues?labels=GSoC&state=open
-
-We chose tasks that are small in scope, relatively self-contained, yet interesting and of high value to users.
 
 * **Required Skills** (depending on features): C++, Python, OSL, Rendering
 * **Primary Mentor**: Esteban
