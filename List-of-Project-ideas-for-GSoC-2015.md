@@ -99,7 +99,7 @@ This project will require to:
 
 <!-- Separate consecutive bullet lists -->
 
-* **Required Skills**: C++, API design.
+* **Required Skills**: C++, Rendering, API design.
 * **Primary Mentor**: Esteban
 * **Secondary Mentor**: Franz
 
