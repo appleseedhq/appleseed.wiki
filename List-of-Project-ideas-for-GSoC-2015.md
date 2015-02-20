@@ -46,14 +46,14 @@ There are no particular difficulties. The parsing code can be a bit hairy but th
 
 During last year's Google Summer of Code, Srinath Ravichandran kicked off the curve rendering project by implementing storage and tessellation-free ray tracing of Bézier curves.
 
-This project is the continuation of last year's GSoC project. We propose to extend the curve rendering functionality of appleseed in several ways:
+This project is the continuation of last year's GSoC project. Here are some of the ways to extend the curve rendering functionality of appleseed:
 
-* support B-splines (convert them to Bézier primitives at loading-time);
-* support per-vertex color and transparency attributes;
-* support curve motion blur;
-* implement an efficient binary file format to store curves, similarly to the existing BinaryMesh format;
-* optimize curve ray tracing using SIMD (SSE);
-* implement a physically-based hair shading model.
+* Support B-splines (convert them to Bézier primitives at loading-time);
+* Support per-vertex color and transparency attributes;
+* Support curve motion blur;
+* Implement an efficient binary file format to store curves, similarly to the existing BinaryMesh format;
+* Optimize curve ray tracing using SIMD (SSE);
+* Implement a physically-based hair shading model.
 
 <!-- Separate consecutive bullet lists -->
 
