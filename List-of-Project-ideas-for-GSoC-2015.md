@@ -14,7 +14,7 @@ Here are some tasks that would fit perfectly for this project:
 * Do improvements to our camera classes;
 * Implement some simple shading models;
 * Help document appleseed python bindings;
-* Contribute to appleseed's OSL shaders library;
+* Contribute to appleseed's OSL shaders library.
 
 Our issue tracker has a special **GSoC label** that makes it easy to find more small tasks suitable for this GSoC project:
 https://github.com/appleseedhq/appleseed/issues?labels=GSoC&state=open
@@ -59,7 +59,7 @@ This project will require to:
 * improve the curves related API (should use splines instead of beziers);
 * implement an efficient binary file format to store curves based on the existing binarymesh format;
 * optimize the ray - curves intersection code using SIMD (SSE);
-* implement a hair shading model;
+* implement a hair shading model.
 
 <!-- Separate consecutive bullet lists -->
 
@@ -103,7 +103,7 @@ This project will require to:
 * add the ability to write distance fields as plugins and OSL shaders.
 * implement a ray marcher inside appleseed;
 * create some sample distance fields that can be used as a reference by users;
-* documentation;
+* write documentation.
 
 * **Required Skills**: C++, API design.
 * **Primary Mentor**: Esteban
