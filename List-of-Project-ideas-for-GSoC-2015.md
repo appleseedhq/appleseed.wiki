@@ -15,8 +15,7 @@ Here are some interesting, self-contained tasks that would fit this project perf
 * Add new shading models;
 * Contribute to appleseed's OSL shaders library.
 
-Our issue tracker also has a **GSoC label** that makes it easy to find more small tasks suitable for this project:
-https://github.com/appleseedhq/appleseed/issues?labels=GSoC&state=open
+Our issue tracker also has a [GSoC label](https://github.com/appleseedhq/appleseed/issues?labels=GSoC&state=open) that makes it easy to find more small tasks suitable for this project.
 
 * **Required Skills** (depending on features): C++, Python, OSL, Rendering
 * **Primary Mentor**: Esteban
