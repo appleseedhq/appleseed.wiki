@@ -8,7 +8,7 @@ This page lists a number of tasks we think would be appropriate as GSoC projects
 
 Many important features are by themselves too small to constitute a Google Summer of Code project, however a project could be made out of implementing many of these smaller features, with the additional bonus of increased variety and easier-to-track progress.
 
-Here are some tasks that are sufficiently small in scope, self-contained and interesting to fit this project:
+Here are some interesting, self-contained tasks that would fit this project perfectly:
 
 * Implement some of the missing features in our support for OpenShadingLanguage;
 * Improve our camera models;
