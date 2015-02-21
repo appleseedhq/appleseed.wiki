@@ -140,9 +140,30 @@ This project will require to:
 * **Primary Mentor**: Esteban
 * **Secondary Mentor**: Franz
 
+#### Project 8: blenderseed improvements
+
+Blenderseed is a Blender addon, written by Joel Daniels, that allow Blender users to use 
+appleseed to render their scenes.
+Blenderseed currently works very well, but recent developments in appleseed makes it possible 
+to improve blenderseed even further and add support for some much requested features.
+
+This project will require to:
+
+* rewrite portions of blenderseed to use appleseed's existing python bindings;
+* implement hair particles export;
+* expose some recently developed appleseed features in blenderseed;
+* optionally, implement progressive rendering and OSL shaders support.
+
+<!-- Separate consecutive bullet lists -->
+
+* **Required Skills**: Python, Blender addon development
+* **Primary Mentor**: Esteban
+* **Secondary Mentor**: Franz
+* **Feature Specialist: Joel
+
 ### Hard Difficulty
 
-#### Project 8: Add support for Catmull-Clark subdivision surfaces
+#### Project 9: Add support for Catmull-Clark subdivision surfaces
 
 The goal of this project is to add support for subdivision surfaces to appleseed using [Pixar's OpenSubdiv library](http://graphics.pixar.com/opensubdiv).
 
@@ -161,7 +182,7 @@ This project will require to:
 
 ### Very Hard Difficulty
 
-#### Project 9: Implement the QBVH acceleration data structure
+#### Project 10: Implement the QBVH acceleration data structure
 
 Ray tracing is currently the bottleneck for the majority of the scenes. Better ray tracing acceleration structures have the potential to significantly speed up rendering.
 
