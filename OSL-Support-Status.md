@@ -3,6 +3,7 @@
 - Standard `diffuse`, `oren_nayar`, `translucent`, `reflection`, `refraction` and `microfacet` closures
 - appleseed-specific Ashikhmin-Shirley and Disney's principled BRDF closures
 - Emission
+- Background (for procedural environments)
 - Transparency
 - Texture lookups
 - Object coordinate systems
@@ -14,7 +15,6 @@
 
 - NDC and screen coordinate transforms (work in progress)
 - Bump mapping (requires ray differentials)
-- The background closure is ignored right now
 - `holdout` and `debug` closures are ignored
 
 ### Not yet supported by appleseed
@@ -28,7 +28,7 @@
 ### Would be nice to have
 
 - Light attenuation shaders
-- Named coordinate systems
+- Named coordinate systems?
 - More closures
 
 ### Should work but untested
