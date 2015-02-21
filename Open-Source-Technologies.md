@@ -1,4 +1,4 @@
-appleseed is built using a number of well established open source libraries:
+appleseed is built using a number of well-established open source libraries:
 
 - [Alembic](http://alembic.io/)
 - [Boost](http://www.boost.org/)
