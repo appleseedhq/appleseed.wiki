@@ -1,11 +1,3 @@
----
-title: Documentation - OSL Support Status
-area: docs
-layout: docs
----
-
-## OSL Support Status
-
 ### Supported
 
 - Standard `diffuse`, `oren_nayar`, `translucent`, `reflection`, `refraction` and `microfacet` closures
