@@ -12,6 +12,7 @@
 * [[Built-in Entities]]
 * [[Renderer Components]]
 * [[Log Format]]
+* [[OSL Support Status]]
 
 ### Google Summer of Code 2015
 
