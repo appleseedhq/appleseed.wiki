@@ -5,8 +5,8 @@ The entire process usually takes between two and three hours.
 ### Preparation
 
 * **Make sure all local changes are committed and pushed to GitHub.**
-* **Make sure that the version variables in the top level CMakeLists.txt are properly set.**
-* **Make sure that SSE instruction sets are enabled.**
+* **Make sure the version variables in the top level CMakeLists.txt are properly set.**
+* **Make sure SSE instruction sets are enabled.**
 
 ### Tagging
 
