@@ -4,10 +4,9 @@ The entire process usually takes between two and three hours.
 
 ### Preparation
 
-* **Make sure that QMC sampling is disabled.**
-* **Make sure that SSE instruction sets are enabled.**
 * **Make sure all local changes are committed and pushed to GitHub.**
-* **Make sure that the version variables in the top level CMakeLists.txt are correct.**
+* **Make sure that the version variables in the top level CMakeLists.txt are properly set.**
+* **Make sure that SSE instruction sets are enabled.**
 
 ### Tagging
 
