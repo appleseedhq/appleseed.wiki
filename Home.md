@@ -12,7 +12,6 @@
 * [[Built-in Entities]]
 * [[Renderer Components]]
 * [[Log Format]]
-* [[OSL Support Status]]
 
 ### Google Summer of Code 2015
 
@@ -26,6 +25,7 @@
 ### R&D and Design Documents
 
 * [[Open Source Technologies]]
+* [[OSL Support Status]]
 * [[Procedural Assemblies Design Document]]
 
 ### Internal Documentation
