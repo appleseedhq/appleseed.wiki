@@ -6,7 +6,7 @@ The following tools are required to build the third-party libraries and applesee
 
 * [Microsoft Visual Studio](http://www.visualstudio.com/) 2013 or later. The free Visual Studio Community 2013 is fully supported. It may or may not work with earlier versions or with the Express edition of Visual Studio. Unless stated explicitely, the instructions below assume Visual Studio 2013 (internally version 12.0): if you are using another version of Visual Studio, you will need to adapt the instructions accordingly.
 
-* [Git](http://git-scm.com/). Not only is Git required to retrieve the source code from GitHub, it is also invoked by appleseed's build system to generate a version string from the Git repository. On Windows, we recommend [Git Extensions](https://code.google.com/p/gitextensions/) or [SourceTree](http://www.sourcetreeapp.com/).
+* [Git](http://git-scm.com/). Git is required to retrieve the source code from GitHub. On Windows, we recommend [Git Extensions](https://code.google.com/p/gitextensions/) or [SourceTree](http://www.sourcetreeapp.com/).
 
 * [CMake](http://www.cmake.org/) 2.8.12 or later. Some people reported that they were successful in building appleseed with slightly older versions. It may or may not work. Version 2.8.12 is the earliest we officially support.
 
