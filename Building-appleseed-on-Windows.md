@@ -10,7 +10,7 @@ The following tools are required to build the third-party libraries and applesee
 
 * [CMake](http://www.cmake.org/) 2.8.12 or later. Some people reported that they were successful in building appleseed with slightly older versions. It may or may not work. Version 2.8.12 is the earliest we officially support.
 
-* [Python](https://www.python.org/) 2.x. Python is required by LLVM's build system. We recommend using the Python 2.x series, version 2.7 or later. It may or may not work with earlier versions, or with the Python 3.x series.
+* [Python](https://www.python.org/) 2.x. Python is required by LLVM's build system. We recommend using the Python 2.x series, version 2.7 or later. It may or may not work with earlier versions, or with the Python 3.x series. **Python** is also required to build appleseed.python.** Python 2.x and 3.x are supported by appleseed.python. If you decide to use Python 3.x, you will need at least Python 3.4.2 if you are using VS 2013.
 
 **Important:** Make sure both Python and Git are in your PATH.
 
