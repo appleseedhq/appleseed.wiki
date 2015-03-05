@@ -60,7 +60,6 @@ This project is the continuation of last year's GSoC project. Here are some of t
 * **Required Skills**: C++, Rendering, Math
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
-* **Feature Specialists**: TBD
 
 #### Project 4: Design a procedural geometry API
 
@@ -79,7 +78,6 @@ The biggest difficulty is probably to extend the assembly system to support proc
 * **Required Skills**: C++, API Design, Rendering
 * **Primary Mentor**: Franz
 * **Secondary Mentor**: Esteban
-* **Feature Specialists**:
 
 #### Project 5: Rendering distance fields
 
@@ -159,7 +157,7 @@ This project will require to:
 * **Required Skills**: Python, Blender addon development
 * **Primary Mentor**: Esteban
 * **Secondary Mentor**: Franz
-* **Feature Specialist: Joel
+* **Feature Specialist**: Joel
 
 ### Hard Difficulty
 
