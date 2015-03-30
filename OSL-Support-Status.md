@@ -1,11 +1,12 @@
 ### Supported
 
-- Standard `diffuse`, `oren_nayar`, `translucent`, `reflection`, `refraction` and `microfacet` closures
+- Standard `diffuse`, `oren_nayar`, `translucent`, `reflection`, `refraction`, `phong` and `microfacet` closures
 - appleseed-specific Ashikhmin-Shirley and Disney's principled BRDF closures
-- Emission
+- Emission and surfacearea()
 - Background (for procedural environments)
 - Transparency
 - Texture lookups
+- Bump mapping
 - Object coordinate systems
 - Camera coordinate system
 - `get_attribute` and `trace` calls
@@ -14,22 +15,19 @@
 ### Missing
 
 - NDC and screen coordinate transforms (work in progress)
-- Bump mapping (requires ray differentials)
 - `holdout` and `debug` closures are ignored
 
 ### Not yet supported by appleseed
 
-- `ShaderGlobal` members that depend on ray differentials are set to 0 (we don't have ray differentials in appleseed yet)
 - Geometry user data
 - Displacement
-- Subsurface scattering
+- Subsurface closures
 - Arbitrary AOVs from shadergroups
 
 ### Would be nice to have
 
 - Light attenuation shaders
 - Named coordinate systems?
-- More closures
 
 ### Should work but untested
 
