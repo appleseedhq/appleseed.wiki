@@ -94,7 +94,7 @@ You will need to include `foundation/platform/compiler.h` to make sure `APPLESEE
 ### Code Examples
 
 ~~~
-// This function foo is as weird as it is useless.
+// This function is weird and useless.
 template <typename T>
 inline void foo(void* ptr, const size_t size)
 {
