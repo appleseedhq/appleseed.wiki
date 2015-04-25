@@ -14,7 +14,7 @@ This document summarizes the coding guidelines in appleseed. This is a perpetual
 
 * For documentation like for code: **[don't repeat yourself](http://en.wikipedia.org/wiki/Don't_repeat_yourself)**.
 
-* Know when to **[break these rules](/stuff/bird-breaking-the-rules.png)**. Software development cannot be reduced to a strict set of rules. Be measured and reasonable.
+* Know when to **[break these rules](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/images/bird-on-no-bird-sign.jpg)**. Software development cannot be reduced to a strict set of rules. Be measured and reasonable.
 
 ### Formatting
 
