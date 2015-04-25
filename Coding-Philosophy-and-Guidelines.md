@@ -10,7 +10,7 @@ This document summarizes the coding guidelines in appleseed. This is a perpetual
 
 * We believe in **[code reviews](http://www.codinghorror.com/blog/2006/01/code-reviews-just-do-it.html)**. We need to share the knowledge of the code, and make sure it is as good as it can possibly be. We'll ask you to review our code and we'll ask to review yours.
 
-* We believe in **[fearless coding](http://cam.ly/blog/2010/12/code-fearlessly/)**. Don't get scared of experimenting and hacking your way around. Unit tests, integration tests and Git are all there to make sure you don't break things.
+* We believe in **[fearless coding](http://cam.ly/blog/2010/12/code-fearlessly/)**. Don't get scared of experimenting and hacking your way around. Unit tests, integration tests and Git are all here to make sure you don't break things.
 
 * For documentation like for code: **[don't repeat yourself](http://en.wikipedia.org/wiki/Don't_repeat_yourself)**.
 
