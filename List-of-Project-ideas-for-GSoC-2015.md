@@ -147,7 +147,7 @@ to improve blenderseed even further and add support for some much requested feat
 
 This project will require to:
 
-* rewrite portions of blenderseed to use appleseed's existing python bindings;
+* rewrite portions of blenderseed to use appleseed's existing Python bindings;
 * implement hair particles export;
 * expose some recently developed appleseed features in blenderseed;
 * optionally, implement progressive rendering and OSL shaders support.
