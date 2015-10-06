@@ -24,7 +24,7 @@ The following libraries are also required:
 
 * [Qt](http://qt-project.org/) 4.8.x. We do not support Qt 5.x at this time. You can download the latest Qt 4.8.x from the [Qt Downloads archive](http://download.qt.io/archive/qt/4.8/).
 
-There are a few patches you may need to apply, depending on the libraries and compiler versions:
+**There are a few patches you may need to apply, depending on the libraries and compiler versions:**
 
 * To compile Boost 1.55 with Visual Studio 2013, you will need to first apply the patch described in [[Making Boost 1.55 compile with Visual Studio 2013]].
 
