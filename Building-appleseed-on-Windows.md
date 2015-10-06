@@ -36,13 +36,13 @@ For full instructions on how to build Boost and Qt, please refer to the library'
 
 In a nutshell:
 
-- To build Boost, open a Visual Studio **x64 Native Tools** Command Prompt and type:
+- To build Boost, open a Visual Studio **x64 Native Tools** Command Prompt in Boost's root directory and type:
   ```
   bootstrap.bat
   b2 address-model=64 toolset=msvc-12.0
   ```
 
-- To build Qt, open a Visual Studio **x64 Native Tools** Command Prompt and type:
+- To build Qt, open a Visual Studio **x64 Native Tools** Command Prompt in Qt's root directory and type:
   ```
   configure -platform win32-msvc2013 -opensource
   nmake
