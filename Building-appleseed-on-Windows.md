@@ -26,13 +26,9 @@ The following libraries are also required:
 
 **There are a few patches you may need to apply, depending on the libraries and compiler versions:**
 
-* To compile Boost 1.55 with Visual Studio 2013, you will need to first apply the patch described in [[Making Boost 1.55 compile with Visual Studio 2013]].
+1. You will need to [patch Boost 1.55](https://github.com/appleseedhq/appleseed/wiki/Patching-Boost-1.55-on-Windows) to make it compile with Visual Studio 2013, to work around a bug in Visual Studio 2013's runtime library, and to make recent versions of OpenImageIO and OpenShadingLanguage compile.
 
-* You may need to [patch Boost](https://github.com/appleseedhq/appleseed/wiki/Patching-Boost-1.55-on-Windows) to work around a bug in Visual Studio's runtime library that will cause debug builds of appleseed to crash on exit.
-
-* Qt 4.8.6 does not compile out of the box with Visual Studio 2013, you will need to first apply the patch described in [[Making Qt 4.8.6 compile with Visual Studio 2013]].
-
-For full instructions on how to build Boost and Qt, please refer to the library's respective documentation.
+2. Qt 4.8.6 does not compile out of the box with Visual Studio 2013, you will need to first apply the patch described in [[Making Qt 4.8.6 compile with Visual Studio 2013]].
 
 In a nutshell:
 
@@ -47,6 +43,8 @@ In a nutshell:
   configure -platform win32-msvc2013 -opensource
   nmake
   ```
+
+For full instructions on how to build Boost and Qt, please refer to the library's respective documentation.
 
 #### Disk Space
 
