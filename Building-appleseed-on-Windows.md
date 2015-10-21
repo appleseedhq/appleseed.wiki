@@ -10,9 +10,7 @@ The following tools are required to build appleseed and the third-party librarie
 
 * [CMake](http://www.cmake.org/) 2.8.12 or later. Some people reported that they were successful in building appleseed with slightly older versions. It may or may not work. Version 2.8.12 is the earliest we officially support.
 
-* [Python](https://www.python.org/) 2.x. Python is required by LLVM's build system. We recommend using the Python 2.x series, version 2.7 or later. It may or may not work with earlier versions, or with the Python 3.x series. Make sure to use a 64-bit version of Python if you are building appleseed in 64-bit mode.
-
-**Python (2.x or 3.x) is also required to build appleseed.python.** If you decide to use Python 3.x, you will need at least Python 3.4.2.
+* [Python](https://www.python.org/) 2.x. Python is required by LLVM's build system. Python (2.x or 3.x) is also required to build appleseed.python. We recommend using the Python 2.x series, version 2.7 or later. If you decide to use Python 3.x, you will need at least Python 3.4.2. It may or may not work with earlier versions of Python 2.x or Python 3.x. **Make sure to use a 64-bit version of Python if you are building appleseed in 64-bit mode.**
 
 **Important:** Make sure both Python and Git are in your PATH.
 
@@ -26,19 +24,17 @@ The following libraries are also required:
 
 **There are a few patches you may need to apply, depending on the libraries and compiler versions:**
 
-1. You will need to [patch Boost 1.55](https://github.com/appleseedhq/appleseed/wiki/Patching-Boost-1.55-on-Windows) to make it compile with Visual Studio 2013, to work around a bug in Visual Studio 2013's runtime library, and to make recent versions of OpenImageIO and OpenShadingLanguage compile.
+* You will need to [patch Boost 1.55](https://github.com/appleseedhq/appleseed/wiki/Patching-Boost-1.55-on-Windows) to make it compile with Visual Studio 2013, to work around a bug in Visual Studio 2013's runtime library, and to make recent versions of OpenImageIO and OpenShadingLanguage compile.
 
-2. Qt 4.8.6 does not compile out of the box with Visual Studio 2013, you will need to first apply the patch described in [[Making Qt 4.8.6 compile with Visual Studio 2013]].
+* Qt 4.8.6 does not compile out of the box with Visual Studio 2013, you will need to first apply the patch described in [[Making Qt 4.8.6 compile with Visual Studio 2013]].
 
-In a nutshell:
-
-- To build Boost, open a Visual Studio **x64 Native Tools** Command Prompt in Boost's root directory and type:
+To build Boost, open a Visual Studio **x64 Native Tools** Command Prompt in Boost's root directory and type:
   ```
   bootstrap.bat
   b2 address-model=64 toolset=msvc-12.0
   ```
 
-- To build Qt, open a Visual Studio **x64 Native Tools** Command Prompt in Qt's root directory and type:
+To build Qt, open a Visual Studio **x64 Native Tools** Command Prompt in Qt's root directory and type:
   ```
   configure -platform win32-msvc2013 -opensource
   nmake
