@@ -14,6 +14,8 @@ The following packages are optional:
 * OpenImageIO, if you want appleseed to support OSL
 * LLVM 3.3 or 3.4, if you want appleseed to support OSL
 * OpenShadingLanguage, if you want appleseed to support OSL
+* SeExpr, if you want to enable the Disney material
+* SeExprEditor (part of SeExpr), if you want to build appleseed.studio with the Disney material editor.
 
 **Important:** appleseed will not build using Qt 5.x or later, you do need a 4.x version of Qt.
 
@@ -34,7 +36,9 @@ OSL support in appleseed requires a custom build of LLVM and OSL with RTTI enabl
 
 3. Build OSL. To enable RTTI, pass `-DENABLERTTI=ON` to CMake.
 
-4. Build appleseed:
+4. Build SeExpr.
+
+5. Build appleseed:
    ```
    mkdir build
    cd build
