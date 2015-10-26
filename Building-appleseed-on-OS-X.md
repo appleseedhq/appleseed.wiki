@@ -25,26 +25,36 @@ Homebrew might propose you to manually run additional commands so that Python fi
 
 (Make sure to replace `<USER>` by your user name.)
 
-### PyQt
+##### PyQt
 
-brew install pyqt
+[PyQT](https://riverbankcomputing.com/software/pyqt/intro) is a set of Python bindings for the Qt application framework.
 
+To install PyQT:
 
-### SeExpr
+    brew install pyqt
 
-git clone https://github.com/wdas/SeExpr
-cd SeExpr
-mkdir build
-cd build 
-cmake ..
-make install
+#### Libraries
 
+##### SeExpr
 
-### Field3D
+[SeExpr](https://github.com/wdas/SeExpr) is a simple expression language developed by Walt Disney Animation Studios.
 
-# Because the prebuilt Field3D depends on libhdf5.9.dylib but we have libhdf5.10.lib
-brew reinstall --build-from-source homebrew/science/field3d
+To install SeExpr:
 
+    git clone https://github.com/wdas/SeExpr
+    cd SeExpr
+    mkdir build
+    cd build 
+    cmake ..
+    make install
+
+##### Field3D
+
+[Field3D](https://github.com/imageworks/Field3D/) is a library developed by Sony Pictures Imageworks for storing voxel data on disk and in memory.
+
+    brew reinstall --build-from-source homebrew/science/field3d
+
+The `--build-from-source` part is required because the Field3D binaries provided by Homebrew depend on `libhdf5.9.dylib`, but a different version of this library may be installed on your system (e.g. `libhdf5.10.lib`).
 
 ### LLVM
 
