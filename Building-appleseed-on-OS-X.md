@@ -37,7 +37,7 @@ To install PyQT:
 
 ##### SeExpr
 
-[SeExpr](https://github.com/wdas/SeExpr) is a simple expression language developed by Walt Disney Animation Studios.
+[SeExpr](https://github.com/wdas/SeExpr) is a simple expression language developed by Walt Disney Animation Studios. SeExpr is required by appleseed to combine layers in the Disney material (and may be used more pervasively in the future).
 
 To install SeExpr:
 
@@ -52,31 +52,46 @@ To install SeExpr:
 
 [Field3D](https://github.com/imageworks/Field3D/) is a library developed by Sony Pictures Imageworks for storing voxel data on disk and in memory.
 
+To install Field3D:
+
     brew reinstall --build-from-source homebrew/science/field3d
 
 The `--build-from-source` part is required because the Field3D binaries provided by Homebrew depend on `libhdf5.9.dylib`, but a different version of this library may be installed on your system (e.g. `libhdf5.10.lib`).
 
-### LLVM
+##### LLVM
 
-brew install homebrew/versions/llvm34
+[LLVM](http://llvm.org/) is a collection of modular and reusable compiler and toolchain technologies. LLVM is required by the OpenShadingLanguage library.
 
+To install LLVM:
 
-### OpenShadingLanguage
+    brew install homebrew/versions/llvm34
 
-git clone https://github.com/imageworks/OpenShadingLanguage.git
+##### OpenShadingLanguage
 
-cd OpenShadingLanguage
-git checkout RB-1.6
+[OpenShadingLanguage](https://github.com/imageworks/OpenShadingLanguage/) (OSL in short) is an advanced shading language for production renderers developed by Sony Pictures Imageworks. OSL is the shading language of appleseed.
 
-# todo: add ncurses to TARGET_LINK_LIBRARIES() command in top-level CMakeLists.txt file on line 143.
+To install OSL:
 
-mkdir build
-cd build
+    git clone https://github.com/imageworks/OpenShadingLanguage.git
+    cd OpenShadingLanguage
+    git checkout RB-1.6
 
-cmake -DENABLERTTI=ON -DLLVM_DIRECTORY=/usr/local/opt/llvm34/lib/llvm-3.4/ -DOSL_BUILD_CPP11=ON -DLLVM_STATIC=ON ..
+Before building OSL, you may need to edit `src/liboslexec/CMakeLists.txt` and add `ncurses` to the list of libraries to link against:
 
-make install
+    TARGET_LINK_LIBRARIES ( oslexec
+                            ncurses  # Add this
+                            ${VISIBILITY_COMMAND} ${VISIBILITY_MAP_COMMAND}
+                            ${OPENIMAGEIO_LIBRARY} ${PUGIXML_LIBRARIES}
+                            ${PARTIO_LIBRARIES} ${ZLIB_LIBRARIES}
+                            ${Boost_LIBRARIES} ${CMAKE_DL_LIBS}
+                            ${LLVM_LIBRARY} ${LLVM_MCJIT_LIBRARY} ${EXTRA_OSLEXEC_LIBRARIES})
 
+Then:
+
+    mkdir build
+    cd build
+    cmake -DENABLERTTI=ON -DOSL_BUILD_CPP11=ON -DLLVM_STATIC=ON -DLLVM_DIRECTORY=/usr/local/opt/llvm34/lib/llvm-3.4/ ..
+    make install
 
 ### appleseed
 
