@@ -91,7 +91,7 @@ Then:
 
     mkdir build
     cd build
-    cmake -DENABLERTTI=ON -DOSL_BUILD_CPP11=ON -DLLVM_STATIC=ON -DLLVM_DIRECTORY=/usr/local/opt/llvm34/lib/llvm-3.4/ ..
+    cmake -DENABLERTTI=ON -DLLVM_STATIC=ON -DLLVM_DIRECTORY=/usr/local/opt/llvm34/lib/llvm-3.4/ ..
     make install
 
 ### Building appleseed
