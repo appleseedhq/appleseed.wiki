@@ -35,6 +35,15 @@ To install PyQT:
 
 #### Libraries
 
+##### Libraries available through Homebrew
+
+Many third-party libraries required by appleseed are available as Homebrew packages.
+
+To install them in one go:
+
+    brew install boost ilmbase libpng homebrew/versions/llvm34 openexr homebrew/science/openimageio qt xerces-c
+    brew linkapps qt
+
 ##### SeExpr
 
 [SeExpr](https://github.com/wdas/SeExpr) is a simple expression language developed by Walt Disney Animation Studios. SeExpr is required by appleseed to combine layers in the Disney material (and may be used more pervasively in the future).
@@ -57,14 +66,6 @@ To install Field3D:
     brew reinstall --build-from-source homebrew/science/field3d
 
 The `--build-from-source` part is required because the Field3D binaries provided by Homebrew depend on `libhdf5.9.dylib`, but a different version of this library may be installed on your system (e.g. `libhdf5.10.lib`).
-
-##### LLVM
-
-[LLVM](http://llvm.org/) is a collection of modular and reusable compiler and toolchain technologies. LLVM is required by the OpenShadingLanguage library.
-
-To install LLVM:
-
-    brew install homebrew/versions/llvm34
 
 ##### OpenShadingLanguage
 
@@ -93,27 +94,11 @@ Then:
     cmake -DENABLERTTI=ON -DOSL_BUILD_CPP11=ON -DLLVM_STATIC=ON -DLLVM_DIRECTORY=/usr/local/opt/llvm34/lib/llvm-3.4/ ..
     make install
 
-### appleseed
+### Building appleseed
 
-# System duplicate formulae for the Homebrew package manager
-brew tap homebrew/dupes
-
-# todo: collapse into one.
-brew install boost
-#brew install zlib
-brew install libpng
-brew install ilmbase
-brew install openexr
-brew install xerces-c
-brew install qt
-brew linkapps qt
-brew install homebrew/science/openimageio
-brew install llvm
-
-git clone https://github.com/appleseedhq/appleseed.git
-cd appleseed
-mkdir build
-cd build
-
-cmake -DWITH_OSL=ON -DWITH_DISNEY_MATERIAL=ON -DUSE_STATIC_BOOST=OFF -DUSE_EXTERNAL_ZLIB=ON -DUSE_EXTERNAL_PNG=ON -DUSE_EXTERNAL_EXR=ON -DUSE_EXTERNAL_XERCES=ON -DUSE_EXTERNAL_SEEXPR=ON -DUSE_EXTERNAL_OIIO=ON -DUSE_EXTERNAL_OSL=ON ..
-make
+    git clone https://github.com/appleseedhq/appleseed.git
+    cd appleseed
+    mkdir build
+    cd build
+    cmake -DWITH_OSL=ON -DWITH_DISNEY_MATERIAL=ON -DUSE_STATIC_BOOST=OFF -DUSE_EXTERNAL_ZLIB=ON -DUSE_EXTERNAL_PNG=ON -DUSE_EXTERNAL_EXR=ON -DUSE_EXTERNAL_XERCES=ON -DUSE_EXTERNAL_SEEXPR=ON -DUSE_EXTERNAL_OIIO=ON -DUSE_EXTERNAL_OSL=ON ..
+    make
