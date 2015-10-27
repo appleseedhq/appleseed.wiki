@@ -27,7 +27,7 @@ Homebrew might propose you to manually run additional commands so that Python fi
 
 ##### PyQt
 
-[PyQT](https://riverbankcomputing.com/software/pyqt/intro) is a set of Python bindings for the Qt application framework.
+[PyQT](https://riverbankcomputing.com/software/pyqt/intro) is a set of Python bindings for the Qt application framework. Although PyQT is not used in appleseed, it is required by the SeExpr library.
 
 To install PyQT:
 
