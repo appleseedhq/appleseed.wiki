@@ -1,6 +1,6 @@
 An [OpenShadingLanguage](https://github.com/imageworks/OpenShadingLanguage/) surface shader simulating a raw chicken-like material:
 
-~~~
+~~~c++
 surface subsurface_multi2()
 {
     int depth;
