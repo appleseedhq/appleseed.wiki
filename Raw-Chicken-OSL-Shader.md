@@ -1,7 +1,7 @@
 An [OpenShadingLanguage](https://github.com/imageworks/OpenShadingLanguage/) surface shader simulating a raw chicken-like material:
 
 ~~~c++
-surface subsurface_multi2()
+surface rawchicken()
 {
     int depth;
     getattribute("path:ray_depth", depth);
@@ -11,8 +11,8 @@ surface subsurface_multi2()
     if (depth == 0)
     {
         diff = 
-            0.3 * as_subsurface("standard_dipole", N, color(0.5, 0.0, 0.0) , 0.15, 1.3) +
-            0.2 * as_subsurface("better_dipole", N, color(0.5, 0.3, 0.05), 0.05, 1.3) +
+            0.3 * as_subsurface("directional_dipole", N, color(0.5, 0.0, 0.0) , 0.15, 1.3) +
+            0.2 * as_subsurface("directional_dipole", N, color(0.5, 0.3, 0.05), 0.05, 1.3) +
             0.5 * as_subsurface("directional_dipole", N, color(0.0, 0.5, 0.77), 0.025, 1.3);
     }
     else
