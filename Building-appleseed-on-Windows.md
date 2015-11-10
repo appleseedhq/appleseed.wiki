@@ -137,7 +137,11 @@ In order to run the various appleseed tools from within the Visual Studio soluti
      ```
      $(SolutionDir)..\sandbox\bin\$(Configuration)\$(TargetFileName)
      ```
-   - Set *Working Directory* to `$(SolutionDir)..\sandbox\`
+
+   - Set *Working Directory* to
+     ```
+     $(SolutionDir)..\sandbox\
+     ```
 
    You should end up with something like this:
    
