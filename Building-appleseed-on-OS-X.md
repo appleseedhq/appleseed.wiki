@@ -102,7 +102,17 @@ You can finally clone appleseed's repository and build appleseed:
     cd appleseed
     mkdir build
     cd build
-    cmake -DWITH_OSL=ON -DWITH_DISNEY_MATERIAL=ON -DUSE_STATIC_BOOST=OFF -DUSE_EXTERNAL_ZLIB=ON -DUSE_EXTERNAL_PNG=ON -DUSE_EXTERNAL_EXR=ON -DUSE_EXTERNAL_XERCES=ON -DUSE_EXTERNAL_SEEXPR=ON -DUSE_EXTERNAL_OIIO=ON -DUSE_EXTERNAL_OSL=ON ..
+    cmake -DWITH_OSL=ON
+          -DWITH_DISNEY_MATERIAL=ON
+          -DUSE_STATIC_BOOST=OFF
+          -DUSE_EXTERNAL_ZLIB=ON
+          -DUSE_EXTERNAL_PNG=ON
+          -DUSE_EXTERNAL_EXR=ON
+          -DUSE_EXTERNAL_XERCES=ON
+          -DUSE_EXTERNAL_SEEXPR=ON
+          -DUSE_EXTERNAL_OIIO=ON
+          -DUSE_EXTERNAL_OSL=ON
+          ..
     make
 
 This will install appleseed binaries under the `sandbox/bin/Ship/` directory.
