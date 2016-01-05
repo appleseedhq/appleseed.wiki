@@ -105,10 +105,6 @@ Finally, you will need a lot of free disk space on your machine. Space requireme
    ```
    mkdir build
    cd build
-   ```
-
-4. Type:
-   ```
    cmake -G "Visual Studio 12 Win64"
           -DWITH_OSL=ON
           -DWITH_DISNEY_MATERIAL=ON
@@ -118,9 +114,9 @@ Finally, you will need a lot of free disk space on your machine. Space requireme
           ..
    ```
 
-5. Open the solution file `build\appleseed.sln`.
+4. Open the solution file `build\appleseed.sln`.
 
-6. Go to *Build* and select *Rebuild Solution*.
+5. Go to *Build* and select *Rebuild Solution*.
 
 ### Configuring the appleseed Visual Studio Solution
 
