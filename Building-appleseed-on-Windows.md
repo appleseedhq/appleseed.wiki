@@ -18,15 +18,17 @@ The following tools are required to build appleseed and the third-party librarie
 
 The following libraries are also required:
 
-* [Boost C++ Libraries](http://www.boost.org/) 1.55 or later. Boost 1.55 is the version used in the [CY2015 VFX Reference Platform](http://www.vfxplatform.com/). You can download Boost 1.55 from the  [Boost Version History](http://www.boost.org/users/history/).
+* [Boost C++ Libraries](http://www.boost.org/) 1.61 or later. Boost 1.61 is the version used in the [CY2017 VFX Reference Platform](http://www.vfxplatform.com/). You can download Boost 1.61 from the  [Boost Version History](http://www.boost.org/users/history/). While appleseed will build fine with Boost 1.55 (the oldest supported version), we strongly recommend using Boost 1.61 or later on Windows as it contains critical bug fixes to the threading and atomics libraries.
 
 * [Qt](http://qt-project.org/) 4.8.x. We do not support Qt 5.x at this time. You can download the latest Qt 4.8.x from the [Qt Downloads archive](http://download.qt.io/archive/qt/4.8/).
 
 **There are a few patches you may need to apply, depending on the libraries and compiler versions:**
 
-* You will need to [patch Boost 1.55](https://github.com/appleseedhq/appleseed/wiki/Patching-Boost-1.55-on-Windows) to make it compile with Visual Studio 2013, to work around a bug in Visual Studio 2013's runtime library, and to make recent versions of OpenImageIO and OpenShadingLanguage compile.
+* If you are using Boost 1.61 and Visual Studio 2013, you will need to [[patch Boost|Patching Boost 1.61 on Windows]] to work around a bug in Visual Studio 2013's runtime library.
 
-* Qt 4.8.6 does not compile out of the box with Visual Studio 2013, you will need to first apply the patch described in [[Making Qt 4.8.6 compile with Visual Studio 2013]].
+* If you are using Boost 1.55 (not recommended, see above), you will need to [[patch it even more|Patching Boost 1.55 on Windows]] to make it compile with Visual Studio 2013, to work around a bug in Visual Studio 2013's runtime library, and to make recent versions of OpenImageIO and OpenShadingLanguage compile.
+
+* Qt 4.8.6 does not compile out of the box with Visual Studio 2013. You will need to first apply the patch described in [[Making Qt 4.8.6 compile with Visual Studio 2013]].
 
 To build Boost, open a Visual Studio **x64 Native Tools** Command Prompt in Boost's root directory and type:
   ```
