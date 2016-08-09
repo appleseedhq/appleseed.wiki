@@ -18,7 +18,9 @@ The following tools are required to build appleseed and the third-party librarie
 
 The following libraries are also required:
 
-* [Boost C++ Libraries](http://www.boost.org/) 1.61 or later. Boost 1.61 is the version used in the [CY2017 VFX Reference Platform](http://www.vfxplatform.com/). You can download Boost 1.61 from the  [Boost Version History](http://www.boost.org/users/history/). While appleseed will build fine with Boost 1.55 (the oldest supported version), we strongly recommend using Boost 1.61 or later on Windows as it contains critical bug fixes to the threading and atomics libraries.
+* [Boost C++ Libraries](http://www.boost.org/) 1.61 or later. Boost 1.61 is the version used in the [CY2017 VFX Reference Platform](http://www.vfxplatform.com/). You can download Boost from the  [Boost Version History](http://www.boost.org/users/history/).
+
+  While appleseed will build fine with Boost 1.55 (the oldest supported version), we strongly recommend using Boost 1.61 or later on Windows as it contains critical bug fixes in the threading and atomics libraries.
 
 * [Qt](http://qt-project.org/) 4.8.x. We do not support Qt 5.x at this time. You can download the latest Qt 4.8.x from the [Qt Downloads archive](http://download.qt.io/archive/qt/4.8/).
 
