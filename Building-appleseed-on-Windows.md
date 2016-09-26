@@ -33,16 +33,16 @@ The following libraries are also required:
 * Qt 4.8.7 does not compile out of the box with Visual Studio 2015. You will need to first apply the patch described in [[Making Qt 4.8.7 compile with Visual Studio 2015]].
 
 To build Boost, open a Visual Studio **x64 Native Tools** Command Prompt in Boost's root directory and type:
-  ```
-  bootstrap.bat
-  b2 address-model=64 toolset=msvc-12.0
-  ```
+```
+bootstrap.bat
+b2 address-model=64 toolset=msvc-12.0
+```
 
 To build Qt, open a Visual Studio **x64 Native Tools** Command Prompt in Qt's root directory and type:
-  ```
-  configure -platform win32-msvc2013 -opensource
-  nmake
-  ```
+```
+configure -platform win32-msvc2013 -opensource
+nmake
+```
 
 For full instructions on how to build Boost and Qt, please refer to the library's respective documentation.
 
