@@ -84,7 +84,7 @@ Finally, you will need a lot of free disk space on your machine. Space requireme
 
 3. Type:
    ```
-   BuildAll.bat "Visual Studio 12 Win64" C:\path\to\boost C:\path\to\qt\bin\qmake.exe C:\path\to\python\include C:\path\to\python.lib
+   BuildAll.bat "Visual Studio 12 2013 Win64" C:\path\to\boost C:\path\to\qt\bin\qmake.exe C:\path\to\python\include C:\path\to\python.lib
    ```
 
 4. Wait for a while. You're done.
@@ -135,12 +135,12 @@ In order to run the various appleseed tools from within the Visual Studio soluti
 4. In *Configuration Properties* -> *Debugging*:
    - Set *Command* to
      ```
-     $(SolutionDir)..\sandbox\bin\$(Configuration)\$(TargetFileName)
+     $(SolutionDir)..\..\sandbox\bin\$(Configuration)\$(TargetFileName)
      ```
 
    - Set *Working Directory* to
      ```
-     $(SolutionDir)..\sandbox\
+     $(SolutionDir)..\..\sandbox\
      ```
 
    You should end up with something like this:
