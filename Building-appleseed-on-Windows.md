@@ -126,7 +126,7 @@ Finally, you will need a lot of free disk space on your machine. Space requireme
 
 In order to run the various appleseed tools from within the Visual Studio solution, some things need to be adjusted.
 
-1. Select the projects of all the executable programs (at the time of writing: `animatecamera`, `appleseed.cli`, `appleseed.studio`, `convertmeshfile`, `dumpmetadata`, `makefluffy`, `maketiledexr` and `updateprojectfile`) in the Solution Explorer.
+1. Select the projects of all the executable programs (at the time of writing: `animatecamera`, `appleseed.cli`, `appleseed.studio`, `convertmeshfile`, `dumpmetadata`, `makefluffy` and `updateprojectfile`) in the Solution Explorer.
 
 2. Right-click on one of them, and select *Properties*.
 
@@ -143,14 +143,18 @@ In order to run the various appleseed tools from within the Visual Studio soluti
      $(SolutionDir)..\..\sandbox\
      ```
 
+   - Set *Environment* to
+     ```
+     PATH=<path-to-qt-lib-directory>
+     ```
+     in order for the Qt DLLs to be found when starting appleseed.studio from Visual Studio.
+
    You should end up with something like this:
    
    [![Configuring the Visual Studio solution](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/vs-solution-configuration.png)](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/vs-solution-configuration.png)
 
-5. You may also want to set *Environment* to `PATH=<path-to-qt-lib-directory>` in order for the Qt DLLs to be found when starting appleseed.studio from Visual Studio.
+5. Click OK to close the *Property Pages* window.
 
-6. Click OK to close the *Property Pages* window.
+6. Right-click on the `appleseed.studio` project in the Solution Explorer and select *Set as StartUp Project*.
 
-7. Right-click on the `appleseed.studio` project in the Solution Explorer and select *Set as StartUp Project*.
-
-8. Press F5 to start appleseed.studio.
+7. Press F5 to start appleseed.studio.
