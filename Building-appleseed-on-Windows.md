@@ -1,6 +1,6 @@
-### Prerequisites
+## Prerequisites
 
-#### Tools
+### Tools
 
 The following tools are required to build appleseed and the third-party libraries it relies on:
 
@@ -14,7 +14,7 @@ The following tools are required to build appleseed and the third-party librarie
 
 **Important:** Make sure both Python and Git are in your PATH.
 
-#### Libraries
+### Libraries
 
 The following libraries are also required:
 
@@ -46,7 +46,7 @@ To build Qt, open a Visual Studio **x64 Native Tools** Command Prompt in Qt's ro
 
 For full instructions on how to build Boost and Qt, please refer to the library's respective documentation.
 
-#### Disk Space
+### Disk Space
 
 Finally, you will need a lot of free disk space on your machine. Space requirements are as follow:
 
@@ -72,7 +72,7 @@ Finally, you will need a lot of free disk space on your machine. Space requireme
 
 (*) Total maximum disk space, including source code, Git repository when applicable, intermediate build files and binaries for all build configurations.
 
-### Alternative 1: Building Third-Party Libraries
+## Alternative 1: Building Third-Party Libraries
 
 1. Clone this repository on your machine:
    ```
@@ -89,13 +89,13 @@ Finally, you will need a lot of free disk space on your machine. Space requireme
 
 4. Wait for a while. You're done.
 
-### Alternative 2: Using Prebuilt Third-Party Libraries
+## Alternative 2: Using Prebuilt Third-Party Libraries
 
 1. Download the latest version of the prebuilt third-party libraries package from the [Releases](https://github.com/appleseedhq/appleseed-deps/releases) page.
 
 2. Create an `appleseed-deps\` directory in the location of your choice, and extract the zip file inside it. The `appleseed-deps\` directory should now contain a single directory called `stage\`.
 
-### Building appleseed
+## Building appleseed
 
 1. Clone the appleseed repository on your machine:
    ```
@@ -122,7 +122,7 @@ Finally, you will need a lot of free disk space on your machine. Space requireme
 
 5. Go to *Build* and select *Rebuild Solution*.
 
-### Configuring the appleseed Visual Studio Solution
+## Configuring the appleseed Visual Studio Solution
 
 In order to run the various appleseed tools from within the Visual Studio solution, some things need to be adjusted.
 
