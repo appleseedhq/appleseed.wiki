@@ -4,11 +4,11 @@
 
 The following tools are required to build appleseed and the third-party libraries it relies on:
 
-* [Git](http://git-scm.com/). Git is required to retrieve the source code from GitHub. On Windows, we recommend [Git Extensions](https://code.google.com/p/gitextensions/) or [SourceTree](http://www.sourcetreeapp.com/).
+* [Git](https://git-scm.com/). Git is required to retrieve the source code from GitHub. On Windows, we recommend [Git Extensions](https://gitextensions.github.io/), [SourceTree](https://www.sourcetreeapp.com/) or [GitKraken](https://www.gitkraken.com/).
 
-* [Microsoft Visual Studio](http://www.visualstudio.com/) 2013 or later. The free Visual Studio Community 2013 is fully supported. It may or may not work with earlier versions or with the Express edition of Visual Studio. Unless stated explicitely, the instructions below assume Visual Studio 2013 (internally version 12.0): if you are using another version of Visual Studio, you will need to adapt the instructions accordingly.
+* [Microsoft Visual Studio](https://www.visualstudio.com/) 2013 or later. The free Visual Studio Community is fully supported. It may or may not work with earlier versions or with the Express edition of Visual Studio. Unless stated explicitly, the instructions below assume Visual Studio 2013 (internally version 12.0): if you are using another version of Visual Studio, you will need to adapt the instructions accordingly.
 
-* [CMake](http://www.cmake.org/) 2.8.12 or later. Some people reported that they were successful in building appleseed with slightly older versions. It may or may not work. Version 2.8.12 is the earliest we officially support.
+* [CMake](https://cmake.org/) 2.8.12 or later. Some people reported that they were successful in building appleseed with slightly older versions. It may or may not work. Version 2.8.12 is the earliest we officially support.
 
 * [Python](https://www.python.org/) 2.x. Python is required by LLVM's build system. Python (2.x or 3.x) is also required to build appleseed.python. We recommend using the Python 2.x series, version 2.7 or later. If you decide to use Python 3.x, you will need at least Python 3.4.2. It may or may not work with earlier versions of Python 2.x or Python 3.x. **Make sure to use a 64-bit version of Python if you are building appleseed in 64-bit mode.**
 
@@ -18,19 +18,19 @@ The following tools are required to build appleseed and the third-party librarie
 
 The following libraries are also required:
 
-* [Boost C++ Libraries](http://www.boost.org/) 1.61 or later. Boost 1.61 is the version used in the [CY2017 VFX Reference Platform](http://www.vfxplatform.com/). You can download Boost from the  [Boost Version History](http://www.boost.org/users/history/).
+* [Boost C++ Libraries](http://www.boost.org/) 1.55 or later. Boost 1.55 is the version used in the [CY2015 and CY2016 VFX Reference Platforms](http://www.vfxplatform.com/), while Boost 1.61 is the version used in the CY2017 VFX Reference Platform. You can download Boost from the [Boost Version History](http://www.boost.org/users/history/).
 
-  While appleseed will build fine with Boost 1.55 (the oldest supported version), we strongly recommend using Boost 1.61 or later on Windows as it contains critical bug fixes in the threading and atomics libraries.
-
-* [Qt](http://qt-project.org/) 4.8.x. We do not support Qt 5.x at this time. You can download the latest Qt 4.8.x from the [Qt Downloads archive](http://download.qt.io/archive/qt/4.8/).
+* [Qt](https://www.qt.io/) 4.8.x. We do not support Qt 5.x at this time. You can download the latest Qt 4.8.x from the [Qt Downloads archive](https://download.qt.io/official_releases/qt/4.8/).
 
 **There are a few patches you may need to apply, depending on the libraries and compiler versions:**
 
+* If you are using Boost 1.55, you will need to [[patch Boost|Patching Boost 1.55 on Windows]] to make it compile with Visual Studio 2013, to work around a bug in Visual Studio 2013's runtime library, and to make recent versions of OpenImageIO and OpenShadingLanguage compile.
+
 * If you are using Boost 1.61 and Visual Studio 2013, you will need to [[patch Boost|Patching Boost 1.61 on Windows]] to work around a bug in Visual Studio 2013's runtime library.
 
-* If you are using Boost 1.55 (not recommended, see above), you will need to [[patch it even more|Patching Boost 1.55 on Windows]] to make it compile with Visual Studio 2013, to work around a bug in Visual Studio 2013's runtime library, and to make recent versions of OpenImageIO and OpenShadingLanguage compile.
-
 * Qt 4.8.6 does not compile out of the box with Visual Studio 2013. You will need to first apply the patch described in [[Making Qt 4.8.6 compile with Visual Studio 2013]].
+
+* Qt 4.8.7 does not compile out of the box with Visual Studio 2015. You will need to first apply the patch described in [[Making Qt 4.8.7 compile with Visual Studio 2015]].
 
 To build Boost, open a Visual Studio **x64 Native Tools** Command Prompt in Boost's root directory and type:
   ```
