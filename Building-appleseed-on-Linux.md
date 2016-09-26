@@ -1,4 +1,4 @@
-### Dependencies
+## Dependencies
 
 To build appleseed, the following packages are required:
 * boost
@@ -19,7 +19,7 @@ The following packages are optional:
 
 **Important:** appleseed will not build using Qt 5.x or later, you do need a 4.x version of Qt.
 
-### Building appleseed
+## Building appleseed
 
 OSL support in appleseed requires a custom build of LLVM and OSL with RTTI enabled. The reason for the custom build is that by default LLVM and OSL disable RTTI, but in appleseed we make use of RTTI.
 
