@@ -1,8 +1,8 @@
-### Prerequisites
+## Prerequisites
 
-#### Tools
+### Tools
 
-##### Homebrew
+#### Homebrew
 
 [Homebrew](http://brew.sh/) is a popular package manager for OS X.
 
@@ -10,7 +10,7 @@ To install Homebrew:
 
     ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
-##### SIP
+#### SIP
 
 [SIP](https://www.riverbankcomputing.com/software/sip/intro) is a tool that makes it very easy to create Python bindings for C and C++ libraries. SIP is required by PyQT.
 
@@ -25,7 +25,7 @@ Homebrew might propose you to manually run additional commands so that Python fi
 
 (Make sure to replace `<USER>` by your user name.)
 
-##### PyQt
+#### PyQt
 
 [PyQT](https://riverbankcomputing.com/software/pyqt/intro) is a set of Python bindings for the Qt application framework. Although PyQT is not used in appleseed, it is required by the SeExpr library.
 
@@ -33,9 +33,9 @@ To install PyQT:
 
     brew install pyqt
 
-#### Libraries
+### Libraries
 
-##### Libraries available through Homebrew
+#### Libraries available through Homebrew
 
 Many third-party libraries required by appleseed are available as Homebrew packages.
 
@@ -44,7 +44,7 @@ To install them in one go:
     brew install boost ilmbase libpng homebrew/versions/llvm34 openexr homebrew/science/openimageio qt xerces-c
     brew linkapps qt
 
-##### SeExpr
+#### SeExpr
 
 [SeExpr](https://github.com/wdas/SeExpr) is a simple expression language developed by Walt Disney Animation Studios. SeExpr is required by appleseed to combine layers in the Disney material (and may be used more pervasively in the future).
 
@@ -57,7 +57,7 @@ To install SeExpr:
     cmake ..
     make install
 
-##### Field3D
+#### Field3D
 
 [Field3D](https://github.com/imageworks/Field3D/) is a library developed by Sony Pictures Imageworks for storing voxel data on disk and in memory.
 
@@ -67,7 +67,7 @@ To install Field3D:
 
 The `--build-from-source` part is required because the Field3D binaries provided by Homebrew depend on `libhdf5.9.dylib`, but a different version of this library may be installed on your system (e.g. `libhdf5.10.lib`).
 
-##### OpenShadingLanguage
+#### OpenShadingLanguage
 
 [OpenShadingLanguage](https://github.com/imageworks/OpenShadingLanguage/) (OSL in short) is an advanced shading language for production renderers developed by Sony Pictures Imageworks. OSL is the shading language of appleseed.
 
@@ -94,7 +94,7 @@ Then:
     cmake -DENABLERTTI=ON -DLLVM_STATIC=ON -DLLVM_DIRECTORY=/usr/local/opt/llvm34/lib/llvm-3.4/ ..
     make install
 
-### Building appleseed
+## Building appleseed
 
 You can finally clone appleseed's repository and build appleseed:
 
