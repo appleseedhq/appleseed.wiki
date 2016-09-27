@@ -26,7 +26,7 @@ The following libraries are also required:
 
 * If you are using Boost 1.55, you will need to [[patch Boost|Patching Boost 1.55 for Visual Studio 2013]] to make it compile with Visual Studio 2013, to work around a bug in Visual Studio 2013's runtime library, and to make recent versions of OpenImageIO and OpenShadingLanguage compile.
 
-* If you are using Boost 1.61 and Visual Studio 2013, you will need to [[patch Boost|Patching Boost 1.61 on Windows]] to work around a bug in Visual Studio 2013's runtime library.
+* If you are using Boost 1.61 and Visual Studio 2013, you will need to [[patch Boost|Patching Boost 1.61 for Visual Studio 2013]] to work around a bug in Visual Studio 2013's runtime library.
 
 * Qt 4.8.6 does not compile out of the box with Visual Studio 2013. You will need to first apply the patch described in [[Making Qt 4.8.6 compile with Visual Studio 2013]].
 
