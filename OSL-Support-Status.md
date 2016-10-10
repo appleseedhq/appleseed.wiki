@@ -1,9 +1,9 @@
 ### Supported
 
-- Standard `diffuse`, `oren_nayar`, `translucent`, `reflection`, `refraction`, `phong` and `microfacet` closures
-- appleseed-specific Ashikhmin-Shirley and Disney's principled BRDF closures
+- Standard `diffuse`, `oren_nayar` and `translucent` closures
+- appleseed-specific Ashikhmin-Shirley, Glossy, Glass, Metal, Subsurface and Disney's principled BRDF closures
 - Emission and surfacearea()
-- Background (for procedural environments)
+- Background (for procedural environments end environment lighting)
 - Transparency
 - Texture lookups
 - Bump mapping
@@ -21,7 +21,6 @@
 
 - Geometry user data
 - Displacement
-- Subsurface closures
 - Arbitrary AOVs from shadergroups
 
 ### Would be nice to have
