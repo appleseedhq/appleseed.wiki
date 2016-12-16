@@ -4,6 +4,7 @@
 * [[Browsing appleseed Source Code]]
 * [[Coding Philosophy and Guidelines]]
 * [[Copyright Notices]]
+* [[Git Commits]]
 
 ### Reference Documentation
 
