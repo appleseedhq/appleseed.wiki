@@ -12,3 +12,4 @@ Just add your items here, in random order.
 * New single-file, zip-based project files (*.appleseedz)
 * Adaptive image plane sampling
 * Material library/browser in appleseed.studio
+* Stochastic light culling
