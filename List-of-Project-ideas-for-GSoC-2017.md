@@ -1,1 +1,5 @@
+Just add your items here, in random order.
+
 * Switch to Embree
+* Add support for OCIO in appleseed.studio
+* Hair shader
