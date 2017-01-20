@@ -5,3 +5,4 @@ Just add your items here, in random order.
 * Hair shader
 * Displacement
 * Volume rendering (a subset of it)
+* Python in appleseed.studio
