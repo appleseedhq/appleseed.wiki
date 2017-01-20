@@ -9,3 +9,4 @@ Just add your items here, in random order.
 * IES light profiles
 * Implement a render viewer application
 * Implement resumable renders
+* Implement new single-file, zip-based project files (*.appleseedz)
