@@ -2,7 +2,7 @@ Just add your items here, in random order.
 
 * Switch to Embree
 * Add support for OCIO in appleseed.studio
-* Hair shader
+* ~~Hair shader~~ (too short)
 * Displacement
 * Volume rendering (a subset of it)
 * Python in appleseed.studio
