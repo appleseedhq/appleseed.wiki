@@ -8,5 +8,6 @@ Just add your items here, in random order.
 * Python in appleseed.studio
 * IES light profiles
 * Implement a render viewer application
-* Implement resumable renders
-* Implement new single-file, zip-based project files (*.appleseedz)
+* Resumable renders
+* New single-file, zip-based project files (*.appleseedz)
+* Adaptive image plane sampling
