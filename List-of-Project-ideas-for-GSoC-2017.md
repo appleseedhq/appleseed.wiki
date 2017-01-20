@@ -7,4 +7,5 @@ Just add your items here, in random order.
 * Volume rendering (a subset of it)
 * Python in appleseed.studio
 * IES light profiles
-* Implement a render viewer application.
+* Implement a render viewer application
+* Implement resumable renders
