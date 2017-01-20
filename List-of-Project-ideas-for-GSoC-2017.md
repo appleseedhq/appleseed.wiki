@@ -11,3 +11,4 @@ Just add your items here, in random order.
 * Resumable renders
 * New single-file, zip-based project files (*.appleseedz)
 * Adaptive image plane sampling
+* Material library/browser in appleseed.studio
