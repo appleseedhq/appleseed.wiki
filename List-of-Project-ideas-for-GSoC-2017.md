@@ -13,3 +13,4 @@ Just add your items here, in random order.
 * Adaptive image plane sampling
 * Material library/browser in appleseed.studio
 * Stochastic light culling
+* Object/light transform widgets in appleseed.studio
