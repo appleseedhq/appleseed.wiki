@@ -7,7 +7,7 @@ Just add your items here, in random order.
 * Volume rendering (a subset of it)
 * Python in appleseed.studio
 * IES light profiles
-* Small standalone render viewer application
+* Small standalone render viewer application ("frame buffer")
 * Resumable renders
 * New single-file, zip-based project files (*.appleseedz)
 * Adaptive image plane sampling
