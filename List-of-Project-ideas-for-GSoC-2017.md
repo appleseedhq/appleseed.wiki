@@ -15,3 +15,4 @@ Just add your items here, in random order.
 * Stochastic light culling
 * Object/light transform widgets in appleseed.studio
 * Render history + render comparisons in appleseed.studio
+* Denoiser
