@@ -1,4 +1,4 @@
-Just add your items here, in random order.
+Please use #GSoC2017 on Slack for project ideas. I (Franz) will then add them here.
 
 * Switch to Embree
 * Add support for OCIO in appleseed.studio
