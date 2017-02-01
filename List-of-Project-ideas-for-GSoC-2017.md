@@ -4,7 +4,7 @@ Please use #GSoC2017 on Slack for project ideas. I (Franz) will then add them he
 * Add support for OCIO in appleseed.studio
 * ~~Hair shader~~ (too short)
 * Displacement
-* Volume rendering (a subset of it)
+* Volume rendering (a subset of it), OpenVDB support?
 * Python in appleseed.studio
 * IES light profiles
 * Small standalone render viewer application ("frame buffer")
