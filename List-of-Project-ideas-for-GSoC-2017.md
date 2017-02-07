@@ -3,6 +3,7 @@ Please use #GSoC2017 on Slack for project ideas. I (Franz) will then add them he
 * Switch to Embree
 * Add support for OCIO in appleseed.studio
 * ~~Hair shader~~ (too short)
+* Subdivision surfaces
 * Displacement
 * Volume rendering (a subset of it), OpenVDB support?
 * Python in appleseed.studio
