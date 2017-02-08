@@ -21,19 +21,19 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ## Easy Difficulty
 
-### Project X: Resumable renders
+### Project 1: Resumable renders
 
 * **Required skills**: C++
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-### Project X: IES light profiles
+### Project 2: IES light profiles
 
 * **Required skills**: C++
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-### Project X: Single-file, zip-based project archives
+### Project 3: Single-file, zip-based project archives
 
 * **Required skills**: C++
 * **Primary mentor**: Franz
@@ -41,19 +41,19 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ## Medium Difficulty
 
-### Project X: Volume rendering
+### Project 4: Volume rendering
 
 * **Required skills**: C++
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
-### Project X: Adaptive image plane sampling
+### Project 5: Adaptive image plane sampling
 
 * **Required skills**: C++
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-### Project X: Procedural assemblies
+### Project 6: Procedural assemblies
 
 * **Required skills**: C++
 * **Primary mentor**: Esteban
@@ -61,31 +61,31 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ## Hard Difficulty
 
-### Project X: Switch to Embree
+### Project 7: Switch to Embree
 
 * **Required skills**: C++
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-### Project X: Stochastic light culling
+### Project 8: Stochastic light culling
 
 * **Required skills**: C++
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-### Project X: Implicit shapes
+### Project 9: Implicit shapes
 
 * **Required skills**: C++
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
-### Project X: Unbiased Photon Gathering
+### Project 10: Unbiased Photon Gathering
 
 * **Required skills**: C++
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-### Project X: Physically Meaningful Rendering using Tristimulus Colours
+### Project 11: Physically Meaningful Rendering using Tristimulus Colours
 
 * **Required skills**: C++
 * **Primary mentor**: Esteban
@@ -95,13 +95,13 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ## Easy Difficulty
 
-### Project X: Material library and browser
+### Project 12: Material library and browser
 
 * **Required skills**: C++
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-### Project X: Render history and render comparisons
+### Project 13: Render history and render comparisons
 
 * **Required skills**: C++
 * **Primary mentor**: Franz
@@ -109,13 +109,13 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ## Medium Difficulty
 
-### Project X: Python scripting
+### Project 14: Python scripting
 
 * **Required skills**: C++
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
-### Project X: Object/light transform widgets
+### Project 15: Object/light transform widgets
 
 * **Required skills**: C++
 * **Primary mentor**: Franz
@@ -123,7 +123,7 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ## Hard Difficulty
 
-### Project X: OpenColorIO support
+### Project 16: OpenColorIO support
 
 * **Required skills**: C++
 * **Primary mentor**: Esteban
@@ -131,23 +131,21 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 # appleseed-max Projects
 
-## Easy Difficulty
-
 ## Medium Difficulty
 
-### Project X: Interactive Rendering
+### Project 17: Interactive Rendering
 
 * **Required skills**: C++
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-### Project X: appleseed Camera
+### Project 18: appleseed Camera
 
 * **Required skills**: C++
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-### Project X: appleseed Lamp
+### Project 19: appleseed Lamp
 
 * **Required skills**: C++
 * **Primary mentor**: Franz
@@ -159,17 +157,15 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ## Easy Difficulty
 
-### Project X: Small standalone render viewer application ("frame buffer")
+### Project 20: Small standalone render viewer application ("frame buffer")
 
 * **Required skills**: C++
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
-## Medium Difficulty
-
 ## Hard Difficulty
 
-### Project X: Denoiser
+### Project 21: Denoiser
 
 * **Required skills**: C++
 * **Primary mentor**: Esteban
