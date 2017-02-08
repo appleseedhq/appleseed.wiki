@@ -146,6 +146,8 @@ Possible follow-ups:
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
+![](http://blog.yiningkarlli.com/content/images/2015/Mar/adaptive_perblock_globe_bdpt_highcontrast.png)
+
 Like most renderers, appleseed has two types of "image plane sampler", in other words it has two ways of allocating samples to pixels:
 
 - The *uniform* sampler allocates a fixed, equal number of samples to every pixel. This is simple and works well, but a lot of resources are wasted in "easy" areas that don't require many samples to get a smooth result.
