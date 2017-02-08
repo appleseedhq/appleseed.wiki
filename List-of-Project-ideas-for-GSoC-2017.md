@@ -250,7 +250,22 @@ Possible followups:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
-Possible followup project: better sampling of lights defined by implicit shapes (rectangles, ellipsoids).
+Currently appleseed only supports geometry defined by triangle meshes and curves. While this is very flexible, it's rather inefficient for simple shapes like spheres and cylinders.
+
+The objective of this project would be to add support for ray tracing simple shapes directly without converting them into triangle meshes.
+
+In addition, it would allow in the future to use these shapes as light sources and use the specialized light sampling algorithms available for them.
+
+Tasks:
+
+1. Figure out the best way to generalize the scene intersection code to handle implicit shapes.
+2. Refactor the existing code.
+3. Write intersection routines for simple shapes like spheres, disks and rectangles.
+
+Possible followups:
+
+1. Better sampling of lights defined by implicit shapes (rectangles, disks, spheres...)
+2. Rendering particle systems as a collection of implicit shapes.
 
 
 
@@ -260,6 +275,10 @@ Possible followup project: better sampling of lights defined by implicit shapes 
 * **Challenges**: Getting it right
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
+
+Light transport is the central problem solved by a physically-based global illumination renderer. It implies finding ways to connect with straight lines (in the absence of scattering media such as smoke or fog) light sources and the camera, taking into account how light is reflected by objects. The light transport problem is one of the most difficult problem in physically-based rendering.
+
+A paper entitled
 
 Paper: [Unbiased Photon Gathering for Light Transport Simulation](http://www.kunzhou.net/2015/UPG.pdf)
 
