@@ -45,6 +45,10 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ### Project X: Implicit shapes
 
+### Project X: Unbiased Photon Gathering
+
+### Project X: Physically Meaningful Rendering using Tristimulus Colours
+
 # appleseed.studio Projects
 
 ## Easy Difficulty
