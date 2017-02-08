@@ -502,6 +502,9 @@ Possible follow-ups:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
+![Monotone Minimal's VFB+](http://www.monotoneminimal.com/wp-content/uploads/2012/06/VFB_v2.6_A1.jpg)
+(Monotone Minimal's VFB+ &mdash; [Source](http://www.monotoneminimal.com/vfb))
+
 The goal of this project is to implement a small standalone render viewer tool. The tool would communicate with the renderer using sockets and would display the image currently being rendered.
 
 The viewer would be handy for appleseed users and also could be integrated in future versions of our integration plugins with Maya and 3ds Max.
