@@ -46,7 +46,7 @@ Tasks:
 3. When rendering is stopped, write an "interrupted render file".
 4. Allow appleseed.cli (the command line client) to start rendering from a given "interrupted render file".
 
-Possible followups:
+Possible follow-ups:
 
 1. Expose the basic feature in appleseed.studio.
 2. List and present all available interrupted renders when opening a project.
@@ -95,7 +95,7 @@ Tasks:
 3. Refactor the `.appleseed` file reader to allow reading from a zip archive.
 4. Implement reading `.appleseedz` files (will automatically work in appleseed.cli and appleseed.studio).
 
-Possible followups:
+Possible follow-ups:
 
 1. Implement a tool to pack/unpack projects.
 2. Expose packing/unpacking in appleseed.studio
@@ -126,7 +126,7 @@ Tasks:
 4. Compute attenuation during ray marching.
 5. Add single scattering.
 
-Possible followups:
+Possible follow-ups:
 
 1. Add a new Volume entity type to appleseed and expose it in appleseed.studio
 2. Implement multiple scattering.
@@ -206,7 +206,7 @@ Tasks:
 4. Build a simple light tree that spawns all assembly instances, possibly limited to point lights and/or area lights, depending on what's easiest.
 5. Modify the `LightSampler` class in order to sample the light tree.
 
-Possible followups:
+Possible follow-ups:
 
 1. Figure out if having one light tree per assembly makes sense, and if it does, how to implement it, given that we don't want to put light trees in assemblies as this would couple a rendering technique (light tree sampling) with a modeling technique (assemblies).
 2. Improve the heuristics used when computing light tree node probabilities.
@@ -234,7 +234,7 @@ Tasks:
 5. Compare performances and CPU profiles with the traditional ray tracing kernel.
 6. Figure out how to support motion blur or instancing with Embree.
 
-Possible followups:
+Possible follow-ups:
 
 7. Add support for remaining features (motion blur orr instancing, depending on what was implemented during the project).
 8. Run the whole test suite and investigate regressions if any.
@@ -261,7 +261,7 @@ Tasks:
 2. Refactor the existing code.
 3. Write intersection routines for simple shapes like spheres, disks and rectangles.
 
-Possible followups:
+Possible follow-ups:
 
 1. Better sampling of lights defined by implicit shapes (rectangles, disks, spheres...)
 2. Rendering particle systems as a collection of implicit shapes.
@@ -337,10 +337,14 @@ Ideally, the material library/browser would have at least the following features
 * Highlight the material under the mouse cursor when clicking in the scene (material picking)
 * Allow replacing an existing material from the project by a material from the library
 
-Possible followups:
+Possible follow-ups:
 
 * Allow to add "material library sources" (for instance, GitHub repositories) to the material library. This would allow people to publish and share their own collections of materials, in a decentralized manner.
 * Integrate the material library from appleseed.studio into the appleseed plugins for 3ds Max and Maya.
+
+To illustrate what a typical material browser looks like, here is the "preset browser" from The Foundry's modo ([source](http://modo.docs.thefoundry.co.uk/modo/701/help/pages/modointerface/viewports/PresetBrowser.html)):
+
+![modo Preset Browser](http://modo.docs.thefoundry.co.uk/modo/701/help/images/interface/PresetBrowser.png)
 
 
 
@@ -350,6 +354,27 @@ Possible followups:
 * **Challenges**: None in particular
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
+
+Finding the right trade-off between render time and quality, or finding the right lighting setup or material parameters can involve a large number of "proof" renders. A tool that would allow to save a render in some kind of render history and compare renders from the history would be very helpful to both users and developers.
+
+When saved to the history, renders should be tagged with the date and time of the render, the total render time, the render settings, and possibly even the rendering log. In addition, the user should be able to attach comments to renders.
+
+Task:
+
+1. Build the user interface for the render history.
+2. Allow saving a render to the history.
+3. Allow simple comparisons between two renders from the histoy.
+4. Allow comparing a render from the history with the current render (even during rendering).
+5. Allow saving the render history along with the project.
+
+Possible follow-ups:
+
+6. Add more comparison modes (side-by-side, toggle, overlay, slider).
+7. Add a way to attach arbitrary comments to renders.
+
+To give an idea of what a render history feature could look like, here is Chaos Group's V-Ray Render History ([source](https://docs.chaosgroup.com/display/VRAYMAXBETA/V-Ray+Frame+Buffer+%7C+VFB)):
+
+![V-Ray Render History](https://docs.chaosgroup.com/download/attachments/21793409/max2016_3.45_VFB_Compare_AB.png?version=1&modificationDate=1479166894000&api=v2)
 
 
 
@@ -402,7 +427,7 @@ Tasks:
 4. Add OpenColorIO to the build.
 5. Apply color correction to the second buffer.
 
-Possible followups:
+Possible follow-ups:
 
 1. Add UI widgets to appleseed.studio to allow adjusting gamma and exposur.
 2. Add UI widgets to appleseed.studio to allow choosing the color profile to apply.
@@ -472,3 +497,27 @@ Possible followups:
 * **Challenges**: Building a new tool from scratch
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
+
+appleseed, like other modern renderers, uses Monte Carlo methods to render images. One of the biggest problems with Monte Carlo methods is noise. Getting rid of the noise requires a large number of samples
+and, consequently, can lead to extremely long render times for noise-free images (up to days for a single image).
+
+The objective of this project is to write a denoiser tool based on image processing techniques (NL-Means or similar algorithms). This tool would allow to render images with a manageable number of samples in a reasonable amount of time, which would then be "denoised" in order to obtain smooth images.
+
+Possible references:
+
+* [Robust Denoising using Feature and Color Information](http://www.cgg.unibe.ch/publications/robust-denoising-using-feature-and-color-information)
+* [Nonlinearly Weighted First-order Regression for Denoising Monte Carlo Renderings](https://benedikt-bitterli.me/nfor)
+
+Tasks:
+
+1. Modify appleseed to output the auxiliary images needed by the denoise algorithm.
+2. Implement the denoiser as a shared library that can be reused.
+3. Implement a command line driver program that uses the shared library.
+
+Possible follow-ups:
+
+1. Use motion vectors to extend denoising to the temporal domain.
+
+Sample image from [Nonlinearly Weighted First-order Regression for Denoising Monte Carlo Renderings](https://benedikt-bitterli.me/nfor):
+
+![Nonlinearly Weighted First-order Regression for Denoising Monte Carlo Renderings](https://benedikt-bitterli.me/nfor/nfor-thumb.jpg)
