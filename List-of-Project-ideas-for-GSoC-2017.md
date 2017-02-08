@@ -252,6 +252,17 @@ Paper: [Physically Meaningful Rendering using Tristimulus Colours](https://jo.dr
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
+Integrating a Python interpreter will allow users of appleseed.studio to use scripting to generate, inspect and edit scenes and to customize the application for their specific needs.
+
+In addition it will allow future parts of appleseed.studio to be written in Python, speeding up the development process and making it easier to contribute.
+
+Tasks:
+
+1. Integrate a Python interpreter in appleseed.studio.
+2. Import appleseed.python at application startup and write the code to make the currently open scene in appleseed.studio accessible from Python.
+3. Add a basic script editor and console widget to appleseed.studio using Qt.
+4. Allow limited customization of appleseed.studio (such as custom menu items) in Python.
+
 
 
 ## Hard Difficulty
@@ -265,6 +276,10 @@ Paper: [Physically Meaningful Rendering using Tristimulus Colours](https://jo.dr
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
+[OpenColorIO](http://opensource.imageworks.com/?p=opencolorio) (OCIO) is an open source project from Sony Pictures Imageworks. Support for OCIO in appleseed.studio would allow the user to adjust gamma, exposure, and to transform colors of the rendered images using 3D LUT in real time.
+
+More details can be found in this [issue](https://github.com/appleseedhq/appleseed/issues/186).
+
 Tasks:
 
 1. Add OpenGL to the build.
@@ -277,8 +292,9 @@ Tasks:
 
 Possible followups:
 
-1. Add widget to appleseed.studio to choose the color profile to apply.
-2. Allow to load custom color LUTs.
+1. Add UI widgets to appleseed.studio to allow adjusting gamma and exposur.
+2. Add UI widgets to appleseed.studio to allow choosing the color profile to apply.
+3. Add UI widgets to appleseed.studio to allow loading custom 3D LUTs.
 
 
 
