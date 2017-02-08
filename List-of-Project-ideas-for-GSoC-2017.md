@@ -28,6 +28,15 @@ Several projects are only starting point for bigger adventures. For those, we gi
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
+Rendering a single image can take a very long time, depending on the image resolution, scene complexity and desired level of quality.
+
+It would be convenient to be able to stop rendering and restart it later. For instance, this would enable the following workflow:
+
+1. Render for a few seconds or minutes.
+2. Stop the render.
+3. Work with the low quality render, as if it was high quality: apply tone mapping or other forms of post-processing, preview an animation, etc.
+4. When time allows, resume rendering where it left of to get a smoother result.
+
 Tasks:
 
 1. Figure out what needs to be persisted to allow resuming an interrupted render.
@@ -37,8 +46,8 @@ Tasks:
 
 Possible followups:
 
-5. Expose the basic feature in appleseed.studio.
-6. List and present all available interrupted renders when opening a project.
+1. Expose the basic feature in appleseed.studio.
+2. List and present all available interrupted renders when opening a project.
 
 ### Project 2: IES light profiles
 
@@ -183,8 +192,8 @@ Tasks:
 
 Possible followups:
 
-5. Add widget to appleseed.studio to choose the color profile to apply
-6. Allow to load custom color LUTs
+1. Add widget to appleseed.studio to choose the color profile to apply.
+2. Allow to load custom color LUTs.
 
 # appleseed-max Projects
 
