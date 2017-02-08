@@ -69,6 +69,12 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ## Medium Difficulty
 
+# Project X: Interactive Rendering
+
+# Project X: appleseed Camera
+
+# Project X: appleseed Lamp
+
 ## Hard Difficulty
 
 # New Standalone Tools
