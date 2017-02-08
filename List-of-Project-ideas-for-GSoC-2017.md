@@ -177,6 +177,25 @@ Tasks:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
+![Render by Lee Griggs](https://cdna.artstation.com/p/assets/images/images/000/168/154/large/lee-griggs-xgen-3k-orange.jpg?1408086781)  
+(Render by [Lee Griggs](http://leegriggs.com/) &mdash; [Source](https://www.artstation.com/artist/leegriggs))
+
+Procedural assemblies are plugins that can generate parts of the scenes procedurally, as opposed to loading the geometry from mesh and curve files. They are very powerful as they can easily generate repetitive structures. They are commonly used in hair, fur and procedural instancing tools to describe geometry for renderers.
+
+The idea of this project is to add support for procedural geometry generation plugins to appleseed. This would allow appleseed to support common geometry generation tools used by artists, like
+Yeti by peregrine*labs or XGen Tools by Autodesk.
+
+Tasks:
+
+1. Design and implement an API for procedural geometry generation.
+2. Implement plugin loading and execution at scene setup time.
+3. Write some simple procedural geometry generators.
+4. Document the procedural geometry generation API in the wiki.
+
+Possible followups:
+
+1. Investigate ways to assign materials and modify other attributes of procedurally generated geometry.
+
 
 
 ## Hard Difficulty
