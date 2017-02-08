@@ -42,7 +42,7 @@ It would be convenient to be able to stop rendering and restart it later. For in
 Tasks:
 
 1. Figure out what needs to be persisted to disk to allow resuming an interrupted render.
-2. Define a portable file format for interrupted renders. Can we reuse an existing format? For instance, could we store information to restart rendering as metadata in an [OpenEXR][http://www.openexr.com/) (*.exr) file?
+2. Define a portable file format for interrupted renders. Can we reuse an existing format? For instance, could we store information to restart rendering as metadata in an [OpenEXR](http://www.openexr.com/) (*.exr) file?
 3. When rendering is stopped, write an "interrupted render file".
 4. Allow appleseed.cli (the command line client) to start rendering from a given "interrupted render file".
 
