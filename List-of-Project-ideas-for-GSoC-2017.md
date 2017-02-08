@@ -23,33 +23,85 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ### Project X: Resumable renders
 
+* Required skills: C++
+* Primary mentor: Franz
+* Secondary mentor: Esteban
+
 ## Medium Difficulty
 
 ### Project X: Volume rendering (a subset of it), OpenVDB support?
 
+* Required skills: C++
+* Primary mentor: Franz
+* Secondary mentor: Esteban
+
 ### Project X: IES light profiles
+
+* Required skills: C++
+* Primary mentor: Franz
+* Secondary mentor: Esteban
 
 ### Project X: New single-file, zip-based project files (*.appleseedz)
 
+* Required skills: C++
+* Primary mentor: Franz
+* Secondary mentor: Esteban
+
 ### Project X: Adaptive image plane sampling
 
+* Required skills: C++
+* Primary mentor: Franz
+* Secondary mentor: Esteban
+
 ### Project X: Procedural assemblies
+
+* Required skills: C++
+* Primary mentor: Franz
+* Secondary mentor: Esteban
 
 ## Hard Difficulty
 
 ### Project X: Switch to Embree
 
+* Required skills: C++
+* Primary mentor: Franz
+* Secondary mentor: Esteban
+
 ### Project X: Subdivision surfaces
+
+* Required skills: C++
+* Primary mentor: Franz
+* Secondary mentor: Esteban
 
 ### Project X: Displacement
 
+* Required skills: C++
+* Primary mentor: Franz
+* Secondary mentor: Esteban
+
 ### Project X: Stochastic light culling
+
+* Required skills: C++
+* Primary mentor: Franz
+* Secondary mentor: Esteban
 
 ### Project X: Implicit shapes
 
+* Required skills: C++
+* Primary mentor: Franz
+* Secondary mentor: Esteban
+
 ### Project X: Unbiased Photon Gathering
 
+* Required skills: C++
+* Primary mentor: Franz
+* Secondary mentor: Esteban
+
 ### Project X: Physically Meaningful Rendering using Tristimulus Colours
+
+* Required skills: C++
+* Primary mentor: Franz
+* Secondary mentor: Esteban
 
 # appleseed.studio Projects
 
@@ -57,17 +109,37 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ### Project X: Material library and browser
 
+* Required skills: C++
+* Primary mentor: Franz
+* Secondary mentor: Esteban
+
 ### Project X: Render history and render comparisons
+
+* Required skills: C++
+* Primary mentor: Franz
+* Secondary mentor: Esteban
 
 ## Medium Difficulty
 
 ### Project X: Python scripting
 
+* Required skills: C++
+* Primary mentor: Franz
+* Secondary mentor: Esteban
+
 ### Project X: Object/light transform widgets
+
+* Required skills: C++
+* Primary mentor: Franz
+* Secondary mentor: Esteban
 
 ## Hard Difficulty
 
 ### Project X: OpenColorIO support
+
+* Required skills: C++
+* Primary mentor: Franz
+* Secondary mentor: Esteban
 
 # appleseed-max Projects
 
@@ -77,9 +149,21 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ### Project X: Interactive Rendering
 
+* Required skills: C++
+* Primary mentor: Franz
+* Secondary mentor: Esteban
+
 ### Project X: appleseed Camera
 
+* Required skills: C++
+* Primary mentor: Franz
+* Secondary mentor: Esteban
+
 ### Project X: appleseed Lamp
+
+* Required skills: C++
+* Primary mentor: Franz
+* Secondary mentor: Esteban
 
 ## Hard Difficulty
 
@@ -89,8 +173,16 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ### Project X: Small standalone render viewer application ("frame buffer")
 
+* Required skills: C++
+* Primary mentor: Franz
+* Secondary mentor: Esteban
+
 ## Medium Difficulty
 
 ## Hard Difficulty
 
 ### Project X: Denoiser
+
+* Required skills: C++
+* Primary mentor: Franz
+* Secondary mentor: Esteban
