@@ -14,15 +14,25 @@
 * [[Renderer Components]]
 * [[Log Format]]
 
-### Google Summer of Code 2015
+### Google Summer of Code 2017
+
+We've applied to the program!
 
 * [[List of Project ideas for GSoC 2017]]
-* [[List of Project Ideas for GSoC 2015]]
 * [[How to Apply]]
+
+### Google Summer of Code 2015
+
+Sadly, we didn't get in this year.
+
+* [[List of Project Ideas for GSoC 2015]]
 
 ### Google Summer of Code 2014
 
+We were accepted into the program, and our participation was a success.
+
 * [[List of Project Ideas for GSoC 2014]]
+* [Google Summer of Code Wrap up: appleseed](https://opensource.googleblog.com/2015/01/google-summer-of-code-wrap-up-appleseed.html)
 
 ### R&D and Design Documents
 
