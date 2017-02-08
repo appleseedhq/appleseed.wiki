@@ -32,13 +32,13 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 * **Required skills**: C++
 * **Challenges**: None in particular
-* **Primary mentor**: Franz
-* **Secondary mentor**: Esteban
+* **Primary mentor**: Esteban
+* **Secondary mentor**: Franz
 
 ### Project 3: Single-file, zip-based project archives
 
 * **Required skills**: C++
-* **Challenges**: Light refactoring required
+* **Challenges**: Light refactoring
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
@@ -54,46 +54,51 @@ Several projects are only starting point for bigger adventures. For those, we gi
 ### Project 5: Adaptive image plane sampling
 
 * **Required skills**: C++
-* **Challenges**: Reading scientific papers
+* **Challenges**: Reading and understanding scientific papers
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
 ### Project 6: Procedural assemblies
 
 * **Required skills**: C++
-* **Challenges**: Some refactoring required
+* **Challenges**: Light refactoring
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
 ## Hard Difficulty
 
-### Project 7: Switch to Embree
+### Project 7: Stochastic light culling
 
-* **Required skills**: C++, heavy refactoring
+* **Required skills**: C++
+* **Challenges**: Refactoring
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-### Project 8: Stochastic light culling
+### Project 8: Switch to Embree
 
 * **Required skills**: C++
+* **Challenges**: Heavy refactoring
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
 ### Project 9: Implicit shapes
 
-* **Required skills**: C++, heavy refactoring
+* **Required skills**: C++
+* **Challenges**: Heavy refactoring
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
 ### Project 10: Unbiased Photon Gathering
 
 * **Required skills**: C++
+* **Challenges**: Reading and understanding complicated scientific papers
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
 ### Project 11: Spectral rendering using tristimulus colours
 
 * **Required skills**: C++
+* **Challenges**: Refactoring, reading and understanding complicated scientific papers
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
@@ -104,12 +109,14 @@ Several projects are only starting point for bigger adventures. For those, we gi
 ### Project 12: Material library and browser
 
 * **Required skills**: C++, Qt
+* **Challenges**: None in particular
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
 ### Project 13: Render history and render comparisons
 
 * **Required skills**: C++, Qt
+* **Challenges**: None in particular
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
@@ -118,12 +125,14 @@ Several projects are only starting point for bigger adventures. For those, we gi
 ### Project 14: Python scripting
 
 * **Required skills**: C++, Python, Qt
+* **Challenges**: Impacts on build system and deployment story
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
 ### Project 15: Object/light transform widgets
 
 * **Required skills**: C++, Qt, OpenGL
+* **Challenges**: Qt + OpenGL
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
@@ -132,6 +141,7 @@ Several projects are only starting point for bigger adventures. For those, we gi
 ### Project 16: OpenColorIO support
 
 * **Required skills**: C++, Qt, OpenGL
+* **Challenges**: Impacts on build system, Qt + OpenGL
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
@@ -142,12 +152,14 @@ Several projects are only starting point for bigger adventures. For those, we gi
 ### Project 17: appleseed camera
 
 * **Required skills**: C++, Win32
+* **Challenges**: Using the 3ds Max API
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
 ### Project 18: appleseed lamp
 
 * **Required skills**: C++, Win32
+* **Challenges**: Using the 3ds Max API
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
@@ -156,16 +168,18 @@ Several projects are only starting point for bigger adventures. For those, we gi
 ### Project 19: Interactive rendering
 
 * **Required skills**: C++, Win32
+* **Challenges**: Using the 3ds Max API
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
 # New Standalone Tools
 
-## Easy Difficulty
+## Medium Difficulty
 
 ### Project 20: Small standalone render viewer
 
 * **Required skills**: C++, Qt
+* **Challenges**: None in particular, building a new tool from scratch
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
@@ -174,5 +188,6 @@ Several projects are only starting point for bigger adventures. For those, we gi
 ### Project 21: Denoiser
 
 * **Required skills**: C++
+* **Challenges**: Reading and understanding complicated scientific papers, building a new tool from scratch
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
