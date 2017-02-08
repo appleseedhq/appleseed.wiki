@@ -143,6 +143,12 @@ Possible followups:
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
+Like most renderers, appleseed has two types of "image plane sampler", in other words it has two ways of allocating samples to pixels:
+
+- The *uniform* sampler allocates a fixed, equal number of samples to every pixel. This is simple and works well, but a lot of resources are wasted in "easy" areas that don't require many samples to get a smooth result.
+- The *adaptive* sampler tries to allocate more samples to difficult pixels and fewer samples to easy pixels. While it may work acceptably with a bit of patience, it's hard to adjust, and it can lead to flickering in animations.
+
+The idea of this project is to replace the existing adaptive sampler by a new one based on a more rigorous theory. 
 
 
 ### Project 6: Procedural assemblies
