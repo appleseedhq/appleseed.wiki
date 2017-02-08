@@ -1,6 +1,6 @@
 We have applied to [Google Summer of Code 2017](https://developers.google.com/open-source/gsoc/).
 
-Below is a list of high impact projects that we think are of appropriate scope and complexity for Google Summer of Code (GSoC).
+Below is a list of high impact projects that we think are of appropriate scope and complexity for the program.
 
 There should be something for anyone fluent in C++ and interested in writing beautiful code in a clean, well maintained codebase.
 
