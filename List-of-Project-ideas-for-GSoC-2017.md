@@ -44,8 +44,8 @@ Several projects are only starting point for bigger adventures. For those, we gi
 ### Project X: Volume rendering (a subset of it), OpenVDB support?
 
 * **Required skills**: C++
-* **Primary mentor**: Franz
-* **Secondary mentor**: Esteban
+* **Primary mentor**: Esteban
+* **Secondary mentor**: Franz
 
 ### Project X: Adaptive image plane sampling
 
@@ -100,8 +100,8 @@ Several projects are only starting point for bigger adventures. For those, we gi
 ### Project X: Physically Meaningful Rendering using Tristimulus Colours
 
 * **Required skills**: C++
-* **Primary mentor**: Franz
-* **Secondary mentor**: Esteban
+* **Primary mentor**: Esteban
+* **Secondary mentor**: Franz
 
 # appleseed.studio Projects
 
