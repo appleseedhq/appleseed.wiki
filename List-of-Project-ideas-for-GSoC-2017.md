@@ -47,14 +47,14 @@ Several projects are only starting point for bigger adventures. For those, we gi
 ### Project 4: Volume rendering
 
 * **Required skills**: C++
-* **Challenges**: Understand the existing path tracing code
+* **Challenges**: Understanding and updating the existing path tracing code
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
 ### Project 5: Adaptive image plane sampling
 
-* **Required skills**: C++
-* **Challenges**: Reading and understanding scientific papers
+* **Required skills**: C++, reading and understanding scientific papers
+* **Challenges**: None in particular
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
@@ -90,15 +90,15 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ### Project 10: Unbiased Photon Gathering
 
-* **Required skills**: C++
-* **Challenges**: Reading and understanding complicated scientific papers
+* **Required skills**: C++, reading and understanding scientific papers
+* **Challenges**: Getting it right
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
 ### Project 11: Spectral rendering using tristimulus colours
 
-* **Required skills**: C++
-* **Challenges**: Refactoring, reading and understanding complicated scientific papers
+* **Required skills**: C++, reading and understanding scientific papers
+* **Challenges**: Refactoring
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
@@ -125,14 +125,14 @@ Several projects are only starting point for bigger adventures. For those, we gi
 ### Project 14: Python scripting
 
 * **Required skills**: C++, Python, Qt
-* **Challenges**: Impacts on build system and deployment story
+* **Challenges**: Impacts the build and deployment stories
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
 ### Project 15: Object/light transform widgets
 
 * **Required skills**: C++, Qt, OpenGL
-* **Challenges**: Qt + OpenGL
+* **Challenges**: None in particular
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
@@ -141,7 +141,7 @@ Several projects are only starting point for bigger adventures. For those, we gi
 ### Project 16: OpenColorIO support
 
 * **Required skills**: C++, Qt, OpenGL
-* **Challenges**: Impacts on build system, Qt + OpenGL
+* **Challenges**: Impacts the build system
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
@@ -179,7 +179,7 @@ Several projects are only starting point for bigger adventures. For those, we gi
 ### Project 20: Small standalone render viewer
 
 * **Required skills**: C++, Qt
-* **Challenges**: None in particular, building a new tool from scratch
+* **Challenges**: Building a new tool from scratch
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
@@ -187,7 +187,7 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ### Project 21: Denoiser
 
-* **Required skills**: C++
-* **Challenges**: Reading and understanding complicated scientific papers, building a new tool from scratch
+* **Required skills**: C++, reading and understanding complicated scientific papers
+* **Challenges**: Building a new tool from scratch
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
