@@ -117,6 +117,9 @@ Possible follow-ups:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
+![HtoA Pyro Render](http://i.vimeocdn.com/video/517067501_1280x720.jpg)
+(HtoA Pyro Render by [Saber Jlassi](https://vimeo.com/saberjlassi) &mdash; [Source](https://vimeo.com/126576359))
+
 Volume rendering (or volumetric rendering) is one of the most asked features in appleseed. Currently, appleseed only renders the surface of objects, that is, how light bounces off objects, and treats the space between objects as an absolute void. Volume rendering implies to compute how light is absorbed and *scattered* by the air molecules, by the smoke or fog, or by a denser volume like milk, marble and so on.
 
 This is *vast* topic. This project will only be scratching the surface of what volume rendering implies. We will limit the project to simple homogeneous volumes and single scattering.
@@ -515,7 +518,7 @@ Tasks:
 2. Write a tile callback class that sends appleseed image data to the viewer.
 3. Display the image as it is being renderer in the viewer.
 
-Possible followups:
+Possible follow-ups:
 
 1. Add basic image pan and zoom controls.
 2. Implement simple tone mapping operators.
