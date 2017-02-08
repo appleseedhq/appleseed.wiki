@@ -325,14 +325,22 @@ Tasks:
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-It would be desirable to allow appleseed.studio users to choose pre-made, high quality materials from a material library, as well as to save their own materials into a material library, instead of forcing them to recreate all materials in every scene.
+We need to allow appleseed.studio users to choose pre-made, high quality materials from a material library, as well as to save their own materials into a material library, instead of forcing them to recreate all materials in every scene. Moreover, even tiny scenes can have many materials. Artists can't rely on names to know which material is applied to an object. A material library with material previews would be a tremendous help to appleseed.studio users.
 
-appleseed.studio (our own graphical scene editing and rendering application), appleseed-max (our 3ds Max plugin), appleseed-maya (our
+A prerequisite to this project (which may be taken care of by the mentor) is to enable import/export of all material types from/to files. This is already implemented for Disney materials (which is one particular type of materials in appleseed); this support should be extended to all types of materials.
+
+Ideally, the material library/browser would have at least the following features:
+
+* Show a visual collection of materials, with previews of each materials and some metadata (name, author, date and time of creation)
+* Allow filtering materials based on metadata
+* Allow to drag and drop a material onto an object instance
+* Highlight the material under the mouse cursor when clicking in the scene (material picking)
+* Allow replacing an existing material from the project by a material from the library
 
 Possible followups:
 
-* material libraries in GitHub repos
-* material library in max and maya
+* Allow to add "material library sources" (for instance, GitHub repositories) to the material library. This would allow people to publish and share their own collections of materials, in a decentralized manner.
+* Integrate the material library from appleseed.studio into the appleseed plugins for 3ds Max and Maya.
 
 
 
