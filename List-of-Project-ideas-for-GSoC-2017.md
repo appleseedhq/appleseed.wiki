@@ -33,7 +33,7 @@ Several projects are only starting point for bigger adventures. For those, we gi
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-### Project X: New single-file, zip-based project files (*.appleseedz)
+### Project X: Single-file, zip-based project archives
 
 * **Required skills**: C++
 * **Primary mentor**: Franz
@@ -56,8 +56,8 @@ Several projects are only starting point for bigger adventures. For those, we gi
 ### Project X: Procedural assemblies
 
 * **Required skills**: C++
-* **Primary mentor**: Franz
-* **Secondary mentor**: Esteban
+* **Primary mentor**: Esteban
+* **Secondary mentor**: Franz
 
 ## Hard Difficulty
 
@@ -88,8 +88,8 @@ Several projects are only starting point for bigger adventures. For those, we gi
 ### Project X: Implicit shapes
 
 * **Required skills**: C++
-* **Primary mentor**: Franz
-* **Secondary mentor**: Esteban
+* **Primary mentor**: Esteban
+* **Secondary mentor**: Franz
 
 ### Project X: Unbiased Photon Gathering
 
@@ -124,8 +124,8 @@ Several projects are only starting point for bigger adventures. For those, we gi
 ### Project X: Python scripting
 
 * **Required skills**: C++
-* **Primary mentor**: Franz
-* **Secondary mentor**: Esteban
+* **Primary mentor**: Esteban
+* **Secondary mentor**: Franz
 
 ### Project X: Object/light transform widgets
 
@@ -138,8 +138,8 @@ Several projects are only starting point for bigger adventures. For those, we gi
 ### Project X: OpenColorIO support
 
 * **Required skills**: C++
-* **Primary mentor**: Franz
-* **Secondary mentor**: Esteban
+* **Primary mentor**: Esteban
+* **Secondary mentor**: Franz
 
 # appleseed-max Projects
 
@@ -174,8 +174,8 @@ Several projects are only starting point for bigger adventures. For those, we gi
 ### Project X: Small standalone render viewer application ("frame buffer")
 
 * **Required skills**: C++
-* **Primary mentor**: Franz
-* **Secondary mentor**: Esteban
+* **Primary mentor**: Esteban
+* **Secondary mentor**: Franz
 
 ## Medium Difficulty
 
@@ -184,5 +184,5 @@ Several projects are only starting point for bigger adventures. For those, we gi
 ### Project X: Denoiser
 
 * **Required skills**: C++
-* **Primary mentor**: Franz
-* **Secondary mentor**: Esteban
+* **Primary mentor**: Esteban
+* **Secondary mentor**: Franz
