@@ -21,6 +21,8 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ## Easy Difficulty
 
+
+
 ### Project 1: Resumable renders
 
 * **Required skills**: C++
@@ -32,14 +34,14 @@ Rendering a single image can take a very long time, depending on the image resol
 
 It would be convenient to be able to stop rendering and restart it later. For instance, this would enable the following workflow:
 
-1. Render for a few seconds or minutes.
+1. Render for a few seconds or a few minutes.
 2. Stop the render.
 3. Work with the low quality render, as if it was high quality: apply tone mapping or other forms of post-processing, preview an animation, etc.
-4. When time allows, resume rendering where it left of to get a smoother result.
+4. When time allows, resume rendering where left off to get a smoother result.
 
 Tasks:
 
-1. Figure out what needs to be persisted to allow resuming an interrupted render.
+1. Figure out what needs to be persisted to disk to allow resuming an interrupted render.
 2. Define a portable file format for interrupted renders. Can we reuse an existing format?
 3. When rendering is stopped, write an "interrupted render file".
 4. Allow appleseed.cli (the command line client) to start rendering from a given "interrupted render file".
@@ -48,6 +50,8 @@ Possible followups:
 
 1. Expose the basic feature in appleseed.studio.
 2. List and present all available interrupted renders when opening a project.
+
+
 
 ### Project 2: IES light profiles
 
