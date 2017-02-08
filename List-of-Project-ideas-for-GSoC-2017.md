@@ -125,7 +125,7 @@ Several projects are only starting point for bigger adventures. For those, we gi
 ### Project 14: Python scripting
 
 * **Required skills**: C++, Python, Qt
-* **Challenges**: Impacts the build and deployment stories
+* **Challenges**: Impacts the build system and the deployment story
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
