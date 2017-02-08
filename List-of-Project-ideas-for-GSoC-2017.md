@@ -184,6 +184,9 @@ Tasks:
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
+![Illustration by Nathan Vergdahl](https://github.com/appleseedhq/appleseed-wiki/blob/master/images/nathan_vergdahl_light_tree.png)  
+(Illustration by Nathan Vergdahl &mdash; [Source](http://ompf2.com/viewtopic.php?f=3&t=1938))
+
 To maximize rendering efficiency, it is important that the renderer chooses the right light sources to sample, based on the current point being shaded. Typically, the renderer will select a few lights at random and sample those. By repeating the process many times (over many pixel samples), an accurate estimation of the total incident light is computed.
 
 Today, appleseed has a pretty basic light sampling strategy:
@@ -223,6 +226,9 @@ Possible follow-ups:
 * **Challenges**: Heavy refactoring
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
+
+![Imperial Crown of Austria](https://embree.github.io/images/crown_close.jpg)  
+(Imperial Crown of Austria, model by [Martin Lubich](http://www.loramel.net/) &mdash; [Source](https://embree.github.io/renderer.html))
 
 The act of tracing rays through the scene is by far the most expensive activity performed by appleseed during rendering. Our ray tracing kernel was state-of-the-art around 2006, there are faster algorithms ([QBVH](https://www.uni-ulm.de/fileadmin/website_uni_ulm/iui.inst.100/institut/Papers/QBVH.pdf) for instance) and faster implementations based on vectorized instructions.
 
