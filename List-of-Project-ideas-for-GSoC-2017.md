@@ -137,34 +137,39 @@ Paper: [Physically Meaningful Rendering using Tristimulus Colours](https://jo.dr
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
-### Project 15: Object/light transform widgets
-
-* **Required skills**: C++, Qt, OpenGL
-* **Challenges**: None in particular
-* **Primary mentor**: Franz
-* **Secondary mentor**: Esteban
-
 ## Hard Difficulty
 
-### Project 16: OpenColorIO support
+### Project 15: OpenColorIO support
 
 * **Required skills**: C++, Qt, OpenGL
 * **Challenges**: Impacts the build system
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
+Tasks:
+1. Write an OpenGL-based render widget
+2. Add OpenColorIO to the build
+3. Introduce a second render buffer
+  - The first buffer holds the original, non-corrected render
+  - The second buffer holds the color-corrected render and is displayed on screen
+4. Apply color correction to the second buffer
+
+Followup:
+5. Add widget to appleseed.studio to choose the color profile to apply
+6. Allow to load custom color LUTs
+
 # appleseed-max Projects
 
 ## Medium Difficulty
 
-### Project 17: appleseed camera
+### Project 16: appleseed camera
 
 * **Required skills**: C++, Win32
 * **Challenges**: Using the 3ds Max API
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-### Project 18: appleseed lamp
+### Project 17: appleseed lamp
 
 * **Required skills**: C++, Win32
 * **Challenges**: Using the 3ds Max API
@@ -173,7 +178,7 @@ Paper: [Physically Meaningful Rendering using Tristimulus Colours](https://jo.dr
 
 ## Hard Difficulty
 
-### Project 19: Interactive rendering
+### Project 18: Interactive rendering
 
 * **Required skills**: C++, Win32
 * **Challenges**: Using the 3ds Max API
@@ -184,7 +189,7 @@ Paper: [Physically Meaningful Rendering using Tristimulus Colours](https://jo.dr
 
 ## Medium Difficulty
 
-### Project 20: Small standalone render viewer
+### Project 19: Small standalone render viewer
 
 * **Required skills**: C++, Qt
 * **Challenges**: Building a new tool from scratch
@@ -193,7 +198,7 @@ Paper: [Physically Meaningful Rendering using Tristimulus Colours](https://jo.dr
 
 ## Hard Difficulty
 
-### Project 21: Denoiser
+### Project 20: Denoiser
 
 * **Required skills**: C++, reading and understanding complicated scientific papers
 * **Challenges**: Building a new tool from scratch
