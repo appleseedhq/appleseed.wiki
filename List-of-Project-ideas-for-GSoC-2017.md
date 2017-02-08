@@ -74,6 +74,8 @@ Several projects are only starting point for bigger adventures. For those, we gi
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
+Details about the technique: [Efficient sampling of many lights](http://ompf2.com/viewtopic.php?f=3&t=1938)
+
 ### Project 8: Switch to Embree
 
 * **Required skills**: C++
@@ -88,6 +90,8 @@ Several projects are only starting point for bigger adventures. For those, we gi
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
+Possible followup project: better sampling of lights defined by implicit shapes (rectangles, ellipsoids).
+
 ### Project 10: Unbiased Photon Gathering
 
 * **Required skills**: C++, reading and understanding scientific papers
@@ -95,12 +99,16 @@ Several projects are only starting point for bigger adventures. For those, we gi
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
+Paper: [Unbiased Photon Gathering for Light Transport Simulation](http://www.kunzhou.net/2015/UPG.pdf)
+
 ### Project 11: Spectral rendering using tristimulus colours
 
 * **Required skills**: C++, reading and understanding scientific papers
 * **Challenges**: Refactoring
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
+
+Paper: [Physically Meaningful Rendering using Tristimulus Colours](https://jo.dreggn.org/home/2015_spectrum.pdf)
 
 # appleseed.studio Projects
 
