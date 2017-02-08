@@ -73,14 +73,39 @@ Tasks:
 5. Add a new light type that implements sampling of IES profiles.
 6. Create a few test scenes demonstrating the results.
 
+
+
 ### Project 3: Single-file, zip-based project archives
 
 * **Required skills**: C++
-* **Challenges**: Light refactoring
+* **Challenges**: Some refactoring
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
+Today, project files are made up of many individual files, some of them very small. This is convenient when editing the project, but not when sharing it or transporting it across a network.
+
+The idea of this project is to introduce a new format allowing to pack an entire project into a single zip file. We suggest the `.appleseedz` file extension. appleseed should be able to natively read this file format, without unzipping it first. We should also eventually provide tools to pack an existing project into a single `.appleseedz` file, and to unpack (explode?) an `.appleseedz` file into the original collection of files.
+
+In a first version, packed project files will be manually created using any standard zip archiver.
+
+Tasks:
+
+1. Figure out how to read individual files from a zip archive without unpacking it.
+2. Refactor the `.obj` and `.binarymesh` file readers to allow reading from a zip archive.
+3. Refactor the `.appleseed` file reader to allow reading from a zip archive.
+4. Implement reading `.appleseedz` files (will automatically work in appleseed.cli and appleseed.studio).
+
+Possible followups:
+
+1. Implement a tool to pack/unpack projects.
+2. Expose packing/unpacking in appleseed.studio
+3. Adapt the `rendernode.py` and `rendermanager.py` scripts to work natively with `.appleseedz` files.
+
+
+
 ## Medium Difficulty
+
+
 
 ### Project 4: Volume rendering
 
@@ -89,12 +114,16 @@ Tasks:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
+
+
 ### Project 5: Adaptive image plane sampling
 
 * **Required skills**: C++, reading and understanding scientific papers
 * **Challenges**: None in particular
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
+
+
 
 ### Project 6: Procedural assemblies
 
@@ -103,7 +132,11 @@ Tasks:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
+
+
 ## Hard Difficulty
+
+
 
 ### Project 7: Stochastic light culling
 
@@ -114,12 +147,16 @@ Tasks:
 
 Details about the technique: [Efficient sampling of many lights](http://ompf2.com/viewtopic.php?f=3&t=1938)
 
+
+
 ### Project 8: Switch to Embree
 
 * **Required skills**: C++
 * **Challenges**: Heavy refactoring
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
+
+
 
 ### Project 9: Implicit shapes
 
@@ -130,6 +167,8 @@ Details about the technique: [Efficient sampling of many lights](http://ompf2.co
 
 Possible followup project: better sampling of lights defined by implicit shapes (rectangles, ellipsoids).
 
+
+
 ### Project 10: Unbiased Photon Gathering
 
 * **Required skills**: C++, reading and understanding scientific papers
@@ -138,6 +177,8 @@ Possible followup project: better sampling of lights defined by implicit shapes 
 * **Secondary mentor**: Esteban
 
 Paper: [Unbiased Photon Gathering for Light Transport Simulation](http://www.kunzhou.net/2015/UPG.pdf)
+
+
 
 ### Project 11: Spectral rendering using tristimulus colours
 
@@ -148,9 +189,13 @@ Paper: [Unbiased Photon Gathering for Light Transport Simulation](http://www.kun
 
 Paper: [Physically Meaningful Rendering using Tristimulus Colours](https://jo.dreggn.org/home/2015_spectrum.pdf)
 
+
+
 # appleseed.studio Projects
 
 ## Easy Difficulty
+
+
 
 ### Project 12: Material library and browser
 
@@ -159,6 +204,8 @@ Paper: [Physically Meaningful Rendering using Tristimulus Colours](https://jo.dr
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
+
+
 ### Project 13: Render history and render comparisons
 
 * **Required skills**: C++, Qt
@@ -166,7 +213,11 @@ Paper: [Physically Meaningful Rendering using Tristimulus Colours](https://jo.dr
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
+
+
 ## Medium Difficulty
+
+
 
 ### Project 14: Python scripting
 
@@ -175,7 +226,11 @@ Paper: [Physically Meaningful Rendering using Tristimulus Colours](https://jo.dr
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
+
+
 ## Hard Difficulty
+
+
 
 ### Project 15: OpenColorIO support
 
@@ -199,9 +254,13 @@ Possible followups:
 1. Add widget to appleseed.studio to choose the color profile to apply.
 2. Allow to load custom color LUTs.
 
+
+
 # appleseed-max Projects
 
 ## Medium Difficulty
+
+
 
 ### Project 16: appleseed camera
 
@@ -210,6 +269,8 @@ Possible followups:
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
+
+
 ### Project 17: appleseed lamp
 
 * **Required skills**: C++, Win32
@@ -217,7 +278,11 @@ Possible followups:
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
+
+
 ## Hard Difficulty
+
+
 
 ### Project 18: Interactive rendering
 
@@ -226,9 +291,13 @@ Possible followups:
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
+
+
 # New Standalone Tools
 
 ## Medium Difficulty
+
+
 
 ### Project 19: Small standalone render viewer
 
@@ -237,7 +306,11 @@ Possible followups:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
+
+
 ## Hard Difficulty
+
+
 
 ### Project 20: Denoiser
 
