@@ -27,15 +27,15 @@ Several projects are only starting point for bigger adventures. For those, we gi
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-## Medium Difficulty
-
-### Project X: Volume rendering (a subset of it), OpenVDB support?
+### Project X: IES light profiles
 
 * **Required skills**: C++
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-### Project X: IES light profiles
+## Medium Difficulty
+
+### Project X: Volume rendering (a subset of it), OpenVDB support?
 
 * **Required skills**: C++
 * **Primary mentor**: Franz
