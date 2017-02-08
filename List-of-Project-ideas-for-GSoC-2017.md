@@ -13,7 +13,7 @@ Projects are sorted first by subproject, then by ascending difficulty. The avail
 
 Several projects are only starting point for bigger adventures. For those, we give an overview of possible avenues to expand on them after the summer.
 
-## Subproject: appleseed
+## appleseed core projects
 
 * Switch to Embree
 * Subdivision surfaces
@@ -25,7 +25,7 @@ Several projects are only starting point for bigger adventures. For those, we gi
 * Adaptive image plane sampling
 * Stochastic light culling
 
-## Subproject: appleseed.studio
+## appleseed.studio projects
 
 * Add support for OCIO
 * Python in appleseed.studio
@@ -33,11 +33,9 @@ Several projects are only starting point for bigger adventures. For those, we gi
 * Object/light transform widgets in appleseed.studio
 * Render history + render comparisons in appleseed.studio
 
-## Subproject: appleseed-maya
+## appleseed-max projects
 
-## Subproject: appleseed-max
-
-## Subproject: others
+## Other projects
 
 * Small standalone render viewer application ("frame buffer")
 * Denoiser
