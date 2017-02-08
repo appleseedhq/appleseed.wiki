@@ -133,25 +133,25 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ## Medium Difficulty
 
-### Project 17: Interactive rendering
+### Project 17: appleseed camera
 
 * **Required skills**: C++
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-### Project 18: appleseed camera
-
-* **Required skills**: C++
-* **Primary mentor**: Franz
-* **Secondary mentor**: Esteban
-
-### Project 19: appleseed lamp
+### Project 18: appleseed lamp
 
 * **Required skills**: C++
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
 ## Hard Difficulty
+
+### Project 19: Interactive rendering
+
+* **Required skills**: C++
+* **Primary mentor**: Franz
+* **Secondary mentor**: Esteban
 
 # New Standalone Tools
 
