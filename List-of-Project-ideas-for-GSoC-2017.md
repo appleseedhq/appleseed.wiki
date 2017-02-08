@@ -114,6 +114,26 @@ Possible followups:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
+Volume rendering (or volumetric rendering) is one of the most asked features in appleseed. Currently, appleseed only renders the surface of objects, that is, how light bounces off objects, and treats the space between objects as an absolute void. Volume rendering implies to compute how light is absorbed and *scattered* by the air molecules, by the smoke or fog, or by a denser volume like milk, marble and so on.
+
+This is *vast* topic. This project will only be scratching the surface of what volume rendering implies. We will limit the project to simple homogeneous volumes and single scattering.
+
+Tasks:
+
+1. Read about volume rendering, and learn what homogenous volumes and single scattering are.
+2. Implement the basic absorption and scattering formula as a set of simple unit tests.
+3. Modify the path tracing code to do basic ray marching.
+4. Compute attenuation during ray marching.
+5. Add single scattering.
+
+Possible followups:
+
+1. Add a new Volume entity type to appleseed and expose it in appleseed.studio
+2. Implement multiple scattering.
+3. Implement (multiple?) importance sampling.
+4. Add support for OpenVDB, a volume description file format.
+5. Compare diffuse profile-based and volume-based subsurface scattering.
+
 
 
 ### Project 5: Adaptive image plane sampling
