@@ -428,8 +428,8 @@ Possible follow-ups:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
-![Screenshot of Blender showing the Python console](http://yorik.uncreated.net/images/2013/python-blender01.jpg)  
-(Screenshot of Blender showing the Python console &mdash; [Source](http://yorik.uncreated.net/guestblog.php?2013=314).)
+<!-- ![Screenshot of Blender showing the Python console](http://yorik.uncreated.net/images/2013/python-blender01.jpg)  
+(Screenshot of Blender showing the Python console &mdash; [Source](http://yorik.uncreated.net/guestblog.php?2013=314).) -->
 
 Integrating a Python interpreter will allow users of appleseed.studio to use scripting to generate, inspect and edit scenes and to customize the application for their specific needs.
 
