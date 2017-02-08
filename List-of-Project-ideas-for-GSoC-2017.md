@@ -330,6 +330,9 @@ Illustration from [Physically Meaningful Rendering using Tristimulus Colours](ht
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
+![modo Preset Browser](http://modo.docs.thefoundry.co.uk/modo/701/help/images/interface/PresetBrowser.png)
+(Preset Browser from The Foundry's modo)
+
 We need to allow appleseed.studio users to choose pre-made, high quality materials from a material library, as well as to save their own materials into a material library, instead of forcing them to recreate all materials in every scene. Moreover, even tiny scenes can have many materials. Artists can't rely on names to know which material is applied to an object. A material library with material previews would be a tremendous help to appleseed.studio users.
 
 A prerequisite to this project (which may be taken care of by the mentor) is to enable import/export of all material types from/to files. This is already implemented for Disney materials (which is one particular type of materials in appleseed); this support should be extended to all types of materials.
@@ -346,10 +349,6 @@ Possible follow-ups:
 
 * Allow to add "material library sources" (for instance, GitHub repositories) to the material library. This would allow people to publish and share their own collections of materials, in a decentralized manner.
 * Integrate the material library from appleseed.studio into the appleseed plugins for 3ds Max and Maya.
-
-To illustrate what a typical material browser looks like, here is the "preset browser" from The Foundry's modo ([source](http://modo.docs.thefoundry.co.uk/modo/701/help/pages/modointerface/viewports/PresetBrowser.html)):
-
-![modo Preset Browser](http://modo.docs.thefoundry.co.uk/modo/701/help/images/interface/PresetBrowser.png)
 
 
 
