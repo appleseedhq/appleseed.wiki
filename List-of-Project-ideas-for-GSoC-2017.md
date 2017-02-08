@@ -311,6 +311,11 @@ Tasks:
 2. Add unit tests and test scenes.
 3. Render the whole test suite, identify differences due to the new color conversion code and update reference images as appropriate.
 
+Illustration from [Physically Meaningful Rendering using Tristimulus Colours](https://jo.dreggn.org/home/2015_spectrum.pdf):
+
+![Physically Meaningful Rendering using Tristimulus Colours](http://cg.ivd.kit.edu/publications/2015/spectrum/spec_teaser_medium.png)
+
+
 
 # appleseed.studio Projects
 
