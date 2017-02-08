@@ -15,13 +15,13 @@ Then, for each application, projects are sorted by ascending difficulty. Medium/
 
 Several projects are only starting point for bigger adventures. For those, we give an overview of possible avenues to expand on them after the summer.
 
-## appleseed Projects
+# appleseed Projects
 
-### Easy Difficulty
+## Easy Difficulty
 
 * Resumable renders
 
-### Medium Difficulty
+## Medium Difficulty
 
 * Volume rendering (a subset of it), OpenVDB support?
 * IES light profiles
@@ -29,7 +29,7 @@ Several projects are only starting point for bigger adventures. For those, we gi
 * Adaptive image plane sampling
 * Procedural assemblies
 
-### Hard Difficulty
+## Hard Difficulty
 
 * Switch to Embree
 * Subdivision surfaces
@@ -37,37 +37,37 @@ Several projects are only starting point for bigger adventures. For those, we gi
 * Stochastic light culling
 * Implicit shapes
 
-## appleseed.studio Projects
+# appleseed.studio Projects
 
-### Easy Difficulty
+## Easy Difficulty
 
 * Material library and browser
 * Render history and render comparisons
 
-### Medium Difficulty
+## Medium Difficulty
 
 * Python scripting
 * Object/light transform widgets
 
-### Hard Difficulty
+## Hard Difficulty
 
 * OpenColorIO support
 
-## appleseed-max Projects
+# appleseed-max Projects
 
-### Easy Difficulty
-### Medium Difficulty
+## Easy Difficulty
+## Medium Difficulty
 
-### Hard Difficulty
+## Hard Difficulty
 
-## New Standalone Tools
+# New Standalone Tools
 
-### Easy Difficulty
+## Easy Difficulty
 
 * Small standalone render viewer application ("frame buffer")
 
-### Medium Difficulty
+## Medium Difficulty
 
-### Hard Difficulty
+## Hard Difficulty
 
 * Denoiser
