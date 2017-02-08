@@ -455,7 +455,7 @@ Tasks:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
-[OpenColorIO](http://opensource.imageworks.com/?p=opencolorio) (OCIO) is an open source project from Sony Pictures Imageworks. Support for OCIO in appleseed.studio would allow the user to adjust gamma, exposure, and to transform colors of the rendered images using 3D LUT in real time.
+[OpenColorIO](http://opencolorio.org/) (OCIO) is an open source project from Sony Pictures Imageworks. Support for OCIO in appleseed.studio would allow the user to adjust gamma, exposure, and to transform colors of the rendered images using 3D LUT in real time.
 
 More details can be found in this [issue](https://github.com/appleseedhq/appleseed/issues/186).
 
