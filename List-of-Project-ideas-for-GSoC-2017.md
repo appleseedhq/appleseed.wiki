@@ -67,18 +67,6 @@ Several projects are only starting point for bigger adventures. For those, we gi
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-### Project X: Subdivision surfaces
-
-* **Required skills**: C++
-* **Primary mentor**: Franz
-* **Secondary mentor**: Esteban
-
-### Project X: Displacement
-
-* **Required skills**: C++
-* **Primary mentor**: Franz
-* **Secondary mentor**: Esteban
-
 ### Project X: Stochastic light culling
 
 * **Required skills**: C++
