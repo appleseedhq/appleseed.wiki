@@ -194,10 +194,9 @@ While this simple algorithm works well for scenes with few lights, it leads to c
 
 Nathan Vergdahl, author of the [Psychopath experimental renderer](http://psychopath.io/), has come up with an interesting technique that he first [described on appleseed-dev](https://groups.google.com/forum/#!msg/appleseed-dev/-PIv2GNjnOs/pdtQsWHzwcIJ). He later posted [additional details on ompf2](http://ompf2.com/viewtopic.php?f=3&t=1938).
 
-A few year later, a paper entitled [Stochastic Light Culling](http://jcgt.org/published/0005/01/02/), posted in the Journal of Computer Graphics Techniques, described an algorithm similar to Nathan's. The two techniques are [discussed and compared on appleseed-dev](https://groups.google.com/forum/#!topic/appleseed-dev/0MFt9sSRgkM).
+The paper [Stochastic Light Culling](http://jcgt.org/published/0005/01/02/), recently posted in the Journal of Computer Graphics Techniques, describes an algorithm similar to Nathan's. The two techniques are [discussed and compared on appleseed-dev](https://groups.google.com/forum/#!topic/appleseed-dev/0MFt9sSRgkM).
 
 Here is some sample code from Psychopath implementing Nathan's technique: [light_tree.hpp](https://github.com/cessen/psychopath/blob/54334c7e6d5a7bfc12db26d08a239e5c82a88926/accel/light_tree.hpp).
-
 
 Tasks:
 
@@ -278,9 +277,16 @@ Possible followups:
 
 Light transport is the central problem solved by a physically-based global illumination renderer. It implies finding ways to connect with straight lines (in the absence of scattering media such as smoke or fog) light sources and the camera, taking into account how light is reflected by objects. The light transport problem is one of the most difficult problem in physically-based rendering.
 
-A paper entitled
+The paper [Unbiased Photon Gathering for Light Transport Simulation](http://www.kunzhou.net/2015/UPG.pdf) proposes to trace photons from light sources (like it is done in the [photon mapping](https://en.wikipedia.org/wiki/Photon_mapping) algorithjm) and, unlike traditional photon mapping which performs photo density estimation, use these photons to establish paths from lights to the camera in an [unbiased manner](https://en.wikipedia.org/wiki/Unbiased_rendering).
 
-Paper: [Unbiased Photon Gathering for Light Transport Simulation](http://www.kunzhou.net/2015/UPG.pdf)
+Since appleseed already features an advanced photon tracer, it should be possible to implement this algorithm and play with it with a reasonable amount of efforts.
+
+Tasks:
+
+1. Figure out what we need to store in photons in order to allow reconstructing a light path.
+2. Add a new lighting engine, drawing inspiration from the SPPM lighting engine which also needs to trace both photons from the lights and paths from the camera.
+3. Trace camera paths. At the tip of extremity of these paths, lookup the nearest photon and establish a connection.
+4. Render simple scenes, such as the built-in Cornell Box, for which we know exactly what to expect, and carefully compare results of the new algorithm with the ground truth images.
 
 
 
@@ -291,8 +297,19 @@ Paper: [Unbiased Photon Gathering for Light Transport Simulation](http://www.kun
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
-Paper: [Physically Meaningful Rendering using Tristimulus Colours](https://jo.dreggn.org/home/2015_spectrum.pdf)
+One of most unique features of appleseed is the possibility of rendering in both RGB (3 bands) and spectral (31 bands) colorspaces and to mix both color representations in the same scene.
 
+This feature requires the ability to convert colors from RGB to a spectral representation. While the conversion is not well defined in a mathematical sense, many RGB colors map to the same spectral color, there are some algorithms that try to approximate this conversion.
+
+The goal of this project would be to implement an improved RGB to spectral color conversion method based on this paper: [Physically Meaningful Rendering using Tristimulus Colours](https://jo.dreggn.org/home/2015_spectrum.pdf).
+
+This would improve the correctness of our renders for scenes containing both RGB and spectral colors.
+
+Tasks:
+
+1. Implement the improved RGB to spectral color conversion method.
+2. Add unit tests and test scenes.
+3. Render the whole test suite, identify differences due to the new color conversion code and update reference images as appropriate.
 
 
 # appleseed.studio Projects
@@ -307,6 +324,15 @@ Paper: [Physically Meaningful Rendering using Tristimulus Colours](https://jo.dr
 * **Challenges**: None in particular
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
+
+It would be desirable to allow appleseed.studio users to choose pre-made, high quality materials from a material library, as well as to save their own materials into a material library, instead of forcing them to recreate all materials in every scene.
+
+appleseed.studio (our own graphical scene editing and rendering application), appleseed-max (our 3ds Max plugin), appleseed-maya (our
+
+Possible followups:
+
+* material libraries in GitHub repos
+* material library in max and maya
 
 
 
