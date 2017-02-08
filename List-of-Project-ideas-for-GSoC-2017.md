@@ -28,12 +28,37 @@ Several projects are only starting point for bigger adventures. For those, we gi
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
+Tasks:
+
+1. Figure out what needs to be persisted to allow resuming an interrupted render.
+2. Define a portable file format for interrupted renders. Can we reuse an existing format?
+3. When rendering is stopped, write an "interrupted render file".
+4. Allow appleseed.cli (the command line client) to start rendering from a given "interrupted render file".
+
+Possible followups:
+
+5. Expose the basic feature in appleseed.studio.
+6. List and present all available interrupted renders when opening a project.
+
 ### Project 2: IES light profiles
 
 * **Required skills**: C++
 * **Challenges**: None in particular
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
+
+IES light profiles describe the distribution of light in luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information about IES light profiles. The specification for IES light profiles can be found on [this page](http://www.ltblight.com/English.lproj/LTBLhelp/pages/iesformat.html). Many IES profiles can be downloaded from [this page](http://www.americanelectriclighting.com/Library/Photometry/default.asp).
+
+There are no particular difficulties with this project. The parsing code can be a bit hairy but there are many open source implementations that can be leveraged or peeked at in case of ambiguity. The sampling code is probably the most interesting part but it shouldn't be difficult.
+
+Tasks:
+
+1. Learn about IES profiles and understand the concepts involved.
+2. Determine what subset of the IES-NA specification needs to be supported.
+3. Investigate whether some libraries exist to parse IES files.
+4. If no suitable library can be found, implement our own parsing code (IES profiles are text files with a *mostly* parsable structure).
+5. Add a new light type that implements sampling of IES profiles.
+6. Create a few test scenes demonstrating the results.
 
 ### Project 3: Single-file, zip-based project archives
 
@@ -147,14 +172,17 @@ Paper: [Physically Meaningful Rendering using Tristimulus Colours](https://jo.dr
 * **Secondary mentor**: Franz
 
 Tasks:
-1. Write an OpenGL-based render widget
-2. Add OpenColorIO to the build
-3. Introduce a second render buffer
-  - The first buffer holds the original, non-corrected render
-  - The second buffer holds the color-corrected render and is displayed on screen
-4. Apply color correction to the second buffer
 
-Followup:
+1. Add OpenGL to the build.
+2. Write an OpenGL-based render widget.
+3. Introduce a second render buffer:
+  - The first buffer holds the original, non-corrected render;
+  - The second buffer holds the color-corrected render and is displayed on screen.
+4. Add OpenColorIO to the build.
+5. Apply color correction to the second buffer.
+
+Possible followups:
+
 5. Add widget to appleseed.studio to choose the color profile to apply
 6. Allow to load custom color LUTs
 
