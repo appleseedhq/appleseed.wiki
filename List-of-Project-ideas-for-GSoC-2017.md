@@ -490,6 +490,22 @@ Possible follow-ups:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
+The goal of this project is to implement a small standalone render viewer tool. The tool would communicate with the renderer using sockets and would display the image currently being rendered.
+
+The viewer would be handy for appleseed users and also could be integrated in future versions of our integration plugins with Maya and 3ds Max.
+
+Tasks:
+
+1. Design a protocol that the renderer and the viewer would use to communicate.
+2. Write a tile callback class that sends appleseed image data to the viewer.
+3. Display the image as it is being renderer in the viewer.
+
+Possible followups:
+
+1. Add basic image pan and zoom controls.
+2. Implement simple tone mapping operators.
+3. Implement basic support for LUTs or OpenColorIO color management.
+
 
 
 ## Hard Difficulty
