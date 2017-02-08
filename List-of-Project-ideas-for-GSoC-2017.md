@@ -41,7 +41,7 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ## Medium Difficulty
 
-### Project X: Volume rendering (a subset of it), OpenVDB support?
+### Project X: Volume rendering
 
 * **Required skills**: C++
 * **Primary mentor**: Esteban
