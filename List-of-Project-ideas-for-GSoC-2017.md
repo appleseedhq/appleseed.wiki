@@ -14,29 +14,57 @@ There is a fourth category for new standalone tools.
 
 Several projects are only starting point for bigger adventures. For those, we give an overview of possible avenues to expand on them after the summer.
 
-## appleseed projects
+## appleseed Projects
+
+### Easy Difficulty
+
+* Resumable renders
+
+### Medium Difficulty
+
+* Volume rendering (a subset of it), OpenVDB support?
+* IES light profiles
+* New single-file, zip-based project files (*.appleseedz)
+* Adaptive image plane sampling
+* Procedural assemblies
+
+### Hard Difficulty
 
 * Switch to Embree
 * Subdivision surfaces
 * Displacement
-* Volume rendering (a subset of it), OpenVDB support?
-* IES light profiles
-* Resumable renders
-* New single-file, zip-based project files (*.appleseedz)
-* Adaptive image plane sampling
 * Stochastic light culling
+* Implicit shapes
 
-## appleseed.studio projects
+## appleseed.studio Projects
+
+### Easy Difficulty
+
+* Material library/browser in appleseed.studio
+* Render history + render comparisons in appleseed.studio
+
+### Medium Difficulty
 
 * Add support for OCIO
 * Python in appleseed.studio
-* Material library/browser in appleseed.studio
 * Object/light transform widgets in appleseed.studio
-* Render history + render comparisons in appleseed.studio
 
-## appleseed-max projects
+### Hard Difficulty
 
-## New standalone tools
+## appleseed-max Projects
+
+### Easy Difficulty
+### Medium Difficulty
+### Hard Difficulty
+
+## New Standalone Tools
+
+### Easy Difficulty
 
 * Small standalone render viewer application ("frame buffer")
+
+### Medium Difficulty
+
+### Hard Difficulty
+
 * Denoiser
