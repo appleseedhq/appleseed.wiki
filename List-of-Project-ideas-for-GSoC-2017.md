@@ -11,7 +11,9 @@ Projects are first sorted by application:
 * appleseed-max: a native plugin for Autodesk 3ds Max
 * New standalone tools
 
-Then, for each application, projects are sorted by ascending difficulty. Medium/hard difficulties are not necessarily harder in a scientific sense (though they may be), but may simply imply that more refactoring and efforts are required to integrate the project into the software. Similarly, easy difficulty doesn't necessarily mean the project will be a walk in the park: as all software projects, there may be unexpected difficulties.
+Then, for each application, projects are sorted by ascending difficulty. Medium/hard difficulties are not necessarily harder in a scientific sense (though they may be), but may simply imply that more refactoring and efforts are required to integrate the project into the software.
+
+Similarly, easy difficulty doesn't necessarily mean the project will be a walk in the park: as all software projects, there may be unexpected difficulties.
 
 Several projects are only starting point for bigger adventures. For those, we give an overview of possible avenues to expand on them after the summer.
 
