@@ -60,6 +60,9 @@ Possible follow-ups:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
+![IES light profiles in Cycles](https://i.imgur.com/BZ8u0Z4.png)  
+(IES light profiles in Cycles &mdash; [Source](https://blenderartists.org/forum/showthread.php?276063-IES-Lamps-to-Cycles))
+
 IES light profiles describe the distribution of light in luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information about IES light profiles. The specification for IES light profiles can be found on [this page](http://www.ltblight.com/English.lproj/LTBLhelp/pages/iesformat.html). Many IES profiles can be downloaded from [this page](http://www.americanelectriclighting.com/Library/Photometry/default.asp).
 
 There are no particular difficulties with this project. The parsing code can be a bit hairy but there are many open source implementations that can be leveraged or peeked at in case of ambiguity. The sampling code is probably the most interesting part but it shouldn't be difficult.
@@ -297,6 +300,9 @@ Tasks:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
+![Physically Meaningful Rendering using Tristimulus Colours](http://cg.ivd.kit.edu/publications/2015/spectrum/spec_teaser_medium.png)  
+(Illustration from [Physically Meaningful Rendering using Tristimulus Colours](https://jo.dreggn.org/home/2015_spectrum.pdf).)
+
 One of most unique features of appleseed is the possibility of rendering in both RGB (3 bands) and spectral (31 bands) colorspaces and to mix both color representations in the same scene.
 
 This feature requires the ability to convert colors from RGB to a spectral representation. While the conversion is not well defined in a mathematical sense, many RGB colors map to the same spectral color, there are some algorithms that try to approximate this conversion.
@@ -310,10 +316,6 @@ Tasks:
 1. Implement the improved RGB to spectral color conversion method.
 2. Add unit tests and test scenes.
 3. Render the whole test suite, identify differences due to the new color conversion code and update reference images as appropriate.
-
-Illustration from [Physically Meaningful Rendering using Tristimulus Colours](https://jo.dreggn.org/home/2015_spectrum.pdf):
-
-![Physically Meaningful Rendering using Tristimulus Colours](http://cg.ivd.kit.edu/publications/2015/spectrum/spec_teaser_medium.png)
 
 
 
@@ -330,8 +332,8 @@ Illustration from [Physically Meaningful Rendering using Tristimulus Colours](ht
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-![modo Preset Browser](http://modo.docs.thefoundry.co.uk/modo/701/help/images/interface/PresetBrowser.png)
-(Preset Browser from The Foundry's modo)
+![modo Preset Browser](http://modo.docs.thefoundry.co.uk/modo/701/help/images/interface/PresetBrowser.png)  
+(Preset Browser from The Foundry's modo &mdash; [Source](http://modo.docs.thefoundry.co.uk/modo/701/help/pages/modointerface/viewports/PresetBrowser.html))
 
 We need to allow appleseed.studio users to choose pre-made, high quality materials from a material library, as well as to save their own materials into a material library, instead of forcing them to recreate all materials in every scene. Moreover, even tiny scenes can have many materials. Artists can't rely on names to know which material is applied to an object. A material library with material previews would be a tremendous help to appleseed.studio users.
 
@@ -359,6 +361,9 @@ Possible follow-ups:
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
+![V-Ray Render History](https://docs.chaosgroup.com/download/attachments/21793409/max2016_3.45_VFB_Compare_AB.png?version=1&modificationDate=1479166894000&api=v2)  
+(V-Ray Render History &mdash; [Source](https://docs.chaosgroup.com/display/VRAYMAXBETA/V-Ray+Frame+Buffer+%7C+VFB))
+
 Finding the right trade-off between render time and quality, or finding the right lighting setup or material parameters can involve a large number of "proof" renders. A tool that would allow to save a render in some kind of render history and compare renders from the history would be very helpful to both users and developers.
 
 When saved to the history, renders should be tagged with the date and time of the render, the total render time, the render settings, and possibly even the rendering log. In addition, the user should be able to attach comments to renders.
@@ -375,10 +380,6 @@ Possible follow-ups:
 
 6. Add more comparison modes (side-by-side, toggle, overlay, slider).
 7. Add a way to attach arbitrary comments to renders.
-
-To give an idea of what a render history feature could look like, here is Chaos Group's V-Ray Render History ([source](https://docs.chaosgroup.com/display/VRAYMAXBETA/V-Ray+Frame+Buffer+%7C+VFB)):
-
-![V-Ray Render History](https://docs.chaosgroup.com/download/attachments/21793409/max2016_3.45_VFB_Compare_AB.png?version=1&modificationDate=1479166894000&api=v2)
 
 
 
@@ -502,6 +503,9 @@ Possible follow-ups:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
+![Nonlinearly Weighted First-order Regression for Denoising Monte Carlo Renderings](https://benedikt-bitterli.me/nfor/nfor-thumb.jpg)  
+(Illustration from [Nonlinearly Weighted First-order Regression for Denoising Monte Carlo Renderings](https://benedikt-bitterli.me/nfor).)
+
 appleseed, like other modern renderers, uses Monte Carlo methods to render images. One of the biggest problems with Monte Carlo methods is noise. Getting rid of the noise requires a large number of samples
 and, consequently, can lead to extremely long render times for noise-free images (up to days for a single image).
 
@@ -521,7 +525,3 @@ Tasks:
 Possible follow-ups:
 
 1. Use motion vectors to extend denoising to the temporal domain.
-
-Sample image from [Nonlinearly Weighted First-order Regression for Denoising Monte Carlo Renderings](https://benedikt-bitterli.me/nfor):
-
-![Nonlinearly Weighted First-order Regression for Denoising Monte Carlo Renderings](https://benedikt-bitterli.me/nfor/nfor-thumb.jpg)
