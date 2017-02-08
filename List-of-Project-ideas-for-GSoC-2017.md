@@ -11,7 +11,7 @@ Projects are first sorted by application:
 * appleseed-max: a native plugin for Autodesk 3ds Max
 * New standalone tools
 
-Then, for each application, projects are sorted by ascending difficulty. Medium/hard difficulties are not necessarily harder in a scientific sense (though they may be), but may simply imply that more refactoring and efforts are required to integrate the project into the software.
+Then, for each application, projects are sorted by ascending difficulty. Medium/hard difficulties are not necessarily harder in a scientific sense (though they may be), but may simply imply that more refactoring and efforts are required to integrate the project into the software. Similarly, easy difficulty doesn't necessarily mean the project will be a walk in the park: as all software projects, there may be unexpected difficulties.
 
 Several projects are only starting point for bigger adventures. For those, we give an overview of possible avenues to expand on them after the summer.
 
@@ -19,43 +19,54 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ## Easy Difficulty
 
-* Resumable renders
+### Project X: Resumable renders
 
 ## Medium Difficulty
 
-* Volume rendering (a subset of it), OpenVDB support?
-* IES light profiles
-* New single-file, zip-based project files (*.appleseedz)
-* Adaptive image plane sampling
-* Procedural assemblies
+### Project X: Volume rendering (a subset of it), OpenVDB support?
+
+### Project X: IES light profiles
+
+### Project X: New single-file, zip-based project files (*.appleseedz)
+
+### Project X: Adaptive image plane sampling
+
+### Project X: Procedural assemblies
 
 ## Hard Difficulty
 
-* Switch to Embree
-* Subdivision surfaces
-* Displacement
-* Stochastic light culling
-* Implicit shapes
+### Project X: Switch to Embree
+
+### Project X: Subdivision surfaces
+
+### Project X: Displacement
+
+### Project X: Stochastic light culling
+
+### Project X: Implicit shapes
 
 # appleseed.studio Projects
 
 ## Easy Difficulty
 
-* Material library and browser
-* Render history and render comparisons
+### Project X: Material library and browser
+
+### Project X: Render history and render comparisons
 
 ## Medium Difficulty
 
-* Python scripting
-* Object/light transform widgets
+### Project X: Python scripting
+
+### Project X: Object/light transform widgets
 
 ## Hard Difficulty
 
-* OpenColorIO support
+### Project X: OpenColorIO support
 
 # appleseed-max Projects
 
 ## Easy Difficulty
+
 ## Medium Difficulty
 
 ## Hard Difficulty
@@ -64,10 +75,10 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ## Easy Difficulty
 
-* Small standalone render viewer application ("frame buffer")
+### Project X: Small standalone render viewer application ("frame buffer")
 
 ## Medium Difficulty
 
 ## Hard Difficulty
 
-* Denoiser
+### Project X: Denoiser
