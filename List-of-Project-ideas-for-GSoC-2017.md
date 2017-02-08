@@ -287,6 +287,9 @@ Possible follow-ups:
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
+![Unbiased Photon Gathering for Light Transport Simulation](https://ai2-s2-public.s3.amazonaws.com/figures/2016-11-08/375f38e5a5d28f097b641b456b366da241e463f6/6-Figure5-1.png)  
+(Illustration from [Unbiased Photon Gathering for Light Transport Simulation](http://www.kunzhou.net/2015/UPG.pdf).)
+
 Light transport is the central problem solved by a physically-based global illumination renderer. It implies finding ways to connect with straight lines (in the absence of scattering media such as smoke or fog) light sources and the camera, taking into account how light is reflected by objects. The light transport problem is one of the most difficult problem in physically-based rendering.
 
 The paper [Unbiased Photon Gathering for Light Transport Simulation](http://www.kunzhou.net/2015/UPG.pdf) proposes to trace photons from light sources (like it is done in the [photon mapping](https://en.wikipedia.org/wiki/Photon_mapping) algorithjm) and, unlike traditional photon mapping which performs photo density estimation, use these photons to establish paths from lights to the camera in an [unbiased manner](https://en.wikipedia.org/wiki/Unbiased_rendering).
