@@ -42,7 +42,7 @@ It would be convenient to be able to stop rendering and restart it later. For in
 Tasks:
 
 1. Figure out what needs to be persisted to disk to allow resuming an interrupted render.
-2. Define a portable file format for interrupted renders. Can we reuse an existing format?
+2. Define a portable file format for interrupted renders. Can we reuse an existing format? For instance, could we store information to restart rendering as metadata in an [OpenEXR][http://www.openexr.com/) (*.exr) file?
 3. When rendering is stopped, write an "interrupted render file".
 4. Allow appleseed.cli (the command line client) to start rendering from a given "interrupted render file".
 
@@ -148,7 +148,17 @@ Like most renderers, appleseed has two types of "image plane sampler", in other 
 - The *uniform* sampler allocates a fixed, equal number of samples to every pixel. This is simple and works well, but a lot of resources are wasted in "easy" areas that don't require many samples to get a smooth result.
 - The *adaptive* sampler tries to allocate more samples to difficult pixels and fewer samples to easy pixels. While it may work acceptably with a bit of patience, it's hard to adjust, and it can lead to flickering in animations.
 
-The idea of this project is to replace the existing adaptive sampler by a new one based on a more rigorous theory. 
+The idea of this project is to replace the existing adaptive sampler by a new one based on a more rigorous theory. We settle for now on the technique described in this article: http://blog.yiningkarlli.com/2015/03/adaptive-sampling.html. However the project should start with a quick survey of the available techniques.
+
+Tasks:
+
+1. Survey the available modern techniques of adaptively sampling the image plane.
+2. Implement the chosen adaptive sampling algorithm.
+3. Figure out which settings should be used by default.
+4. Expose the adaptive sampler settings in appleseed.studio
+5. Compare quality and render times with the uniform image sampler.
+6. Remove the old sampler, and add an automatic project migration step to maintain backward compatibility.
+
 
 
 ### Project 6: Procedural assemblies
@@ -164,14 +174,44 @@ The idea of this project is to replace the existing adaptive sampler by a new on
 
 
 
-### Project 7: Stochastic light culling
+### Project 7: Improved many-light sampling
 
-* **Required skills**: C++
+* **Required skills**: C++, reading and understanding scientific papers
 * **Challenges**: Refactoring
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-Details about the technique: [Efficient sampling of many lights](http://ompf2.com/viewtopic.php?f=3&t=1938)
+To maximize rendering efficiency, it is important that the renderer chooses the right light sources to sample, based on the current point being shaded. Typically, the renderer will select a few lights at random and sample those. By repeating the process many times (over many pixel samples), an accurate estimation of the total incident light is computed.
+
+Today, appleseed has a pretty basic light sampling strategy:
+
+- It always sample all "non-physical lights" (point lights, purely directional lights, spot lights)
+- For area lights, it computes N "light samples". Computing a light sample involves:
+  1. Choosing a light-emitting triangle at random, based on its surface area (the large the surface area, the more likely it is to be chosen)
+  2. Then choosing a point on the selected triangle, at random (uniformly)
+
+While this simple algorithm works well for scenes with few lights, it leads to considerable noise when the number of lights is large.
+
+Nathan Vergdahl, author of the [Psychopath experimental renderer](http://psychopath.io/), has come up with an interesting technique that he first [described on appleseed-dev](https://groups.google.com/forum/#!msg/appleseed-dev/-PIv2GNjnOs/pdtQsWHzwcIJ). He later posted [additional details on ompf2](http://ompf2.com/viewtopic.php?f=3&t=1938).
+
+A few year later, a paper entitled [Stochastic Light Culling](http://jcgt.org/published/0005/01/02/), posted in the Journal of Computer Graphics Techniques, described an algorithm similar to Nathan's. The two techniques are [discussed and compared on appleseed-dev](https://groups.google.com/forum/#!topic/appleseed-dev/0MFt9sSRgkM).
+
+Here is some sample code from Psychopath implementing Nathan's technique: [light_tree.hpp](https://github.com/cessen/psychopath/blob/54334c7e6d5a7bfc12db26d08a239e5c82a88926/accel/light_tree.hpp).
+
+
+Tasks:
+
+1. Establish clearly the differences between Nathan's algorithm and Stochastic Light Culling. Possibly get in touch with Nathan.
+2. Figure out the limitations of the technique.
+3. Figure out if and how we need to augment/modify the `Light` and `EDF` interfaces.
+4. Build a simple light tree that spawns all assembly instances, possibly limited to point lights and/or area lights, depending on what's easiest.
+5. Modify the `LightSampler` class in order to sample the light tree.
+
+Possible followups:
+
+1. Figure out if having one light tree per assembly makes sense, and if it does, how to implement it, given that we don't want to put light trees in assemblies as this would couple a rendering technique (light tree sampling) with a modeling technique (assemblies).
+2. Improve the heuristics used when computing light tree node probabilities.
+3. Can we do anything better?
 
 
 
@@ -181,6 +221,25 @@ Details about the technique: [Efficient sampling of many lights](http://ompf2.co
 * **Challenges**: Heavy refactoring
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
+
+The act of tracing rays through the scene is by far the most expensive activity performed by appleseed during rendering. Our ray tracing kernel was state-of-the-art around 2006, there are faster algorithms ([QBVH](https://www.uni-ulm.de/fileadmin/website_uni_ulm/iui.inst.100/institut/Papers/QBVH.pdf) for instance) and faster implementations based on vectorized instructions.
+
+Intel has been developing a pure ray tracing library called Embree which offers state-of-the-art performance on Intel (and supposedly AMD) CPUs. For many years Embree was lacking essential features that prevented its adoption in appleseed, such as multi-step deformation motion blur. Today it seems that Embree offers everything we need and that a switch is finally possible.
+
+Tasks:
+
+1. Make sure that Embree fully supports our needs (double precision ray tracing, motion blur). If it does not, figure out if we can still use it for some assemblies while using the traditional intersector for others.
+2. Figure out which parts (trace context, intersector, assembly trees, region trees, triangle trees) of the ray tracing kernel we can keep and which parts will need to go.
+3. Add Embree to the build.
+4. Write a minimal integration of Embree into appleseed (no motion blur, no instancing).
+5. Compare performances and CPU profiles with the traditional ray tracing kernel.
+6. Figure out how to support motion blur or instancing with Embree.
+
+Possible followups:
+
+7. Add support for remaining features (motion blur orr instancing, depending on what was implemented during the project).
+8. Run the whole test suite and investigate regressions if any.
+9. Clean up the integration.
 
 
 
