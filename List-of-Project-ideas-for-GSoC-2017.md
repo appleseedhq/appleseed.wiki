@@ -24,18 +24,21 @@ Several projects are only starting point for bigger adventures. For those, we gi
 ### Project 1: Resumable renders
 
 * **Required skills**: C++
+* **Challenges**: None in particular
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
 ### Project 2: IES light profiles
 
 * **Required skills**: C++
+* **Challenges**: None in particular
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
 ### Project 3: Single-file, zip-based project archives
 
 * **Required skills**: C++
+* **Challenges**: Light refactoring required
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
@@ -44,18 +47,21 @@ Several projects are only starting point for bigger adventures. For those, we gi
 ### Project 4: Volume rendering
 
 * **Required skills**: C++
+* **Challenges**: Understand the existing path tracing code
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
 ### Project 5: Adaptive image plane sampling
 
 * **Required skills**: C++
+* **Challenges**: Reading scientific papers
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
 ### Project 6: Procedural assemblies
 
 * **Required skills**: C++
+* **Challenges**: Some refactoring required
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
@@ -63,7 +69,7 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ### Project 7: Switch to Embree
 
-* **Required skills**: C++
+* **Required skills**: C++, heavy refactoring
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
@@ -75,7 +81,7 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ### Project 9: Implicit shapes
 
-* **Required skills**: C++
+* **Required skills**: C++, heavy refactoring
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
@@ -85,7 +91,7 @@ Several projects are only starting point for bigger adventures. For those, we gi
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-### Project 11: Physically Meaningful Rendering using Tristimulus Colours
+### Project 11: Spectral rendering using tristimulus colours
 
 * **Required skills**: C++
 * **Primary mentor**: Esteban
@@ -97,13 +103,13 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ### Project 12: Material library and browser
 
-* **Required skills**: C++
+* **Required skills**: C++, Qt
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
 ### Project 13: Render history and render comparisons
 
-* **Required skills**: C++
+* **Required skills**: C++, Qt
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
@@ -111,13 +117,13 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ### Project 14: Python scripting
 
-* **Required skills**: C++
+* **Required skills**: C++, Python, Qt
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
 ### Project 15: Object/light transform widgets
 
-* **Required skills**: C++
+* **Required skills**: C++, Qt, OpenGL
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
@@ -125,7 +131,7 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ### Project 16: OpenColorIO support
 
-* **Required skills**: C++
+* **Required skills**: C++, Qt, OpenGL
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
@@ -135,13 +141,13 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ### Project 17: appleseed camera
 
-* **Required skills**: C++
+* **Required skills**: C++, Win32
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
 ### Project 18: appleseed lamp
 
-* **Required skills**: C++
+* **Required skills**: C++, Win32
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
@@ -149,7 +155,7 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ### Project 19: Interactive rendering
 
-* **Required skills**: C++
+* **Required skills**: C++, Win32
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
@@ -159,7 +165,7 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ### Project 20: Small standalone render viewer
 
-* **Required skills**: C++
+* **Required skills**: C++, Qt
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
