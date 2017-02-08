@@ -60,8 +60,8 @@ Possible follow-ups:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
-![IES light profiles in Cycles](https://i.imgur.com/BZ8u0Z4.png)  
-(IES light profiles in Cycles &mdash; [Source](https://blenderartists.org/forum/showthread.php?276063-IES-Lamps-to-Cycles))
+<!-- ![IES light profiles in Cycles](https://i.imgur.com/BZ8u0Z4.png)  
+(IES light profiles in Cycles &mdash; [Source](https://blenderartists.org/forum/showthread.php?276063-IES-Lamps-to-Cycles)) -->
 
 IES light profiles describe the distribution of light in luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information about IES light profiles. The specification for IES light profiles can be found on [this page](http://www.ltblight.com/English.lproj/LTBLhelp/pages/iesformat.html). Many IES profiles can be downloaded from [this page](http://www.americanelectriclighting.com/Library/Photometry/default.asp).
 
@@ -117,8 +117,8 @@ Possible follow-ups:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
-![HtoA Pyro Render](http://i.vimeocdn.com/video/517067501_1280x720.jpg)
-(HtoA Pyro Render by [Saber Jlassi](https://vimeo.com/saberjlassi) &mdash; [Source](https://vimeo.com/126576359))
+<!-- ![HtoA Pyro Render](http://i.vimeocdn.com/video/517067501_1280x720.jpg)
+(HtoA Pyro Render by [Saber Jlassi](https://vimeo.com/saberjlassi) &mdash; [Source](https://vimeo.com/126576359)) -->
 
 Volume rendering (or volumetric rendering) is one of the most asked features in appleseed. Currently, appleseed only renders the surface of objects, that is, how light bounces off objects, and treats the space between objects as an absolute void. Volume rendering implies to compute how light is absorbed and *scattered* by the air molecules, by the smoke or fog, or by a denser volume like milk, marble and so on.
 
@@ -177,8 +177,8 @@ Tasks:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
-![Render by Lee Griggs](https://cdna.artstation.com/p/assets/images/images/000/168/154/large/lee-griggs-xgen-3k-orange.jpg?1408086781)  
-(Render by [Lee Griggs](http://leegriggs.com/) &mdash; [Source](https://www.artstation.com/artist/leegriggs))
+<!-- ![Render by Lee Griggs](https://cdna.artstation.com/p/assets/images/images/000/168/154/large/lee-griggs-xgen-3k-orange.jpg?1408086781)  
+(Render by [Lee Griggs](http://leegriggs.com/) &mdash; [Source](https://www.artstation.com/artist/leegriggs)) -->
 
 Procedural assemblies are plugins that can generate parts of the scenes procedurally, as opposed to loading the geometry from mesh and curve files. They are very powerful as they can easily generate repetitive structures. They are commonly used in hair, fur and procedural instancing tools to describe geometry for renderers.
 
@@ -252,8 +252,8 @@ Possible follow-ups:
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-![Imperial Crown of Austria](https://embree.github.io/images/crown_close.jpg)  
-(Imperial Crown of Austria, model by [Martin Lubich](http://www.loramel.net/) &mdash; [Source](https://embree.github.io/renderer.html))
+<!-- ![Imperial Crown of Austria](https://embree.github.io/images/crown_close.jpg)  
+(Imperial Crown of Austria, model by [Martin Lubich](http://www.loramel.net/) &mdash; [Source](https://embree.github.io/renderer.html)) -->
 
 The act of tracing rays through the scene is by far the most expensive activity performed by appleseed during rendering. Our ray tracing kernel was state-of-the-art around 2006, there are faster algorithms ([QBVH](https://www.uni-ulm.de/fileadmin/website_uni_ulm/iui.inst.100/institut/Papers/QBVH.pdf) for instance) and faster implementations based on vectorized instructions.
 
@@ -366,8 +366,8 @@ Tasks:
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-![modo Preset Browser](http://modo.docs.thefoundry.co.uk/modo/701/help/images/interface/PresetBrowser.png)  
-(Preset Browser from The Foundry's modo &mdash; [Source](http://modo.docs.thefoundry.co.uk/modo/701/help/pages/modointerface/viewports/PresetBrowser.html))
+<!-- ![modo Preset Browser](http://modo.docs.thefoundry.co.uk/modo/701/help/images/interface/PresetBrowser.png)  
+(Preset Browser from The Foundry's modo &mdash; [Source](http://modo.docs.thefoundry.co.uk/modo/701/help/pages/modointerface/viewports/PresetBrowser.html)) -->
 
 We need to allow appleseed.studio users to choose pre-made, high quality materials from a material library, as well as to save their own materials into a material library, instead of forcing them to recreate all materials in every scene. Moreover, even tiny scenes can have many materials. Artists can't rely on names to know which material is applied to an object. A material library with material previews would be a tremendous help to appleseed.studio users.
 
@@ -395,8 +395,8 @@ Possible follow-ups:
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-![V-Ray Render History](https://docs.chaosgroup.com/download/attachments/21793409/max2016_3.45_VFB_Compare_AB.png?version=1&modificationDate=1479166894000&api=v2)  
-(V-Ray Render History &mdash; [Source](https://docs.chaosgroup.com/display/VRAYMAXBETA/V-Ray+Frame+Buffer+%7C+VFB))
+<!-- ![V-Ray Render History](https://docs.chaosgroup.com/download/attachments/21793409/max2016_3.45_VFB_Compare_AB.png?version=1&modificationDate=1479166894000&api=v2)  
+(V-Ray Render History &mdash; [Source](https://docs.chaosgroup.com/display/VRAYMAXBETA/V-Ray+Frame+Buffer+%7C+VFB)) -->
 
 Finding the right trade-off between render time and quality, or finding the right lighting setup or material parameters can involve a large number of "proof" renders. A tool that would allow to save a render in some kind of render history and compare renders from the history would be very helpful to both users and developers.
 
@@ -527,8 +527,8 @@ Possible follow-ups:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
-![Monotone Minimal's VFB+](http://www.monotoneminimal.com/wp-content/uploads/2012/06/VFB_v2.6_A1.jpg)
-(Monotone Minimal's VFB+ &mdash; [Source](http://www.monotoneminimal.com/vfb))
+<!-- ![Monotone Minimal's VFB+](http://www.monotoneminimal.com/wp-content/uploads/2012/06/VFB_v2.6_A1.jpg)
+(Monotone Minimal's VFB+ &mdash; [Source](http://www.monotoneminimal.com/vfb)) -->
 
 The goal of this project is to implement a small standalone render viewer tool. The tool would communicate with the renderer using sockets and would display the image currently being rendered.
 
