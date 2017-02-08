@@ -490,14 +490,18 @@ Possible follow-ups:
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
+Currently, the appleseed plugin for Autodesk 3ds Max translates the native 3ds Max camera into an appleseed camera when rendering begins or when the scene is exported. While this works and is enough for simple scenes, the native 3ds Max camera is lacking many features that are required for realistic renderings, such as [depth of field](https://en.wikipedia.org/wiki/Depth_of_field) and custom [bokeh](https://en.wikipedia.org/wiki/Bokeh) shapes.
 
+The idea of this project is to allow 3ds Max users to instantiate and manipulate an appleseed camera entity that exposes all the functionalities of appleseed's native cameras.
 
-### Project 17: appleseed lamp
+The principal difficulty of this project will be to figure out how to write a camera plugin for 3ds Max as there appears to be little documentation on the topic. One alternative to creating a new camera plugin would be to simply inject appleseed settings into the 3ds Max camera's user interface, if that's possible. Another alternative solution would be to place appleseed camera settings in appleseed's render settings panel.
 
-* **Required skills**: C++, Win32
-* **Challenges**: Using the 3ds Max API
-* **Primary mentor**: Franz
-* **Secondary mentor**: Esteban
+1. Figure out how to create a camera plugin in 3ds Max. If necessary, ask on CGTalk's [3dsMax SDK and MaxScript forum](http://forums.cgsociety.org/forumdisplay.php?f=98).
+2. Expose settings from native appleseed cameras.
+
+Possible follow-ups:
+
+1. Add user interface widgets to adjust depth of field settings.
 
 
 
@@ -505,12 +509,27 @@ Possible follow-ups:
 
 
 
-### Project 18: Interactive rendering
+### Project 17: Interactive rendering
 
 * **Required skills**: C++, Win32
 * **Challenges**: Using the 3ds Max API
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
+
+At the moment, the appleseed plugin for Autodesk 3ds Max only supports the "tiled" or "final" rendering mode of 3ds Max: you hit render, the render starts and begins to appear tile after tile. Meanwhile, 3ds Max does not allow any user input apart from a way to stop the render.
+
+With the vast amount of computational power in modern workstations, it is now possible to render a scene interactively, *while* moving the camera, manipulating objects and light sources or modifying material parameters.
+
+In fact, appleseed and appleseed.studio already both have native support for interactive rendering.
+
+The goal of this project is to enable interactive appleseed rendering inside 3ds Max via 3ds Max's [ActiveShade functionality](https://knowledge.autodesk.com/support/3ds-max/learn-explore/caas/CloudHelp/cloudhelp/2016/ENU/3DSMax/files/GUID-DDD521BE-16A3-4E43-AE40-6B38E588C13A-htm.html). Implementing interactive rendering in appleseed should be even easier with 3ds Max 2017 due to new APIs.
+
+1. Investigate the ActiveShade API.
+2. Investigate the new API related to interactive rendering in 3ds Max 2017.
+3. Decide whether 3ds Max 2015 and 3ds Max 2016 can or should be supported.
+4. Implement a first version of interactive rendering limited to camera movements.
+5. Add support for live material and light adjustements.
+6. Add support for object movements and deformations.
 
 
 
@@ -520,7 +539,7 @@ Possible follow-ups:
 
 
 
-### Project 19: Small standalone render viewer
+### Project 18: Small standalone render viewer
 
 * **Required skills**: C++, Qt
 * **Challenges**: Building a new tool from scratch
@@ -552,7 +571,7 @@ Possible follow-ups:
 
 
 
-### Project 20: Denoiser
+### Project 19: Denoiser
 
 * **Required skills**: C++, reading and understanding complicated scientific papers
 * **Challenges**: Building a new tool from scratch
