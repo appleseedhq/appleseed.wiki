@@ -254,8 +254,8 @@ Possible follow-ups:
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-<!-- ![Imperial Crown of Austria](https://embree.github.io/images/crown_close.jpg)  
-(Imperial Crown of Austria, model by [Martin Lubich](http://www.loramel.net/) &mdash; [Source](https://embree.github.io/renderer.html)) -->
+![Imperial Crown of Austria](https://embree.github.io/images/crown_close.jpg)  
+(Imperial Crown of Austria, model by [Martin Lubich](http://www.loramel.net/), rendered with [Intel Embree](https://embree.github.io/) &mdash; [Source](https://embree.github.io/renderer.html))
 
 The act of tracing rays through the scene is by far the most expensive activity performed by appleseed during rendering. Our ray tracing kernel was state-of-the-art around 2006, there are faster algorithms ([QBVH](https://www.uni-ulm.de/fileadmin/website_uni_ulm/iui.inst.100/institut/Papers/QBVH.pdf) for instance) and faster implementations based on vectorized instructions.
 
