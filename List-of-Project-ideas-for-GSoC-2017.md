@@ -13,7 +13,7 @@ Projects are first sorted by application:
 
 Then, for each application, projects are sorted by ascending difficulty. Medium/hard difficulties are not necessarily harder in a scientific sense (though they may be), but may simply require more refactoring or efforts to integrate the feature into the software.
 
-Similarly, easy difficulty doesn't necessarily mean the project will be a walk in the park: as all software projects, there may be unexpected difficulties.
+Similarly, easy difficulty doesn't necessarily mean the project will be a walk in the park. As in all software projects, there may be unexpected difficulties that you will need to identify and overcome with your mentor.
 
 Several projects are only starting point for bigger adventures. For those, we give an overview of possible avenues to expand on them after the summer.
 
