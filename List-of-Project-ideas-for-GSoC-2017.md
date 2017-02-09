@@ -119,8 +119,8 @@ Possible follow-ups:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
-![Render by Lee Griggs](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/ae1f5420013322.56360809563c4.jpg)
-(Render by [Lee Griggs](http://leegriggs.com/) &mdash; [Source](http://leegriggs.com/volumes))
+<!-- ![Render by Lee Griggs](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/ae1f5420013322.56360809563c4.jpg)
+(Render by [Lee Griggs](http://leegriggs.com/) &mdash; [Source](http://leegriggs.com/volumes)) -->
 
 Volume rendering (or volumetric rendering) is one of the most requested features in appleseed. Currently, appleseed only renders the surface of objects, that is, how light bounces off objects, and treats the space between objects as a void. Volume rendering implies to compute how light is *absorbed* and *scattered* by air, smoke or fog molecules, or by denser media such as milk or marble.
 
@@ -180,8 +180,8 @@ Tasks:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
-![Render by Lee Griggs](https://cdna.artstation.com/p/assets/images/images/000/168/154/large/lee-griggs-xgen-3k-orange.jpg?1408086781)  
-(Render by [Lee Griggs](http://leegriggs.com/) &mdash; [Source](https://www.artstation.com/artist/leegriggs))
+<!-- ![Render by Lee Griggs](https://cdna.artstation.com/p/assets/images/images/000/168/154/large/lee-griggs-xgen-3k-orange.jpg?1408086781)  
+(Render by [Lee Griggs](http://leegriggs.com/) &mdash; [Source](https://www.artstation.com/artist/leegriggs)) -->
 
 Procedural assemblies are plugins that can generate parts of scenes procedurally, as opposed to loading geometry from mesh and curve files. They are very powerful as they can easily generate repetitive or mathematical structures with code. They are commonly used in hair, fur, and procedural instancing tools to describe the scene geometry to renderers.
 
