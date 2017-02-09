@@ -34,10 +34,9 @@ Rendering a single image can take a very long time, depending on image resolutio
 
 It would be convenient to allow stopping a render and restarting it later. This would for instance enable the following typical workflow:
 
-1. Render for a few seconds or a few minutes.
-2. Stop the render.
-3. Work with the low quality render, as if it was high quality: apply tone mapping or other forms of post-processing, preview an animation, etc.
-4. When time allows, resume rendering where left off to get a smoother result.
+1. Render for a few seconds or a few minutes, then interrupt the render.
+2. Work with the low quality render as if it was high quality: apply tone mapping or other forms of post-processing, preview the entire animation, etc.
+3. When time allows, resume rendering where left off to get a smoother result.
 
 Tasks:
 
