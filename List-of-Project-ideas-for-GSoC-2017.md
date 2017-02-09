@@ -13,7 +13,7 @@ Projects are first sorted by application:
 
 Then, for each application, projects are sorted by ascending difficulty. Medium/hard difficulties are not necessarily harder in a scientific sense (though they may be), but may simply require more refactoring or efforts to integrate the feature into the software.
 
-Similarly, easy difficulty doesn't necessarily mean the project will be a walk in the park. As in all software projects, there may be unexpected difficulties that you will need to identify and overcome with your mentor.
+Similarly, easy difficulty doesn't necessarily mean the project will be a walk in the park. As in all software projects there may be unexpected difficulties that you will need to identify and overcome with your mentor.
 
 Several projects are only starting point for bigger adventures. For those, we give an overview of possible avenues to expand on them after the summer.
 
@@ -32,15 +32,15 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 Rendering a single image can take a very long time, depending on image resolution, scene complexity and desired level of quality.
 
-It would be convenient to allow stopping a render and restarting it later. This would for instance enable the following typical workflow:
+It would be convenient to allow stopping a render and restarting it later. This would, for instance, enable the following typical workflow:
 
-1. Render for a few seconds or a few minutes, then interrupt the render.
+1. Render for a few seconds, or a few minutes, then interrupt the render.
 2. Work with the low quality render as if it was high quality: apply tone mapping or other forms of post-processing, preview the entire animation, etc.
-3. When time allows, resume rendering where left off to get a smoother result.
+3. When time allows, resume rendering where it left off to get a smoother result.
 
 Tasks:
 
-1. Figure out what needs to be persisted to disk to allow resuming an interrupted render.
+1. Determine what needs to be persisted to disk to allow resuming an interrupted render.
 2. Define a portable file format for interrupted renders. Can we reuse an existing format? For instance, could we store resume information as metadata in an [OpenEXR](http://www.openexr.com/) (*.exr) file?
 3. When rendering is stopped, write an "interrupted render file".
 4. Allow appleseed.cli (the command line client) to start rendering from a given "interrupted render file".
@@ -49,7 +49,7 @@ Possible follow-ups:
 
 1. Expose the feature in appleseed.studio.
 2. List and present all available interrupted renders when opening a project.
-3. Identify when a render cannot be resumed, for instance because the scene has changed in the meantime.
+3. Identify when a render cannot be resumed, e.g., because the scene has changed in the meantime.
 
 
 ### Project 2: IES light profiles
@@ -88,13 +88,13 @@ Today, appleseed projects are made up of many individual files, some of them ver
 
 The idea of this project is to introduce a new format that packs an entire project into a single archive file, preferably a genuine ZIP file (in which case we suggest the `.appleseedz` file extension). 
 
-appleseed should be able to natively read this file format, without unpacking it first. If we decide to adopt another format than ZIP, we should also investigate whether it makes sense to provide standalone tools to pack and unpack projects.
+appleseed should be able to natively read this file format, without unpacking it first. If we decide to adopt a format other than ZIP we should also investigate whether it makes sense to provide standalone tools to pack and unpack projects.
 
 Should we decide to go with the ZIP format, packed project files will initially be manually created using any standard ZIP archiver.
 
 Tasks:
 
-1. Figure out if we can efficiently read individual files from a ZIP archive without unpacking it.
+1. Determine if we can efficiently read individual files from a ZIP archive without unpacking it.
 2. If not, design a simple (preferably LZ4-compressed) file format for packed projects.
 3. Refactor `.obj` and `.binarymesh` file readers to allow reading from a packed project.
 4. Refactor `.appleseed` file reader to allow reading from a packed project.
@@ -128,7 +128,7 @@ This is a *vast* topic. This project will only be scratching the surface of what
 
 Tasks:
 
-1. Read about volume rendering, and learn what homogenous volumes and single scattering are.
+1. Read about volume rendering learning what homogenous volumes and single scattering are.
 2. Implement basic absorption and scattering formula as a set of simple unit tests.
 3. Modify the path tracing code to implement basic ray marching.
 4. Compute attenuation during ray marching.
@@ -154,7 +154,7 @@ Possible follow-ups:
 ![Illustration by Yining Karl Li](http://blog.yiningkarlli.com/content/images/2015/Mar/adaptive_perblock_globe_bdpt_highcontrast.png)  
 (Illustration from [Adaptive Sampling](http://blog.yiningkarlli.com/2015/03/adaptive-sampling.html) by Yining Karl Li.)
 
-Like most renderers, appleseed has two types of "image plane sampler", in other words it has two ways of allocating samples (which is the basic unit of work) to pixels:
+Like most renderers, appleseed has two types of "image plane sampler", i.e., it has two ways of allocating samples (which is the basic unit of work) to pixels:
 
 - The *uniform* sampler allocates a fixed, equal number of samples to every pixel. This is simple and works well, but a lot of resources are wasted in "easy" areas that don't require many samples to get a smooth result, while "difficult" area remain noisy.
 - The *adaptive* sampler tries to allocate more samples to difficult pixels and fewer samples to easy pixels. While it may work acceptably with a bit of patience, it's hard to adjust, and it can lead to flickering in animations.
@@ -166,7 +166,7 @@ Tasks:
 1. Survey available modern techniques to adaptively sample the image plane.
 2. Implement the chosen adaptive sampling algorithm.
 3. Make sure the new adaptive sampler works well in animation (absence of objectionable flickering).
-4. Figure out which settings should be used by default.
+4. Determine which settings should be used as default.
 5. Expose adaptive sampler settings in appleseed.studio.
 6. Compare quality and render times with the uniform image sampler.
 7. Remove the old sampler, and add an automatic project migration step to maintain backward compatibility.
@@ -183,9 +183,9 @@ Tasks:
 ![Render by Lee Griggs](https://cdna.artstation.com/p/assets/images/images/000/168/154/large/lee-griggs-xgen-3k-orange.jpg?1408086781)  
 (Render by [Lee Griggs](http://leegriggs.com/) &mdash; [Source](https://www.artstation.com/artist/leegriggs))
 
-Procedural assemblies are plugins that can generate parts of scenes procedurally, as opposed to loading geometry from mesh and curve files. They are very powerful as they can easily generate repetitive or mathematical structures with code. They are commonly used in hair, fur and procedural instancing tools to describe the scene geometry to renderers.
+Procedural assemblies are plugins that can generate parts of scenes procedurally, as opposed to loading geometry from mesh and curve files. They are very powerful as they can easily generate repetitive or mathematical structures with code. They are commonly used in hair, fur, and procedural instancing tools to describe the scene geometry to renderers.
 
-The idea of this project is to add support for procedural assembly plugins to appleseed. This would allow appleseed to support geometry generation tools commonly used by artists, such as Yeti by peregrine*labs or Autodesk XGen.
+The idea of this project is to add support for procedural assembly plugins to appleseed. This would allow appleseed to support geometry generation tools commonly used by artists such as Yeti by peregrine*labs or Autodesk XGen.
 
 Tasks:
 
@@ -214,13 +214,13 @@ Possible followups:
 ![Illustration by Nathan Vergdahl](https://github.com/appleseedhq/appleseed-wiki/blob/master/images/nathan_vergdahl_light_tree.png)  
 (Illustration by Nathan Vergdahl &mdash; [Source](http://ompf2.com/viewtopic.php?f=3&t=1938))
 
-To maximize rendering efficiency, it is important for the renderer to chooses the right light sources to sample, based on the point currently being shaded. Typically, the renderer will select a few lights at random and sample those. By repeating the process many times (over many pixel samples), an accurate estimation of total incident light is computed.
+To maximize rendering efficiency, it is important for the renderer to chooses the right light sources to sample, based on the point currently being shaded. Typically, the renderer will select a few lights at random and sample those. By repeating the process many times (over many pixel samples) an accurate estimation of total incident light is computed.
 
 Today, appleseed has a pretty basic light sampling strategy:
 
 - It always sample all "non-physical lights" (point lights, purely directional lights, spot lights)
 - For area lights, it computes N "light samples". Computing a light sample involves:
-  1. Choosing a light-emitting triangle at random, based on its surface area (the large the surface area, the more likely it is to be chosen)
+  1. Choosing a light-emitting triangle at random, based on its surface area (the larger the surface area the more likely it is to be chosen)
   2. Then choosing a point on the selected triangle, at random (uniformly)
 
 While this simple algorithm works well for scenes with few lights, it leads to considerable noise when the number of lights is large.
@@ -234,16 +234,16 @@ Here is some sample code from Psychopath implementing Nathan's technique: [light
 Tasks:
 
 1. Establish clearly the differences between Nathan's algorithm and Stochastic Light Culling. Possibly get in touch with Nathan.
-2. Figure out the limitations of the technique.
-3. Figure out if and how we need to augment/modify the `Light` and `EDF` interfaces.
+2. Determine the limitations of the technique.
+3. Determine if, and how, we need to augment/modify the `Light` and `EDF` interfaces.
 4. Build a simple light tree that spawns all assembly instances, possibly limited to point lights and/or area lights, depending on what's easiest.
 5. Modify the `LightSampler` class in order to sample light tree.
 
 Possible follow-ups:
 
-1. Figure out if having one light tree per assembly makes sense, and if it does, how to implement it, given that we don't want to put light trees in assemblies as this would couple a rendering technique (light tree sampling) with a modeling technique (assemblies).
+1. Figure out if having one light tree per assembly makes sense, and if it does, how to implement it considering that we don't want to put light trees in assemblies as this would couple a rendering technique (light tree sampling) with a modeling technique (assemblies).
 2. Improve heuristics used when computing light tree node probabilities.
-3. Can we do anything better?
+3. Can we improve anything?
 
 
 
@@ -263,12 +263,12 @@ Intel has been developing a pure ray tracing library called Embree which offers 
 
 Tasks:
 
-1. Make sure that Embree fully supports our needs (double precision ray tracing, motion blur). If it does not, figure out if we can still use it for some assemblies while using the traditional intersector for others.
-2. Figure out which parts (trace context, intersector, assembly trees, region trees, triangle trees) of the ray tracing kernel we can keep and which parts will need to go.
+1. Make sure that Embree fully supports our needs (double precision ray tracing, motion blur). If it does not, determine if we can still use it for some assemblies while using the traditional intersector for others.
+2. Determine which parts of the ray tracing kernel (trace context, intersector, assembly trees, region trees, triangle trees) we can keep and which parts to discard.
 3. Add Embree to the build.
 4. Write a minimal integration of Embree into appleseed (no motion blur, no instancing).
 5. Compare performances and CPU profiles with the existing ray tracing kernel.
-6. Figure out how to support motion blur or instancing with Embree.
+6. Determine how to support motion blur or instancing with Embree.
 
 Possible follow-ups:
 
@@ -285,15 +285,15 @@ Possible follow-ups:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
-Currently appleseed only supports geometry defined by triangle meshes and curves. While this is very flexible, it's rather inefficient for simple shapes like spheres and cylinders.
+Currently appleseed only supports geometry defined by triangle meshes and curves. While this is very flexible it's rather inefficient for simple shapes like spheres and cylinders.
 
 The objective of this project would be to add support for ray tracing simple shapes directly without converting them into triangle meshes.
 
-In addition, it would allow in the future to use these shapes as light sources and use specialized light sampling algorithms whenever possible.
+In addition it would allow, in the future, the use of these shapes as light sources and use specialized light sampling algorithms whenever possible.
 
 Tasks:
 
-1. Figure out the best way to generalize scene intersection code to handle implicit shapes.
+1. Determine the best way to generalize scene intersection code to handle implicit shapes.
 2. Refactor existing code.
 3. Write intersection routines for simple shapes like spheres, disks and rectangles.
 
@@ -314,17 +314,17 @@ Possible follow-ups:
 ![Unbiased Photon Gathering for Light Transport Simulation](https://ai2-s2-public.s3.amazonaws.com/figures/2016-11-08/375f38e5a5d28f097b641b456b366da241e463f6/6-Figure5-1.png)  
 (Illustration from [Unbiased Photon Gathering for Light Transport Simulation](http://www.kunzhou.net/2015/UPG.pdf).)
 
-Light transport is the central problem solved by a physically-based global illumination renderer. It implies finding ways to connect with straight lines (in the absence of scattering media such as smoke or fog) light sources and the camera, taking into account how light is reflected by objects. Efficient light transport is one of the most difficult problem in physically-based rendering.
+Light transport is the central problem solved by a physically-based global illumination renderer. It implies finding ways to connect, with straight lines (in the absence of scattering media such as smoke or fog), light sources with the camera taking into account how light is reflected by objects. Efficient light transport is one of the most difficult problem in physically-based rendering.
 
-The paper [Unbiased Photon Gathering for Light Transport Simulation](http://www.kunzhou.net/2015/UPG.pdf) proposes to trace photons from light sources (like it is done in the [photon mapping](https://en.wikipedia.org/wiki/Photon_mapping) algorithm) and, unlike traditional photon mapping which performs photo density estimation, use these photons to establish paths from lights to the camera in an [unbiased manner](https://en.wikipedia.org/wiki/Unbiased_rendering).
+The paper [Unbiased Photon Gathering for Light Transport Simulation](http://www.kunzhou.net/2015/UPG.pdf) proposes to trace photons from light sources (like it is done in the [photon mapping](https://en.wikipedia.org/wiki/Photon_mapping) algorithm) and use these photons to establish paths from lights to the camera in an [unbiased manner](https://en.wikipedia.org/wiki/Unbiased_rendering). This is unlike traditional photon mapping which performs photon density estimation.
 
-Since appleseed already features an advanced photon tracer, it should be possible to implement this algorithm and play with it with a reasonable amount of efforts.
+Since appleseed already features an advanced photon tracer it should be possible to implement this algorithm, and play with it, with reasonable effort.
 
 Tasks:
 
-1. Figure out what we need to store in photons in order to allow reconstructing a light path.
+1. Figure out what we need to store in photons in order to allow reconstruction of a light path.
 2. Add a new lighting engine, drawing inspiration from the SPPM lighting engine which also needs to trace both photons from lights, and paths from the camera.
-3. Trace camera paths. At the tip of extremity of these paths, lookup for the nearest photon and establish a connection.
+3. Trace camera paths. At the extreme end of these paths lookup the nearest photon and establish a connection.
 4. Render simple scenes, such as the built-in Cornell Box, for which we know exactly what to expect, and carefully compare results of the new algorithm with ground truth images.
 
 
@@ -385,7 +385,7 @@ Ideally, the material library/browser would have at least the following features
 
 Possible follow-ups:
 
-* Allow to add "material library sources" (for instance, GitHub repositories) to a material library. This would allow people to publish and share their own collections of materials, in a decentralized manner.
+* Allow for adding "material library sources" (e.g., GitHub repositories) to a material library. This would allow people to publish and share their own collections of materials, in a decentralized manner.
 * Integrate the material library from appleseed.studio into appleseed plugins for 3ds Max and Maya.
 
 
@@ -400,17 +400,17 @@ Possible follow-ups:
 <!-- ![V-Ray Render History](https://docs.chaosgroup.com/download/attachments/21793409/max2016_3.45_VFB_Compare_AB.png?version=1&modificationDate=1479166894000&api=v2)  
 (V-Ray Render History &mdash; [Source](https://docs.chaosgroup.com/display/VRAYMAXBETA/V-Ray+Frame+Buffer+%7C+VFB)) -->
 
-Finding the right trade-off between render time and quality, or finding the right lighting setup or material parameters can involve a large number of "proof" renders. A tool that would allow to save a render in some kind of render history and compare renders from the history would be very helpful to both users and developers.
+Finding the right trade-off between render time and quality, lighting setup, or material parameters can involve a large number of "proof" renders. A tool that would saving a render to some kind of render history and compare renders from the history would be very helpful to both users and developers.
 
 When saved to the history, renders should be tagged with the date and time of the render, total render time, render settings, and possibly even the rendering log. In addition, the user should be able to attach comments to renders.
 
 Task:
 
 1. Build the user interface for the render history.
-2. Allow saving a render to the history.
+2. Allow for saving a render to the history.
 3. Allow simple comparisons between two renders from the histoy.
 4. Allow comparing a render from the history with the current render (even during rendering).
-5. Allow saving the render history along with the project.
+5. Allow for saving the render history along with the project.
 
 Possible follow-ups:
 
@@ -433,7 +433,7 @@ Possible follow-ups:
 <!-- ![Screenshot of Blender showing the Python console](http://yorik.uncreated.net/images/2013/python-blender01.jpg)  
 (Screenshot of Blender showing the Python console &mdash; [Source](http://yorik.uncreated.net/guestblog.php?2013=314).) -->
 
-Integrating a Python interpreter will allow users of appleseed.studio to use scripting to generate, inspect and edit scenes and to customize the application for their specific needs.
+Integrating a Python interpreter will allow users of appleseed.studio to use scripting to generate, inspect, and edit scenes, and to customize the application for their specific needs.
 
 In addition it will allow future parts of appleseed.studio to be written in Python, speeding up the development process and making it easier to contribute.
 
@@ -473,9 +473,9 @@ Tasks:
 
 Possible follow-ups:
 
-1. Add UI widgets to appleseed.studio to allow adjusting gamma and exposur.
-2. Add UI widgets to appleseed.studio to allow choosing the color profile to apply.
-3. Add UI widgets to appleseed.studio to allow loading custom 3D LUTs.
+1. Add UI widgets to appleseed.studio to allow for adjusting gamma and exposur.
+2. Add UI widgets to appleseed.studio to allow for choosing the color profile to apply.
+3. Add UI widgets to appleseed.studio to allow for loading custom 3D LUTs.
 
 
 
@@ -494,11 +494,11 @@ Possible follow-ups:
 
 Currently, the appleseed plugin for Autodesk 3ds Max translates native 3ds Max cameras into appleseed cameras when rendering begins or when the scene is exported. While this works and is enough for simple scenes, native 3ds Max camera is lacking many features that are required for realistic renderings, such as [depth of field](https://en.wikipedia.org/wiki/Depth_of_field) and custom [bokeh](https://en.wikipedia.org/wiki/Bokeh) shapes.
 
-The idea of this project is to allow 3ds Max users to instantiate and manipulate an appleseed camera entity that exposes all functionalities of appleseed's native cameras.
+The idea of this project is to allow 3ds Max users to instantiate, and manipulate, an appleseed camera entity that exposes all functionalities of appleseed's native cameras.
 
-The principal difficulty of this project will be to figure out how to write a camera plugin for 3ds Max as there appears to be little documentation on the topic. One alternative to creating a new camera plugin would be to simply inject appleseed settings into the 3ds Max camera's user interface, if that's possible. Another alternative solution would be to place appleseed camera settings in appleseed's render settings panel.
+The principal difficulty of this project will be to determine how to write a camera plugin for 3ds Max as there appears to be little documentation on the topic. One alternative to creating a new camera plugin would be to simply inject appleseed settings into the 3ds Max camera's user interface, if that's possible. Another alternative solution would be to place appleseed camera settings in appleseed's render settings panel.
 
-1. Figure out how to create a camera plugin in 3ds Max. If necessary, ask on CGTalk's [3dsMax SDK and MaxScript forum](http://forums.cgsociety.org/forumdisplay.php?f=98).
+1. Determine how to create a camera plugin in 3ds Max. If necessary, ask on CGTalk's [3dsMax SDK and MaxScript forum](http://forums.cgsociety.org/forumdisplay.php?f=98).
 2. Expose settings from native appleseed cameras.
 
 Possible follow-ups:
@@ -528,7 +528,7 @@ The goal of this project is to enable interactive appleseed rendering inside 3ds
 
 1. Investigate the ActiveShade API.
 2. Investigate the new API related to interactive rendering in 3ds Max 2017.
-3. Decide whether 3ds Max 2015 and 3ds Max 2016 can or should be supported.
+3. Decide whether 3ds Max 2015 and 3ds Max 2016 can, or should, be supported.
 4. Implement a first version of interactive rendering limited to camera movements.
 5. Add support for live material and light adjustements.
 6. Add support for object movements and deformations.
@@ -559,7 +559,7 @@ Tasks:
 
 1. Design a protocol that the renderer and the viewer would use to communicate.
 2. Write a tile callback class that sends appleseed image data to the viewer.
-3. Display the image as it is being renderer in the viewer.
+3. Display the image as it is being rendered in the viewer.
 
 Possible follow-ups:
 
@@ -583,10 +583,9 @@ Possible follow-ups:
 ![Nonlinearly Weighted First-order Regression for Denoising Monte Carlo Renderings](https://benedikt-bitterli.me/nfor/nfor-thumb.jpg)  
 (Illustration from [Nonlinearly Weighted First-order Regression for Denoising Monte Carlo Renderings](https://benedikt-bitterli.me/nfor).)
 
-appleseed, like other modern renderers, uses Monte Carlo methods to render images. One of the biggest problems with Monte Carlo methods is noise. Getting rid of the noise requires a large number of samples
-and, consequently, can lead to extremely long render times for noise-free images (up to days for a single image).
+appleseed, like other modern renderers, uses Monte Carlo methods to render images. Monte Carlo methods are based on repeated random sampling, which leads to visual noise, or grain. Getting rid of the noise requires a large number of samples and, consequently, can lead to extremely long render times for noise-free images (up to days for a single image).
 
-The objective of this project is to write a denoiser tool based on image processing techniques (NL-Means or similar algorithms). This tool would allow to render images with a manageable number of samples in a reasonable amount of time, which would then be "denoised" in order to obtain smooth images.
+The objective of this project is to write a denoiser tool based on image processing techniques (NL-Means or similar algorithms). This tool would allow for rendering images with a manageable number of samples in a reasonable amount of time. These images would then be "denoised" in order to obtain smooth images.
 
 Possible references:
 
