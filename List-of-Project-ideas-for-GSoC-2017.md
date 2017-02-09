@@ -122,9 +122,9 @@ Possible follow-ups:
 <!-- ![HtoA Pyro Render](http://i.vimeocdn.com/video/517067501_1280x720.jpg)
 (HtoA Pyro Render by [Saber Jlassi](https://vimeo.com/saberjlassi) &mdash; [Source](https://vimeo.com/126576359)) -->
 
-Volume rendering (or volumetric rendering) is one of the most asked features in appleseed. Currently, appleseed only renders the surface of objects, that is, how light bounces off objects, and treats the space between objects as an absolute void. Volume rendering implies to compute how light is absorbed and *scattered* by air molecules, smoke or fog, or by a denser volume like milk, marble and so on.
+Volume rendering (or volumetric rendering) is one of the most requested features in appleseed. Currently, appleseed only renders the surface of objects, that is, how light bounces off objects, and treats the space between objects as a void. Volume rendering implies to compute how light is *absorbed* and *scattered* by air, smoke or fog molecules, or by denser media such as milk or marble.
 
-This is a *vast* topic. This project will only be scratching the surface of what volume rendering implies. We will limit the project to simple homogeneous volumes and single scattering.
+This is a *vast* topic. This project will only be scratching the surface of what volume rendering implies. Depending on the student, we may limit the project to simple homogeneous volumes and single scattering.
 
 Tasks:
 
@@ -133,14 +133,14 @@ Tasks:
 3. Modify path tracing code to do basic ray marching.
 4. Compute attenuation during ray marching.
 5. Add single scattering.
+6. Add a new Volume entity type to appleseed and expose it in appleseed.studio.
 
 Possible follow-ups:
 
-1. Add a new Volume entity type to appleseed and expose it in appleseed.studio
-2. Implement multiple scattering.
-3. Implement (multiple?) importance sampling.
-4. Add support for OpenVDB, a volume description file format.
-5. Compare diffuse profile-based and volume-based subsurface scattering.
+1. Implement multiple scattering.
+2. Implement (multiple?) importance sampling.
+3. Add support for OpenVDB, a volume description file format.
+4. Compare diffuse profile-based and volume-based subsurface scattering to check that the former methods are working correctly.
 
 
 
@@ -154,21 +154,22 @@ Possible follow-ups:
 ![Illustration by Yining Karl Li](http://blog.yiningkarlli.com/content/images/2015/Mar/adaptive_perblock_globe_bdpt_highcontrast.png)  
 (Illustration from [Adaptive Sampling](http://blog.yiningkarlli.com/2015/03/adaptive-sampling.html) by Yining Karl Li.)
 
-Like most renderers, appleseed has two types of "image plane sampler", in other words it has two ways of allocating samples to pixels:
+Like most renderers, appleseed has two types of "image plane sampler", in other words it has two ways of allocating samples (which is the basic unit of work) to pixels:
 
-- The *uniform* sampler allocates a fixed, equal number of samples to every pixel. This is simple and works well, but a lot of resources are wasted in "easy" areas that don't require many samples to get a smooth result.
+- The *uniform* sampler allocates a fixed, equal number of samples to every pixel. This is simple and works well, but a lot of resources are wasted in "easy" areas that don't require many samples to get a smooth result, while "difficult" area remain noisy.
 - The *adaptive* sampler tries to allocate more samples to difficult pixels and fewer samples to easy pixels. While it may work acceptably with a bit of patience, it's hard to adjust, and it can lead to flickering in animations.
 
-The idea of this project is to replace existing adaptive sampler by a new one based on a more rigorous theory. We settle for now on technique described in [Adaptive Sampling](http://blog.yiningkarlli.com/2015/03/adaptive-sampling.html) by Yining Karl Li. However the project should start with a quick survey of available techniques.
+The idea of this project is to replace the existing adaptive sampler by a new one based on a more rigorous theory. We settled for now on a technique described in [Adaptive Sampling](http://blog.yiningkarlli.com/2015/03/adaptive-sampling.html) by Yining Karl Li. However, the project should start with a quick survey of available techniques.
 
 Tasks:
 
-1. Survey available modern techniques of adaptively sampling image plane.
-2. Implement chosen adaptive sampling algorithm.
-3. Figure out which settings should be used by default.
-4. Expose adaptive sampler settings in appleseed.studio
-5. Compare quality and render times with the uniform image sampler.
-6. Remove old sampler, and add an automatic project migration step to maintain backward compatibility.
+1. Survey available modern techniques to adaptively sample the image plane.
+2. Implement the chosen adaptive sampling algorithm.
+3. Make sure the new adaptive sampler works well in animations (absence of objectionable flickering).
+4. Figure out which settings should be used by default.
+5. Expose adaptive sampler settings in appleseed.studio.
+6. Compare quality and render times with the uniform image sampler.
+7. Remove the old sampler, and add an automatic project migration step to maintain backward compatibility.
 
 
 
