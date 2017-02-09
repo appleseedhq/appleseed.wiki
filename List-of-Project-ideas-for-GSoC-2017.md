@@ -41,15 +41,15 @@ It would be convenient to allow stopping a render and restarting it later. This 
 Tasks:
 
 1. Figure out what needs to be persisted to disk to allow resuming an interrupted render.
-2. Define a portable file format for interrupted renders. Can we reuse an existing format? For instance, could we store information to restart rendering as metadata in an [OpenEXR](http://www.openexr.com/) (*.exr) file?
+2. Define a portable file format for interrupted renders. Can we reuse an existing format? For instance, could we store resume information as metadata in an [OpenEXR](http://www.openexr.com/) (*.exr) file?
 3. When rendering is stopped, write an "interrupted render file".
 4. Allow appleseed.cli (the command line client) to start rendering from a given "interrupted render file".
 
 Possible follow-ups:
 
-1. Expose basic feature in appleseed.studio.
+1. Expose the feature in appleseed.studio.
 2. List and present all available interrupted renders when opening a project.
-
+3. Identify when a render cannot be resumed, for instance because the scene has changed in the meantime.
 
 
 ### Project 2: IES light profiles
@@ -62,15 +62,15 @@ Possible follow-ups:
 <!-- ![IES light profiles in Cycles](https://i.imgur.com/BZ8u0Z4.png)  
 (IES light profiles in Cycles &mdash; [Source](https://blenderartists.org/forum/showthread.php?276063-IES-Lamps-to-Cycles)) -->
 
-IES light profiles describe light distribution in luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information about IES light profiles. IES light profile specifications can be found on [this page](http://www.ltblight.com/English.lproj/LTBLhelp/pages/iesformat.html). Many IES profiles can be downloaded from [this page](http://www.americanelectriclighting.com/Library/Photometry/default.asp).
+IES light profiles describe light distribution in luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information on the topic. IES light profile specifications can be found on [this page](http://www.ltblight.com/English.lproj/LTBLhelp/pages/iesformat.html). Many IES profiles can be downloaded from [this page](http://www.americanelectriclighting.com/Library/Photometry/default.asp).
 
-There are no particular difficulties with this project. Parsing code can be a bit hairy but there are many open source implementations that can be leveraged or peeked at in case of ambiguity. Sampling code is probably the most interesting part but it shouldn't be difficult.
+There are no particular difficulties with this project. Parsing code can be a bit hairy but there are many open source implementations that can be leveraged or peeked at in case of ambiguity. The sampling code is probably the most interesting part but it shouldn't be difficult.
 
 Tasks:
 
 1. Learn about IES profiles and understand the concepts involved.
 2. Determine what subset of IES-NA specification needs to be supported.
-3. Investigate whether some libraries exist to parse IES files.
+3. Investigate whether libraries exist to parse IES files.
 4. If no suitable library can be found, implement our own parsing code (IES profiles are text files with a *mostly* parsable structure).
 5. Add a new light type that implements sampling of IES profiles.
 6. Create a few test scenes demonstrating the results.
@@ -84,24 +84,27 @@ Tasks:
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-Today, project files are made up of many individual files, some of them very small. This is convenient when editing the project, but not when sharing it or transporting it across a network.
+Today, appleseed projects are made up of many individual files, some of them very small. This is convenient when editing the project, but not when sharing it with other users or transporting it across a network.
 
-The idea of this project is to introduce a new format allowing to pack an entire project into a single zip file. We suggest the `.appleseedz` file extension. appleseed should be able to natively read this file format, without unzipping it first. We should also eventually provide tools to pack an existing project into a single `.appleseedz` file, and to unpack (explode?) an `.appleseedz` file into the original collection of files.
+The idea of this project is to introduce a new format that packs an entire project into a single archive file, preferably a genuine ZIP file (in which case we suggest the `.appleseedz` file extension). 
 
-In a first version, packed project files will be manually created using any standard zip archiver.
+appleseed should be able to natively read this file format, without unpacking it first. If we decide to adopt another format than ZIP, we should also investigate whether it makes sense to provide standalone tools to pack and unpack projects.
+
+Should we decide to go with the ZIP format, packed project files will initially be manually created using any standard ZIP archiver.
 
 Tasks:
 
-1. Figure out how to read individual files from a zip archive without unpacking it.
-2. Refactor `.obj` and `.binarymesh` file readers to allow reading from a zip archive.
-3. Refactor `.appleseed` file reader to allow reading from a zip archive.
-4. Implement reading `.appleseedz` files (will automatically work in appleseed.cli and appleseed.studio).
+1. Figure out if we can efficiently read individual files from a ZIP archive without unpacking it.
+2. If not, design a simple (preferably LZ4-compressed) file format for packed projects.
+3. Refactor `.obj` and `.binarymesh` file readers to allow reading from a packed project.
+4. Refactor `.appleseed` file reader to allow reading from a packed project.
+5. Implement reading packed project files (will automatically work in all appleseed tools, including appleseed.cli and appleseed.studio).
 
 Possible follow-ups:
 
-1. Implement a tool to pack/unpack projects.
-2. Expose packing/unpacking in appleseed.studio
-3. Adapt `rendernode.py` and `rendermanager.py` scripts to work natively with `.appleseedz` files.
+1. Implement a standalone command line utility to pack/unpack projects.
+2. Expose packing/unpacking in appleseed.studio.
+3. Adapt `rendernode.py` and `rendermanager.py` scripts to work natively with packed project files.
 
 
 
