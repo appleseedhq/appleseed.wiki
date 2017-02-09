@@ -32,7 +32,7 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 Rendering a single image can take a very long time, depending on image resolution, scene complexity and desired level of quality.
 
-It would be convenient to be able to stop rendering and restart it later. For instance, this would enable the following workflow:
+It would be convenient to allow stopping a render and restarting it later. This would for instance enable the following typical workflow:
 
 1. Render for a few seconds or a few minutes.
 2. Stop the render.
