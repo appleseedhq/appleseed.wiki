@@ -119,8 +119,8 @@ Possible follow-ups:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
-<!-- ![HtoA Pyro Render](http://i.vimeocdn.com/video/517067501_1280x720.jpg)
-(HtoA Pyro Render by [Saber Jlassi](https://vimeo.com/saberjlassi) &mdash; [Source](https://vimeo.com/126576359)) -->
+![Render by Lee Griggs](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/ae1f5420013322.56360809563c4.jpg)
+(Render by [Lee Griggs](http://leegriggs.com/) &mdash; [Source](http://leegriggs.com/volumes))
 
 Volume rendering (or volumetric rendering) is one of the most requested features in appleseed. Currently, appleseed only renders the surface of objects, that is, how light bounces off objects, and treats the space between objects as a void. Volume rendering implies to compute how light is *absorbed* and *scattered* by air, smoke or fog molecules, or by denser media such as milk or marble.
 
