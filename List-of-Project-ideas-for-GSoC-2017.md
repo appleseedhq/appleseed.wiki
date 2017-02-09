@@ -2,7 +2,7 @@ We have applied to [Google Summer of Code 2017](https://developers.google.com/op
 
 Below is a list of high impact projects that we think are of appropriate scope and complexity for the program.
 
-There should be something for anyone fluent in C++ and interested in writing beautiful code in a clean, well maintained codebase.
+There should be something for anyone fluent in C++ and interested in writing clean, performant code in a modern and well maintained codebase.
 
 Projects are first sorted by application:
 
