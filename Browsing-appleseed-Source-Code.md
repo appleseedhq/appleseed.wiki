@@ -1,4 +1,6 @@
-The Woboq code browser is very nice to read code because it has full cross-referencing:  
+### Woboq Source Code Browser
+
+Thanks to the team at [Woboq](https://woboq.com/), you can browse the source code of appleseed with full cross-referencing:  
 https://code.woboq.org/appleseed/appleseed/
 
 ### Top-level Libraries
