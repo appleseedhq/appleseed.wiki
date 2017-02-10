@@ -1,6 +1,6 @@
 ### Woboq Source Code Browser
 
-Thanks to the team at [Woboq](https://woboq.com/), you can browse the source code of appleseed with full cross-referencing:  
+The team at [Woboq](https://woboq.com/) is kindly hosting a fully cross-referenced version of appleseed's source code:  
 https://code.woboq.org/appleseed/appleseed/
 
 ### Top-level Libraries
