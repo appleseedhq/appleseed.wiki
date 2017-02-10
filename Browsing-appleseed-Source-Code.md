@@ -1,4 +1,4 @@
-The Woboq code browser is very nice to read code because it has full cross-referencing:<br/>
+The Woboq code browser is very nice to read code because it has full cross-referencing:  
 https://code.woboq.org/appleseed/appleseed/
 
 ### Top-level Libraries
