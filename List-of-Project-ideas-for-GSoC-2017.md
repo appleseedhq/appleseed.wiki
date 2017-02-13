@@ -17,6 +17,8 @@ Similarly, easy difficulty doesn't necessarily mean the project will be a walk i
 
 Several projects are only starting point for bigger adventures. For those, we give an overview of possible avenues to expand on them after the summer.
 
+(Renders and photographs below used with permission of the authors.)
+
 # appleseed Projects
 
 ## Easy Difficulty
@@ -119,8 +121,8 @@ Possible follow-ups:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
-<!-- ![Render by Lee Griggs](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/ae1f5420013322.56360809563c4.jpg)
-(Render by [Lee Griggs](http://leegriggs.com/) &mdash; [Source](http://leegriggs.com/volumes)) -->
+![Photography by Lucas Zimmermann](http://lucas-zimmermann.com/images/_o6a52952.jpg)
+(Photography by Lucas Zimmermann, from the "Traffic Light 2.0" series &mdash; [Source](http://lucas-zimmermann.com/traffic-lights-2.0.html))
 
 Volume rendering (or volumetric rendering) is one of the most requested features in appleseed. Currently, appleseed only renders the surface of objects, that is, how light bounces off objects, and treats the space between objects as a void. Volume rendering implies to compute how light is *absorbed* and *scattered* by air, smoke or fog molecules, or by denser media such as milk or marble.
 
