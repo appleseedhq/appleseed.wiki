@@ -121,8 +121,8 @@ Possible follow-ups:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
-![Photography by Lucas Zimmermann](http://lucas-zimmermann.com/images/_o6a52952.jpg)
-(Photography by Lucas Zimmermann, from the "Traffic Light 2.0" series &mdash; [Source](http://lucas-zimmermann.com/traffic-lights-2.0.html))
+![Photograph by Lucas Zimmermann](http://lucas-zimmermann.com/images/_o6a52952.jpg)
+(Photograph by Lucas Zimmermann, from the "Traffic Light 2.0" series &mdash; [Source](http://lucas-zimmermann.com/traffic-lights-2.0.html))
 
 Volume rendering (or volumetric rendering) is one of the most requested features in appleseed. Currently, appleseed only renders the surface of objects, that is, how light bounces off objects, and treats the space between objects as a void. Volume rendering implies to compute how light is *absorbed* and *scattered* by air, smoke or fog molecules, or by denser media such as milk or marble.
 
