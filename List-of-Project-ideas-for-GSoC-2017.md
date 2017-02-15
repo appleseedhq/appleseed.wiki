@@ -213,8 +213,8 @@ Possible followups:
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-![Illustration by Nathan Vergdahl](https://github.com/appleseedhq/appleseed-wiki/blob/master/images/nathan_vergdahl_light_tree.png)  
-(Illustration by Nathan Vergdahl &mdash; [Source](http://ompf2.com/viewtopic.php?f=3&t=1938))
+![Illustration by Nathan Vegdahl](https://github.com/appleseedhq/appleseed-wiki/blob/master/images/nathan_vegdahl_light_tree.png)  
+(Illustration by Nathan Vegdahl &mdash; [Source](http://ompf2.com/viewtopic.php?f=3&t=1938))
 
 To maximize rendering efficiency, it is important for the renderer to chooses the right light sources to sample, based on the point currently being shaded. Typically, the renderer will select a few lights at random and sample those. By repeating the process many times (over many pixel samples) an accurate estimation of total incident light is computed.
 
@@ -227,7 +227,7 @@ Today, appleseed has a pretty basic light sampling strategy:
 
 While this simple algorithm works well for scenes with few lights, it leads to considerable noise when the number of lights is large.
 
-Nathan Vergdahl, author of the [Psychopath experimental renderer](http://psychopath.io/), has come up with an interesting technique that he first [described on appleseed-dev](https://groups.google.com/forum/#!msg/appleseed-dev/-PIv2GNjnOs/pdtQsWHzwcIJ). He later posted [additional details on ompf2](http://ompf2.com/viewtopic.php?f=3&t=1938).
+Nathan Vegdahl, author of the [Psychopath experimental renderer](http://psychopath.io/), has come up with an interesting technique that he first [described on appleseed-dev](https://groups.google.com/forum/#!msg/appleseed-dev/-PIv2GNjnOs/pdtQsWHzwcIJ). He later posted [additional details on ompf2](http://ompf2.com/viewtopic.php?f=3&t=1938).
 
 The paper [Stochastic Light Culling](http://jcgt.org/published/0005/01/02/), recently posted in the Journal of Computer Graphics Techniques, describes an algorithm similar to Nathan's. The two techniques are [discussed and compared on appleseed-dev](https://groups.google.com/forum/#!topic/appleseed-dev/0MFt9sSRgkM).
 
