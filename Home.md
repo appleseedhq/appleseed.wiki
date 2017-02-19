@@ -18,7 +18,7 @@
 
 We've applied to the program!
 
-* [[List of Project ideas for GSoC 2017]]
+* [[List of Project Ideas for GSoC 2017]]
 * [[How to Apply]]
 
 ### Google Summer of Code 2015
