@@ -143,6 +143,7 @@ Possible follow-ups:
 2. Implement (multiple?) importance sampling.
 3. Add support for OpenVDB, a volume description file format.
 4. Compare diffuse profile-based and volume-based subsurface scattering to check that the former methods are working correctly.
+5. Recreate the scene from the photograph above and render it with appleseed.
 
 
 
