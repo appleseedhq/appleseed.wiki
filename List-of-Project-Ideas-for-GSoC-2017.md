@@ -117,17 +117,21 @@ Today, appleseed projects are made up of many individual files, some of them ver
 
 The idea of this project is to introduce a new format that packs an entire project into a single archive file, preferably a genuine ZIP file (in which case we suggest the `.appleseedz` file extension). 
 
-appleseed should be able to natively read this file format, without unpacking it first. If we decide to adopt a format other than ZIP we should also investigate whether it makes sense to provide standalone tools to pack and unpack projects.
+appleseed should be able to natively read this file format, without unpacking it first. Non-packed project files must continue to be supported.
+
+If we decide to adopt a format other than ZIP we should also investigate whether it makes sense to provide standalone tools to pack and unpack projects.
 
 Should we decide to go with the ZIP format, packed project files will initially be manually created using any standard ZIP archiver.
 
 Tasks:
 
 1. Determine if we can efficiently read individual files from a ZIP archive without unpacking it.
-2. If not, design a simple (preferably LZ4-compressed) file format for packed projects.
-3. Refactor `.obj` and `.binarymesh` file readers to allow reading from a packed project.
-4. Refactor `.appleseed` file reader to allow reading from a packed project.
-5. Implement reading packed project files (will automatically work in all appleseed tools, including appleseed.cli and appleseed.studio).
+2. Determine if we can instruct OpenImageIO to read textures from an archive file.
+3. If the ZIP format is not suitable, design a simple (preferably LZ4-compressed) file format for packed projects.
+4. Refactor `.obj` and `.binarymesh` file readers to allow reading from a packed project.
+5. Refactor `.appleseed` file reader to allow reading from a packed project.
+6. Refactor the image pipeline to allow reading textures from a packed project (with OpenImageIO).
+7. Implement reading packed project files (will automatically work in all appleseed tools, including appleseed.cli and appleseed.studio).
 
 Possible follow-ups:
 
