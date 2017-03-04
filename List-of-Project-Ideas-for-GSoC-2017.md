@@ -1,3 +1,5 @@
+# Introduction
+
 We are participating to [Google Summer of Code 2017](https://developers.google.com/open-source/gsoc/)!
 
 Below is a list of high impact projects that we think are of appropriate scope and complexity for the program.
@@ -16,6 +18,31 @@ Then, for each application, projects are sorted by ascending difficulty. Medium/
 Similarly, easy difficulty doesn't necessarily mean the project will be a walk in the park. As in all software projects there may be unexpected difficulties that you will need to identify and overcome with your mentor.
 
 Several projects are only starting point for bigger adventures. For those, we give an overview of possible avenues to expand on them after the summer.
+
+appleseed projects:
+* [Project 1: Resumable renders](#project-1-resumable-renders)
+* [Project 2: IES light profiles](#project-2-ies-light-profiles)
+* [Project 3: Single-file, zip-based project archives](#project-3-single-file-zip-based-project-archives)
+* [Project 4: Volume rendering](#project-4-volume-rendering)
+* [Project 5: Adaptive image plane sampling](#project-5-adaptive-image-plane-sampling)
+* [Project 6: Procedural assemblies](#project-6-procedural-assemblies)
+* [Project 7: Improved many-light sampling](#project-7-improved-many-light-sampling)
+* [Project 8: Switch to Embree](#project-8-switch-to-embree)
+* [Project 9: Implicit shapes](#project-9-implicit-shapes)
+* [Project 10: Unbiased Photon Gathering](#project-10-unbiased-photon-gathering)
+* [Project 11: Spectral rendering using tristimulus colours](#project-11-spectral-rendering-using-tristimulus-colours)
+
+appleseed.studio projects:
+* [Project 12: Material library and browser](#project-12-material-library-and-browser)
+* [Project 13: Render history and render comparisons](#project-13-render-history-and-render-comparisons)
+* [Project 14: Python scripting](#project-14-python-scripting)
+* [Project 15: OpenColorIO support](#project-15-opencolorio-support)
+
+appleseed-max projects:
+* [Project 16: appleseed camera](#project-16-appleseed-camera)
+* [Project 17: Interactive rendering](#project-17-interactive-rendering)
+* [Project 18: Small standalone render viewer](#project-18-small-standalone-render-viewer)
+* [Project 19: Denoiser](#project-19-denoiser)
 
 (Renders and photographs below used with permission of the authors.)
 
