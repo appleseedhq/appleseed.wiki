@@ -26,7 +26,7 @@ The following packages are optional:
 
 1. Clone the prebuilt dependencies repository.
 
-2. Prepare the appleseed build.
+2. Prepare the appleseed build:
    ```
    cd /directory/with/appleseed/code
 
