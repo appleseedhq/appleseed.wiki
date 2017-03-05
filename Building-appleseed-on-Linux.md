@@ -1,10 +1,6 @@
+appleseed has many dependencies, some of them not usually included in common Linux distributions. The recommended method to build appleseed on linux is to use precompiled dependencies.
 
-appleseed has many dependencies, some of them not usually included in common linux
-distributions. The recomended method to build appleseed on linux is to use precompiled
-dependencies.
-
-The official appleseed compiler on linux is gcc 4.8. Later versions of gcc are known to work
-but are tested less often. Earlier versions of gcc might or might not work.
+The official appleseed compiler on linux is gcc 4.8. Later versions of gcc are known to work but are tested less often. Earlier versions of gcc might or might not work.
 
 ## Required dependencies
 
@@ -17,8 +13,7 @@ You might also need to install zlib and zlib-devel packages (they are usually in
 
 ## Optional dependencies
 
-The following packages are optional:
-* Qt 4.8 or later in the 4.x series, if you want to build appleseed.studio (the graphical user interface)
+You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed.studio, the graphical user interface to appleseed.
 
 **Important:** appleseed will not build using Qt 5.x or later, you do need a 4.x version of Qt.
 
