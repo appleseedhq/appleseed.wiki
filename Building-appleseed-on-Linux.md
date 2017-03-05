@@ -11,7 +11,7 @@ but are tested less often. Earlier versions of gcc might or might not work.
 There's a repository containing most of appleseed dependencies compiled with gcc 4.8 here:
 https://github.com/appleseedhq/prebuilt-linux-deps
 
-They are the same dependencies used to build and test appleseed using Travis.
+They are the same dependencies used to build and test appleseed using [Travis, our continuous integration server](https://travis-ci.org/appleseedhq/appleseed).
 
 You might also need to install zlib and zlib-devel packages (they are usually installed).
 
