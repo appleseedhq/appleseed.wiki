@@ -1,56 +1,81 @@
-## Dependencies
 
-To build appleseed, the following packages are required:
-* boost
-* zlib
-* libpng
-* imath
-* openexr
-* xerces-c++
+appleseed has many dependencies, some of them not usually included in common linux
+distributions. The recomended method to build appleseed on linux is to use precompiled
+dependencies.
+
+The official appleseed compiler on linux is gcc 4.8. Later versions of gcc are known to work
+but are tested less often. Earlier versions of gcc might or might not work.
+
+## Required dependencies.
+
+There's a repository containing most of appleseed dependencies compiled with gcc 4.8 here:
+https://github.com/appleseedhq/prebuilt-linux-deps
+
+They are the same dependencies used to build and test appleseed using Travis.
+
+You might also need to install zlib and zlib-devel packages. (They are usually installed)
+
+## Optional dependencies
 
 The following packages are optional:
 * Qt 4.8 or later in the 4.x series, if you want to build appleseed.studio (the graphical user interface)
-* Python 2 or 3, if you want to build appleseed.python (the Python bindings)
-* OpenImageIO, if you want appleseed to support OSL
-* LLVM 3.3 or 3.4, if you want appleseed to support OSL
-* OpenShadingLanguage, if you want appleseed to support OSL
-* SeExpr, if you want to enable the Disney material
-* SeExprEditor (part of SeExpr), if you want to build appleseed.studio with the Disney material editor.
 
 **Important:** appleseed will not build using Qt 5.x or later, you do need a 4.x version of Qt.
 
 ## Building appleseed
 
-OSL support in appleseed requires a custom build of LLVM and OSL with RTTI enabled. The reason for the custom build is that by default LLVM and OSL disable RTTI, but in appleseed we make use of RTTI.
+1. Clone the prebuilt dependencies repository.
 
-1. Build OpenImageIO.
-
-2. Build LLVM. Using `configure` is recommended as it's easier to get it working. After running `configure`, but before running `make`, make sure to enable RTTI:
+2. Prepare the appleseed build.
    ```
-   configure [options] --prefix=/dir/where/to/install/llvm
-   export REQUIRES_RTTI=1
-   make
-   make install
+   cd /directory/with/appleseed/code
+
+   export APPLESEED_DEPENDENCIES=/directory/with/precompiled/dependencies
+   export CMAKE_INCLUDE_PATH=$APPLESEED_DEPENDENCIES/include
+   export CMAKE_LIBRARY_PATH=$APPLESEED_DEPENDENCIES/lib
+   export LD_LIBRARY_PATH=$APPLESEED_DEPENDENCIES/lib
    ```
-   Passing `--enable-targets=x86_64` as one of the options will skip building all the other targets (assuming you use a 64-bit OS).
 
-3. Build OSL. To enable RTTI, pass `-DENABLERTTI=ON` to CMake.
-
-4. Build SeExpr.
-
-5. Build appleseed:
+3. Build appleseed:
    ```
    mkdir build
    cd build
-   cmake -DWITH_OSL=ON
-          -DWITH_DISNEY_MATERIAL=ON
-          -DUSE_STATIC_BOOST=OFF
-          -DUSE_EXTERNAL_ZLIB=ON
-          -DUSE_EXTERNAL_PNG=ON
-          -DUSE_EXTERNAL_EXR=ON
-          -DUSE_EXTERNAL_XERCES=ON
-          ..
+   cmake
+     -D WITH_DISNEY_MATERIAL=ON \
+     -D WITH_NORMALIZED_DIFFUSION_BSSRDF=ON \
+     -D WITH_CLI=ON \
+     -D WITH_TOOLS=ON \
+     -D WITH_PYTHON=ON \
+     -D WITH_STUDIO=ON \
+     -D PYTHON_INCLUDE_DIR=$APPLESEED_DEPENDENCIES/include/python2.7 \
+     -D PYTHON_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libpython2.7.so.1.0 \
+     -D Boost_USE_STATIC_LIBS=OFF \
+     -D BOOST_INCLUDEDIR=$APPLESEED_DEPENDENCIES/include/boost_1_55_0 \
+     -D BOOST_LIBRARYDIR=$APPLESEED_DEPENDENCIES/lib/ \
+     -D Boost_CHRONO_LIBRARY_DEBUG=$APPLESEED_DEPENDENCIES/lib/libboost_chrono-gcc48-mt-1_55.so.1.55.0 \
+     -D Boost_DATE_TIME_LIBRARY_DEBUG=$APPLESEED_DEPENDENCIES/lib/libboost_date_time-gcc48-mt-1_55.so.1.55.0 \
+     -D Boost_FILESYSTEM_LIBRARY_DEBUG=$APPLESEED_DEPENDENCIES/lib/libboost_filesystem-gcc48-mt-1_55.so.1.55.0 \
+     -D Boost_PYTHON_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libboost_python-gcc48-mt-1_55.so.1.55.0 \
+     -D Boost_PYTHON_LIBRARY_DEBUG=$APPLESEED_DEPENDENCIES/lib/libboost_python-gcc48-mt-1_55.so.1.55.0 \
+     -D Boost_REGEX_LIBRARY_DEBUG=$APPLESEED_DEPENDENCIES/lib/libboost_regex-gcc48-mt-1_55.so.1.55.0 \
+     -D Boost_SYSTEM_LIBRARY_DEBUG=$APPLESEED_DEPENDENCIES/lib/libboost_system-gcc48-mt-1_55.so.1.55.0 \
+     -D Boost_THREAD_LIBRARY_DEBUG=$APPLESEED_DEPENDENCIES/lib/libboost_thread-gcc48-mt-1_55.so.1.55.0 \
+     -D Boost_WAVE_LIBRARY_DEBUG=$APPLESEED_DEPENDENCIES/lib/libboost_wave-gcc48-mt-1_55.so.1.55.0 \
+     -D USE_EXTERNAL_EXR=ON \
+     -D USE_EXTERNAL_SEEXPR=ON \
+     -D SEEXPREDITOR_INCLUDE_DIR=$APPLESEED_DEPENDENCIES/include \
+     -D SEEXPREDITOR_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libSeExprEditor.so \
+     -D USE_EXTERNAL_OIIO=ON \
+     -D USE_EXTERNAL_OSL=ON \
+     -D OSL_COMPILER=$APPLESEED_DEPENDENCIES/bin/oslc \
+     -D OSL_MAKETX=$APPLESEED_DEPENDENCIES/bin/maketx \
+     -D OSL_QUERY_INFO=$APPLESEED_DEPENDENCIES/bin/oslinfo \
+     -D USE_EXTERNAL_ZLIB=ON \
+     -D USE_EXTERNAL_PNG=ON \
+     -D USE_EXTERNAL_XERCES=ON \
+     -D USE_SSE=ON \
+     -D USE_SSE42=ON \
+     -D CMAKE_BUILD_TYPE=Release \
+     ..
    make
    ```
-
-If you get linking errors like `undefined reference to typeinfo for [class name]`, please check the RTTI settings for both LLVM and OSL.
