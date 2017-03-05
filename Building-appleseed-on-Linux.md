@@ -13,7 +13,7 @@ https://github.com/appleseedhq/prebuilt-linux-deps
 
 They are the same dependencies used to build and test appleseed using Travis.
 
-You might also need to install zlib and zlib-devel packages. (They are usually installed)
+You might also need to install zlib and zlib-devel packages (they are usually installed).
 
 ## Optional dependencies
 
