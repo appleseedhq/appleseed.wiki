@@ -6,7 +6,7 @@ dependencies.
 The official appleseed compiler on linux is gcc 4.8. Later versions of gcc are known to work
 but are tested less often. Earlier versions of gcc might or might not work.
 
-## Required dependencies.
+## Required dependencies
 
 There's a repository containing most of appleseed dependencies compiled with gcc 4.8 here:
 https://github.com/appleseedhq/prebuilt-linux-deps
