@@ -26,7 +26,7 @@ The following packages are optional:
 
 1. Clone the prebuilt dependencies repository.
 
-2. Prepare the build.
+2. Prepare the appleseed build.
    ```
    cd /directory/with/appleseed/code
 
@@ -52,15 +52,15 @@ The following packages are optional:
      -D Boost_USE_STATIC_LIBS=OFF \
      -D BOOST_INCLUDEDIR=$APPLESEED_DEPENDENCIES/include/boost_1_55_0 \
      -D BOOST_LIBRARYDIR=$APPLESEED_DEPENDENCIES/lib/ \
-     -D Boost_CHRONO_LIBRARY_DEBUG=$APPLESEED_DEPENDENCIES/lib/libboost_chrono-gcc48-mt-1_55.so.1.55.0 \
-     -D Boost_DATE_TIME_LIBRARY_DEBUG=$APPLESEED_DEPENDENCIES/lib/libboost_date_time-gcc48-mt-1_55.so.1.55.0 \
-     -D Boost_FILESYSTEM_LIBRARY_DEBUG=$APPLESEED_DEPENDENCIES/lib/libboost_filesystem-gcc48-mt-1_55.so.1.55.0 \
+     -D Boost_CHRONO_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_chrono-gcc48-mt-1_55.so.1.55.0 \
+     -D Boost_DATE_TIME_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_date_time-gcc48-mt-1_55.so.1.55.0 \
+     -D Boost_FILESYSTEM_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_filesystem-gcc48-mt-1_55.so.1.55.0 \
      -D Boost_PYTHON_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libboost_python-gcc48-mt-1_55.so.1.55.0 \
-     -D Boost_PYTHON_LIBRARY_DEBUG=$APPLESEED_DEPENDENCIES/lib/libboost_python-gcc48-mt-1_55.so.1.55.0 \
-     -D Boost_REGEX_LIBRARY_DEBUG=$APPLESEED_DEPENDENCIES/lib/libboost_regex-gcc48-mt-1_55.so.1.55.0 \
-     -D Boost_SYSTEM_LIBRARY_DEBUG=$APPLESEED_DEPENDENCIES/lib/libboost_system-gcc48-mt-1_55.so.1.55.0 \
-     -D Boost_THREAD_LIBRARY_DEBUG=$APPLESEED_DEPENDENCIES/lib/libboost_thread-gcc48-mt-1_55.so.1.55.0 \
-     -D Boost_WAVE_LIBRARY_DEBUG=$APPLESEED_DEPENDENCIES/lib/libboost_wave-gcc48-mt-1_55.so.1.55.0 \
+     -D Boost_PYTHON_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_python-gcc48-mt-1_55.so.1.55.0 \
+     -D Boost_REGEX_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_regex-gcc48-mt-1_55.so.1.55.0 \
+     -D Boost_SYSTEM_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_system-gcc48-mt-1_55.so.1.55.0 \
+     -D Boost_THREAD_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_thread-gcc48-mt-1_55.so.1.55.0 \
+     -D Boost_WAVE_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_wave-gcc48-mt-1_55.so.1.55.0 \
      -D USE_EXTERNAL_EXR=ON \
      -D USE_EXTERNAL_SEEXPR=ON \
      -D SEEXPREDITOR_INCLUDE_DIR=$APPLESEED_DEPENDENCIES/include \
