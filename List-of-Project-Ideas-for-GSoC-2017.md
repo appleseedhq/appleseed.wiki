@@ -1,6 +1,6 @@
 # Introduction
 
-We are participating to [Google Summer of Code 2017](https://developers.google.com/open-source/gsoc/)!
+**If you haven't read it already, please start with our [[How to Apply]] guide.**
 
 Below is a list of high impact projects that we think are of appropriate scope and complexity for the program.
 
