@@ -41,6 +41,8 @@ appleseed.studio projects:
 appleseed-max projects:
 * [Project 16: appleseed camera](#project-16-appleseed-camera)
 * [Project 17: Interactive rendering](#project-17-interactive-rendering)
+
+New standalone tools:
 * [Project 18: Small standalone render viewer](#project-18-small-standalone-render-viewer)
 * [Project 19: Denoiser](#project-19-denoiser)
 
