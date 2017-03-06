@@ -18,8 +18,8 @@
 
 We're participating to [Google Summer of Code 2017](https://developers.google.com/open-source/gsoc/)!
 
-* [[List of Project Ideas for GSoC 2017]]
 * [[How to Apply]]
+* [[List of Project Ideas for GSoC 2017]]
 
 ### Google Summer of Code 2015
 
