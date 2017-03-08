@@ -21,7 +21,7 @@ You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed
 
 1. Clone the prebuilt dependencies repository.
 
-2. Prepare the appleseed build:
+2. Prepare the environment:
    ```
    cd /directory/with/appleseed/code
 
