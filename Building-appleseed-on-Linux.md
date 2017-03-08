@@ -74,3 +74,11 @@ You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed
      ..
    make
    ```
+
+## Running appleseed
+
+appleseed binaries, appleseed.studio in particular, need an "environment" with a specific directory structure and a number of support files in order to run properly. We call this environment the *sandbox*. An appleseed repository comes with a fully configured sandbox in the `sandbox/` directory.
+
+When appleseed is built, binaries get automatically deployed to `sandbox/bin/<config>` where `<config>` is the build configuration you selected with CMake's `CMAKE_BUILD_TYPE` option.
+
+To start appleseed.studio, navigate to `sandbox/bin/<config>` (e.g. `sandbox/bin/Release`) and type `./appleseed.studio`.
