@@ -628,6 +628,11 @@ Possible references:
 * [Robust Denoising using Feature and Color Information](http://www.cgg.unibe.ch/publications/robust-denoising-using-feature-and-color-information)
 * [Nonlinearly Weighted First-order Regression for Denoising Monte Carlo Renderings](https://benedikt-bitterli.me/nfor)
 
+Also, here is a good video introduction to denoising by Vladimir Koylazov from [Chaos Group](https://www.chaosgroup.com/) (makers of the V-Ray renderer):
+https://www.youtube.com/watch?v=UrOtyaf4Zx8
+
+Lots of interesting paper references near the end of the talk!
+
 Tasks:
 
 1. Modify appleseed to output auxiliary images needed by the denoising algorithm.
