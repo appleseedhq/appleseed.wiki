@@ -1,7 +1,8 @@
 ### Making Boost 1.55 compile with Visual Studio 2015
 
-Apply the following patch with `patch -p0 < thispatch`:
+[Download the patch](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/documents/boost-patches/boost-155-patch5.patch) and apply it with `patch -p0 < boost-155-patch5.patch`.
 
+Content of the patch:
 ```diff
 --- boost/config/auto_link.hpp	2013-09-17 18:55:51.000000000 +0200
 +++ boost/config/auto_link.hpp	2016-09-25 17:34:00.468448300 +0200
