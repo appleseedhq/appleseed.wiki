@@ -2,8 +2,9 @@
 
 This patch was inspired by [this answer on Stack Overflow](http://stackoverflow.com/a/20815896/393756).
 
-Apply the following patch with `patch -p0 < thispatch`:
+[Download the patch](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/documents/boost-patches/boost-155-patch1.patch) and apply it with `patch -p0 < boost-155-patch1.patch`.
 
+Content of the patch:
 ```diff
 --- boost/archive/iterators/transform_width.hpp
 +++ boost/archive/iterators/transform_width.hpp
@@ -65,8 +66,9 @@ The runtime library of Visual Studio 2013 and earlier [has a bug](https://connec
 
 The inspiration for this patch comes directly from [Boost ticket #7211](https://svn.boost.org/trac/boost/ticket/7211).
 
-Apply the following patch with `patch -p0 < thispatch`:
+[Download the patch](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/documents/boost-patches/boost-155-patch2.patch) and apply it with `patch -p0 < boost-155-patch2.patch`.
 
+Content of the patch:
 ```diff
 --- libs/filesystem/src/windows_file_codecvt.hpp
 +++ libs/filesystem/src/windows_file_codecvt.hpp
@@ -107,8 +109,9 @@ Apply the following patch with `patch -p0 < thispatch`:
 
 The inspiration for this patch comes directly from [Boost ticket #9332](https://svn.boost.org/trac/boost/ticket/9332).
 
-Apply the following patch with `patch -p0 < thispatch`:
+[Download the patch](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/documents/boost-patches/boost-155-patch3.patch) and apply it with `patch -p0 < boost-155-patch3.patch`.
 
+Content of the patch:
 ```diff
 --- boost/intrusive/detail/has_member_function_callable_with.hpp	(revision 86605)
 +++ boost/intrusive/detail/has_member_function_callable_with.hpp	(working copy)
@@ -140,8 +143,9 @@ Apply the following patch with `patch -p0 < thispatch`:
 
 The inspiration for this patch comes directly from [Boost ticket #7720](https://svn.boost.org/trac/boost/ticket/7720).
 
-Apply the following patch with `patch -p0 < thispatch`:
+[Download the patch](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/documents/boost-patches/boost-155-patch4.patch) and apply it with `patch -p0 < boost-155-patch4.patch`.
 
+Content of the patch:
 ```diff
 --- boost/thread/win32/shared_mutex.hpp	2013-03-23 02:48:21.000000000 +0100
 +++ boost/thread/win32/shared_mutex.hpp	2016-07-28 13:51:35.433426400 +0200
