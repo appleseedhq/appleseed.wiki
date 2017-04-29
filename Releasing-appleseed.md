@@ -41,7 +41,11 @@ On each supported platform:
 
 ### Publishing
 
-1. Create a new release on GitHub: https://github.com/appleseedhq/appleseed/releases/new
+1. Create a new release on GitHub: https://github.com/appleseedhq/appleseed/releases/new  
+   To obtain the list of authors for from a particular commit to HEAD:
+
+       git log --format='%aN' <commit hash>..@ | sort -u >authors.txt
+
 2. Upload the binaries to the GitHub release.
 3. Update the [download page](http://appleseedhq.net/download.html) on appleseedhq.net.
 4. Update the download links on the [front page](http://appleseedhq.net/) of appleseedhq.net.
