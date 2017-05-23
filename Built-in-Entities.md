@@ -18,6 +18,7 @@ For convenience, appleseed includes a number of built-in entity models, providin
 
 
 <a name="bsdfs"/>
+
 ### 1. Built-in BSDF Models
 
 #### 1.1. The `ashikhmin_brdf` Model
@@ -152,6 +153,7 @@ For convenience, appleseed includes a number of built-in entity models, providin
 
 
 <a name="cameras"/>
+
 ### 2. Built-in Camera Models
 
 #### 2.1. The `pinhole_camera` Model
@@ -202,6 +204,7 @@ For convenience, appleseed includes a number of built-in entity models, providin
 
 
 <a name="edfs"/>
+
 ### 3. Built-in EDF Models
 
 #### 3.1. The `cone_edf` Model
@@ -232,6 +235,7 @@ For convenience, appleseed includes a number of built-in entity models, providin
 
 
 <a name="environment-edfs"/>
+
 ### 5. Built-in Environment EDF Models
 
 #### 5.1. The `constant_environment_edf` Model
@@ -314,6 +318,7 @@ For convenience, appleseed includes a number of built-in entity models, providin
 
 
 <a name="environment-shaders"/>
+
 ### 6. Built-in Environment Shader Models
 
 #### 6.1. The `edf_environment_shader` Model
@@ -328,6 +333,7 @@ For convenience, appleseed includes a number of built-in entity models, providin
 
 
 <a name="lights"/>
+
 ### 7. Built-in Light Models
 
 #### 7.1. The `directional_light` Model
@@ -381,6 +387,7 @@ For convenience, appleseed includes a number of built-in entity models, providin
 
 
 <a name="render-layer-assignment-rules"/>
+
 ### 10. Built-in Render Layer Assignment Rule Models
 
 #### 10.1. The `regex` Model
@@ -414,6 +421,7 @@ The following rule, called "rule1", assigns all object instances from the "truck
 
 
 <a name="surface-shaders"/>
+
 ### 11. Built-in Surface Shader Models
 
 #### 11.1. The `ao_surface_shader` Model
@@ -479,6 +487,7 @@ The following rule, called "rule1", assigns all object instances from the "truck
 
 
 <a name="textures"/>
+
 ### 12. Built-in Texture Models
 
 #### 12.1. The `disk_texture_2d` Model
