@@ -16,31 +16,9 @@ This document summarizes the coding guidelines in appleseed. This is a perpetual
 
 * Know when to **[break these rules](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/images/bird-on-no-bird-sign.jpg)**. Software development cannot be reduced to a strict set of rules. Be measured and reasonable.
 
-### Formatting
+### Language
 
-#### Source Files
-
-* Header files must have a `.h` extension and source files must have a `.cpp` extension.
-* All header and source files must begin and end with an empty line.
-* All header and source files must contain an up-to-date licensing information.
-
-#### Indentation
-
-* Tab size 4, indent 4, tabs as spaces.
-* Curly braces on their own line.
-* Keywords `public`, `protected` and `private` indented with two spaces.
-* Preprocessor directives such as `#ifdef`, `#endif`, `#pragma`, etc. must be left-aligned (no indentation).
-
-#### Spacing
-
-* Operators `+` `-` `*` `/` `%` `=` `==` `!=` `<` `>` `<=` `>=`
-  - surrounded by spaces
-  - excepted after 'operator' keyword.
-* References and pointers: `int& x`, `int* p`.
-* No spaces around brackets.
-* No spaces around parentheses, excepted after control flow keywords (`if` `for` `while` `do`).
-* No space before commas, one space after commas.
-* During definition, `template <...>` statements go on their one line.
+We are using C++11 throughout the code base.
 
 ### Naming Conventions
 
@@ -91,16 +69,31 @@ You will need to include `foundation/platform/compiler.h` to ensure that `APPLES
 * Comments on their own lines start with a capital letter and end with a period.
 * Comments on the same line as code start with a lower case letter and don't end with a period.
 
-### Code Examples
+### Formatting
 
-~~~
-// This function is weird and useless.
-template <typename T>
-inline void foo(void* ptr, const size_t size)
-{
-    delete [] ptr;  // no need to check if ptr is null
-}
-~~~
+#### Source Files
+
+* Header files must have a `.h` extension and source files must have a `.cpp` extension.
+* All header and source files must begin and end with an empty line.
+* All header and source files must contain an up-to-date licensing information.
+
+#### Indentation
+
+* Tab size 4, indent 4, tabs as spaces.
+* Curly braces on their own line.
+* Keywords `public`, `protected` and `private` indented with two spaces.
+* Preprocessor directives such as `#ifdef`, `#endif`, `#pragma`, etc. must be left-aligned (no indentation).
+
+#### Spacing
+
+* Operators `+` `-` `*` `/` `%` `=` `==` `!=` `<` `>` `<=` `>=`
+  - surrounded by spaces
+  - excepted after 'operator' keyword.
+* References and pointers: `int& x`, `int* p`.
+* No spaces around brackets.
+* No spaces around parentheses, excepted after control flow keywords (`if` `for` `while` `do`).
+* No space before commas, one space after commas.
+* During definition, `template <...>` statements go on their one line.
 
 ### User Interfaces
 
