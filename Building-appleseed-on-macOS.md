@@ -71,23 +71,13 @@ The `--build-from-source` part is required because the Field3D binaries provided
 
 [OpenShadingLanguage](https://github.com/imageworks/OpenShadingLanguage/) (OSL in short) is an advanced shading language for production renderers developed by Sony Pictures Imageworks. OSL is the shading language of appleseed.
 
-To install OSL:
+To clone the OSL repository:
 
     git clone https://github.com/imageworks/OpenShadingLanguage.git
     cd OpenShadingLanguage
-    git checkout RB-1.6
+    git checkout Release-1.7.5
 
-Before building OSL, you may need to edit `src/liboslexec/CMakeLists.txt` and add `ncurses` to the list of libraries to link against:
-
-    TARGET_LINK_LIBRARIES ( oslexec
-                            ncurses  # Add this
-                            ${VISIBILITY_COMMAND} ${VISIBILITY_MAP_COMMAND}
-                            ${OPENIMAGEIO_LIBRARY} ${PUGIXML_LIBRARIES}
-                            ${PARTIO_LIBRARIES} ${ZLIB_LIBRARIES}
-                            ${Boost_LIBRARIES} ${CMAKE_DL_LIBS}
-                            ${LLVM_LIBRARY} ${LLVM_MCJIT_LIBRARY} ${EXTRA_OSLEXEC_LIBRARIES})
-
-Then:
+To build OSL:
 
     mkdir build
     cd build
