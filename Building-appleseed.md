@@ -7,4 +7,4 @@ If something goes wrong or could use some adjustement, don't hesitate to contact
 Please proceed to the instructions corresponding to your platform:
 * [[Building appleseed on Windows]]
 * [[Building appleseed on Linux]]
-* [[Building appleseed on OS X]]
+* [[Building appleseed on macOS]]
