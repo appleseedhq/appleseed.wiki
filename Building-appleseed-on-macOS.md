@@ -77,7 +77,7 @@ To clone the OSL repository:
     cd OpenShadingLanguage
     git checkout Release-1.7.5
 
-To build OSL:
+To install OSL:
 
     mkdir build
     cd build
