@@ -41,7 +41,7 @@ Many third-party libraries required by appleseed are available as Homebrew packa
 
 To install them in one go:
 
-    brew install boost ilmbase libpng homebrew/versions/llvm34 openexr homebrew/science/openimageio qt xerces-c
+    brew install boost ilmbase libpng homebrew/versions/llvm34 openexr homebrew/science/openimageio qt xerces-c zlib
     brew linkapps qt
 
 #### SeExpr
@@ -102,6 +102,8 @@ You can finally clone appleseed's repository and build appleseed:
           -DUSE_EXTERNAL_SEEXPR=ON
           -DUSE_EXTERNAL_OIIO=ON
           -DUSE_EXTERNAL_OSL=ON
+          -DZLIB_INCLUDE_DIR=/usr/local/opt/zlib/include/
+          -DZLIB_LIBRARY=/usr/local/opt/zlib/lib//libz.dylib
           ..
     make
 
