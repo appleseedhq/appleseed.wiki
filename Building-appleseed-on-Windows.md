@@ -148,6 +148,7 @@ In order to run the various appleseed tools from within the Visual Studio soluti
    - Set *Environment* to
      ```
      PATH=<path-to-qt-lib-directory>;C:\Python27
+     PYTHONHOME=C:\Python27
      ```
      in order for the Qt and Python DLLs to be found when starting appleseed.studio from Visual Studio.
 
