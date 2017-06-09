@@ -74,7 +74,13 @@ Finally, you will need a lot of free disk space on your machine. Space requireme
 
 (*) Total maximum disk space, including source code, Git repository when applicable, intermediate build files and binaries for all build configurations.
 
-## Alternative 1: Building Third-Party Libraries
+## Alternative 1: Using Prebuilt Third-Party Libraries
+
+1. Download the latest version of the prebuilt third-party libraries package from the [Releases](https://github.com/appleseedhq/appleseed-deps/releases) page.
+
+2. Create an `appleseed-deps\` directory in the location of your choice, and extract the zip file inside it. The `appleseed-deps\` directory should now contain a single directory called `stage\`.
+
+## Alternative 2: Building Third-Party Libraries
 
 1. Clone this repository on your machine:
    ```
@@ -90,12 +96,6 @@ Finally, you will need a lot of free disk space on your machine. Space requireme
    ```
 
 4. Wait for a while. You're done.
-
-## Alternative 2: Using Prebuilt Third-Party Libraries
-
-1. Download the latest version of the prebuilt third-party libraries package from the [Releases](https://github.com/appleseedhq/appleseed-deps/releases) page.
-
-2. Create an `appleseed-deps\` directory in the location of your choice, and extract the zip file inside it. The `appleseed-deps\` directory should now contain a single directory called `stage\`.
 
 ## Building appleseed
 
@@ -147,9 +147,9 @@ In order to run the various appleseed tools from within the Visual Studio soluti
 
    - Set *Environment* to
      ```
-     PATH=<path-to-qt-lib-directory>
+     PATH=<path-to-qt-lib-directory>;C:\Python27
      ```
-     in order for the Qt DLLs to be found when starting appleseed.studio from Visual Studio.
+     in order for the Qt and Python DLLs to be found when starting appleseed.studio from Visual Studio.
 
    You should end up with something like this:
    
