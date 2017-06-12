@@ -265,7 +265,7 @@ Nathan Vegdahl, author of the [Psychopath experimental renderer](http://psychopa
 
 The paper [Stochastic Light Culling](http://jcgt.org/published/0005/01/02/), recently posted in the Journal of Computer Graphics Techniques, describes an algorithm similar to Nathan's. The two techniques are [discussed and compared on appleseed-dev](https://groups.google.com/forum/#!topic/appleseed-dev/0MFt9sSRgkM).
 
-Here is some sample code from Psychopath implementing Nathan's technique: [light_tree.hpp](https://github.com/cessen/psychopath/blob/54334c7e6d5a7bfc12db26d08a239e5c82a88926/accel/light_tree.hpp).
+Here is some sample code from Psychopath implementing Nathan's technique: [light_tree.hpp](https://github.com/cessen/psychopath_cpp/blob/54334c7e6d5a7bfc12db26d08a239e5c82a88926/accel/light_tree.hpp).
 
 Tasks:
 
