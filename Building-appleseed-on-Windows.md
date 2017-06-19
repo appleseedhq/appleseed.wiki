@@ -128,7 +128,7 @@ Finally, you will need a lot of free disk space on your machine. Space requireme
 
 In order to run the various appleseed tools from within the Visual Studio solution, some things need to be adjusted.
 
-1. Select the projects of all the executable programs (at the time of writing: `animatecamera`, `appleseed.cli`, `appleseed.studio`, `convertmeshfile`, `dumpmetadata`, `makefluffy` and `updateprojectfile`) in the Solution Explorer.
+1. Select the projects of all the executable programs (at the time of writing: `animatecamera`, `appleseed.cli`, `appleseed.studio`, `convertmeshfile`, `dumpmetadata`, `makefluffy` and `projecttool`) in the Solution Explorer.
 
 2. Right-click on one of them, and select *Properties*.
 
