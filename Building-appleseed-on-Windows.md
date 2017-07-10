@@ -137,7 +137,7 @@ In order to run the various appleseed tools from within the Visual Studio soluti
 4. In *Configuration Properties* -> *Debugging*:
    - Set *Command* to
      ```
-     $(SolutionDir)..\sandbox\bin\v120\$(Configuration)\$(TargetFileName)
+     $(SolutionDir)..\sandbox\bin\$(PlatformToolset)\$(Configuration)\$(TargetFileName)
      ```
 
    - Set *Working Directory* to
