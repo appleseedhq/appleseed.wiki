@@ -92,7 +92,7 @@ Finally, you will need a lot of free disk space on your machine. Space requireme
 
 3. Type:
    ```
-   BuildAll.bat "Visual Studio 12 2013 Win64" C:\path\to\boost C:\path\to\qt\bin\qmake.exe C:\path\to\python\include C:\path\to\python.lib
+   BuildAll.bat "Visual Studio 12 2013 Win64" C:\path\to\boost C:\path\to\qt\bin\qmake.exe C:\path\to\python\include C:\path\to\python27.lib
    ```
 
 4. Wait for a while. You're done.
@@ -148,8 +148,8 @@ In order to run the various appleseed tools from within the Visual Studio soluti
 
    - Set *Environment* to
      ```
-     PATH=<path-to-qt-lib-directory>;C:\Python27
-     PYTHONHOME=C:\Python27
+     PATH=<path-to-qt-lib-directory>;C:\path\to\python
+     PYTHONHOME=C:\path\to\python
      ```
      in order for the Qt and Python DLLs to be found when starting appleseed.studio from Visual Studio.
 
