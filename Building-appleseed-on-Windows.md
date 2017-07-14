@@ -10,7 +10,7 @@ The following tools are required to build appleseed and the third-party librarie
 
 * [CMake](https://cmake.org/) 2.8.12 or later. Some people reported that they were successful in building appleseed with slightly older versions. It may or may not work. Version 2.8.12 is the earliest we officially support.
 
-* [Python](https://www.python.org/) 2.x. Python is required by LLVM's build system. Python is also required to build appleseed.python and appleseed.studio. We currently only support the Python 2.x series, version 2.7 or later (it may or may not work with earlier versions). Python 3.x is *not* supported. **Make sure to use a 64-bit version of Python if you are building appleseed in 64-bit mode.**
+* [Python](https://www.python.org/) 2.x. Python is required by LLVM's build system. Python is also required to build appleseed.python and appleseed.studio. We currently only support the Python 2.x series, version 2.7 or later (it may or may not work with earlier versions). **We do not support Python 3.x at this time**. Make sure to use a 64-bit version of Python if you are building appleseed in 64-bit mode.
 
 **Important:** Make sure both Python and Git are in your PATH.
 
@@ -20,7 +20,7 @@ The following libraries are also required:
 
 * [Boost C++ Libraries](http://www.boost.org/) 1.55 or later. Boost 1.55 is the version used in the [CY2015 and CY2016 VFX Reference Platforms](http://www.vfxplatform.com/), while Boost 1.61 is the version used in the CY2017 VFX Reference Platform. You can download Boost from the [Boost Version History](http://www.boost.org/users/history/).
 
-* [Qt](https://www.qt.io/) 4.8.x. We do not support Qt 5.x at this time. You can download the latest Qt 4.8.x from the [Qt Downloads archive](https://download.qt.io/official_releases/qt/4.8/).
+* [Qt](https://www.qt.io/) 4.8.x. **We do not support Qt 5.x at this time**. You can download the latest Qt 4.8.x from the [Qt Downloads archive](https://download.qt.io/official_releases/qt/4.8/).
 
 **There are a few patches you may need to apply, depending on the libraries and compiler versions:**
 
