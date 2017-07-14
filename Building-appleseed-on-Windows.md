@@ -115,8 +115,8 @@ Finally, you will need a lot of free disk space on your machine. Space requireme
           -DWITH_DISNEY_MATERIAL=ON
           -DBOOST_ROOT=C:\path\to\boost
           -DQT_QMAKE_EXECUTABLE=C:\path\to\qt\bin\qmake.exe
-          -DPYTHON_INCLUDE_DIR=C:\Python27\include
-          -DPYTHON_LIBRARY=C:\Python27\libs\python27.lib
+          -DPYTHON_INCLUDE_DIR=C:\path\to\python\include
+          -DPYTHON_LIBRARY=C:\path\to\python27.lib
           -DAPPLESEED_DEPS_STAGE_DIR=C:\path\to\appleseed-deps\stage
           ..
    ```
