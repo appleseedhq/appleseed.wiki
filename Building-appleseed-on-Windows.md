@@ -153,7 +153,9 @@ In order to run the various appleseed tools from within the Visual Studio soluti
 
    You should end up with something like this:
    
-   [![Configuring the Visual Studio solution](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/vs-solution-configuration.png)](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/vs-solution-configuration.png)
+   [![Configuring the Visual Studio solution](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/vs-solution-configuration1.png)](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/vs-solution-configuration1.png)
+
+   [![Configuring the Visual Studio solution](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/vs-solution-configuration2.png)](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/vs-solution-configuration2.png)
 
 5. Click OK to close the *Property Pages* window.
 
