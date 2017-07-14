@@ -95,8 +95,6 @@ Finally, you will need a lot of free disk space on your machine. Space requireme
    BuildAll.bat "Visual Studio 12 2013 Win64" C:\path\to\boost C:\path\to\qt\bin\qmake.exe C:\path\to\python\include C:\path\to\python27.lib
    ```
 
-4. Wait for a while. You're done.
-
 ## Building appleseed
 
 1. Clone the appleseed repository on your machine:
