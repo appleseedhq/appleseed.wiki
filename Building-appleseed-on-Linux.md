@@ -38,8 +38,6 @@ You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed
    cmake \
      -D WITH_DISNEY_MATERIAL=ON \
      -D WITH_NORMALIZED_DIFFUSION_BSSRDF=ON \
-     -D PYTHON_INCLUDE_DIR=$APPLESEED_DEPENDENCIES/include/python2.7 \
-     -D PYTHON_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libpython2.7.so.1.0 \
      -D Boost_USE_STATIC_LIBS=OFF \
      -D BOOST_INCLUDEDIR=$APPLESEED_DEPENDENCIES/include/boost_1_55_0 \
      -D BOOST_LIBRARYDIR=$APPLESEED_DEPENDENCIES/lib/ \
