@@ -78,7 +78,7 @@ Finally, you will need a lot of free disk space on your machine. Space requireme
 
 1. Download the latest version of the prebuilt third-party libraries package from the [Releases](https://github.com/appleseedhq/appleseed-deps/releases) page.
 
-2. Create an `appleseed-deps\` directory in the location of your choice, and extract the zip file inside it. The `appleseed-deps\` directory should now contain a single directory called `stage\`.
+2. Create an `appleseed-deps\` directory in the location of your choice, and extract the zip file inside it. The `appleseed-deps\` directory should now contain a single directory called `stage\` with a `vc12\` subdirectory inside it (depending on which package you downloaded).
 
 ## Alternative 2: Building Third-Party Libraries
 
@@ -115,7 +115,7 @@ Finally, you will need a lot of free disk space on your machine. Space requireme
           -DQT_QMAKE_EXECUTABLE=C:\path\to\qt\bin\qmake.exe
           -DPYTHON_INCLUDE_DIR=C:\path\to\python\include
           -DPYTHON_LIBRARY=C:\path\to\python27.lib
-          -DAPPLESEED_DEPS_STAGE_DIR=C:\path\to\appleseed-deps\stage
+          -DAPPLESEED_DEPS_STAGE_DIR=C:\path\to\appleseed-deps\stage\vc12
           ..
    ```
 
