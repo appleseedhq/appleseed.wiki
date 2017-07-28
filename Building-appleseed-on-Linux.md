@@ -20,8 +20,16 @@ You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed
 ## Building appleseed
 
 1. Clone the prebuilt dependencies repository.
+   ```
+   git clone git://github.com/appleseedhq/prebuilt-linux-deps.git
+   ```
 
-2. Prepare the environment:
+2. Clone the appleseed repository:
+   ```
+   git clone git://github.com/appleseedhq/appleseed.git
+   ```
+
+3. Prepare the environment:
    ```
    cd /directory/with/appleseed/code
 
@@ -31,7 +39,7 @@ You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed
    export LD_LIBRARY_PATH=$APPLESEED_DEPENDENCIES/lib
    ```
 
-3. Build appleseed:
+4. Build appleseed:
    ```
    mkdir build
    cd build
