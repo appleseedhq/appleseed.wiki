@@ -1,6 +1,6 @@
-## Prerequisites
+# Prerequisites
 
-### Tools
+## Tools
 
 The following tools are required to build appleseed and the third-party libraries it relies on:
 
@@ -14,13 +14,15 @@ The following tools are required to build appleseed and the third-party librarie
 
 **Important:** Make sure both Python and Git are in your PATH.
 
-### Libraries
+## Disk Space
 
-The following libraries are also required:
+You will need a lot of free disk space on your machine; **50 GB** is a safe upper bound if you plan to build Boost, Qt and the other third-party dependencies yourself.
 
-* [Boost C++ Libraries](http://www.boost.org/) 1.55 or later. Boost 1.55 is the version used in the [CY2015 and CY2016 VFX Reference Platforms](http://www.vfxplatform.com/), while Boost 1.61 is the version used in the CY2017 VFX Reference Platform. You can download Boost from the [Boost Version History](http://www.boost.org/users/history/).
+## Primary Third-Party Libraries
 
-* [Qt](https://www.qt.io/) 4.8.x. **We do not support Qt 5.x at this time**. You can download the latest Qt 4.8.x from the [Qt Downloads archive](https://download.qt.io/official_releases/qt/4.8/).
+### Boost
+
+appleseed requires [Boost C++ Libraries](http://www.boost.org/) 1.55 or later. Boost 1.55 is the version used in the CY2015 and CY2016 [VFX Reference Platforms](http://www.vfxplatform.com/), while Boost 1.61 is the version used in the CY2017 VFX Reference Platform. **We recommend using Boost 1.55**. You can download a particular version of Boost from the [Boost Version History](http://www.boost.org/users/history/).
 
 **There are a few patches you may need to apply, depending on the libraries and compiler versions:**
 
@@ -30,15 +32,21 @@ The following libraries are also required:
 
 * If you are using Boost 1.61 and Visual Studio 2013, you will need to [[patch Boost|Patching Boost 1.61 for Visual Studio 2013]] to work around a bug in Visual Studio 2013's runtime library.
 
-* Qt 4.8.6 does not compile out of the box with Visual Studio 2013. You will need to first apply the patch described in [[Making Qt 4.8.6 compile with Visual Studio 2013]].
-
-* Qt 4.8.7 does not compile out of the box with Visual Studio 2015. You will need to first apply the patch described in [[Making Qt 4.8.7 compile with Visual Studio 2015]].
-
 To build Boost, open a Visual Studio **x64 Native Tools** Command Prompt in Boost's root directory and type:
 ```
 bootstrap.bat
 b2 address-model=64 toolset=msvc-12.0
 ```
+
+### Qt
+
+appleseed requires [Qt](https://www.qt.io/) 4.8.x. **We do not support Qt 5.x at this time**. You can download the latest Qt 4.8.x from the [Qt Downloads archive](https://download.qt.io/official_releases/qt/4.8/).
+
+**There are a few patches you may need to apply, depending on the libraries and compiler versions:**
+
+* Qt 4.8.6 does not compile out of the box with Visual Studio 2013. You will need to first apply the patch described in [[Making Qt 4.8.6 compile with Visual Studio 2013]].
+
+* Qt 4.8.7 does not compile out of the box with Visual Studio 2015. You will need to first apply the patch described in [[Making Qt 4.8.7 compile with Visual Studio 2015]].
 
 To build Qt, open a Visual Studio **x64 Native Tools** Command Prompt in Qt's root directory and type:
 ```
@@ -46,41 +54,24 @@ configure -platform win32-msvc2013 -opensource
 nmake
 ```
 
-For full instructions on how to build Boost and Qt, please refer to the library's respective documentation.
+Notes:
 
-### Disk Space
+* You will need Perl to build Qt.
+* `sh.exe` must not be in your PATH.
 
-Finally, you will need a lot of free disk space on your machine. Space requirements are as follow:
+If you encounter any issue when building Qt, please refer to the [official Qt build instructions](http://doc.qt.io/qt-4.8/install-win.html).
 
-* If you choose to build appleseed-deps from source:
+## Secondary Third-Party Libraries
 
-  | Component      | Required Disk Space (*) |
-  | -------------- | ----------------------- |
-  | Boost 1.55     | 3.4 GB                  |
-  | Qt 4.8         | 4.1 GB                  |
-  | appleseed-deps | 18.1 GB                 |
-  | appleseed      | 10.9 GB                 |
-  | **Total**      | **36.5 GB**             |
-
-* If you choose to use a prebuilt appleseed-deps package:
-
-  | Component      | Required Disk Space (*) |
-  | -------------- | ----------------------- |
-  | Boost 1.55     | 3.4 GB                  |
-  | Qt 4.8         | 4.1 GB                  |
-  | appleseed-deps | 4.5 GB                  |
-  | appleseed      | 10.9 GB                 |
-  | **Total**      | **22.9 GB**             |
-
-(*) Total maximum disk space, including source code, Git repository when applicable, intermediate build files and binaries for all build configurations.
-
-## Alternative 1: Using Prebuilt Third-Party Libraries
+### Alternative 1: Using Prebuilt Third-Party Libraries
 
 1. Download the latest version of the prebuilt third-party libraries package from the [Releases](https://github.com/appleseedhq/appleseed-deps/releases) page.
 
+   **Important:** Make sure to use prebuilt binaries that match your Boost version. At the time of writing, all prebuilt binaries are based on Boost 1.55 so you will need this exact version.
+
 2. Create an `appleseed-deps\` directory in the location of your choice, and extract the zip file inside it. The `appleseed-deps\` directory should now contain a single directory called `stage\` with a `vc12\` subdirectory inside it (depending on which package you downloaded).
 
-## Alternative 2: Building Third-Party Libraries
+### Alternative 2: Building Third-Party Libraries
 
 1. Clone this repository on your machine:
    ```
@@ -95,7 +86,7 @@ Finally, you will need a lot of free disk space on your machine. Space requireme
    BuildAll.bat "Visual Studio 12 2013 Win64" C:\path\to\boost C:\path\to\qt\bin\qmake.exe C:\path\to\python\include C:\path\to\python27.lib
    ```
 
-## Building appleseed
+# Building appleseed
 
 1. Clone the appleseed repository on your machine:
    ```
@@ -123,7 +114,7 @@ Finally, you will need a lot of free disk space on your machine. Space requireme
 
 5. Go to *Build* and select *Rebuild Solution*.
 
-## Configuring the appleseed Visual Studio Solution
+# Configuring the appleseed Visual Studio Solution
 
 In order to run the various appleseed tools from within the Visual Studio solution, some things need to be adjusted.
 
