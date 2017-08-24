@@ -13,7 +13,7 @@ You might also need to install zlib and zlib-devel packages (they are usually in
 
 ## Optional dependencies
 
-You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed.studio, the graphical user interface to appleseed.
+You will need Qt 4.8 (or later in the 4.x series) and OpenColorIO 1.0.9 if you want to build appleseed.studio, the graphical user interface to appleseed.
 
 **Important:** appleseed will not build using Qt 5.x or later, you do need a 4.x version of Qt.
 
@@ -61,6 +61,7 @@ You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed
      -D USE_EXTERNAL_SEEXPR=ON \
      -D SEEXPREDITOR_INCLUDE_DIR=$APPLESEED_DEPENDENCIES/include \
      -D SEEXPREDITOR_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libSeExprEditor.so \
+     -D USE_EXTERNAL_OCIO=ON \
      -D USE_EXTERNAL_OIIO=ON \
      -D USE_EXTERNAL_OSL=ON \
      -D OSL_COMPILER=$APPLESEED_DEPENDENCIES/bin/oslc \
