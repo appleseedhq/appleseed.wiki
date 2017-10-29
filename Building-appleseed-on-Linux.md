@@ -73,6 +73,7 @@ You will need Qt 4.8 (or later in the 4.x series) and OpenColorIO 1.0.9 if you w
      -D USE_SSE=ON \
      -D USE_SSE42=ON \
      -D CMAKE_BUILD_TYPE=Release \
+     -D Boost_ATOMIC_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_atomic-gcc48-mt-1_61.so.1.61.0 \
      ..
    make
    ```
