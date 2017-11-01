@@ -1,3 +1,11 @@
+This page gather documentation and prototype discussion informations about the WIP `alembic_assembly`.
+
+# Author's note
+
+I try to keep this as a road map of what has been done and what is left to do. Please don't edit except for typos. :)
+
+Dorian Fevrier (aka: narann)
+
 # Assembly parameters
 
 Here is the list of `alembic_assembly`'s parameters.
