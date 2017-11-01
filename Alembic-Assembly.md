@@ -59,7 +59,7 @@ Those are other parameters ideas. Somes could complexify the alembic assembly co
 * `shutter_close` (float): Override shutter close value (use camera value by default).
 * `max_samples` (int): By default, the alembic assembly take every samples inside the shutter open and close value (plus the first outside the shutter range for interpolation purpose). When `max_samples` is setted, it will only took only those number of sample. Problem: How choose the sample to use?
 
-# Alembic custom support
+# Alembic custom attribute support
 
 The point is to interpret some alembic properties written in third party softwares (Maya, Max, Blender) as appleseed parameters. Those have to be prefixed with `appleseed_`.
 
@@ -105,3 +105,11 @@ Separate the assembly in two:
 * One to _unroll_ the whole alembic file hierarchy in multiple `alembic_shape_assembly` with each bounding box setted but the geometry is not loaded.
 
 This _2 steps_ design would provide an on-demand shape loading and avoid massive wait time to load big alembic hierarchy files.
+
+# Roadmap
+
+* basics, static geom, no shader
+* motion blur
+* instancing
+* material assignments
+* camera
