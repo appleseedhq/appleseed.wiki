@@ -1,0 +1,99 @@
+# Assembly parameters
+
+Here is the list of `alembic_assembly`'s parameters.
+
+## `file_path` (`string`)
+
+### Description
+
+File path to the alembic file.
+
+If the bounding box is not set on the assembly, the global bounding box of the alembic will be loaded when frame rendering begging.
+
+A warning is raised if the file doesn't exists or the assembly fail to read the file content.
+
+### Example
+
+```xml
+<assembly name="my_alembic_assembly" model="alembic_assembly">
+    <parameter name="file_path" value="/path/to/my_file.abc" />
+</assembly>
+```
+
+## `fps` (`float`) (optional) (TODO)
+
+### Description
+
+Frame per second value use to interpret alembic file time (use project value by default).
+
+A warning is raised if the value is invalid. If the value is invalid, the project value is used.
+
+### Example
+
+```xml
+<assembly name="my_alembic_assembly" model="alembic_assembly">
+    <parameter name="fps" value="24" />
+</assembly>
+```
+
+## TODO
+
+* `shape_path` (string): Absolute path to shape (or regex?).
+* `time_offset` (float): Time offset, in frame (0.0 by default).
+* `time_speed` (float): Time speed factor (1.0 by default).
+
+## Discussion
+
+Those are other parameters ideas. Somes could complexify the alembic assembly code but provide interesting flexibility.
+
+* `motion_blur` (bool): Store only one fixed value if `off`. This can decrease memory footprint.
+* `shutter_open` (float): Override shutter open value (use camera value by default).
+* `shutter_close` (float): Override shutter close value (use camera value by default).
+* `max_samples` (int): By default, the alembic assembly take every samples inside the shutter open and close value (plus the first outside the shutter range for interpolation purpose). When `max_samples` is setted, it will only took only those number of sample. Problem: How choose the sample to use?
+
+# Alembic custom support
+
+The point is to interpret some alembic properties written in third party softwares (Maya, Max, Blender) as appleseed parameters. Those have to be prefixed with `appleseed_`.
+
+Those parameters raise a warning if they are setted on incompatible objects (subdiv on xform object for example).
+
+* `appleseed_max_ray_intensity` (float): Set `max_ray_intensity` parameter on the object to the given value. Clamp ray intensity of the object to the given value, (use project value by default).
+* `appleseed_double_sided` (bool): Set `double_sided` on the object. Shape is visible on both sides.
+* `appleseed_reverse_normals` (bool): Set `reverse_normals` on the object. Normal of the object are reversed.
+* etc.
+
+Other ideas:
+
+* `appleseed_camera_ray` (bool).
+* `appleseed_motion_blur` (bool).
+
+
+## Subdivision parameters
+
+Those are parameters we will use when we will support geometry subdivision. Raise a warning if this value is setted on non-geometry shape.
+
+* `appleseed_subdiv_level` (int): Set `subdiv_level` parameter on the object to the given value. 
+* `appleseed_subdiv_smooth` (bool): Set `subdiv_smooth` parameter on the object to the given value.
+
+Other ideas:
+
+* `appleseed_subdiv_uv_mode` (“no”, “all”, “edges”, “edges and corner”).
+
+# Long term discussion
+
+## Implicit instancing
+
+Use alembic (or appleseed) array hashing to detect instances and allow massive scene loading (cities).
+
+## Layers
+
+Alembic supports "hierarchy layering" (aka merging multiple hierarchy in one). It could be interesting to provide a way to layer multiple alembic with some options. Not a tiny project as it can have a big number of concepts involved.
+
+## 2 steps design
+
+Separate the assembly in two:
+
+* One to load single shape individually. This one _can't_ load a hierarchy or a transform (let's call it `alembic_shape_assembly`).
+* One to _unroll_ the whole alembic file hierarchy in multiple `alembic_shape_assembly` with each bounding box setted but the geometry is not loaded.
+
+This _2 steps_ design would provide an on-demand shape loading and avoid massive wait time to load big alembic hierarchy files.
