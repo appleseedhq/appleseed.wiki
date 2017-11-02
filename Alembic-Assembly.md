@@ -99,12 +99,16 @@ Alembic supports "hierarchy layering" (aka merging multiple hierarchy in one). I
 
 ## 2 steps design
 
+Procedurally generate a whole hierarchy is not what a renderer should do. This prevent material assignment and other things.
+
 Separate the assembly in two:
 
-* One to load single shape individually. This one _can't_ load a hierarchy or a transform (let's call it `alembic_shape_assembly`).
-* One to _unroll_ the whole alembic file hierarchy in multiple `alembic_shape_assembly` with each bounding box setted but the geometry is not loaded.
+* One to load single alembic objects individually. This one take an absolute alembic object path and _can't_ load a hierarchy (let's call it `alembic_object_assembly`).
+* One to _unroll_ the whole alembic file hierarchy (let's call it `alembic_archive_assembly`) in multiple `alembic_object_assembly`.
 
-This _2 steps_ design would provide an on-demand shape loading and avoid massive wait time to load big alembic hierarchy files.
+This _2 steps_ design would separate the hierarchy loading from the object loading.
+
+This would not solve the material/attribute assignment problem but it would decrease its scope to the `alembic_archive_assembly` while letting `alembic_object_assembly` clean and  one-purpose focused.
 
 # Roadmap
 
