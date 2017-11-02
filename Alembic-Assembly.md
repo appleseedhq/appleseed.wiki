@@ -28,19 +28,26 @@ A warning is raised if the file doesn't exists or the assembly fail to read the 
 </assembly>
 ```
 
-## `fps` (`float`) (optional) (TODO)
+## `shutter_open_time` and `shutter_close_time` (`float`) (optional)
 
 ### Description
 
-Frame per second value use to interpret alembic file time (use project value by default).
+Shutter open and shutter close time used retrieve alembic samples (0.0 if not set).
 
-A warning is raised if the value is invalid. If the value is invalid, the project value is used.
+Selected transform samples will be:
+
+* The first transform sample _before_ `shutter_open_time`.
+* The first transform sample _after_ `shutter_close_time`.
+* Every transform samples _between_ `shutter_open_time` and `shutter_close_time`.
+
+TODO: Define rules for deformed motion blur.
 
 ### Example
 
 ```xml
 <assembly name="my_alembic_assembly" model="alembic_assembly">
-    <parameter name="fps" value="24" />
+    <parameter name="shutter_open_time" value="1.0" />
+    <parameter name="shutter_close_time" value="1.04" />
 </assembly>
 ```
 
