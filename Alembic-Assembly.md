@@ -51,6 +51,14 @@ TODO: Define rules for deformed motion blur.
 </assembly>
 ```
 
+### References
+
+* [RenderMan - Shutter](https://rmanwiki.pixar.com/display/REN/Shutter)
+* [RenderMan - Motion Blur in Maya](https://rmanwiki.pixar.com/display/REN/Motion+Blur+in+Maya)
+* [RenderMan - Motion Blur in Katana](https://rmanwiki.pixar.com/display/REN/Motion+Blur+in+Katana)
+* [RenderMan - Motion Blur in Houdini](https://rmanwiki.pixar.com/display/RfH/Using+Motion+Blur)
+* [Houdini - Motion Blur](http://www.sidefx.com/docs/houdini15.5/render/blur)
+
 ## TODO
 
 * `shape_path` (string): Absolute path to shape (or regex?).
