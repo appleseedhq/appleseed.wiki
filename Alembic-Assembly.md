@@ -8,7 +8,10 @@ Dorian Fevrier (aka: narann)
 
 # Assembly parameters
 
-Here is the list of `alembic_assembly`'s parameters.
+Here is the list of `alembic_assembly`'s parameters:
+
+* [`file_path`](#file_path-string)
+* [`shutter_open_time` and `shutter_close_time`](#shutter_open_time-and-shutter_close_time-float-optional)
 
 ## `file_path` (`string`)
 
