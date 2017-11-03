@@ -76,6 +76,21 @@ Those are other parameters ideas. Somes could complexify the alembic assembly co
 * `max_samples` (int): By default, the alembic assembly take every samples inside the shutter open and close value (plus the first outside the shutter range for interpolation purpose). When `max_samples` is setted, it will only took only those number of sample. Problem: How choose the sample to use?
 * `xform_sample_limit` (int): Limit the number of samples stored in the xform sequence. We need a _choose policy_ to choose samples.
 * `geo_sample_limit` (int): Limit the number of samples stored in the geometry.
+* `load_xforms` (bool): Do not load transformation (`IXform`) is false (true by default);
+* `load_polymeshs` (bool): Do not load polygon mesh (`IPolyMesh`) is false (true by default);
+* `load_curves` (bool): Do not load curves (`ICurves`) is false (true by default);
+* `load_points` (bool): Do not load curves (`IPoints`) is false (true by default);
+* `load_visibility_samples` (bool): Load visibility samples if true (false by default);
+* `load_bbox` (bool): By default, bounding boxes are computed by appleseed, if this parameter is true, bouding boxes from alembic file will be use (false by default).
+* `bbox_as_geo` (bool): If true, polymeshes (`IPolyMesh`) will use their alembic bounding box as geometry.
+* `bake_xform_to_geo` (bool): If true, transformations will be baked into primitives.
+
+### References
+
+* [Houdini - Alembic geometry node](http://www.sidefx.com/docs/houdini/nodes/sop/alembic)
+* [Houdini - Alembic Xform object node](http://www.sidefx.com/docs/houdini/nodes/obj/alembicxform)
+* [Houdini - Alembic Archive object node](http://www.sidefx.com/docs/houdini/nodes/obj/alembicarchive)
+* [Houdini - Alembic Working with Maya cameras ](http://www.sidefx.com/docs/houdini/io/alembic#working-with-maya-cameras)
 
 # Alembic custom attribute support
 
