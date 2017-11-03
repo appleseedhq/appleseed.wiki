@@ -73,8 +73,6 @@ TODO: Define rules for deformed motion blur.
 Those are other parameters ideas. Somes could complexify the alembic assembly code but provide interesting flexibility.
 
 * `motion_blur` (bool): Store only one fixed value if `off`. This can decrease memory footprint.
-* `shutter_open` (float): Override shutter open value (use camera value by default).
-* `shutter_close` (float): Override shutter close value (use camera value by default).
 * `max_samples` (int): By default, the alembic assembly take every samples inside the shutter open and close value (plus the first outside the shutter range for interpolation purpose). When `max_samples` is setted, it will only took only those number of sample. Problem: How choose the sample to use?
 
 # Alembic custom attribute support
