@@ -65,7 +65,7 @@ TODO: Define rules for deformed motion blur.
 ## TODO
 
 * `shape_path` (string): Absolute path to shape (or regex?).
-* `time_offset` (float): Time offset, in frame (0.0 by default).
+* `time_offset` (float): Time offset applied to alembic before gather animation samples (0.0 by default).
 * `time_speed` (float): Time speed factor (1.0 by default).
 
 ## Discussion
@@ -74,6 +74,8 @@ Those are other parameters ideas. Somes could complexify the alembic assembly co
 
 * `motion_blur` (bool): Store only one fixed value if `off`. This can decrease memory footprint.
 * `max_samples` (int): By default, the alembic assembly take every samples inside the shutter open and close value (plus the first outside the shutter range for interpolation purpose). When `max_samples` is setted, it will only took only those number of sample. Problem: How choose the sample to use?
+* `xform_sample_limit` (int): Limit the number of samples stored in the xform sequence. We need a _choose policy_ to choose samples.
+* `geo_sample_limit` (int): Limit the number of samples stored in the geometry.
 
 # Alembic custom attribute support
 
