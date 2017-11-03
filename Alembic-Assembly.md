@@ -32,7 +32,7 @@ A warning is raised if the file doesn't exists or the assembly fail to read the 
 
 ### Description
 
-Shutter open and shutter close time used retrieve alembic samples (0.0 if not set).
+Absolute shutter open and shutter close time used retrieve alembic samples (0.0 if not set).
 
 Selected transform samples will be:
 
