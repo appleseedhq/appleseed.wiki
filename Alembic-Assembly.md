@@ -62,10 +62,24 @@ TODO: Define rules for deformed motion blur.
 * [RenderMan - Motion Blur in Houdini](https://rmanwiki.pixar.com/display/RfH/Using+Motion+Blur)
 * [Houdini - Motion Blur](http://www.sidefx.com/docs/houdini15.5/render/blur)
 
+## `time_offset` (`float`)
+
+### Description
+
+Time offset applied to shutters before gather animation samples (0.0 by default).
+
+### Example
+
+```xml
+<assembly name="my_alembic_assembly" model="alembic_assembly">
+    <!-- offset 2 frames (at 24 FPS): 2/24 = 0.083333 -->
+    <parameter name="time_offset" value="0.0833333" />
+</assembly>
+```
+
 ## TODO
 
 * `shape_path` (string): Absolute path to shape (or regex?).
-* `time_offset` (float): Time offset applied to alembic before gather animation samples (0.0 by default).
 * `time_speed` (float): Time speed factor (1.0 by default).
 
 ## Discussion
