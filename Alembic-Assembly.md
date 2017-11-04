@@ -12,6 +12,7 @@ Here is the list of `alembic_assembly`'s parameters:
 
 * [`file_path`](#file_path-string)
 * [`shutter_open_time` and `shutter_close_time`](#shutter_open_time-and-shutter_close_time-float-optional)
+* [`time_offset`](#time_offset-float-optional)
 
 ## `file_path` (`string`)
 
@@ -62,7 +63,7 @@ TODO: Define rules for deformed motion blur.
 * [RenderMan - Motion Blur in Houdini](https://rmanwiki.pixar.com/display/RfH/Using+Motion+Blur)
 * [Houdini - Motion Blur](http://www.sidefx.com/docs/houdini15.5/render/blur)
 
-## `time_offset` (`float`)
+## `time_offset` (`float`) (optional)
 
 ### Description
 
