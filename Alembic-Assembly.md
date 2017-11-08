@@ -94,11 +94,12 @@ Those are other parameters ideas. Somes could complexify the alembic assembly co
 * `load_xforms` (bool): Do not load transformation (`IXform`) is false (true by default);
 * `load_polymeshs` (bool): Do not load polygon mesh (`IPolyMesh`) is false (true by default);
 * `load_curves` (bool): Do not load curves (`ICurves`) is false (true by default);
-* `load_points` (bool): Do not load curves (`IPoints`) is false (true by default);
+* `load_points` (bool): Do not load points (`IPoints`) is false (true by default);
 * `load_visibility_samples` (bool): Load visibility samples if true (false by default);
 * `load_bbox` (bool): By default, bounding boxes are computed by appleseed, if this parameter is true, bouding boxes from alembic file will be use (false by default).
 * `bbox_as_geo` (bool): If true, polymeshes (`IPolyMesh`) will use their alembic bounding box as geometry.
 * `bake_xform_to_geo` (bool): If true, transformations will be baked into primitives.
+* `polymeshs_as_points` (bool): If true, load polygon meshes as points.
 
 ### References
 
