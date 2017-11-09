@@ -60,7 +60,7 @@ Use `const` copiously. Everything that can be `const` should be `const`, includi
 
 #### `override` keyword
 
-When overriding a virtual methods, always tag the method with `override`(http://en.wikipedia.org/wiki/C%2B%2B11#Explicit_overrides_and_final). Don't repeat `virtual` for overriden methods.
+When overriding a virtual methods, always tag the method with [`override`](http://en.wikipedia.org/wiki/C%2B%2B11#Explicit_overrides_and_final). Don't repeat `virtual` for overriden methods.
 
 #### Comments
 
