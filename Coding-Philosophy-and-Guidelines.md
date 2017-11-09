@@ -60,9 +60,7 @@ Use `const` copiously. Everything that can be `const` should be `const`, includi
 
 #### `override` keyword
 
-Just like `const`, use `APPLESEED_OVERRIDE` (our portable version of C++11's [`override`](http://en.wikipedia.org/wiki/C%2B%2B11#Explicit_overrides_and_final)) every time it makes sense.
-
-You will need to include `foundation/platform/compiler.h` to ensure that `APPLESEED_OVERRIDE` is properly defined on all platforms.
+When overriding a virtual methods, always tag the method with `override`(http://en.wikipedia.org/wiki/C%2B%2B11#Explicit_overrides_and_final). Don't repeat `virtual` for overriden methods.
 
 #### Comments
 
