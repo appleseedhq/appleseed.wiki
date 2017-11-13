@@ -8,8 +8,8 @@ This section present parameters.
 
 * `size`: Global particle size (maybe `radius` make more sense?). 1.0 by default.
 * `size_unit_space`:
-  * `world`: `size` unit is world space.
-  * `camera`: `size` unit is _camera_ space. Because of lenses, this parameter can't be strictly a _camera_space_ but more a _camera projection matrix space_. So, while definitely not perfect, it can still be quite useful. This is the default value.
+  * `world`: `size` unit is world space. This is the default value.
+  * `camera`: `size` unit is _camera_ space. Because of lenses, this parameter can't be strictly a _camera_space_ but more a _camera projection matrix space_. So, while definitely not perfect, it can still be quite useful.
 * `rotation`: Global particle rotation (in radian?). 0.0 by default.
 * `type`: Particle type (`quad`, `disc`, `sphere`, metaballs`, `three_quads`). `quad` by default.
 * `color`: Global particle color. White (1.0, 1.0, 1.0) by default.
