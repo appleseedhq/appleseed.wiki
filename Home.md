@@ -39,6 +39,8 @@ We were accepted into the program, and our participation was a success.
 * [[Open Source Technologies]]
 * [[OSL Support Status]]
 * [[Procedural Assemblies Design Document]]
+* [[Alembic Assembly]]
+* [[ParticleObject Design Document]]
 
 ### Internal Documentation
 
