@@ -40,6 +40,7 @@ We were accepted into the program, and our participation was a success.
 * [[OSL Support Status]]
 * [[Procedural Assemblies Design Document]]
 * [[Alembic Assembly]]
+* [[Alembic Camera]]
 * [[ParticleObject Design Document]]
 
 ### Internal Documentation
