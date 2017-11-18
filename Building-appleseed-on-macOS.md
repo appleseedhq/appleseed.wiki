@@ -39,9 +39,13 @@ To install PyQT:
 
 Many third-party libraries required by appleseed are available as Homebrew packages.
 
-To install them in one go:
+Start by installing Boost:
 
-    brew install boost ilmbase libpng homebrew/versions/llvm34 openexr homebrew/science/openimageio qt xerces-c zlib
+    brew install boost --c++11
+
+Install the rest in one go:
+
+    brew install ilmbase libpng homebrew/versions/llvm34 openexr homebrew/science/openimageio qt xerces-c zlib
     brew linkapps qt
 
 #### SeExpr
