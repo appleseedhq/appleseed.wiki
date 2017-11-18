@@ -45,7 +45,7 @@ You will need Qt 4.8 (or later in the 4.x series) and OpenColorIO 1.0.9 if you w
    cd build
    cmake \
      -D WITH_DISNEY_MATERIAL=ON \
-     -D Boost_USE_STATIC_LIBS=OFF \
+     -D USE_STATIC_BOOST=OFF \
      -D BOOST_INCLUDEDIR=$APPLESEED_DEPENDENCIES/include/boost_1_61_0 \
      -D BOOST_LIBRARYDIR=$APPLESEED_DEPENDENCIES/lib/ \
      -D Boost_ATOMIC_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_atomic-gcc48-mt-1_61.so.1.61.0 \
