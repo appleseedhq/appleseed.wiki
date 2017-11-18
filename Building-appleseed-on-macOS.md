@@ -75,13 +75,13 @@ To clone the OSL repository:
 
     git clone https://github.com/imageworks/OpenShadingLanguage.git
     cd OpenShadingLanguage
-    git checkout Release-1.7.5
+    git checkout Release-1.8.10
 
 To install OSL:
 
     mkdir build
     cd build
-    cmake -DENABLERTTI=ON -DLLVM_STATIC=ON -DLLVM_DIRECTORY=/usr/local/opt/llvm34/lib/llvm-3.4/ ..
+    cmake -DLLVM_DIRECTORY=/usr/local/opt/llvm34/lib/llvm-3.4/ -DLLVM_STATIC=ON -DENABLERTTI=ON -DOSL_BUILD_CPP11=ON -DUSE_LIBCPLUSPLUS=ON ..
     make install
 
 ## Building appleseed
@@ -92,8 +92,7 @@ You can finally clone appleseed's repository and build appleseed:
     cd appleseed
     mkdir build
     cd build
-    cmake -DWITH_OSL=ON
-          -DWITH_DISNEY_MATERIAL=ON
+    cmake -DWITH_DISNEY_MATERIAL=ON
           -DUSE_STATIC_BOOST=OFF
           -DUSE_EXTERNAL_ZLIB=ON
           -DUSE_EXTERNAL_PNG=ON
@@ -103,7 +102,7 @@ You can finally clone appleseed's repository and build appleseed:
           -DUSE_EXTERNAL_OIIO=ON
           -DUSE_EXTERNAL_OSL=ON
           -DZLIB_INCLUDE_DIR=/usr/local/opt/zlib/include/
-          -DZLIB_LIBRARY=/usr/local/opt/zlib/lib//libz.dylib
+          -DZLIB_LIBRARY=/usr/local/opt/zlib/lib/libz.dylib
           ..
     make
 
