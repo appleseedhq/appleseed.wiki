@@ -105,7 +105,7 @@ You can finally clone appleseed's repository and build appleseed:
           -DUSE_EXTERNAL_SEEXPR=ON
           -DUSE_EXTERNAL_OIIO=ON
           -DUSE_EXTERNAL_OSL=ON
-          -DZLIB_INCLUDE_DIR=/usr/local/opt/zlib/include/
+          -DZLIB_INCLUDE_DIR=/usr/local/opt/zlib/include
           -DZLIB_LIBRARY=/usr/local/opt/zlib/lib/libz.dylib
           ..
     make
