@@ -4,7 +4,7 @@
 
 #### Homebrew
 
-[Homebrew](https://brew.sh/) is a popular package manager for macOS.
+[Homebrew](https://brew.sh/) is a popular package manager for macOS. We'll use Homebrew to install as many dependencies as possible.
 
 To install Homebrew:
 
