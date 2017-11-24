@@ -68,6 +68,7 @@ You will need Qt 4.8 (or later in the 4.x series) and OpenColorIO 1.0.9 if you w
      -D OSL_COMPILER=$APPLESEED_DEPENDENCIES/bin/oslc \
      -D OSL_MAKETX=$APPLESEED_DEPENDENCIES/bin/maketx \
      -D OSL_QUERY_INFO=$APPLESEED_DEPENDENCIES/bin/oslinfo \
+     -D OPENIMAGEIO_OIIOTOOL=$APPLESEED_DEPENDENCIES/bin/oiiotool \
      -D USE_EXTERNAL_ZLIB=ON \
      -D USE_EXTERNAL_PNG=ON \
      -D USE_EXTERNAL_XERCES=ON \
