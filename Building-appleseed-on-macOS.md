@@ -6,7 +6,7 @@
 
 [Homebrew](https://brew.sh/) is a popular package manager for macOS. We'll use Homebrew to install most dependencies.
 
-You may already have Homebrew installed on your system. If `brew help` returns something, you already have it. Otherwise you can install Homebrew by opening Terminal and running this command:
+You may already have Homebrew installed on your system. If `brew help` returns something, you already have it. If instead it returns "brew: command not found", you can install Homebrew by opening Terminal and running this command:
 
     /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
