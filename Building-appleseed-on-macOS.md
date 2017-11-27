@@ -30,7 +30,6 @@ Let's start by installing as many dependendies with Homebrew:
     brew install zlib
     brew install xerces-c
     brew install llvm@3.9
-    brew install seexpr
 
     brew tap homebrew/science
     brew install openimageio
