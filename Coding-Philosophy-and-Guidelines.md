@@ -6,9 +6,9 @@ This document summarizes the coding guidelines in appleseed. This is a perpetual
 
 * We believe in **[continuous refactoring](http://www.extremeprogramming.org/rules/refactor.html)**. If you come across something that you feel is not as good as it could be (be it code, documentation, test data...) make a note to yourself or open an issue in the tracker and come back to it later, or improve it right away.
 
-* We believe in **[clean code](http://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882/)**. Code quality and readability is of utmost importance. Choose your class, method and variable names carefully, keep the code consise, respect the coding conventions, pay attention to formatting and to the order of declarations, etc.
+* We believe in **[clean code](http://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882/)**. Code quality and readability is of utmost importance. Choose your class, method and variable names carefully, keep the code concise, respect the coding conventions, pay attention to formatting and to the order of declarations, etc.
 
-* We believe in **[code reviews](http://www.codinghorror.com/blog/2006/01/code-reviews-just-do-it.html)**. We need to share the knowledge of the code, and make sure it is as good as it can possibly be. We'll ask you to review our code and we'll ask to review yours.
+* We believe in **[code reviews](http://www.codinghorror.com/blog/2006/01/code-reviews-just-do-it.html)**. We need to share the knowledge of the code, and make sure it is as good as it can possibly be. We'll ask you to review our code and we'll review yours.
 
 * We believe in **[fearless coding](http://cam.ly/blog/2010/12/code-fearlessly/)**. Don't get scared of experimenting and hacking your way around. Unit tests, integration tests and Git are all here to make sure you don't break things.
 
