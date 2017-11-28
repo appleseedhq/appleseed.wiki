@@ -39,8 +39,8 @@ Let's start by installing as many dependendies with Homebrew:
     brew install qt@4
     brew install pyqt@4
 
-    mkdir -p /Users/Franz/Library/Python/2.7/lib/python/site-packages
-    echo 'import site; site.addsitedir("/usr/local/lib/python2.7/site-packages")' >> /Users/Franz/Library/Python/2.7/lib/python/site-packages/homebrew.pth
+    mkdir -p $HOME/Library/Python/2.7/lib/python/site-packages
+    echo 'import site; site.addsitedir("/usr/local/lib/python2.7/site-packages")' >> $HOME/Library/Python/2.7/lib/python/site-packages/homebrew.pth
 
 ### OpenShadingLanguage
 
