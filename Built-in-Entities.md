@@ -1,29 +1,32 @@
 For convenience, appleseed includes a number of built-in entity models, providing a robust foundation with no external dependencies. This document describes these built-in entity models in details.
 
-### Table of Contents
+This document was generated automatically using the `dumpmetadata` tool that ships with appleseed.
 
-* [1. Built-in BSDF Models](#bsdfs)
-* [2. Built-in Camera Models](#cameras)
-* [3. Built-in EDF Models](#edfs)
-* [4. Built-in Environment Models](#environments)
-* [5. Built-in Environment EDF Models](#environment-edfs)
-* [6. Built-in Environment Shader Models](#environment-shaders)
-* [7. Built-in Light Models](#lights)
-* [8. Built-in Material Models](#materials)
-* [9. Built-in Object Models](#objects)
-* [10. Built-in Render Layer Assignment Rule Models](#render-layer-assignment-rules)
-* [11. Built-in Surface Shader Models](#surface-shaders)
-* [12. Built-in Texture Models](#textures)
+### 1. Built-in AOV Models
 
+#### 1.1. The `depth_aov` Model
 
+#### 1.2. The `diffuse_aov` Model
 
-<a name="bsdfs"/>
+#### 1.3. The `direct_diffuse_aov` Model
 
-### 1. Built-in BSDF Models
+#### 1.4. The `direct_glossy_aov` Model
 
-#### 1.1. The `ashikhmin_brdf` Model
+#### 1.5. The `emission_aov` Model
 
-###### Parameters
+#### 1.6. The `glossy_aov` Model
+
+#### 1.7. The `indirect_diffuse_aov` Model
+
+#### 1.8. The `indirect_glossy_aov` Model
+
+#### 1.9. The `normal_aov` Model
+
+#### 1.10. The `uv_aov` Model
+
+### 2. Built-in BSDF Models
+
+#### 2.1. The `ashikhmin_brdf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
@@ -35,9 +38,14 @@ For convenience, appleseed includes a number of built-in entity models, providin
 | `shininess_u          ` | required  | Shininess U                                               |
 | `shininess_v          ` | required  | Shininess V                                               |
 
-#### 1.2. The `bsdf_blend` Model
+#### 2.2. The `blinn_brdf` Model
 
-###### Parameters
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `exponent             ` | required  | Exponent                                                  |
+| `ior                  ` | required  | Index of Refraction                                       |
+
+#### 2.3. The `bsdf_blend` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
@@ -45,9 +53,7 @@ For convenience, appleseed includes a number of built-in entity models, providin
 | `bsdf1                ` | required  | BSDF 2                                                    |
 | `weight               ` | required  | Weight                                                    |
 
-#### 1.3. The `bsdf_mix` Model
-
-###### Parameters
+#### 2.4. The `bsdf_mix` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
@@ -56,36 +62,62 @@ For convenience, appleseed includes a number of built-in entity models, providin
 | `bsdf1                ` | required  | BSDF 2                                                    |
 | `weight1              ` | required  | Weight 2                                                  |
 
-#### 1.4. The `diffuse_btdf` Model
-
-###### Parameters
+#### 2.5. The `diffuse_btdf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `transmittance        ` | required  | Transmittance                                             |
 | `transmittance_multiplier` | optional  | Transmittance Multiplier. The default value is 1.0.       |
 
-#### 1.5. The `disney_brdf` Model
-
-###### Parameters
+#### 2.6. The `disney_brdf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `base_color           ` | required  | Base Color                                                |
 | `subsurface           ` | optional  | Subsurface. The default value is 0.0.                     |
 | `metallic             ` | optional  | Metallic. The default value is 0.0.                       |
-| `specular             ` | optional  | Specular. The default value is 0.5.                       |
+| `specular             ` | optional  | Specular. The default value is 0.0.                       |
 | `specular_tint        ` | optional  | Specular Tint. The default value is 0.0.                  |
 | `anisotropic          ` | optional  | Anisotropic. The default value is 0.0.                    |
-| `roughness            ` | optional  | Roughness. The default value is 0.5.                      |
+| `roughness            ` | optional  | Roughness. The default value is 0.1.                      |
 | `sheen                ` | optional  | Sheen. The default value is 0.0.                          |
-| `sheen_tint           ` | optional  | Sheen Tint. The default value is 0.5.                     |
+| `sheen_tint           ` | optional  | Sheen Tint. The default value is 0.0.                     |
 | `clearcoat            ` | optional  | Clearcoat. The default value is 0.0.                      |
 | `clearcoat_gloss      ` | optional  | Clearcoat Gloss. The default value is 1.0.                |
 
-#### 1.6. The `kelemen_brdf` Model
+#### 2.7. The `glass_bsdf` Model
 
-###### Parameters
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `mdf                  ` | required  | Microfacet Distribution Function                          |
+| `surface_transmittance` | required  | Surface Transmittance                                     |
+| `surface_transmittance_multiplier` | optional  | Surface Transmittance Multiplier. The default value is 1.0. |
+| `reflection_tint      ` | optional  | Reflection Tint. The default value is 1.0.                |
+| `refraction_tint      ` | optional  | Refraction Tint. The default value is 1.0.                |
+| `ior                  ` | required  | Index of Refraction                                       |
+| `roughness            ` | optional  | Roughness. The default value is 0.15.                     |
+| `highlight_falloff    ` | optional  | Highlight Falloff. The default value is 0.4.              |
+| `anisotropy           ` | optional  | Anisotropy. The default value is 0.0.                     |
+| `volume_parameterization` | required  | Volume Absorption Parameterization                        |
+| `volume_transmittance ` | optional  | Volume Transmittance. The default value is 1.0.           |
+| `volume_transmittance_distance` | optional  | Volume Transmittance Distance. The default value is 0.0.  |
+| `volume_absorption    ` | optional  | Volume Absorption. The default value is 0.0.              |
+| `volume_density       ` | optional  | Volume Density. The default value is 0.0.                 |
+| `volume_scale         ` | optional  | Volume Scale. The default value is 1.0.                   |
+
+#### 2.8. The `glossy_brdf` Model
+
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `mdf                  ` | required  | Microfacet Distribution Function                          |
+| `reflectance          ` | required  | Reflectance                                               |
+| `reflectance_multiplier` | optional  | Reflectance Multiplier. The default value is 1.0.         |
+| `roughness            ` | optional  | Roughness. The default value is 0.15.                     |
+| `highlight_falloff    ` | optional  | Highlight Falloff. The default value is 0.4.              |
+| `anisotropy           ` | optional  | Anisotropy. The default value is 0.0.                     |
+| `ior                  ` | required  | Index of Refraction                                       |
+
+#### 2.9. The `kelemen_brdf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
@@ -95,31 +127,26 @@ For convenience, appleseed includes a number of built-in entity models, providin
 | `specular_reflectance_multiplier` | optional  | Specular Reflectance Multiplier. The default value is 1.0. |
 | `roughness            ` | required  | Roughness                                                 |
 
-#### 1.7. The `lambertian_brdf` Model
-
-###### Parameters
+#### 2.10. The `lambertian_brdf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `reflectance          ` | required  | Reflectance                                               |
 | `reflectance_multiplier` | optional  | Reflectance Multiplier. The default value is 1.0.         |
 
-#### 1.8. The `microfacet_brdf` Model
-
-###### Parameters
+#### 2.11. The `metal_brdf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `mdf                  ` | required  | Microfacet Distribution Function                          |
-| `glossiness           ` | required  | Glossiness                                                |
-| `glossiness_multiplier` | optional  | Glossiness Multiplier. The default value is 1.0.          |
-| `reflectance          ` | required  | Reflectance                                               |
+| `normal_reflectance   ` | required  | Normal Reflectance                                        |
+| `edge_tint            ` | required  | Edge Tint                                                 |
 | `reflectance_multiplier` | optional  | Reflectance Multiplier. The default value is 1.0.         |
-| `fresnel_multiplier   ` | optional  | Fresnel Multiplier. The default value is 1.0.             |
+| `roughness            ` | optional  | Roughness. The default value is 0.15.                     |
+| `highlight_falloff    ` | optional  | Highlight Falloff. The default value is 0.4.              |
+| `anisotropy           ` | optional  | Anisotropy. The default value is 0.0.                     |
 
-#### 1.9. The `orennayar_brdf` Model
-
-###### Parameters
+#### 2.12. The `orennayar_brdf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
@@ -127,18 +154,35 @@ For convenience, appleseed includes a number of built-in entity models, providin
 | `reflectance_multiplier` | optional  | Reflectance Multiplier. The default value is 1.0.         |
 | `roughness            ` | required  | Roughness                                                 |
 
-#### 1.10. The `specular_brdf` Model
+#### 2.13. The `plastic_brdf` Model
 
-###### Parameters
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `mdf                  ` | required  | Microfacet Distribution Function                          |
+| `specular_reflectance ` | required  | Specular Reflectance                                      |
+| `specular_reflectance_multiplier` | optional  | Specular Reflectance Multiplier. The default value is 1.0. |
+| `roughness            ` | optional  | Roughness. The default value is 0.15.                     |
+| `highlight_falloff    ` | optional  | Highlight Falloff. The default value is 0.4.              |
+| `ior                  ` | required  | Index of Refraction                                       |
+| `diffuse_reflectance  ` | required  | Diffuse Reflectance                                       |
+| `diffuse_reflectance_multiplier` | optional  | Diffuse Reflectance Multiplier. The default value is 1.0. |
+| `internal_scattering  ` | optional  | Internal Scattering. The default value is 1.0.            |
+
+#### 2.14. The `sheen_brdf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `reflectance          ` | required  | Reflectance                                               |
 | `reflectance_multiplier` | optional  | Reflectance Multiplier. The default value is 1.0.         |
 
-#### 1.11. The `specular_btdf` Model
+#### 2.15. The `specular_brdf` Model
 
-###### Parameters
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `reflectance          ` | required  | Reflectance                                               |
+| `reflectance_multiplier` | optional  | Reflectance Multiplier. The default value is 1.0.         |
+
+#### 2.16. The `specular_btdf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
@@ -147,18 +191,87 @@ For convenience, appleseed includes a number of built-in entity models, providin
 | `transmittance        ` | required  | Transmittance                                             |
 | `transmittance_multiplier` | optional  | Transmittance Multiplier. The default value is 1.0.       |
 | `fresnel_multiplier   ` | optional  | Fresnel Multiplier. The default value is 1.0.             |
-| `from_ior             ` | required  | From Index of Refraction                                  |
-| `to_ior               ` | required  | To Index of Refraction                                    |
+| `ior                  ` | required  | Index of Refraction                                       |
+| `volume_density       ` | optional  | Volume Density. The default value is 0.0.                 |
+| `volume_scale         ` | optional  | Volume Scale. The default value is 1.0.                   |
 
+### 3. Built-in BSSRDF Models
 
+#### 3.1. The `better_dipole_bssrdf` Model
 
-<a name="cameras"/>
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `weight               ` | optional  | Weight. The default value is 1.0.                         |
+| `reflectance          ` | required  | Diffuse Surface Reflectance                               |
+| `reflectance_multiplier` | optional  | Diffuse Surface Reflectance Multiplier. The default value is 1.0. |
+| `mfp                  ` | required  | Mean Free Path                                            |
+| `mfp_multiplier       ` | optional  | Mean Free Path Multiplier. The default value is 1.0.      |
+| `ior                  ` | required  | Index of Refraction                                       |
+| `fresnel_weight       ` | optional  | Fresnel Weight. The default value is 1.0.                 |
 
-### 2. Built-in Camera Models
+#### 3.2. The `directional_dipole_bssrdf` Model
 
-#### 2.1. The `pinhole_camera` Model
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `weight               ` | optional  | Weight. The default value is 1.0.                         |
+| `reflectance          ` | required  | Diffuse Surface Reflectance                               |
+| `reflectance_multiplier` | optional  | Diffuse Surface Reflectance Multiplier. The default value is 1.0. |
+| `mfp                  ` | required  | Mean Free Path                                            |
+| `mfp_multiplier       ` | optional  | Mean Free Path Multiplier. The default value is 1.0.      |
+| `ior                  ` | required  | Index of Refraction                                       |
+| `fresnel_weight       ` | optional  | Fresnel Weight. The default value is 1.0.                 |
 
-###### Parameters
+#### 3.3. The `gaussian_bssrdf` Model
+
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `weight               ` | optional  | Weight. The default value is 1.0.                         |
+| `reflectance          ` | required  | Reflectance                                               |
+| `reflectance_multiplier` | optional  | Reflectance Multiplier. The default value is 1.0.         |
+| `mfp                  ` | required  | Mean Free Path                                            |
+| `mfp_multiplier       ` | optional  | Mean Free Path Multiplier. The default value is 1.0.      |
+| `ior                  ` | required  | Index of Refraction                                       |
+| `fresnel_weight       ` | optional  | Fresnel Weight. The default value is 1.0.                 |
+
+#### 3.4. The `normalized_diffusion_bssrdf` Model
+
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `weight               ` | optional  | Weight. The default value is 1.0.                         |
+| `reflectance          ` | required  | Diffuse Surface Reflectance                               |
+| `reflectance_multiplier` | optional  | Diffuse Surface Reflectance Multiplier. The default value is 1.0. |
+| `mfp                  ` | required  | Mean Free Path                                            |
+| `mfp_multiplier       ` | optional  | Mean Free Path Multiplier. The default value is 1.0.      |
+| `ior                  ` | required  | Index of Refraction                                       |
+| `fresnel_weight       ` | optional  | Fresnel Weight. The default value is 1.0.                 |
+
+#### 3.5. The `standard_dipole_bssrdf` Model
+
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `weight               ` | optional  | Weight. The default value is 1.0.                         |
+| `reflectance          ` | required  | Diffuse Surface Reflectance                               |
+| `reflectance_multiplier` | optional  | Diffuse Surface Reflectance Multiplier. The default value is 1.0. |
+| `mfp                  ` | required  | Mean Free Path                                            |
+| `mfp_multiplier       ` | optional  | Mean Free Path Multiplier. The default value is 1.0.      |
+| `ior                  ` | required  | Index of Refraction                                       |
+| `fresnel_weight       ` | optional  | Fresnel Weight. The default value is 1.0.                 |
+
+### 4. Built-in Camera Models
+
+#### 4.1. The `orthographic_camera` Model
+
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `shutter_open_time    ` | optional  | Shutter Open Time. The default value is 0.0.              |
+| `shutter_close_time   ` | optional  | Shutter Close Time. The default value is 1.0.             |
+| `film_dimensions      ` | required  | Film Dimensions                                           |
+| `film_width           ` | required  | Film Width                                                |
+| `film_height          ` | required  | Film Height                                               |
+| `aspect_ratio         ` | required  | Aspect Ratio                                              |
+| `near_z               ` | optional  | Near Z. The default value is -0.001.                      |
+
+#### 4.2. The `pinhole_camera` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
@@ -170,19 +283,16 @@ For convenience, appleseed includes a number of built-in entity models, providin
 | `aspect_ratio         ` | required  | Aspect Ratio                                              |
 | `focal_length         ` | required  | Focal Length                                              |
 | `horizontal_fov       ` | required  | Horizontal FOV                                            |
+| `near_z               ` | optional  | Near Z. The default value is -0.001.                      |
 
-#### 2.2. The `spherical_camera` Model
-
-###### Parameters
+#### 4.3. The `spherical_camera` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `shutter_open_time    ` | optional  | Shutter Open Time. The default value is 0.0.              |
 | `shutter_close_time   ` | optional  | Shutter Close Time. The default value is 1.0.             |
 
-#### 2.3. The `thinlens_camera` Model
-
-###### Parameters
+#### 4.4. The `thinlens_camera` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
@@ -194,79 +304,79 @@ For convenience, appleseed includes a number of built-in entity models, providin
 | `aspect_ratio         ` | required  | Aspect Ratio                                              |
 | `focal_length         ` | required  | Focal Length                                              |
 | `horizontal_fov       ` | required  | Horizontal FOV                                            |
-| `f_stop               ` | required  | F-number                                                  |
-| `focal_distance       ` | required  | Focal Distance                                            |
-| `autofocus_target     ` | required  | Autofocus Target                                          |
+| `f_stop               ` | required  | F-Number                                                  |
+| `focal_distance       ` | optional  | Focal Distance. The default value is 1.0.                 |
+| `autofocus_target     ` | optional  | Autofocus Target. The default value is `0.5 0.5`.         |
 | `diaphragm_blades     ` | optional  | Diaphragm Blades. The default value is 0.                 |
 | `diaphragm_tilt_angle ` | optional  | Diaphragm Tilt Angle. The default value is 0.0.           |
 | `diaphragm_map        ` | optional  | Diaphragm Map                                             |
+| `near_z               ` | optional  | Near Z. The default value is -0.001.                      |
 
+#### 5.1. The `color` Model
 
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `color_space          ` | required  | Color Space                                               |
+| `wavelength_range     ` | optional  | Wavelength Range. The default value is `400.0 700.0`.     |
+| `color                ` | required  | Color                                                     |
+| `alpha                ` | optional  | Alpha. The default value is 1.0.                          |
+| `multiplier           ` | optional  | Multiplier. The default value is 1.0.                     |
 
-<a name="edfs"/>
+### 6. Built-in EDF Models
 
-### 3. Built-in EDF Models
-
-#### 3.1. The `cone_edf` Model
-
-###### Parameters
+#### 6.1. The `cone_edf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `radiance             ` | required  | Radiance                                                  |
 | `radiance_multiplier  ` | optional  | Radiance Multiplier. The default value is 1.0.            |
+| `exposure             ` | optional  | Exposure. The default value is 0.0.                       |
 | `angle                ` | required  | Angle                                                     |
 | `cast_indirect_light  ` | optional  | Cast Indirect Light. The default value is `true`.         |
 | `importance_multiplier` | optional  | Importance Multiplier. The default value is 1.0.          |
 | `light_near_start     ` | optional  | Light Near Start. The default value is 0.0.               |
 
-#### 3.2. The `diffuse_edf` Model
-
-###### Parameters
+#### 6.2. The `diffuse_edf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `radiance             ` | required  | Radiance                                                  |
 | `radiance_multiplier  ` | optional  | Radiance Multiplier. The default value is 1.0.            |
+| `exposure             ` | optional  | Exposure. The default value is 0.0.                       |
 | `cast_indirect_light  ` | optional  | Cast Indirect Light. The default value is `true`.         |
 | `importance_multiplier` | optional  | Importance Multiplier. The default value is 1.0.          |
 | `light_near_start     ` | optional  | Light Near Start. The default value is 0.0.               |
 
+#### 7.1. The `generic_environment` Model
 
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `environment_edf      ` | optional  | Environment EDF                                           |
+| `environment_shader   ` | optional  | Environment Shader                                        |
 
-<a name="environment-edfs"/>
+### 8. Built-in Environment EDF Models
 
-### 5. Built-in Environment EDF Models
-
-#### 5.1. The `constant_environment_edf` Model
-
-###### Parameters
+#### 8.1. The `constant_environment_edf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `radiance             ` | required  | Radiance                                                  |
 
-#### 5.2. The `constant_hemisphere_environment_edf` Model
-
-###### Parameters
+#### 8.2. The `constant_hemisphere_environment_edf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `upper_hemi_radiance  ` | required  | Upper Hemisphere Radiance                                 |
 | `lower_hemi_radiance  ` | required  | Lower Hemisphere Radiance                                 |
 
-#### 5.3. The `gradient_environment_edf` Model
-
-###### Parameters
+#### 8.3. The `gradient_environment_edf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `horizon_radiance     ` | required  | Horizon Radiance                                          |
 | `zenith_radiance      ` | required  | Zenith Radiance                                           |
 
-#### 5.4. The `hosek_environment_edf` Model
-
-###### Parameters
+#### 8.4. The `hosek_environment_edf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
@@ -274,35 +384,36 @@ For convenience, appleseed includes a number of built-in entity models, providin
 | `sun_phi              ` | required  | Sun Phi Angle                                             |
 | `turbidity            ` | required  | Turbidity                                                 |
 | `turbidity_multiplier ` | optional  | Turbidity Multiplier. The default value is 2.0.           |
-| `ground_albedo        ` | optional  | Ground Albedo. The default value is 0.3.                  |
 | `luminance_multiplier ` | optional  | Luminance Multiplier. The default value is 1.0.           |
 | `luminance_gamma      ` | optional  | Luminance Gamma. The default value is 1.0.                |
 | `saturation_multiplier` | optional  | Saturation Multiplier. The default value is 1.0.          |
 | `horizon_shift        ` | optional  | Horizon Shift. The default value is 0.0.                  |
+| `ground_albedo        ` | optional  | Ground Albedo. The default value is 0.3.                  |
 
-#### 5.5. The `latlong_map_environment_edf` Model
-
-###### Parameters
+#### 8.5. The `latlong_map_environment_edf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `radiance             ` | required  | Radiance                                                  |
 | `radiance_multiplier  ` | optional  | Radiance Multiplier. The default value is 1.0.            |
+| `exposure             ` | optional  | Exposure. The default value is 0.0.                       |
 | `horizontal_shift     ` | optional  | Horizontal Shift. The default value is 0.0.               |
 | `vertical_shift       ` | optional  | Vertical Shift. The default value is 0.0.                 |
 
-#### 5.6. The `mirrorball_map_environment_edf` Model
-
-###### Parameters
+#### 8.6. The `mirrorball_map_environment_edf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `radiance             ` | required  | Radiance                                                  |
 | `radiance_multiplier  ` | optional  | Radiance Multiplier. The default value is 1.0.            |
 
-#### 5.7. The `preetham_environment_edf` Model
+#### 8.7. The `osl_environment_edf` Model
 
-###### Parameters
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `osl_background       ` | optional  | OSL Background                                            |
+
+#### 8.8. The `preetham_environment_edf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
@@ -315,52 +426,57 @@ For convenience, appleseed includes a number of built-in entity models, providin
 | `saturation_multiplier` | optional  | Saturation Multiplier. The default value is 1.0.          |
 | `horizon_shift        ` | optional  | Horizon Shift. The default value is 0.0.                  |
 
+### 9. Built-in Environment Shader Models
 
+#### 9.1. The `background_environment_shader` Model
 
-<a name="environment-shaders"/>
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `color                ` | required  | Color                                                     |
+| `alpha                ` | optional  | Alpha. The default value is 1.0.                          |
 
-### 6. Built-in Environment Shader Models
-
-#### 6.1. The `edf_environment_shader` Model
-
-###### Parameters
+#### 9.2. The `edf_environment_shader` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `environment_edf      ` | required  | Environment EDF                                           |
 | `alpha_value          ` | optional  | Alpha Value. The default value is 1.0.                    |
 
+#### 10.1. The `frame` Model
 
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `camera               ` | optional  | Camera                                                    |
+| `resolution           ` | required  | Resolution                                                |
+| `crop_window          ` | optional  | Crop Window                                               |
+| `tile_size            ` | required  | Tile Size                                                 |
+| `filter               ` | optional  | Filter. The default value is `blackman-harris`.           |
+| `filter_size          ` | optional  | Filter Size. The default value is 1.5.                    |
 
-<a name="lights"/>
+### 11. Built-in Light Models
 
-### 7. Built-in Light Models
-
-#### 7.1. The `directional_light` Model
-
-###### Parameters
+#### 11.1. The `directional_light` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `irradiance           ` | required  | Irradiance                                                |
 | `irradiance_multiplier` | optional  | Irradiance Multiplier. The default value is 1.0.          |
+| `exposure             ` | optional  | Exposure. The default value is 0.0.                       |
 | `cast_indirect_light  ` | optional  | Cast Indirect Light. The default value is `true`.         |
 | `importance_multiplier` | optional  | Importance Multiplier. The default value is 1.0.          |
 
-#### 7.2. The `point_light` Model
-
-###### Parameters
+#### 11.2. The `max_omni_light` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `intensity            ` | required  | Intensity                                                 |
 | `intensity_multiplier ` | optional  | Intensity Multiplier. The default value is 1.0.           |
+| `decay_start          ` | optional  | Decay Start. The default value is 0.0.                    |
+| `decay_exponent       ` | optional  | Decay Exponent. The default value is 2.0.                 |
 | `cast_indirect_light  ` | optional  | Cast Indirect Light. The default value is `true`.         |
 | `importance_multiplier` | optional  | Importance Multiplier. The default value is 1.0.          |
 
-#### 7.3. The `spot_light` Model
-
-###### Parameters
+#### 11.3. The `max_spot_light` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
@@ -369,64 +485,98 @@ For convenience, appleseed includes a number of built-in entity models, providin
 | `inner_angle          ` | required  | Inner Angle                                               |
 | `outer_angle          ` | required  | Outer Angle                                               |
 | `tilt_angle           ` | optional  | Tilt Angle. The default value is 0.0.                     |
+| `decay_start          ` | optional  | Decay Start. The default value is 0.0.                    |
+| `decay_exponent       ` | optional  | Decay Exponent. The default value is 2.0.                 |
 | `cast_indirect_light  ` | optional  | Cast Indirect Light. The default value is `true`.         |
 | `importance_multiplier` | optional  | Importance Multiplier. The default value is 1.0.          |
 
-#### 7.4. The `sun_light` Model
+#### 11.4. The `point_light` Model
 
-###### Parameters
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `intensity            ` | required  | Intensity                                                 |
+| `intensity_multiplier ` | optional  | Intensity Multiplier. The default value is 1.0.           |
+| `exposure             ` | optional  | Exposure. The default value is 0.0.                       |
+| `cast_indirect_light  ` | optional  | Cast Indirect Light. The default value is `true`.         |
+| `importance_multiplier` | optional  | Importance Multiplier. The default value is 1.0.          |
+
+#### 11.5. The `spot_light` Model
+
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `intensity            ` | required  | Intensity                                                 |
+| `intensity_multiplier ` | optional  | Intensity Multiplier. The default value is 1.0.           |
+| `exposure             ` | optional  | Exposure. The default value is 0.0.                       |
+| `inner_angle          ` | required  | Inner Angle                                               |
+| `outer_angle          ` | required  | Outer Angle                                               |
+| `tilt_angle           ` | optional  | Tilt Angle. The default value is 0.0.                     |
+| `cast_indirect_light  ` | optional  | Cast Indirect Light. The default value is `true`.         |
+| `importance_multiplier` | optional  | Importance Multiplier. The default value is 1.0.          |
+
+#### 11.6. The `sun_light` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `environment_edf      ` | optional  | Bind To                                                   |
 | `turbidity            ` | required  | Turbidity                                                 |
 | `radiance_multiplier  ` | optional  | Radiance Multiplier. The default value is 1.0.            |
+| `size_multiplier      ` | optional  | Size Multiplier. The default value is 1.0.                |
+| `distance             ` | optional  | Distance. The default value is 149.6.                     |
 | `cast_indirect_light  ` | optional  | Cast Indirect Light. The default value is `true`.         |
 | `importance_multiplier` | optional  | Importance Multiplier. The default value is 1.0.          |
 
+### 12. Built-in Material Models
 
-
-<a name="render-layer-assignment-rules"/>
-
-### 10. Built-in Render Layer Assignment Rule Models
-
-#### 10.1. The `regex` Model
-
-###### Description
-
-A `regex` render layer assignment rule allows to assign one or multiple entities whose [paths](Terminology#wiki-entity-path) match a given Perl regular expression ([cheat sheet](http://www.cs.tut.fi/~jkorpela/perl/regexp.html), [examples](http://www.cs.tut.fi/~jkorpela/perl/regexp.html#ex)) to a given render layer.
-
-###### Parameters
+#### 12.1. The `disney_material` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
-| `render_layer         ` | required  | Render Layer                                              |
-| `entity_type          ` | optional  | Entity Type. None by default.                             |
-| `order                ` | required  | Order                                                     |
-| `pattern`               | Required  | The regular expression pattern used to select entities.   |
+| `surface_shader       ` | optional  | Surface Shader                                            |
+| `edf                  ` | optional  | EDF                                                       |
+| `alpha_map            ` | optional  | Alpha Map                                                 |
+| `displacement_map     ` | optional  | Displacement Map                                          |
+| `displacement_method  ` | required  | Displacement Method                                       |
+| `bump_amplitude       ` | optional  | Bump Amplitude. The default value is 1.0.                 |
+| `bump_offset          ` | optional  | Bump Offset. The default value is 0.5.                    |
+| `normal_map_up        ` | optional  | Normal Map Up Vector. The default value is `z`.           |
 
-###### Example
+#### 12.2. The `generic_material` Model
 
-The following rule, called "rule1", assigns all object instances from the "truck" assembly to a render layer called "truck_layer":
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `surface_shader       ` | optional  | Surface Shader                                            |
+| `bsdf                 ` | optional  | BSDF                                                      |
+| `bssrdf               ` | optional  | BSSRDF                                                    |
+| `edf                  ` | optional  | EDF                                                       |
+| `volume               ` | optional  | Volume                                                    |
+| `alpha_map            ` | optional  | Alpha Map                                                 |
+| `displacement_map     ` | optional  | Displacement Map                                          |
+| `displacement_method  ` | required  | Displacement Method                                       |
+| `bump_amplitude       ` | optional  | Bump Amplitude. The default value is 1.0.                 |
+| `bump_offset          ` | optional  | Bump Offset. The default value is 0.5.                    |
+| `normal_map_up        ` | optional  | Normal Map Up Vector. The default value is `z`.           |
 
-```xml
-<render_layer_assignment name="rule1" model="regex">
-    <parameter name="render_layer" value="truck_layer" />
-    <parameter name="entity_type" value="object_instance" />
-    <parameter name="order" value="1" />
-    <parameter name="pattern" value="scene/truck/.*" />
-</render_layer_assignment>
-```
+#### 12.3. The `osl_material` Model
 
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `surface_shader       ` | optional  | Surface Shader                                            |
+| `osl_surface          ` | optional  | OSL Surface                                               |
+| `alpha_map            ` | optional  | Alpha Map                                                 |
 
+### 13. Built-in Object Models
 
-<a name="surface-shaders"/>
+#### 13.1. The `curve_object` Model
 
-### 11. Built-in Surface Shader Models
+#### 13.2. The `mesh_object` Model
 
-#### 11.1. The `ao_surface_shader` Model
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `alpha_map            ` | optional  | Alpha Map                                                 |
 
-###### Parameters
+### 14. Built-in Surface Shader Models
+
+#### 14.1. The `ao_surface_shader` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
@@ -434,9 +584,7 @@ The following rule, called "rule1", assigns all object instances from the "truck
 | `samples              ` | required  | Samples                                                   |
 | `max_distance         ` | required  | Maximum Occlusion Distance                                |
 
-#### 11.2. The `constant_surface_shader` Model
-
-###### Parameters
+#### 14.2. The `constant_surface_shader` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
@@ -445,60 +593,42 @@ The following rule, called "rule1", assigns all object instances from the "truck
 | `color_multiplier     ` | optional  | Color Multiplier. The default value is 1.0.               |
 | `alpha_multiplier     ` | optional  | Alpha Multiplier. The default value is 1.0.               |
 
-#### 11.3. The `diagnostic_surface_shader` Model
-
-###### Parameters
+#### 14.3. The `diagnostic_surface_shader` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `mode                 ` | required  | Mode                                                      |
 
-#### 11.4. The `physical_surface_shader` Model
-
-###### Parameters
+#### 14.4. The `physical_surface_shader` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
-| `color_multiplier     ` | optional  | Color Multiplier. The default value is 1.0.               |
-| `alpha_multiplier     ` | optional  | Alpha Multiplier. The default value is 1.0.               |
-| `translucency         ` | optional  | Translucency. The default value is 0.0.                   |
-| `front_lighting_samples` | optional  | Front Lighting Samples. The default value is 1.           |
-| `back_lighting_samples` | optional  | Back Lighting Samples. The default value is 1.            |
-| `aerial_persp_mode    ` | optional  | Aerial Perspective Mode. The default value is `none`.     |
-| `aerial_persp_sky_color` | optional  | Aerial Perspective Sky Color. The default value is 0.5.   |
-| `aerial_persp_distance` | optional  | Aerial Perspective Distance. The default value is 1000.0. |
-| `aerial_persp_intensity` | optional  | Aerial Perspective Intensity. The default value is 0.01.  |
+| `lighting_samples     ` | optional  | Lighting Samples. The default value is 1.                 |
 
-#### 11.5. The `surface_shader_collection` Model
+### 15. Built-in Texture Models
 
-###### Parameters
-
-| Parameter               | Presence  | Description                                               |
-| :---------------------- | :-------- | :-------------------------------------------------------- |
-| `surface_shader1      ` | required  | Surface Shader 1                                          |
-| `surface_shader2      ` | optional  | Surface Shader 2. None by default.                        |
-| `surface_shader3      ` | optional  | Surface Shader 3. None by default.                        |
-| `surface_shader4      ` | optional  | Surface Shader 4. None by default.                        |
-| `surface_shader5      ` | optional  | Surface Shader 5. None by default.                        |
-| `surface_shader6      ` | optional  | Surface Shader 6. None by default.                        |
-| `surface_shader7      ` | optional  | Surface Shader 7. None by default.                        |
-| `surface_shader8      ` | optional  | Surface Shader 8. None by default.                        |
-
-
-
-<a name="textures"/>
-
-### 12. Built-in Texture Models
-
-#### 12.1. The `disk_texture_2d` Model
-
-###### Parameters
+#### 15.1. The `disk_texture_2d` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `filename             ` | required  | File Path                                                 |
 | `color_space          ` | required  | Color Space                                               |
 
-#### 12.2. The `writable_texture_2d` Model
+#### 15.2. The `memory_texture_2d` Model
 
-No parameters.
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `color_space          ` | required  | Color Space                                               |
+
+### 16. Built-in Volume Models
+
+#### 16.1. The `generic_volume` Model
+
+| Parameter               | Presence  | Description                                               |
+| :---------------------- | :-------- | :-------------------------------------------------------- |
+| `absorption           ` | required  | Absorption Coefficient                                    |
+| `absorption_multiplier` | optional  | Absorption Coefficient Multiplier. The default value is 1.0. |
+| `scattering           ` | required  | Scattering Coefficient                                    |
+| `scattering_multiplier` | optional  | Scattering Coefficient Multiplier. The default value is 1.0. |
+| `phase_function_model ` | required  | Phase Function Model                                      |
+| `average_cosine       ` | optional  | Average Cosine (g). The default value is 0.0.             |
