@@ -31,10 +31,10 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `diffuse_reflectance  ` | required  | Diffuse Reflectance                                       |
-| `diffuse_reflectance_multiplier` | optional  | Diffuse Reflectance Multiplier. The default value is 1.0. |
+| `diffuse_reflectance_multiplier` | optional  | The default value is 1.0.                                 |
 | `glossy_reflectance   ` | required  | Glossy Reflectance                                        |
-| `glossy_reflectance_multiplier` | optional  | Glossy Reflectance Multiplier. The default value is 1.0.  |
-| `fresnel_multiplier   ` | optional  | Fresnel Multiplier. The default value is 1.0.             |
+| `glossy_reflectance_multiplier` | optional  | The default value is 1.0.                                 |
+| `fresnel_multiplier   ` | optional  | The default value is 1.0.                                 |
 | `shininess_u          ` | required  | Shininess U                                               |
 | `shininess_v          ` | required  | Shininess V                                               |
 
@@ -67,54 +67,54 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `transmittance        ` | required  | Transmittance                                             |
-| `transmittance_multiplier` | optional  | Transmittance Multiplier. The default value is 1.0.       |
+| `transmittance_multiplier` | optional  | The default value is 1.0.                                 |
 
 #### 2.6. The `disney_brdf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `base_color           ` | required  | Base Color                                                |
-| `subsurface           ` | optional  | Subsurface. The default value is 0.0.                     |
-| `metallic             ` | optional  | Metallic. The default value is 0.0.                       |
-| `specular             ` | optional  | Specular. The default value is 0.0.                       |
-| `specular_tint        ` | optional  | Specular Tint. The default value is 0.0.                  |
-| `anisotropic          ` | optional  | Anisotropic. The default value is 0.0.                    |
-| `roughness            ` | optional  | Roughness. The default value is 0.1.                      |
-| `sheen                ` | optional  | Sheen. The default value is 0.0.                          |
-| `sheen_tint           ` | optional  | Sheen Tint. The default value is 0.0.                     |
-| `clearcoat            ` | optional  | Clearcoat. The default value is 0.0.                      |
-| `clearcoat_gloss      ` | optional  | Clearcoat Gloss. The default value is 1.0.                |
+| `subsurface           ` | optional  | The default value is 0.0.                                 |
+| `metallic             ` | optional  | The default value is 0.0.                                 |
+| `specular             ` | optional  | The default value is 0.0.                                 |
+| `specular_tint        ` | optional  | The default value is 0.0.                                 |
+| `anisotropic          ` | optional  | The default value is 0.0.                                 |
+| `roughness            ` | optional  | The default value is 0.1.                                 |
+| `sheen                ` | optional  | The default value is 0.0.                                 |
+| `sheen_tint           ` | optional  | The default value is 0.0.                                 |
+| `clearcoat            ` | optional  | The default value is 0.0.                                 |
+| `clearcoat_gloss      ` | optional  | The default value is 1.0.                                 |
 
 #### 2.7. The `glass_bsdf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
-| `mdf                  ` | required  | Microfacet Distribution Function                          |
+| `mdf                  ` | required  | Microfacet Distribution Function. Possible values are: `beckmann` (Beckmann), `ggx` (GGX), `std` (STD). |
 | `surface_transmittance` | required  | Surface Transmittance                                     |
-| `surface_transmittance_multiplier` | optional  | Surface Transmittance Multiplier. The default value is 1.0. |
-| `reflection_tint      ` | optional  | Reflection Tint. The default value is 1.0.                |
-| `refraction_tint      ` | optional  | Refraction Tint. The default value is 1.0.                |
+| `surface_transmittance_multiplier` | optional  | The default value is 1.0.                                 |
+| `reflection_tint      ` | optional  | The default value is 1.0.                                 |
+| `refraction_tint      ` | optional  | The default value is 1.0.                                 |
 | `ior                  ` | required  | Index of Refraction                                       |
-| `roughness            ` | optional  | Roughness. The default value is 0.15.                     |
-| `highlight_falloff    ` | optional  | Highlight Falloff. The default value is 0.4.              |
-| `anisotropy           ` | optional  | Anisotropy. The default value is 0.0.                     |
-| `volume_parameterization` | required  | Volume Absorption Parameterization                        |
-| `volume_transmittance ` | optional  | Volume Transmittance. The default value is 1.0.           |
-| `volume_transmittance_distance` | optional  | Volume Transmittance Distance. The default value is 0.0.  |
-| `volume_absorption    ` | optional  | Volume Absorption. The default value is 0.0.              |
-| `volume_density       ` | optional  | Volume Density. The default value is 0.0.                 |
-| `volume_scale         ` | optional  | Volume Scale. The default value is 1.0.                   |
+| `roughness            ` | optional  | The default value is 0.15.                                |
+| `highlight_falloff    ` | optional  | The default value is 0.4.                                 |
+| `anisotropy           ` | optional  | The default value is 0.0.                                 |
+| `volume_parameterization` | required  | Volume Absorption Parameterization. Possible values are: `absorption` (Absorption), `transmittance` (Transmittance). |
+| `volume_transmittance ` | optional  | The default value is 1.0.                                 |
+| `volume_transmittance_distance` | optional  | The default value is 0.0.                                 |
+| `volume_absorption    ` | optional  | The default value is 0.0.                                 |
+| `volume_density       ` | optional  | The default value is 0.0.                                 |
+| `volume_scale         ` | optional  | The default value is 1.0.                                 |
 
 #### 2.8. The `glossy_brdf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
-| `mdf                  ` | required  | Microfacet Distribution Function                          |
+| `mdf                  ` | required  | Microfacet Distribution Function. Possible values are: `beckmann` (Beckmann), `ggx` (GGX), `std` (STD). |
 | `reflectance          ` | required  | Reflectance                                               |
-| `reflectance_multiplier` | optional  | Reflectance Multiplier. The default value is 1.0.         |
-| `roughness            ` | optional  | Roughness. The default value is 0.15.                     |
-| `highlight_falloff    ` | optional  | Highlight Falloff. The default value is 0.4.              |
-| `anisotropy           ` | optional  | Anisotropy. The default value is 0.0.                     |
+| `reflectance_multiplier` | optional  | The default value is 1.0.                                 |
+| `roughness            ` | optional  | The default value is 0.15.                                |
+| `highlight_falloff    ` | optional  | The default value is 0.4.                                 |
+| `anisotropy           ` | optional  | The default value is 0.0.                                 |
 | `ior                  ` | required  | Index of Refraction                                       |
 
 #### 2.9. The `kelemen_brdf` Model
@@ -122,9 +122,9 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `matte_reflectance    ` | required  | Matte Reflectance                                         |
-| `matte_reflectance_multiplier` | optional  | Matte Reflectance Multiplier. The default value is 1.0.   |
+| `matte_reflectance_multiplier` | optional  | The default value is 1.0.                                 |
 | `specular_reflectance ` | required  | Specular Reflectance                                      |
-| `specular_reflectance_multiplier` | optional  | Specular Reflectance Multiplier. The default value is 1.0. |
+| `specular_reflectance_multiplier` | optional  | The default value is 1.0.                                 |
 | `roughness            ` | required  | Roughness                                                 |
 
 #### 2.10. The `lambertian_brdf` Model
@@ -132,68 +132,68 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `reflectance          ` | required  | Reflectance                                               |
-| `reflectance_multiplier` | optional  | Reflectance Multiplier. The default value is 1.0.         |
+| `reflectance_multiplier` | optional  | The default value is 1.0.                                 |
 
 #### 2.11. The `metal_brdf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
-| `mdf                  ` | required  | Microfacet Distribution Function                          |
+| `mdf                  ` | required  | Microfacet Distribution Function. Possible values are: `beckmann` (Beckmann), `ggx` (GGX), `std` (STD). |
 | `normal_reflectance   ` | required  | Normal Reflectance                                        |
 | `edge_tint            ` | required  | Edge Tint                                                 |
-| `reflectance_multiplier` | optional  | Reflectance Multiplier. The default value is 1.0.         |
-| `roughness            ` | optional  | Roughness. The default value is 0.15.                     |
-| `highlight_falloff    ` | optional  | Highlight Falloff. The default value is 0.4.              |
-| `anisotropy           ` | optional  | Anisotropy. The default value is 0.0.                     |
+| `reflectance_multiplier` | optional  | The default value is 1.0.                                 |
+| `roughness            ` | optional  | The default value is 0.15.                                |
+| `highlight_falloff    ` | optional  | The default value is 0.4.                                 |
+| `anisotropy           ` | optional  | The default value is 0.0.                                 |
 
 #### 2.12. The `orennayar_brdf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `reflectance          ` | required  | Reflectance                                               |
-| `reflectance_multiplier` | optional  | Reflectance Multiplier. The default value is 1.0.         |
+| `reflectance_multiplier` | optional  | The default value is 1.0.                                 |
 | `roughness            ` | required  | Roughness                                                 |
 
 #### 2.13. The `plastic_brdf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
-| `mdf                  ` | required  | Microfacet Distribution Function                          |
+| `mdf                  ` | required  | Microfacet Distribution Function. Possible values are: `beckmann` (Beckmann), `ggx` (GGX), `gtr1` (GTR1), `std` (STD). |
 | `specular_reflectance ` | required  | Specular Reflectance                                      |
-| `specular_reflectance_multiplier` | optional  | Specular Reflectance Multiplier. The default value is 1.0. |
-| `roughness            ` | optional  | Roughness. The default value is 0.15.                     |
-| `highlight_falloff    ` | optional  | Highlight Falloff. The default value is 0.4.              |
+| `specular_reflectance_multiplier` | optional  | The default value is 1.0.                                 |
+| `roughness            ` | optional  | The default value is 0.15.                                |
+| `highlight_falloff    ` | optional  | The default value is 0.4.                                 |
 | `ior                  ` | required  | Index of Refraction                                       |
 | `diffuse_reflectance  ` | required  | Diffuse Reflectance                                       |
-| `diffuse_reflectance_multiplier` | optional  | Diffuse Reflectance Multiplier. The default value is 1.0. |
-| `internal_scattering  ` | optional  | Internal Scattering. The default value is 1.0.            |
+| `diffuse_reflectance_multiplier` | optional  | The default value is 1.0.                                 |
+| `internal_scattering  ` | optional  | The default value is 1.0.                                 |
 
 #### 2.14. The `sheen_brdf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `reflectance          ` | required  | Reflectance                                               |
-| `reflectance_multiplier` | optional  | Reflectance Multiplier. The default value is 1.0.         |
+| `reflectance_multiplier` | optional  | The default value is 1.0.                                 |
 
 #### 2.15. The `specular_brdf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `reflectance          ` | required  | Reflectance                                               |
-| `reflectance_multiplier` | optional  | Reflectance Multiplier. The default value is 1.0.         |
+| `reflectance_multiplier` | optional  | The default value is 1.0.                                 |
 
 #### 2.16. The `specular_btdf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `reflectance          ` | required  | Reflectance                                               |
-| `reflectance_multiplier` | optional  | Reflectance Multiplier. The default value is 1.0.         |
+| `reflectance_multiplier` | optional  | The default value is 1.0.                                 |
 | `transmittance        ` | required  | Transmittance                                             |
-| `transmittance_multiplier` | optional  | Transmittance Multiplier. The default value is 1.0.       |
-| `fresnel_multiplier   ` | optional  | Fresnel Multiplier. The default value is 1.0.             |
+| `transmittance_multiplier` | optional  | The default value is 1.0.                                 |
+| `fresnel_multiplier   ` | optional  | The default value is 1.0.                                 |
 | `ior                  ` | required  | Index of Refraction                                       |
-| `volume_density       ` | optional  | Volume Density. The default value is 0.0.                 |
-| `volume_scale         ` | optional  | Volume Scale. The default value is 1.0.                   |
+| `volume_density       ` | optional  | The default value is 0.0.                                 |
+| `volume_scale         ` | optional  | The default value is 1.0.                                 |
 
 ### 3. Built-in BSSRDF Models
 
@@ -201,61 +201,61 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
-| `weight               ` | optional  | Weight. The default value is 1.0.                         |
+| `weight               ` | optional  | The default value is 1.0.                                 |
 | `reflectance          ` | required  | Diffuse Surface Reflectance                               |
-| `reflectance_multiplier` | optional  | Diffuse Surface Reflectance Multiplier. The default value is 1.0. |
+| `reflectance_multiplier` | optional  | The default value is 1.0.                                 |
 | `mfp                  ` | required  | Mean Free Path                                            |
-| `mfp_multiplier       ` | optional  | Mean Free Path Multiplier. The default value is 1.0.      |
+| `mfp_multiplier       ` | optional  | The default value is 1.0.                                 |
 | `ior                  ` | required  | Index of Refraction                                       |
-| `fresnel_weight       ` | optional  | Fresnel Weight. The default value is 1.0.                 |
+| `fresnel_weight       ` | optional  | The default value is 1.0.                                 |
 
 #### 3.2. The `directional_dipole_bssrdf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
-| `weight               ` | optional  | Weight. The default value is 1.0.                         |
+| `weight               ` | optional  | The default value is 1.0.                                 |
 | `reflectance          ` | required  | Diffuse Surface Reflectance                               |
-| `reflectance_multiplier` | optional  | Diffuse Surface Reflectance Multiplier. The default value is 1.0. |
+| `reflectance_multiplier` | optional  | The default value is 1.0.                                 |
 | `mfp                  ` | required  | Mean Free Path                                            |
-| `mfp_multiplier       ` | optional  | Mean Free Path Multiplier. The default value is 1.0.      |
+| `mfp_multiplier       ` | optional  | The default value is 1.0.                                 |
 | `ior                  ` | required  | Index of Refraction                                       |
-| `fresnel_weight       ` | optional  | Fresnel Weight. The default value is 1.0.                 |
+| `fresnel_weight       ` | optional  | The default value is 1.0.                                 |
 
 #### 3.3. The `gaussian_bssrdf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
-| `weight               ` | optional  | Weight. The default value is 1.0.                         |
+| `weight               ` | optional  | The default value is 1.0.                                 |
 | `reflectance          ` | required  | Reflectance                                               |
-| `reflectance_multiplier` | optional  | Reflectance Multiplier. The default value is 1.0.         |
+| `reflectance_multiplier` | optional  | The default value is 1.0.                                 |
 | `mfp                  ` | required  | Mean Free Path                                            |
-| `mfp_multiplier       ` | optional  | Mean Free Path Multiplier. The default value is 1.0.      |
+| `mfp_multiplier       ` | optional  | The default value is 1.0.                                 |
 | `ior                  ` | required  | Index of Refraction                                       |
-| `fresnel_weight       ` | optional  | Fresnel Weight. The default value is 1.0.                 |
+| `fresnel_weight       ` | optional  | The default value is 1.0.                                 |
 
 #### 3.4. The `normalized_diffusion_bssrdf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
-| `weight               ` | optional  | Weight. The default value is 1.0.                         |
+| `weight               ` | optional  | The default value is 1.0.                                 |
 | `reflectance          ` | required  | Diffuse Surface Reflectance                               |
-| `reflectance_multiplier` | optional  | Diffuse Surface Reflectance Multiplier. The default value is 1.0. |
+| `reflectance_multiplier` | optional  | The default value is 1.0.                                 |
 | `mfp                  ` | required  | Mean Free Path                                            |
-| `mfp_multiplier       ` | optional  | Mean Free Path Multiplier. The default value is 1.0.      |
+| `mfp_multiplier       ` | optional  | The default value is 1.0.                                 |
 | `ior                  ` | required  | Index of Refraction                                       |
-| `fresnel_weight       ` | optional  | Fresnel Weight. The default value is 1.0.                 |
+| `fresnel_weight       ` | optional  | The default value is 1.0.                                 |
 
 #### 3.5. The `standard_dipole_bssrdf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
-| `weight               ` | optional  | Weight. The default value is 1.0.                         |
+| `weight               ` | optional  | The default value is 1.0.                                 |
 | `reflectance          ` | required  | Diffuse Surface Reflectance                               |
-| `reflectance_multiplier` | optional  | Diffuse Surface Reflectance Multiplier. The default value is 1.0. |
+| `reflectance_multiplier` | optional  | The default value is 1.0.                                 |
 | `mfp                  ` | required  | Mean Free Path                                            |
-| `mfp_multiplier       ` | optional  | Mean Free Path Multiplier. The default value is 1.0.      |
+| `mfp_multiplier       ` | optional  | The default value is 1.0.                                 |
 | `ior                  ` | required  | Index of Refraction                                       |
-| `fresnel_weight       ` | optional  | Fresnel Weight. The default value is 1.0.                 |
+| `fresnel_weight       ` | optional  | The default value is 1.0.                                 |
 
 ### 4. Built-in Camera Models
 
@@ -263,41 +263,41 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
-| `shutter_open_time    ` | optional  | Shutter Open Time. The default value is 0.0.              |
-| `shutter_close_time   ` | optional  | Shutter Close Time. The default value is 1.0.             |
+| `shutter_open_time    ` | optional  | The default value is 0.0.                                 |
+| `shutter_close_time   ` | optional  | The default value is 1.0.                                 |
 | `film_dimensions      ` | required  | Film Dimensions                                           |
 | `film_width           ` | required  | Film Width                                                |
 | `film_height          ` | required  | Film Height                                               |
 | `aspect_ratio         ` | required  | Aspect Ratio                                              |
-| `near_z               ` | optional  | Near Z. The default value is -0.001.                      |
+| `near_z               ` | optional  | The default value is -0.001.                              |
 
 #### 4.2. The `pinhole_camera` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
-| `shutter_open_time    ` | optional  | Shutter Open Time. The default value is 0.0.              |
-| `shutter_close_time   ` | optional  | Shutter Close Time. The default value is 1.0.             |
+| `shutter_open_time    ` | optional  | The default value is 0.0.                                 |
+| `shutter_close_time   ` | optional  | The default value is 1.0.                                 |
 | `film_dimensions      ` | required  | Film Dimensions                                           |
 | `film_width           ` | required  | Film Width                                                |
 | `film_height          ` | required  | Film Height                                               |
 | `aspect_ratio         ` | required  | Aspect Ratio                                              |
 | `focal_length         ` | required  | Focal Length                                              |
 | `horizontal_fov       ` | required  | Horizontal FOV                                            |
-| `near_z               ` | optional  | Near Z. The default value is -0.001.                      |
+| `near_z               ` | optional  | The default value is -0.001.                              |
 
 #### 4.3. The `spherical_camera` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
-| `shutter_open_time    ` | optional  | Shutter Open Time. The default value is 0.0.              |
-| `shutter_close_time   ` | optional  | Shutter Close Time. The default value is 1.0.             |
+| `shutter_open_time    ` | optional  | The default value is 0.0.                                 |
+| `shutter_close_time   ` | optional  | The default value is 1.0.                                 |
 
 #### 4.4. The `thinlens_camera` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
-| `shutter_open_time    ` | optional  | Shutter Open Time. The default value is 0.0.              |
-| `shutter_close_time   ` | optional  | Shutter Close Time. The default value is 1.0.             |
+| `shutter_open_time    ` | optional  | The default value is 0.0.                                 |
+| `shutter_close_time   ` | optional  | The default value is 1.0.                                 |
 | `film_dimensions      ` | required  | Film Dimensions                                           |
 | `film_width           ` | required  | Film Width                                                |
 | `film_height          ` | required  | Film Height                                               |
@@ -305,22 +305,22 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `focal_length         ` | required  | Focal Length                                              |
 | `horizontal_fov       ` | required  | Horizontal FOV                                            |
 | `f_stop               ` | required  | F-Number                                                  |
-| `focal_distance       ` | optional  | Focal Distance. The default value is 1.0.                 |
-| `autofocus_target     ` | optional  | Autofocus Target. The default value is `0.5 0.5`.         |
-| `diaphragm_blades     ` | optional  | Diaphragm Blades. The default value is 0.                 |
-| `diaphragm_tilt_angle ` | optional  | Diaphragm Tilt Angle. The default value is 0.0.           |
+| `focal_distance       ` | optional  | The default value is 1.0.                                 |
+| `autofocus_target     ` | optional  | The default value is `0.5 0.5`.                           |
+| `diaphragm_blades     ` | optional  | The default value is 0.                                   |
+| `diaphragm_tilt_angle ` | optional  | The default value is 0.0.                                 |
 | `diaphragm_map        ` | optional  | Diaphragm Map                                             |
-| `near_z               ` | optional  | Near Z. The default value is -0.001.                      |
+| `near_z               ` | optional  | The default value is -0.001.                              |
 
 #### 5.1. The `color` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
-| `color_space          ` | required  | Color Space                                               |
-| `wavelength_range     ` | optional  | Wavelength Range. The default value is `400.0 700.0`.     |
+| `color_space          ` | required  | Color Space. Possible values are: `ciexyz` (CIE XYZ), `linear_rgb` (Linear RGB), `spectral` (Spectral), `srgb` (sRGB). |
+| `wavelength_range     ` | optional  | The default value is `400.0 700.0`.                       |
 | `color                ` | required  | Color                                                     |
-| `alpha                ` | optional  | Alpha. The default value is 1.0.                          |
-| `multiplier           ` | optional  | Multiplier. The default value is 1.0.                     |
+| `alpha                ` | optional  | The default value is 1.0.                                 |
+| `multiplier           ` | optional  | The default value is 1.0.                                 |
 
 ### 6. Built-in EDF Models
 
@@ -329,23 +329,23 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `radiance             ` | required  | Radiance                                                  |
-| `radiance_multiplier  ` | optional  | Radiance Multiplier. The default value is 1.0.            |
-| `exposure             ` | optional  | Exposure. The default value is 0.0.                       |
+| `radiance_multiplier  ` | optional  | The default value is 1.0.                                 |
+| `exposure             ` | optional  | The default value is 0.0.                                 |
 | `angle                ` | required  | Angle                                                     |
-| `cast_indirect_light  ` | optional  | Cast Indirect Light. The default value is `true`.         |
-| `importance_multiplier` | optional  | Importance Multiplier. The default value is 1.0.          |
-| `light_near_start     ` | optional  | Light Near Start. The default value is 0.0.               |
+| `cast_indirect_light  ` | optional  | The default value is `true`.                              |
+| `importance_multiplier` | optional  | The default value is 1.0.                                 |
+| `light_near_start     ` | optional  | The default value is 0.0.                                 |
 
 #### 6.2. The `diffuse_edf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `radiance             ` | required  | Radiance                                                  |
-| `radiance_multiplier  ` | optional  | Radiance Multiplier. The default value is 1.0.            |
-| `exposure             ` | optional  | Exposure. The default value is 0.0.                       |
-| `cast_indirect_light  ` | optional  | Cast Indirect Light. The default value is `true`.         |
-| `importance_multiplier` | optional  | Importance Multiplier. The default value is 1.0.          |
-| `light_near_start     ` | optional  | Light Near Start. The default value is 0.0.               |
+| `radiance_multiplier  ` | optional  | The default value is 1.0.                                 |
+| `exposure             ` | optional  | The default value is 0.0.                                 |
+| `cast_indirect_light  ` | optional  | The default value is `true`.                              |
+| `importance_multiplier` | optional  | The default value is 1.0.                                 |
+| `light_near_start     ` | optional  | The default value is 0.0.                                 |
 
 #### 7.1. The `generic_environment` Model
 
@@ -383,29 +383,29 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `sun_theta            ` | required  | Sun Theta Angle                                           |
 | `sun_phi              ` | required  | Sun Phi Angle                                             |
 | `turbidity            ` | required  | Turbidity                                                 |
-| `turbidity_multiplier ` | optional  | Turbidity Multiplier. The default value is 2.0.           |
-| `luminance_multiplier ` | optional  | Luminance Multiplier. The default value is 1.0.           |
-| `luminance_gamma      ` | optional  | Luminance Gamma. The default value is 1.0.                |
-| `saturation_multiplier` | optional  | Saturation Multiplier. The default value is 1.0.          |
-| `horizon_shift        ` | optional  | Horizon Shift. The default value is 0.0.                  |
-| `ground_albedo        ` | optional  | Ground Albedo. The default value is 0.3.                  |
+| `turbidity_multiplier ` | optional  | The default value is 2.0.                                 |
+| `luminance_multiplier ` | optional  | The default value is 1.0.                                 |
+| `luminance_gamma      ` | optional  | The default value is 1.0.                                 |
+| `saturation_multiplier` | optional  | The default value is 1.0.                                 |
+| `horizon_shift        ` | optional  | The default value is 0.0.                                 |
+| `ground_albedo        ` | optional  | The default value is 0.3.                                 |
 
 #### 8.5. The `latlong_map_environment_edf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `radiance             ` | required  | Radiance                                                  |
-| `radiance_multiplier  ` | optional  | Radiance Multiplier. The default value is 1.0.            |
-| `exposure             ` | optional  | Exposure. The default value is 0.0.                       |
-| `horizontal_shift     ` | optional  | Horizontal Shift. The default value is 0.0.               |
-| `vertical_shift       ` | optional  | Vertical Shift. The default value is 0.0.                 |
+| `radiance_multiplier  ` | optional  | The default value is 1.0.                                 |
+| `exposure             ` | optional  | The default value is 0.0.                                 |
+| `horizontal_shift     ` | optional  | The default value is 0.0.                                 |
+| `vertical_shift       ` | optional  | The default value is 0.0.                                 |
 
 #### 8.6. The `mirrorball_map_environment_edf` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `radiance             ` | required  | Radiance                                                  |
-| `radiance_multiplier  ` | optional  | Radiance Multiplier. The default value is 1.0.            |
+| `radiance_multiplier  ` | optional  | The default value is 1.0.                                 |
 
 #### 8.7. The `osl_environment_edf` Model
 
@@ -420,11 +420,11 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `sun_theta            ` | required  | Sun Theta Angle                                           |
 | `sun_phi              ` | required  | Sun Phi Angle                                             |
 | `turbidity            ` | required  | Turbidity                                                 |
-| `turbidity_multiplier ` | optional  | Turbidity Multiplier. The default value is 2.0.           |
-| `luminance_multiplier ` | optional  | Luminance Multiplier. The default value is 1.0.           |
-| `luminance_gamma      ` | optional  | Luminance Gamma. The default value is 1.0.                |
-| `saturation_multiplier` | optional  | Saturation Multiplier. The default value is 1.0.          |
-| `horizon_shift        ` | optional  | Horizon Shift. The default value is 0.0.                  |
+| `turbidity_multiplier ` | optional  | The default value is 2.0.                                 |
+| `luminance_multiplier ` | optional  | The default value is 1.0.                                 |
+| `luminance_gamma      ` | optional  | The default value is 1.0.                                 |
+| `saturation_multiplier` | optional  | The default value is 1.0.                                 |
+| `horizon_shift        ` | optional  | The default value is 0.0.                                 |
 
 ### 9. Built-in Environment Shader Models
 
@@ -433,14 +433,14 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `color                ` | required  | Color                                                     |
-| `alpha                ` | optional  | Alpha. The default value is 1.0.                          |
+| `alpha                ` | optional  | The default value is 1.0.                                 |
 
 #### 9.2. The `edf_environment_shader` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `environment_edf      ` | required  | Environment EDF                                           |
-| `alpha_value          ` | optional  | Alpha Value. The default value is 1.0.                    |
+| `alpha_value          ` | optional  | The default value is 1.0.                                 |
 
 #### 10.1. The `frame` Model
 
@@ -450,8 +450,8 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `resolution           ` | required  | Resolution                                                |
 | `crop_window          ` | optional  | Crop Window                                               |
 | `tile_size            ` | required  | Tile Size                                                 |
-| `filter               ` | optional  | Filter. The default value is `blackman-harris`.           |
-| `filter_size          ` | optional  | Filter Size. The default value is 1.5.                    |
+| `filter               ` | optional  | The default value is `blackman-harris`.                   |
+| `filter_size          ` | optional  | The default value is 1.5.                                 |
 
 ### 11. Built-in Light Models
 
@@ -460,58 +460,58 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `irradiance           ` | required  | Irradiance                                                |
-| `irradiance_multiplier` | optional  | Irradiance Multiplier. The default value is 1.0.          |
-| `exposure             ` | optional  | Exposure. The default value is 0.0.                       |
-| `cast_indirect_light  ` | optional  | Cast Indirect Light. The default value is `true`.         |
-| `importance_multiplier` | optional  | Importance Multiplier. The default value is 1.0.          |
+| `irradiance_multiplier` | optional  | The default value is 1.0.                                 |
+| `exposure             ` | optional  | The default value is 0.0.                                 |
+| `cast_indirect_light  ` | optional  | The default value is `true`.                              |
+| `importance_multiplier` | optional  | The default value is 1.0.                                 |
 
 #### 11.2. The `max_omni_light` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `intensity            ` | required  | Intensity                                                 |
-| `intensity_multiplier ` | optional  | Intensity Multiplier. The default value is 1.0.           |
-| `decay_start          ` | optional  | Decay Start. The default value is 0.0.                    |
-| `decay_exponent       ` | optional  | Decay Exponent. The default value is 2.0.                 |
-| `cast_indirect_light  ` | optional  | Cast Indirect Light. The default value is `true`.         |
-| `importance_multiplier` | optional  | Importance Multiplier. The default value is 1.0.          |
+| `intensity_multiplier ` | optional  | The default value is 1.0.                                 |
+| `decay_start          ` | optional  | The default value is 0.0.                                 |
+| `decay_exponent       ` | optional  | The default value is 2.0.                                 |
+| `cast_indirect_light  ` | optional  | The default value is `true`.                              |
+| `importance_multiplier` | optional  | The default value is 1.0.                                 |
 
 #### 11.3. The `max_spot_light` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `intensity            ` | required  | Intensity                                                 |
-| `intensity_multiplier ` | optional  | Intensity Multiplier. The default value is 1.0.           |
+| `intensity_multiplier ` | optional  | The default value is 1.0.                                 |
 | `inner_angle          ` | required  | Inner Angle                                               |
 | `outer_angle          ` | required  | Outer Angle                                               |
-| `tilt_angle           ` | optional  | Tilt Angle. The default value is 0.0.                     |
-| `decay_start          ` | optional  | Decay Start. The default value is 0.0.                    |
-| `decay_exponent       ` | optional  | Decay Exponent. The default value is 2.0.                 |
-| `cast_indirect_light  ` | optional  | Cast Indirect Light. The default value is `true`.         |
-| `importance_multiplier` | optional  | Importance Multiplier. The default value is 1.0.          |
+| `tilt_angle           ` | optional  | The default value is 0.0.                                 |
+| `decay_start          ` | optional  | The default value is 0.0.                                 |
+| `decay_exponent       ` | optional  | The default value is 2.0.                                 |
+| `cast_indirect_light  ` | optional  | The default value is `true`.                              |
+| `importance_multiplier` | optional  | The default value is 1.0.                                 |
 
 #### 11.4. The `point_light` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `intensity            ` | required  | Intensity                                                 |
-| `intensity_multiplier ` | optional  | Intensity Multiplier. The default value is 1.0.           |
-| `exposure             ` | optional  | Exposure. The default value is 0.0.                       |
-| `cast_indirect_light  ` | optional  | Cast Indirect Light. The default value is `true`.         |
-| `importance_multiplier` | optional  | Importance Multiplier. The default value is 1.0.          |
+| `intensity_multiplier ` | optional  | The default value is 1.0.                                 |
+| `exposure             ` | optional  | The default value is 0.0.                                 |
+| `cast_indirect_light  ` | optional  | The default value is `true`.                              |
+| `importance_multiplier` | optional  | The default value is 1.0.                                 |
 
 #### 11.5. The `spot_light` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `intensity            ` | required  | Intensity                                                 |
-| `intensity_multiplier ` | optional  | Intensity Multiplier. The default value is 1.0.           |
-| `exposure             ` | optional  | Exposure. The default value is 0.0.                       |
+| `intensity_multiplier ` | optional  | The default value is 1.0.                                 |
+| `exposure             ` | optional  | The default value is 0.0.                                 |
 | `inner_angle          ` | required  | Inner Angle                                               |
 | `outer_angle          ` | required  | Outer Angle                                               |
-| `tilt_angle           ` | optional  | Tilt Angle. The default value is 0.0.                     |
-| `cast_indirect_light  ` | optional  | Cast Indirect Light. The default value is `true`.         |
-| `importance_multiplier` | optional  | Importance Multiplier. The default value is 1.0.          |
+| `tilt_angle           ` | optional  | The default value is 0.0.                                 |
+| `cast_indirect_light  ` | optional  | The default value is `true`.                              |
+| `importance_multiplier` | optional  | The default value is 1.0.                                 |
 
 #### 11.6. The `sun_light` Model
 
@@ -519,11 +519,11 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `environment_edf      ` | optional  | Bind To                                                   |
 | `turbidity            ` | required  | Turbidity                                                 |
-| `radiance_multiplier  ` | optional  | Radiance Multiplier. The default value is 1.0.            |
-| `size_multiplier      ` | optional  | Size Multiplier. The default value is 1.0.                |
-| `distance             ` | optional  | Distance. The default value is 149.6.                     |
-| `cast_indirect_light  ` | optional  | Cast Indirect Light. The default value is `true`.         |
-| `importance_multiplier` | optional  | Importance Multiplier. The default value is 1.0.          |
+| `radiance_multiplier  ` | optional  | The default value is 1.0.                                 |
+| `size_multiplier      ` | optional  | The default value is 1.0.                                 |
+| `distance             ` | optional  | The default value is 149.6.                               |
+| `cast_indirect_light  ` | optional  | The default value is `true`.                              |
+| `importance_multiplier` | optional  | The default value is 1.0.                                 |
 
 ### 12. Built-in Material Models
 
@@ -535,10 +535,10 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `edf                  ` | optional  | EDF                                                       |
 | `alpha_map            ` | optional  | Alpha Map                                                 |
 | `displacement_map     ` | optional  | Displacement Map                                          |
-| `displacement_method  ` | required  | Displacement Method                                       |
-| `bump_amplitude       ` | optional  | Bump Amplitude. The default value is 1.0.                 |
-| `bump_offset          ` | optional  | Bump Offset. The default value is 0.5.                    |
-| `normal_map_up        ` | optional  | Normal Map Up Vector. The default value is `z`.           |
+| `displacement_method  ` | required  | Displacement Method. Possible values are: `bump` (Bump Mapping), `normal` (Normal Mapping). |
+| `bump_amplitude       ` | optional  | The default value is 1.0.                                 |
+| `bump_offset          ` | optional  | The default value is 0.5.                                 |
+| `normal_map_up        ` | optional  | The default value is `z`.                                 |
 
 #### 12.2. The `generic_material` Model
 
@@ -551,10 +551,10 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `volume               ` | optional  | Volume                                                    |
 | `alpha_map            ` | optional  | Alpha Map                                                 |
 | `displacement_map     ` | optional  | Displacement Map                                          |
-| `displacement_method  ` | required  | Displacement Method                                       |
-| `bump_amplitude       ` | optional  | Bump Amplitude. The default value is 1.0.                 |
-| `bump_offset          ` | optional  | Bump Offset. The default value is 0.5.                    |
-| `normal_map_up        ` | optional  | Normal Map Up Vector. The default value is `z`.           |
+| `displacement_method  ` | required  | Displacement Method. Possible values are: `bump` (Bump Mapping), `normal` (Normal Mapping). |
+| `bump_amplitude       ` | optional  | The default value is 1.0.                                 |
+| `bump_offset          ` | optional  | The default value is 0.5.                                 |
+| `normal_map_up        ` | optional  | The default value is `z`.                                 |
 
 #### 12.3. The `osl_material` Model
 
@@ -580,7 +580,7 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
-| `sampling_method      ` | required  | Sampling Method                                           |
+| `sampling_method      ` | required  | Sampling Method. Possible values are: `cosine` (Cosine-Weighted Sampling), `uniform` (Uniform Sampling). |
 | `samples              ` | required  | Samples                                                   |
 | `max_distance         ` | required  | Maximum Occlusion Distance                                |
 
@@ -589,21 +589,21 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `color                ` | required  | Color                                                     |
-| `alpha_source         ` | optional  | Alpha Source. The default value is `color`.               |
-| `color_multiplier     ` | optional  | Color Multiplier. The default value is 1.0.               |
-| `alpha_multiplier     ` | optional  | Alpha Multiplier. The default value is 1.0.               |
+| `alpha_source         ` | optional  | The default value is `color`.                             |
+| `color_multiplier     ` | optional  | The default value is 1.0.                                 |
+| `alpha_multiplier     ` | optional  | The default value is 1.0.                                 |
 
 #### 14.3. The `diagnostic_surface_shader` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
-| `mode                 ` | required  | Mode                                                      |
+| `mode                 ` | required  | Mode. Possible values are: `ambient_occlusion` (Ambient Occlusion), `assembly_instances` (Assembly Instances), `barycentric` (Barycentric Coordinates), `bitangent` (Bitangents), `color` (Color), `coverage` (Coverage), `depth` (Depth), `facing_ratio` (Facing Ratio), `geometric_normal` (Geometric Normals), `materials` (Materials), `object_instances` (Object Instances), `original_shading_normal` (Original Shading Normals), `primitives` (Primitives), `ray_spread` (Ray Spread), `regions` (Regions), `screen_space_wireframe` (Screen-space Wireframe), `shading_normal` (Shading Normals), `sides` (Sides), `tangent` (Tangents), `uv` (UV Coordinates), `world_space_position` (World Space Position), `world_space_wireframe` (World-space Wireframe). |
 
 #### 14.4. The `physical_surface_shader` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
-| `lighting_samples     ` | optional  | Lighting Samples. The default value is 1.                 |
+| `lighting_samples     ` | optional  | The default value is 1.                                   |
 
 ### 15. Built-in Texture Models
 
@@ -612,13 +612,13 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `filename             ` | required  | File Path                                                 |
-| `color_space          ` | required  | Color Space                                               |
+| `color_space          ` | required  | Color Space. Possible values are: `ciexyz` (CIE XYZ), `linear_rgb` (Linear RGB), `srgb` (sRGB). |
 
 #### 15.2. The `memory_texture_2d` Model
 
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
-| `color_space          ` | required  | Color Space                                               |
+| `color_space          ` | required  | Color Space. Possible values are: `ciexyz` (CIE XYZ), `linear_rgb` (Linear RGB), `srgb` (sRGB). |
 
 ### 16. Built-in Volume Models
 
@@ -627,8 +627,8 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | Parameter               | Presence  | Description                                               |
 | :---------------------- | :-------- | :-------------------------------------------------------- |
 | `absorption           ` | required  | Absorption Coefficient                                    |
-| `absorption_multiplier` | optional  | Absorption Coefficient Multiplier. The default value is 1.0. |
+| `absorption_multiplier` | optional  | The default value is 1.0.                                 |
 | `scattering           ` | required  | Scattering Coefficient                                    |
-| `scattering_multiplier` | optional  | Scattering Coefficient Multiplier. The default value is 1.0. |
-| `phase_function_model ` | required  | Phase Function Model                                      |
-| `average_cosine       ` | optional  | Average Cosine (g). The default value is 0.0.             |
+| `scattering_multiplier` | optional  | The default value is 1.0.                                 |
+| `phase_function_model ` | required  | Phase Function Model. Possible values are: `henyey` (Henyey-Greenstein), `isotropic` (Isotropic). |
+| `average_cosine       ` | optional  | The default value is 0.0.                                 |
