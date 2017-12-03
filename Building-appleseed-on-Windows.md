@@ -12,7 +12,7 @@ The following tools are required to build appleseed and the third-party librarie
 
 * [Python](https://www.python.org/) 2.x. Python is required by LLVM's build system. Python is also required to build appleseed.python and appleseed.studio. We currently only support the Python 2.x series, version 2.7 or later (it may or may not work with earlier versions). **We do not support Python 3.x at this time**. Make sure to use a 64-bit version of Python if you are building appleseed in 64-bit mode.
 
-**Important:** Make sure both Python and Git are in your PATH.
+**Make sure both Python and Git are in your PATH.**
 
 ## Disk Space
 
@@ -69,7 +69,7 @@ We provide prebuild third-party libraries for Visual Studio 2012, 2013 and 2015.
 
 1. Download the latest version of the prebuilt third-party libraries package from the [Releases](https://github.com/appleseedhq/appleseed-deps/releases) page.
 
-   **Important:** Make sure to use prebuilt binaries that match your Boost version. At the time of writing, all prebuilt binaries are based on Boost 1.55 so you will need this exact version.
+   **Make sure to use prebuilt binaries that match your Boost version. At the time of writing, all prebuilt binaries are based on Boost 1.55 so you will need this exact version.**
 
 2. Create an `appleseed-deps\` directory in the location of your choice, and extract the zip file inside it. The `appleseed-deps\` directory should now contain a single directory called `stage\` with a `vc12\` subdirectory inside it (depending on which package you downloaded).
 
