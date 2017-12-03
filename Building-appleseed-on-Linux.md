@@ -2,7 +2,7 @@ appleseed has many dependencies, some of them not usually included in common Lin
 
 **As mandated by the [VFX Reference Platform](http://www.vfxplatform.com/), gcc 4.8 is the only version officially supported to build appleseed.**
 
-You may however use a more recent version of gcc (5.x, 6.x or 7.x) to compile appleseed against the precompiled dependencies by using a special flag documented below. While this will usually work, we do not support officially this scenario.
+You may however use a more recent version of gcc (5.x, 6.x or 7.x) to compile appleseed against the precompiled dependencies by using a special flag documented below. While this will usually work, we do not officially support this scenario.
 
 ## Required Dependencies
 
