@@ -1,21 +1,23 @@
-appleseed has many dependencies, some of them not usually included in common Linux distributions. The recommended method to build appleseed on linux is to use precompiled dependencies.
+appleseed has many dependencies, some of them not usually included in common Linux distributions. The recommended method to build appleseed on Linux is to use precompiled dependencies. This is the method documented here.
 
-The official appleseed compiler on linux is gcc 4.8. Later versions of gcc are known to work but are tested less often. Earlier versions of gcc might or might not work.
+**As mandated by the [VFX Reference Platform](http://www.vfxplatform.com/), the official compiler supported to build appleseed on Linux is gcc 4.8.**
 
-## Required dependencies
+You may however use a more recent version of gcc (5.x, 6.x or 7.x) to compile appleseed against the precompiled dependencies by using a special flag documented below. While this will usually work, we do not support officially this scenario.
 
-There's a repository containing most of appleseed dependencies compiled with gcc 4.8 here:
+## Required Dependencies
+
+There is a repository containing most of appleseed dependencies compiled with gcc 4.8 here:
 https://github.com/appleseedhq/prebuilt-linux-deps
 
-They are the same dependencies used to build and test appleseed using [Travis, our continuous integration server](https://travis-ci.org/appleseedhq/appleseed).
+They are the same dependencies used to build appleseed on [Travis, our continuous integration server](https://travis-ci.org/appleseedhq/appleseed).
 
-You might also need to install zlib and zlib-devel packages (they are usually installed).
+You might also need to install `zlib` and `zlib-devel` packages (they are usually installed).
 
-## Optional dependencies
+## Optional Dependencies
 
 You will need Qt 4.8 (or later in the 4.x series) and OpenColorIO 1.0.9 if you want to build appleseed.studio, the graphical user interface to appleseed.
 
-**Important:** appleseed will not build using Qt 5.x or later, you do need a 4.x version of Qt.
+**appleseed will not build using Qt 5.x or later, you do need a 4.x version of Qt.**
 
 ## Building appleseed
 
@@ -39,42 +41,42 @@ You will need Qt 4.8 (or later in the 4.x series) and OpenColorIO 1.0.9 if you w
    export LD_LIBRARY_PATH=$APPLESEED_DEPENDENCIES/lib
    ```
 
-4. Build appleseed:
+4. Build appleseed (here with SSE4.2 support, you might want to leave this out depending on your CPU):
    ```
    mkdir build
    cd build
    cmake \
-     -D WITH_DISNEY_MATERIAL=ON \
-     -D USE_STATIC_BOOST=OFF \
-     -D BOOST_INCLUDEDIR=$APPLESEED_DEPENDENCIES/include/boost_1_61_0 \
-     -D BOOST_LIBRARYDIR=$APPLESEED_DEPENDENCIES/lib/ \
-     -D Boost_ATOMIC_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_atomic-gcc48-mt-1_61.so.1.61.0 \
-     -D Boost_CHRONO_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_chrono-gcc48-mt-1_61.so.1.61.0 \
-     -D Boost_DATE_TIME_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_date_time-gcc48-mt-1_61.so.1.61.0 \
-     -D Boost_FILESYSTEM_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_filesystem-gcc48-mt-1_61.so.1.61.0 \
-     -D Boost_PYTHON_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libboost_python-gcc48-mt-1_61.so.1.61.0 \
-     -D Boost_PYTHON_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_python-gcc48-mt-1_61.so.1.61.0 \
-     -D Boost_REGEX_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_regex-gcc48-mt-1_61.so.1.61.0 \
-     -D Boost_SYSTEM_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_system-gcc48-mt-1_61.so.1.61.0 \
-     -D Boost_THREAD_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_thread-gcc48-mt-1_61.so.1.61.0 \
-     -D Boost_WAVE_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_wave-gcc48-mt-1_61.so.1.61.0 \
-     -D USE_EXTERNAL_EXR=ON \
-     -D USE_EXTERNAL_SEEXPR=ON \
-     -D SEEXPREDITOR_INCLUDE_DIR=$APPLESEED_DEPENDENCIES/include \
-     -D SEEXPREDITOR_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libSeExprEditor.so \
-     -D USE_EXTERNAL_OCIO=ON \
-     -D USE_EXTERNAL_OIIO=ON \
-     -D USE_EXTERNAL_OSL=ON \
-     -D OSL_COMPILER=$APPLESEED_DEPENDENCIES/bin/oslc \
-     -D OSL_MAKETX=$APPLESEED_DEPENDENCIES/bin/maketx \
-     -D OSL_QUERY_INFO=$APPLESEED_DEPENDENCIES/bin/oslinfo \
-     -D OPENIMAGEIO_OIIOTOOL=$APPLESEED_DEPENDENCIES/bin/oiiotool \
-     -D USE_EXTERNAL_ZLIB=ON \
-     -D USE_EXTERNAL_PNG=ON \
-     -D USE_EXTERNAL_XERCES=ON \
-     -D USE_SSE=ON \
-     -D USE_SSE42=ON \
-     -D CMAKE_BUILD_TYPE=Release \
+     -DWITH_DISNEY_MATERIAL=ON \
+     -DUSE_STATIC_BOOST=OFF \
+     -DBOOST_INCLUDEDIR=$APPLESEED_DEPENDENCIES/include/boost_1_61_0 \
+     -DBOOST_LIBRARYDIR=$APPLESEED_DEPENDENCIES/lib/ \
+     -DBoost_ATOMIC_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_atomic-gcc48-mt-1_61.so.1.61.0 \
+     -DBoost_CHRONO_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_chrono-gcc48-mt-1_61.so.1.61.0 \
+     -DBoost_DATE_TIME_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_date_time-gcc48-mt-1_61.so.1.61.0 \
+     -DBoost_FILESYSTEM_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_filesystem-gcc48-mt-1_61.so.1.61.0 \
+     -DBoost_PYTHON_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libboost_python-gcc48-mt-1_61.so.1.61.0 \
+     -DBoost_PYTHON_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_python-gcc48-mt-1_61.so.1.61.0 \
+     -DBoost_REGEX_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_regex-gcc48-mt-1_61.so.1.61.0 \
+     -DBoost_SYSTEM_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_system-gcc48-mt-1_61.so.1.61.0 \
+     -DBoost_THREAD_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_thread-gcc48-mt-1_61.so.1.61.0 \
+     -DBoost_WAVE_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_wave-gcc48-mt-1_61.so.1.61.0 \
+     -DUSE_EXTERNAL_EXR=ON \
+     -DUSE_EXTERNAL_SEEXPR=ON \
+     -DSEEXPREDITOR_INCLUDE_DIR=$APPLESEED_DEPENDENCIES/include \
+     -DSEEXPREDITOR_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libSeExprEditor.so \
+     -DUSE_EXTERNAL_OCIO=ON \
+     -DUSE_EXTERNAL_OIIO=ON \
+     -DUSE_EXTERNAL_OSL=ON \
+     -DOSL_COMPILER=$APPLESEED_DEPENDENCIES/bin/oslc \
+     -DOSL_MAKETX=$APPLESEED_DEPENDENCIES/bin/maketx \
+     -DOSL_QUERY_INFO=$APPLESEED_DEPENDENCIES/bin/oslinfo \
+     -DOPENIMAGEIO_OIIOTOOL=$APPLESEED_DEPENDENCIES/bin/oiiotool \
+     -DUSE_EXTERNAL_ZLIB=ON \
+     -DUSE_EXTERNAL_PNG=ON \
+     -DUSE_EXTERNAL_XERCES=ON \
+     -DUSE_SSE=ON \
+     -DUSE_SSE42=ON \
+     -DCMAKE_BUILD_TYPE=Release \
      ..
    make
    ```
