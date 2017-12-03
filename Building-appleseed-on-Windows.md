@@ -1,6 +1,6 @@
-# Prerequisites
+## Prerequisites
 
-## Tools
+### Tools
 
 The following tools are required to build appleseed and the third-party libraries it relies on:
 
@@ -14,13 +14,13 @@ The following tools are required to build appleseed and the third-party librarie
 
 **Make sure both Python and Git are in your PATH.**
 
-## Disk Space
+### Disk Space
 
 You will need a lot of free disk space on your machine; **50 GB** is a safe upper bound if you plan to build Boost, Qt and the other third-party dependencies yourself.
 
-## Primary Third-Party Libraries
+### Primary Third-Party Libraries
 
-### Boost
+#### Boost
 
 appleseed requires [Boost C++ Libraries](http://www.boost.org/) 1.55 or later. Boost 1.55 is the version used in the CY2015 and CY2016 [VFX Reference Platforms](http://www.vfxplatform.com/), while Boost 1.61 is the version used in the CY2017 VFX Reference Platform. **We recommend using Boost 1.55**. You can download a particular version of Boost from the [Boost Version History](http://www.boost.org/users/history/).
 
@@ -38,7 +38,7 @@ bootstrap.bat
 b2 address-model=64 toolset=msvc-12.0
 ```
 
-### Qt
+#### Qt
 
 appleseed requires [Qt](https://www.qt.io/) 4.8.x. **We do not support Qt 5.x at this time**. You can download the latest Qt 4.8.x from the [Qt Downloads archive](https://download.qt.io/official_releases/qt/4.8/).
 
@@ -61,9 +61,9 @@ Notes:
 
 If you encounter any issue when building Qt, please refer to the [official Qt build instructions](http://doc.qt.io/qt-4.8/install-win.html).
 
-## Secondary Third-Party Libraries
+### Secondary Third-Party Libraries
 
-### Alternative 1: Using Prebuilt Third-Party Libraries
+#### Alternative 1: Using Prebuilt Third-Party Libraries
 
 We provide prebuild third-party libraries for Visual Studio 2012, 2013 and 2015. This is the easiest, quickest of the two alternatives.
 
@@ -73,7 +73,7 @@ We provide prebuild third-party libraries for Visual Studio 2012, 2013 and 2015.
 
 2. Create an `appleseed-deps\` directory in the location of your choice, and extract the zip file inside it. The `appleseed-deps\` directory should now contain a single directory called `stage\` with a `vc12\` subdirectory inside it (depending on which package you downloaded).
 
-### Alternative 2: Building Third-Party Libraries
+#### Alternative 2: Building Third-Party Libraries
 
 If you want to use a compiler other than the ones for which we provide prebuilt third-party libraries, you will need to build the third-party libraries yourself.
 
@@ -90,7 +90,7 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
    BuildAll.bat "Visual Studio 12 2013 Win64" C:\path\to\boost C:\path\to\qt\bin\qmake.exe C:\path\to\python\include C:\path\to\python27.lib
    ```
 
-# Building appleseed
+## Building appleseed
 
 1. Clone the appleseed repository on your machine:
    ```
@@ -118,7 +118,7 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
 
 5. Go to *Build* and select *Rebuild Solution*.
 
-# Configuring the appleseed Visual Studio Solution
+## Configuring the appleseed Visual Studio Solution
 
 In order to run the various appleseed tools from within the Visual Studio solution, some things need to be adjusted.
 
