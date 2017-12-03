@@ -11,7 +11,7 @@ https://github.com/appleseedhq/prebuilt-linux-deps
 
 They are the same dependencies used to build appleseed on [Travis, our continuous integration server](https://travis-ci.org/appleseedhq/appleseed).
 
-You might also need to install `zlib` and `zlib-devel` packages (they are usually installed).
+You might also need to install the `zlib` and `zlib-devel` packages if they are not already installed (they usually are).
 
 ## Optional Dependencies
 
