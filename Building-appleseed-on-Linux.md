@@ -31,7 +31,15 @@ You will need Qt 4.8 (or later in the 4.x series) and OpenColorIO 1.0.9 if you w
    git clone git://github.com/appleseedhq/appleseed.git
    ```
 
-3. Prepare the environment:
+3. **If you are using gcc 5.x or newer**:
+   1. Edit the top-level `CMakeLists.txt` file.
+   2. Locate the `Platform-specific settings` section.
+   3. Add the following line:
+      ```
+      add_definitions (-D_GLIBCXX_USE_CXX11_ABI=0)
+      ```
+
+4. Prepare the environment:
    ```
    cd /directory/with/appleseed/code
 
