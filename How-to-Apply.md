@@ -70,7 +70,7 @@ If something goes wrong or seems incorrect, get in touch on [appleseed-dev](http
 
 #### Find a small bug/feature
 
-These small coding tasks are tagged with the "Easy" label in our issue tracker: <br/>https://github.com/appleseedhq/appleseed/issues?labels=Easy&page=1&state=open.
+These small coding tasks are tagged with the "Good First Issue" label in our issue tracker: <br/>https://github.com/appleseedhq/appleseed/issues?q=is%3Aissue+is%3Aopen+label%3A%22Good+First+Issue%22.
 
 Let us know which you would like to tackle so that we can explain what it is about.
 
