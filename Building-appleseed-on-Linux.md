@@ -39,7 +39,7 @@ You will need Qt 4.8 (or later in the 4.x series) and OpenColorIO 1.0.9 if you w
       add_definitions (-D_GLIBCXX_USE_CXX11_ABI=0)
       ```
 
-4. Prepare the environment:
+4. Prepare the environment (**make sure to replace the placeholder paths**):
    ```
    cd /directory/with/appleseed/code
 
