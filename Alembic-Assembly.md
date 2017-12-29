@@ -78,6 +78,10 @@ Time offset applied to shutters before gather animation samples (0.0 by default)
 </assembly>
 ```
 
+## Note about dynamic mesh samples and shutters
+
+Because of how appleseed stores dynamic meshes internally, `shutter_open_time` and `shutter_close_time` have to match alembic geometry samples or appleseed will not be able to start rendering. Note that this rule also apply to `time_offset` value which must be sets properly.
+
 ## TODO
 
 * `shape_path` (string): Absolute path to shape (or regex?).
