@@ -163,10 +163,12 @@ This _2 steps_ design would separate the hierarchy loading from the object loadi
 
 This would not solve the material/attribute assignment problem but it would decrease its scope to the `alembic_archive_assembly` while letting `alembic_object_assembly` clean and  one-purpose focused.
 
+# Known limitations
+
+* `Cyclic` and `Acyclic` `TimeSamplingType` are not supported, only `Uniform` is.
+* `HeterogeneousTopology` meshes (eg. realflow fluids) are not supported, only `ConstantTopology` (non deformed) and `HomogeneousTopology` (deformed with fixed number of vertices) are.
+
 # Roadmap
 
-* basics, static geom, no shader
-* motion blur
-* instancing
+* implicit instancing
 * material assignments
-* camera
