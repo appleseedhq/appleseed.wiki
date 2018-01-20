@@ -14,6 +14,11 @@
 * [[Renderer Components]]
 * [[Log Format]]
 
+### Google Summer of Code 2018
+
+* [[How to Apply]]
+* [[List of Project Ideas for GSoC 2018]]
+
 ### Google Summer of Code 2017
 
 We're participating to [Google Summer of Code 2017](https://developers.google.com/open-source/gsoc/)!
