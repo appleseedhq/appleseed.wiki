@@ -22,23 +22,23 @@ Several projects are only starting point for bigger adventures. For those, we gi
 appleseed projects:
 * [Project 1: Resumable renders](#project-1-resumable-renders)
 * [Project 2: IES light profiles](#project-2-ies-light-profiles)
-* [Project 3: Adaptive image plane sampling](#project-5-adaptive-image-plane-sampling)
-* [Project 4: Switch to Embree](#project-8-switch-to-embree)
-* [Project 5: Implicit shapes](#project-9-implicit-shapes)
-* [Project 6: Unbiased Photon Gathering](#project-10-unbiased-photon-gathering)
-* [Project 7: Spectral rendering using tristimulus colours](#project-11-spectral-rendering-using-tristimulus-colours)
+* [Project 3: Adaptive image plane sampling](#project-3-adaptive-image-plane-sampling)
+* [Project 4: Switch to Embree](#project-4-switch-to-embree)
+* [Project 5: Implicit shapes](#project-5-implicit-shapes)
+* [Project 6: Unbiased Photon Gathering](#project-6-unbiased-photon-gathering)
+* [Project 7: Spectral rendering using tristimulus colours](#project-7-spectral-rendering-using-tristimulus-colours)
 
 appleseed.studio projects:
-* [Project 8: Material library and browser](#project-12-material-library-and-browser)
-* [Project 9: Render history and render comparisons](#project-13-render-history-and-render-comparisons)
-* [Project 10: Python scripting](#project-14-python-scripting)
+* [Project 8: Material library and browser](#project-8-material-library-and-browser)
+* [Project 9: Render history and render comparisons](#project-9-render-history-and-render-comparisons)
+* [Project 10: Python scripting](#project-10-python-scripting)
 
 appleseed-max projects:
-* [Project 11: appleseed camera](#project-16-appleseed-camera)
-* [Project 12: Interactive rendering](#project-17-interactive-rendering)
+* [Project 11: appleseed camera](#project-11-appleseed-camera)
+* [Project 12: Interactive rendering](#project-12-interactive-rendering)
 
 New standalone tools:
-* [Project 13: Small standalone render viewer](#project-18-small-standalone-render-viewer)
+* [Project 13: Small standalone render viewer](#project-13-small-standalone-render-viewer)
 
 (Renders and photographs below used with permission of the authors.)
 
