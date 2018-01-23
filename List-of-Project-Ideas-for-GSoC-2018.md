@@ -10,8 +10,10 @@ Projects are first sorted by application:
 
 * appleseed: the core rendering library
 * appleseed.studio: a graphical application to build, edit, render and debug scenes
-* appleseed-max: a native plugin for Autodesk 3ds Max
+* appleseed-max: a native plugin for Autodesk 3ds Max [1]
 * New standalone tools
+
+[1] Student versions of Autodesk 3ds Max can be downloaded freely [here](https://www.autodesk.com/education/free-software/3ds-max).
 
 Then, for each application, projects are sorted by ascending difficulty. Medium/hard difficulties are not necessarily harder in a scientific sense (though they may be), but may simply require more refactoring or efforts to integrate the feature into the software.
 
