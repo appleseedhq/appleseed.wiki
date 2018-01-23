@@ -22,29 +22,23 @@ Several projects are only starting point for bigger adventures. For those, we gi
 appleseed projects:
 * [Project 1: Resumable renders](#project-1-resumable-renders)
 * [Project 2: IES light profiles](#project-2-ies-light-profiles)
-* [Project 3: Single-file, zip-based project archives](#project-3-single-file-zip-based-project-archives)
-* [Project 4: Volume rendering](#project-4-volume-rendering)
-* [Project 5: Adaptive image plane sampling](#project-5-adaptive-image-plane-sampling)
-* [Project 6: Procedural assemblies](#project-6-procedural-assemblies)
-* [Project 7: Improved many-light sampling](#project-7-improved-many-light-sampling)
-* [Project 8: Switch to Embree](#project-8-switch-to-embree)
-* [Project 9: Implicit shapes](#project-9-implicit-shapes)
-* [Project 10: Unbiased Photon Gathering](#project-10-unbiased-photon-gathering)
-* [Project 11: Spectral rendering using tristimulus colours](#project-11-spectral-rendering-using-tristimulus-colours)
+* [Project 3: Adaptive image plane sampling](#project-5-adaptive-image-plane-sampling)
+* [Project 4: Switch to Embree](#project-8-switch-to-embree)
+* [Project 5: Implicit shapes](#project-9-implicit-shapes)
+* [Project 6: Unbiased Photon Gathering](#project-10-unbiased-photon-gathering)
+* [Project 7: Spectral rendering using tristimulus colours](#project-11-spectral-rendering-using-tristimulus-colours)
 
 appleseed.studio projects:
-* [Project 12: Material library and browser](#project-12-material-library-and-browser)
-* [Project 13: Render history and render comparisons](#project-13-render-history-and-render-comparisons)
-* [Project 14: Python scripting](#project-14-python-scripting)
-* [Project 15: OpenColorIO support](#project-15-opencolorio-support)
+* [Project 8: Material library and browser](#project-12-material-library-and-browser)
+* [Project 9: Render history and render comparisons](#project-13-render-history-and-render-comparisons)
+* [Project 10: Python scripting](#project-14-python-scripting)
 
 appleseed-max projects:
-* [Project 16: appleseed camera](#project-16-appleseed-camera)
-* [Project 17: Interactive rendering](#project-17-interactive-rendering)
+* [Project 11: appleseed camera](#project-16-appleseed-camera)
+* [Project 12: Interactive rendering](#project-17-interactive-rendering)
 
 New standalone tools:
-* [Project 18: Small standalone render viewer](#project-18-small-standalone-render-viewer)
-* [Project 19: Denoiser](#project-19-denoiser)
+* [Project 13: Small standalone render viewer](#project-18-small-standalone-render-viewer)
 
 (Renders and photographs below used with permission of the authors.)
 
@@ -83,6 +77,7 @@ Possible follow-ups:
 3. Identify when a render cannot be resumed, e.g., because the scene has changed in the meantime.
 
 
+
 ### Project 2: IES light profiles
 
 * **Required skills**: C++
@@ -108,79 +103,11 @@ Tasks:
 
 
 
-### Project 3: Single-file, zip-based project archives
-
-* **Required skills**: C++
-* **Challenges**: Some refactoring
-* **Primary mentor**: Franz
-* **Secondary mentor**: Esteban
-
-Today, appleseed projects are made up of many individual files, some of them very small. This is convenient when editing the project, but not when sharing it with other users or transporting it across a network.
-
-The idea of this project is to introduce a new format that packs an entire project into a single archive file, preferably a genuine ZIP file (in which case we suggest the `.appleseedz` file extension). 
-
-appleseed should be able to natively read this file format, without unpacking it first. Non-packed project files must continue to be supported.
-
-If we decide to adopt a format other than ZIP we should also investigate whether it makes sense to provide standalone tools to pack and unpack projects.
-
-Should we decide to go with the ZIP format, packed project files will initially be manually created using any standard ZIP archiver.
-
-Tasks:
-
-1. Determine if we can efficiently read individual files from a ZIP archive without unpacking it.
-2. Determine if we can instruct OpenImageIO to read textures from an archive file.
-3. If the ZIP format is not suitable, design a simple (preferably LZ4-compressed) file format for packed projects.
-4. Refactor `.obj` and `.binarymesh` file readers to allow reading from a packed project.
-5. Refactor `.appleseed` file reader to allow reading from a packed project.
-6. Refactor the image pipeline to allow reading textures from a packed project (with OpenImageIO).
-7. Implement reading packed project files (will automatically work in all appleseed tools, including appleseed.cli and appleseed.studio).
-
-Possible follow-ups:
-
-1. Implement a standalone command line utility to pack/unpack projects.
-2. Expose packing/unpacking in appleseed.studio.
-3. Adapt `rendernode.py` and `rendermanager.py` scripts to work natively with packed project files.
-
-
-
 ## Medium Difficulty
 
 
 
-### Project 4: Volume rendering
-
-* **Required skills**: C++
-* **Challenges**: Understanding and updating the existing path tracing code
-* **Primary mentor**: Esteban
-* **Secondary mentor**: Franz
-
-![Photograph by Lucas Zimmermann](http://lucas-zimmermann.com/images/_o6a52952.jpg)
-(Photograph by Lucas Zimmermann, from the "Traffic Light 2.0" series &mdash; [Source](http://lucas-zimmermann.com/traffic-lights-2.0.html))
-
-Volume rendering (or volumetric rendering) is one of the most requested features in appleseed. Currently, appleseed only renders the surface of objects, that is, how light bounces off objects, and treats the space between objects as a void. Volume rendering implies to compute how light is *absorbed* and *scattered* by air, smoke or fog molecules, or by denser media such as milk or marble.
-
-This is a *vast* topic. This project will only be scratching the surface of what volume rendering implies. Depending on the student, we may limit the project to simple homogeneous volumes and single scattering.
-
-Tasks:
-
-1. Read about volume rendering learning what homogenous volumes and single scattering are.
-2. Implement basic absorption and scattering formula as a set of simple unit tests.
-3. Modify the path tracing code to implement basic ray marching.
-4. Compute attenuation during ray marching.
-5. Add single scattering.
-6. Add a new Volume entity type to appleseed and expose it in appleseed.studio.
-
-Possible follow-ups:
-
-1. Implement multiple scattering.
-2. Implement (multiple?) importance sampling.
-3. Add support for OpenVDB, a volume description file format.
-4. Compare diffuse profile-based and volume-based subsurface scattering to check that the former methods are working correctly.
-5. Recreate the scene from the photograph above and render it with appleseed.
-
-
-
-### Project 5: Adaptive image plane sampling
+### Project 3: Adaptive image plane sampling
 
 * **Required skills**: C++, reading and understanding scientific papers
 * **Challenges**: None in particular
@@ -209,81 +136,11 @@ Tasks:
 
 
 
-### Project 6: Procedural assemblies
-
-* **Required skills**: C++
-* **Challenges**: Light refactoring
-* **Primary mentor**: Esteban
-* **Secondary mentor**: Franz
-
-<!-- ![Render by Lee Griggs](https://cdna.artstation.com/p/assets/images/images/000/168/154/large/lee-griggs-xgen-3k-orange.jpg?1408086781)  
-(Render by [Lee Griggs](http://leegriggs.com/) &mdash; [Source](https://www.artstation.com/artist/leegriggs)) -->
-
-Procedural assemblies are plugins that can generate parts of scenes procedurally, as opposed to loading geometry from mesh and curve files. They are very powerful as they can easily generate repetitive or mathematical structures with code. They are commonly used in hair, fur, and procedural instancing tools to describe the scene geometry to renderers.
-
-The idea of this project is to add support for procedural assembly plugins to appleseed. This would allow appleseed to support geometry generation tools commonly used by artists such as Yeti by peregrine*labs or Autodesk XGen.
-
-Tasks:
-
-1. Design and implement an API for procedural geometry generation.
-2. Implement plugin loading and execution at scene setup time.
-3. Write some simple procedural geometry generators.
-4. Document the procedural geometry generation API in the wiki.
-
-Possible followups:
-
-1. Investigate ways to assign materials and modify other attributes of procedurally generated geometry.
-
-
-
 ## Hard Difficulty
 
 
 
-### Project 7: Improved many-light sampling
-
-* **Required skills**: C++, reading and understanding scientific papers
-* **Challenges**: Refactoring
-* **Primary mentor**: Franz
-* **Secondary mentor**: Esteban
-
-![Illustration by Nathan Vegdahl](https://github.com/appleseedhq/appleseed-wiki/blob/master/images/nathan_vegdahl_light_tree.png)  
-(Illustration by Nathan Vegdahl &mdash; [Source](http://ompf2.com/viewtopic.php?f=3&t=1938))
-
-To maximize rendering efficiency, it is important for the renderer to chooses the right light sources to sample, based on the point currently being shaded. Typically, the renderer will select a few lights at random and sample those. By repeating the process many times (over many pixel samples) an accurate estimation of total incident light is computed.
-
-Today, appleseed has a pretty basic light sampling strategy:
-
-- It always sample all "non-physical lights" (point lights, purely directional lights, spot lights)
-- For area lights, it computes N "light samples". Computing a light sample involves:
-  1. Choosing a light-emitting triangle at random, based on its surface area (the larger the surface area the more likely it is to be chosen)
-  2. Then choosing a point on the selected triangle, at random (uniformly)
-
-While this simple algorithm works well for scenes with few lights, it leads to considerable noise when the number of lights is large.
-
-Nathan Vegdahl, author of the [Psychopath experimental renderer](http://psychopath.io/), has come up with an interesting technique that he first [described on appleseed-dev](https://groups.google.com/forum/#!msg/appleseed-dev/-PIv2GNjnOs/pdtQsWHzwcIJ). He later posted [additional details on ompf2](http://ompf2.com/viewtopic.php?f=3&t=1938).
-
-The paper [Stochastic Light Culling](http://jcgt.org/published/0005/01/02/), recently posted in the Journal of Computer Graphics Techniques, describes an algorithm similar to Nathan's. The two techniques are [discussed and compared on appleseed-dev](https://groups.google.com/forum/#!topic/appleseed-dev/0MFt9sSRgkM).
-
-Here is some sample code from Psychopath implementing Nathan's technique: [light_tree.hpp](https://github.com/cessen/psychopath_cpp/blob/54334c7e6d5a7bfc12db26d08a239e5c82a88926/accel/light_tree.hpp).
-
-Tasks:
-
-1. Establish clearly the differences between Nathan's algorithm and Stochastic Light Culling. Possibly get in touch with Nathan.
-2. Determine the limitations of the technique.
-3. Determine if, and how, we need to augment/modify the `Light` and `EDF` interfaces.
-4. Build a simple light tree that spawns all assembly instances, possibly limited to point lights and/or area lights, depending on what's easiest.
-5. Modify the `LightSampler` class in order to sample light tree.
-
-Possible follow-ups:
-
-1. Figure out if having one light tree per assembly makes sense, and if it does, how to implement it considering that we don't want to put light trees in assemblies as this would couple a rendering technique (light tree sampling) with a modeling technique (assemblies).
-2. Improve heuristics used when computing light tree node probabilities.
-3. Can we improve anything?
-
-
-
-### Project 8: Switch to Embree
+### Project 4: Switch to Embree
 
 * **Required skills**: C++
 * **Challenges**: Heavy refactoring
@@ -314,7 +171,7 @@ Possible follow-ups:
 
 
 
-### Project 9: Implicit shapes
+### Project 5: Implicit shapes
 
 * **Required skills**: C++
 * **Challenges**: Heavy refactoring
@@ -340,7 +197,7 @@ Possible follow-ups:
 
 
 
-### Project 10: Unbiased Photon Gathering
+### Project 6: Unbiased Photon Gathering
 
 * **Required skills**: C++, reading and understanding scientific papers
 * **Challenges**: Getting it right
@@ -365,7 +222,7 @@ Tasks:
 
 
 
-### Project 11: Spectral rendering using tristimulus colours
+### Project 7: Spectral rendering using tristimulus colours
 
 * **Required skills**: C++, reading and understanding scientific papers
 * **Challenges**: Refactoring
@@ -397,7 +254,7 @@ Tasks:
 
 
 
-### Project 12: Material library and browser
+### Project 8: Material library and browser
 
 * **Required skills**: C++, Qt
 * **Challenges**: None in particular
@@ -426,7 +283,7 @@ Possible follow-ups:
 
 
 
-### Project 13: Render history and render comparisons
+### Project 9: Render history and render comparisons
 
 * **Required skills**: C++, Qt
 * **Challenges**: None in particular
@@ -459,7 +316,7 @@ Possible follow-ups:
 
 
 
-### Project 14: Python scripting
+### Project 10: Python scripting
 
 * **Required skills**: C++, Python, Qt
 * **Challenges**: Impacts the build system and the deployment story
@@ -486,42 +343,13 @@ Tasks:
 
 
 
-### Project 15: OpenColorIO support
-
-* **Required skills**: C++, Qt, OpenGL
-* **Challenges**: Impacts the build system
-* **Primary mentor**: Esteban
-* **Secondary mentor**: Franz
-
-[OpenColorIO](http://opencolorio.org/) (OCIO) is an open source project from Sony Pictures Imageworks. Support for OCIO in appleseed.studio would allow the user to adjust gamma, exposure, and to transform colors of the rendered images using 3D LUT in real time.
-
-More details can be found in this [issue](https://github.com/appleseedhq/appleseed/issues/186).
-
-Tasks:
-
-1. Add OpenGL to the build.
-2. Write an OpenGL-based render widget.
-3. Introduce a second render buffer:
-  - The first buffer holds the original, non-corrected render;
-  - The second buffer holds the color-corrected render and is displayed on screen.
-4. Add OpenColorIO to the build.
-5. Apply color correction to the second buffer.
-
-Possible follow-ups:
-
-1. Add UI widgets to appleseed.studio to allow for adjusting gamma and exposur.
-2. Add UI widgets to appleseed.studio to allow for choosing the color profile to apply.
-3. Add UI widgets to appleseed.studio to allow for loading custom 3D LUTs.
-
-
-
 # appleseed-max Projects
 
 ## Medium Difficulty
 
 
 
-### Project 16: appleseed camera
+### Project 11: appleseed camera
 
 * **Required skills**: C++, Win32
 * **Challenges**: Using the 3ds Max API
@@ -547,7 +375,7 @@ Possible follow-ups:
 
 
 
-### Project 17: Interactive rendering
+### Project 12: Interactive rendering
 
 * **Required skills**: C++, Win32
 * **Challenges**: Using the 3ds Max API
@@ -577,7 +405,7 @@ The goal of this project is to enable interactive appleseed rendering inside 3ds
 
 
 
-### Project 18: Small standalone render viewer
+### Project 13: Small standalone render viewer
 
 * **Required skills**: C++, Qt
 * **Challenges**: Building a new tool from scratch
@@ -602,43 +430,3 @@ Possible follow-ups:
 1. Add basic image pan and zoom controls.
 2. Implement simple tone mapping operators.
 3. Implement basic support for LUTs or OpenColorIO color management.
-
-
-
-## Hard Difficulty
-
-
-
-### Project 19: Denoiser
-
-* **Required skills**: C++, reading and understanding complicated scientific papers
-* **Challenges**: Building a new tool from scratch
-* **Primary mentor**: Esteban
-* **Secondary mentor**: Franz
-
-![Nonlinearly Weighted First-order Regression for Denoising Monte Carlo Renderings](https://benedikt-bitterli.me/nfor/nfor-thumb.jpg)  
-(Illustration from [Nonlinearly Weighted First-order Regression for Denoising Monte Carlo Renderings](https://benedikt-bitterli.me/nfor).)
-
-appleseed, like other modern renderers, uses Monte Carlo methods to render images. Monte Carlo methods are based on repeated random sampling, which leads to visual noise, or grain. Getting rid of the noise requires a large number of samples and, consequently, can lead to extremely long render times for noise-free images (up to days for a single image).
-
-The objective of this project is to write a denoiser tool based on image processing techniques (NL-Means or similar algorithms). This tool would allow for rendering images with a manageable number of samples in a reasonable amount of time. These images would then be "denoised" in order to obtain smooth images.
-
-Possible references:
-
-* [Robust Denoising using Feature and Color Information](http://www.cgg.unibe.ch/publications/robust-denoising-using-feature-and-color-information)
-* [Nonlinearly Weighted First-order Regression for Denoising Monte Carlo Renderings](https://benedikt-bitterli.me/nfor)
-
-Also, here is a good video introduction to denoising by Vladimir Koylazov from [Chaos Group](https://www.chaosgroup.com/) (makers of the V-Ray renderer):
-https://www.youtube.com/watch?v=UrOtyaf4Zx8
-
-Lots of interesting paper references near the end of the talk!
-
-Tasks:
-
-1. Modify appleseed to output auxiliary images needed by the denoising algorithm.
-2. Implement the denoiser as a shared library that can be reused.
-3. Implement a command line driver program that uses the shared library.
-
-Possible follow-ups:
-
-1. Use motion vectors to extend denoising to the temporal domain.
