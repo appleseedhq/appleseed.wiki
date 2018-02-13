@@ -16,12 +16,14 @@
 
 ### Google Summer of Code 2018
 
+We're participating to [Google Summer of Code 2018](https://summerofcode.withgoogle.com/)!
+
 * [[How to Apply]]
 * [[List of Project Ideas for GSoC 2018]]
 
 ### Google Summer of Code 2017
 
-We're participating to [Google Summer of Code 2017](https://developers.google.com/open-source/gsoc/)!
+We're participating to [Google Summer of Code 2017](https://summerofcode.withgoogle.com/)!
 
 * [[How to Apply]]
 * [[List of Project Ideas for GSoC 2017]]
