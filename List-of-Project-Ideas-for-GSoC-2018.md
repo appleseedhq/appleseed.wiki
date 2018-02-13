@@ -32,21 +32,22 @@ appleseed projects:
 * [Project 5: Implicit shapes](#project-5-implicit-shapes)
 * [Project 6: Unbiased Photon Gathering](#project-6-unbiased-photon-gathering)
 * [Project 7: Spectral rendering using tristimulus colours](#project-7-spectral-rendering-using-tristimulus-colours)
+* [Project 8: Hair rendering II](#project-8-hair-rendering-2)
 
 appleseed.studio projects:
-* [Project 8: Material library and browser](#project-8-material-library-and-browser)
-* [Project 9: Render history and render comparisons](#project-9-render-history-and-render-comparisons)
-* [Project 10: Python scripting](#project-10-python-scripting)
+* [Project 9: Material library and browser](#project-9-material-library-and-browser)
+* [Project 10: Render history and render comparisons](#project-10-render-history-and-render-comparisons)
+* [Project 11: Python scripting](#project-11-python-scripting)
 
 appleseed-max projects:
-* [Project 11: appleseed camera](#project-11-appleseed-camera)
-* [Project 12: Interactive rendering](#project-12-interactive-rendering)
-
-appleseed-maya projects:
+* [Project 12: appleseed camera](#project-12-appleseed-camera)
 * [Project 13: Interactive rendering](#project-13-interactive-rendering)
 
+appleseed-maya projects:
+* [Project 14: Interactive rendering](#project-14-interactive-rendering)
+
 New standalone tools:
-* [Project 14: Small standalone render viewer](#project-13-small-standalone-render-viewer)
+* [Project 15: Small standalone render viewer](#project-15-small-standalone-render-viewer)
 
 (Renders and photographs below used with permission of the authors.)
 
@@ -254,7 +255,30 @@ Tasks:
 2. Add unit tests and test scenes.
 3. Render the whole test suite, identify differences due to the new color conversion code and update reference images as appropriate.
 
+### Project 8: Hair rendering II
 
+* **Required skills**: C++
+* **Challenges**: Refactoring
+* **Primary mentor**: Esteban
+* **Secondary mentor**: Franz
+
+In a previous GSoC basic support for curves primitives was added to appleseed.
+...
+
+The goal of this project would be to move appleseed's support for hair and fur rendering
+closer to being useful in production.
+
+Tasks:
+
+1. Implement a binary file format for curve primitives similar to the existing binarymesh format.
+2. Extend our curves primitives to store and use colors and opacities per control vertex.
+3. Add support for motion blur to curve primitives.
+4. Implement a hair shading model.
+
+Possible follow-ups:
+
+* Investigate alternative ray - curve intersection algorithms.
+* Implement the ability to export hair in one of our DCC plugins.
 
 # appleseed.studio Projects
 
@@ -262,7 +286,7 @@ Tasks:
 
 
 
-### Project 8: Material library and browser
+### Project 9: Material library and browser
 
 * **Required skills**: C++, Qt
 * **Challenges**: None in particular
@@ -291,7 +315,7 @@ Possible follow-ups:
 
 
 
-### Project 9: Render history and render comparisons
+### Project 10: Render history and render comparisons
 
 * **Required skills**: C++, Qt
 * **Challenges**: None in particular
@@ -324,7 +348,7 @@ Possible follow-ups:
 
 
 
-### Project 10: Python scripting
+### Project 11: Python scripting
 
 * **Required skills**: C++, Python, Qt
 * **Challenges**: Impacts the build system and the deployment story
@@ -357,7 +381,7 @@ Tasks:
 
 
 
-### Project 11: appleseed camera
+### Project 12: appleseed camera
 
 * **Required skills**: C++, Win32
 * **Challenges**: Using the 3ds Max API
@@ -383,7 +407,7 @@ Possible follow-ups:
 
 
 
-### Project 12: Interactive rendering
+### Project 13: Interactive rendering
 
 * **Required skills**: C++, Win32
 * **Challenges**: Using the 3ds Max API
@@ -409,7 +433,7 @@ The goal of this project is to enable interactive appleseed rendering inside 3ds
 
 ## Hard Difficulty
 
-### Project 13: Interactive rendering
+### Project 14: Interactive rendering
 
 * **Required skills**: C++
 * **Challenges**: Using the Maya API
@@ -433,7 +457,7 @@ The goal of this project is to enable interactive appleseed rendering inside May
 
 ## Medium Difficulty
 
-### Project 14: Small standalone render viewer
+### Project 15: Small standalone render viewer
 
 * **Required skills**: C++, Qt
 * **Challenges**: Building a new tool from scratch
