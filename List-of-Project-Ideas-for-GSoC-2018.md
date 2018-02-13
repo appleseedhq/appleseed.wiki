@@ -263,7 +263,8 @@ Tasks:
 * **Secondary mentor**: Franz
 
 In a previous GSoC basic support for curves primitives was added to appleseed.
-...
+While it was a good starting point, there are some missing features that are
+required to be able to render scenes containing hair and fur.
 
 The goal of this project would be to move appleseed's support for hair and fur rendering
 closer to being useful in production.
@@ -273,12 +274,13 @@ Tasks:
 1. Implement a binary file format for curve primitives similar to the existing binarymesh format.
 2. Extend our curves primitives to store and use colors and opacities per control vertex.
 3. Add support for motion blur to curve primitives.
-4. Implement a hair shading model.
 
 Possible follow-ups:
 
+* Implement a hair shading model.
 * Investigate alternative ray - curve intersection algorithms.
-* Implement the ability to export hair in one of our DCC plugins.
+* Implement the ability to export hair from one of our DCC plugins.
+* Investigate alternative BVHs optimized for curve primitives.
 
 # appleseed.studio Projects
 
