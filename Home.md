@@ -23,10 +23,12 @@ We're participating to [Google Summer of Code 2018](https://summerofcode.withgoo
 
 ### Google Summer of Code 2017
 
-We're participating to [Google Summer of Code 2017](https://summerofcode.withgoogle.com/)!
+We were accepted into the program, and our participation was once again a success!
 
-* [[How to Apply]]
 * [[List of Project Ideas for GSoC 2017]]
+* [Petra's Final Report](https://medium.com/@petragospodneti/gsoc-2017-with-appleseedhq-cc5f33d04170)
+* [Artem's Final Report](https://github.com/biart/appleseed-volumetric-rendering-final-report/blob/master/report.md)
+* [Gleb's Final Report](https://github.com/glebmish/GSoC-appleseed-final-report/blob/master/Readme.md)
 
 ### Google Summer of Code 2015
 
@@ -36,7 +38,7 @@ Sadly, we didn't get in this year.
 
 ### Google Summer of Code 2014
 
-We were accepted into the program, and our participation was a success.
+We were accepted into the program and our participation was a success.
 
 * [[List of Project Ideas for GSoC 2014]]
 * [Google Summer of Code Wrap up: appleseed](https://opensource.googleblog.com/2015/01/google-summer-of-code-wrap-up-appleseed.html)
