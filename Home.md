@@ -18,8 +18,8 @@
 
 We're participating to [Google Summer of Code 2018](https://summerofcode.withgoogle.com/)!
 
-* [[How to Apply]]
 * [[List of Project Ideas for GSoC 2018]]
+* [[How to Apply]]
 
 ### Google Summer of Code 2017
 
