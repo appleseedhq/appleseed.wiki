@@ -11,9 +11,11 @@ Projects are first sorted by application:
 * appleseed: the core rendering library
 * appleseed.studio: a graphical application to build, edit, render and debug scenes
 * appleseed-max: a native plugin for Autodesk 3ds Max [1]
+* appleseed-maya: a native plugin for Autodesk Maya [1]
 * New standalone tools
 
-[1] Student versions of Autodesk 3ds Max can be downloaded freely from [Autodesk website](https://www.autodesk.com/education/free-software/3ds-max).
+[1] Student versions of Autodesk 3ds Max and Maya can be downloaded freely from [Autodesk website](https://www.autodesk.com/education/free-software/3ds-max).
+(https://www.autodesk.com/education/free-software/maya).
 
 Then, for each application, projects are sorted by ascending difficulty. Medium/hard difficulties are not necessarily harder in a scientific sense (though they may be), but may simply require more refactoring or efforts to integrate the feature into the software.
 
@@ -39,8 +41,11 @@ appleseed-max projects:
 * [Project 11: appleseed camera](#project-11-appleseed-camera)
 * [Project 12: Interactive rendering](#project-12-interactive-rendering)
 
+appleseed-maya projects:
+* [Project 13: Interactive rendering](#project-13-interactive-rendering)
+
 New standalone tools:
-* [Project 13: Small standalone render viewer](#project-13-small-standalone-render-viewer)
+* [Project 14: Small standalone render viewer](#project-13-small-standalone-render-viewer)
 
 (Renders and photographs below used with permission of the authors.)
 
@@ -399,15 +404,35 @@ The goal of this project is to enable interactive appleseed rendering inside 3ds
 5. Add support for live material and light adjustements.
 6. Add support for object movements and deformations.
 
+# appleseed-maya Projects
 
+## Hard Difficulty
+
+### Project 13: Interactive rendering
+
+* **Required skills**: C++
+* **Challenges**: Using the Maya API
+* **Primary mentor**: Esteban
+* **Secondary mentor**: Franz
+
+At the moment, the appleseed plugin for Autodesk Maya only supports "tiled" or "final" rendering mode of Maya: you hit render, render starts and begins to appear tile after tile. Meanwhile, Maya does not allow any user input apart from a way to stop the render.
+
+With the vast amount of computational power in modern workstations, it is now possible to render a scene interactively, *while* moving the camera, manipulating objects and light sources or modifying material parameters.
+
+In fact, appleseed and appleseed.studio already both have native support for interactive rendering.
+
+The goal of this project is to enable interactive appleseed rendering inside Maya
+
+1. Investigate the Maya API.
+2. Implement a first version of interactive rendering limited to camera movements.
+3. Add support for live material and light adjustements.
+4. Add support for object movements and deformations.
 
 # New Standalone Tools
 
 ## Medium Difficulty
 
-
-
-### Project 13: Small standalone render viewer
+### Project 14: Small standalone render viewer
 
 * **Required skills**: C++, Qt
 * **Challenges**: Building a new tool from scratch
