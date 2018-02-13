@@ -11,11 +11,12 @@ Projects are first sorted by application:
 * appleseed: the core rendering library
 * appleseed.studio: a graphical application to build, edit, render and debug scenes
 * appleseed-max: a native plugin for Autodesk 3ds Max [1]
-* appleseed-maya: a native plugin for Autodesk Maya [1]
+* appleseed-maya: a native plugin for Autodesk Maya [2]
 * New standalone tools
 
-[1] Student versions of Autodesk 3ds Max and Maya can be downloaded freely from [Autodesk website](https://www.autodesk.com/education/free-software/3ds-max).
-(https://www.autodesk.com/education/free-software/maya).
+[1] Student versions of Autodesk 3ds Max can be downloaded freely from [Autodesk website](https://www.autodesk.com/education/free-software/3ds-max).
+
+[2] Student versions of Autodesk Maya can be downloaded freely from [Autodesk website](https://www.autodesk.com/education/free-software/maya).
 
 Then, for each application, projects are sorted by ascending difficulty. Medium/hard difficulties are not necessarily harder in a scientific sense (though they may be), but may simply require more refactoring or efforts to integrate the feature into the software.
 
@@ -92,7 +93,7 @@ Possible follow-ups:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
-<!-- ![IES light profiles in Cycles](https://i.imgur.com/BZ8u0Z4.png)  
+<!-- ![IES light profiles in Cycles](https://i.imgur.com/BZ8u0Z4.png)
 (IES light profiles in Cycles &mdash; [Source](https://blenderartists.org/forum/showthread.php?276063-IES-Lamps-to-Cycles)) -->
 
 IES light profiles describe light distribution in luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information on the topic. IES light profile specifications can be found on [this page](http://www.ltblight.com/English.lproj/LTBLhelp/pages/iesformat.html). Many IES profiles can be downloaded from [this page](http://www.americanelectriclighting.com/Library/Photometry/default.asp).
@@ -121,7 +122,7 @@ Tasks:
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-![Illustration by Yining Karl Li](http://blog.yiningkarlli.com/content/images/2015/Mar/adaptive_globe_baseline_vcm.png)  
+![Illustration by Yining Karl Li](http://blog.yiningkarlli.com/content/images/2015/Mar/adaptive_globe_baseline_vcm.png)
 (Illustration from [Adaptive Sampling](http://blog.yiningkarlli.com/2015/03/adaptive-sampling.html) by Yining Karl Li.)
 
 Like most renderers, appleseed has two types of "image plane sampler", i.e., it has two ways of allocating samples (which is the basic unit of work) to pixels:
@@ -154,7 +155,7 @@ Tasks:
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-![Imperial Crown of Austria](https://embree.github.io/images/crown_close.jpg)  
+![Imperial Crown of Austria](https://embree.github.io/images/crown_close.jpg)
 (Imperial Crown of Austria, model by [Martin Lubich](http://www.loramel.net/), rendered with [Intel Embree](https://embree.github.io/) &mdash; [Source](https://embree.github.io/renderer.html))
 
 The act of tracing rays through the scene is by far the most expensive activity performed by appleseed during rendering. Our ray tracing kernel was state-of-the-art around 2006, there are faster algorithms ([QBVH](https://www.uni-ulm.de/fileadmin/website_uni_ulm/iui.inst.100/institut/Papers/QBVH.pdf) for instance) and faster implementations based on vectorized instructions.
@@ -211,7 +212,7 @@ Possible follow-ups:
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-![Unbiased Photon Gathering for Light Transport Simulation](https://ai2-s2-public.s3.amazonaws.com/figures/2016-11-08/375f38e5a5d28f097b641b456b366da241e463f6/6-Figure5-1.png)  
+![Unbiased Photon Gathering for Light Transport Simulation](https://ai2-s2-public.s3.amazonaws.com/figures/2016-11-08/375f38e5a5d28f097b641b456b366da241e463f6/6-Figure5-1.png)
 (Illustration from [Unbiased Photon Gathering for Light Transport Simulation](http://www.kunzhou.net/2015/UPG.pdf).)
 
 Light transport is the central problem solved by a physically-based global illumination renderer. It implies finding ways to connect, with straight lines (in the absence of scattering media such as smoke or fog), light sources with the camera taking into account how light is reflected by objects. Efficient light transport is one of the most difficult problem in physically-based rendering.
@@ -236,7 +237,7 @@ Tasks:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
-![Physically Meaningful Rendering using Tristimulus Colours](http://cg.ivd.kit.edu/publications/2015/spectrum/spec_teaser_medium.png)  
+![Physically Meaningful Rendering using Tristimulus Colours](http://cg.ivd.kit.edu/publications/2015/spectrum/spec_teaser_medium.png)
 (Illustration from [Physically Meaningful Rendering using Tristimulus Colours](https://jo.dreggn.org/home/2015_spectrum.pdf).)
 
 One of most unique features of appleseed is the possibility of rendering in both RGB (3 bands) and spectral (31 bands) colorspaces and to mix both color representations in the same scene.
@@ -268,7 +269,7 @@ Tasks:
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-<!-- ![modo Preset Browser](http://modo.docs.thefoundry.co.uk/modo/701/help/images/interface/PresetBrowser.png)  
+<!-- ![modo Preset Browser](http://modo.docs.thefoundry.co.uk/modo/701/help/images/interface/PresetBrowser.png)
 (Preset Browser from The Foundry's modo &mdash; [Source](http://modo.docs.thefoundry.co.uk/modo/701/help/pages/modointerface/viewports/PresetBrowser.html)) -->
 
 We need to allow appleseed.studio users to choose pre-made, high quality materials from a material library, as well as to save their own materials into a material library, instead of forcing them to recreate all materials in every scene. Moreover, even tiny scenes can have many materials. Artists can't rely on names to know which material is applied to an object. A material library with material previews would be a tremendous help to appleseed.studio users.
@@ -297,7 +298,7 @@ Possible follow-ups:
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-<!-- ![V-Ray Render History](https://docs.chaosgroup.com/download/attachments/21793409/max2016_3.45_VFB_Compare_AB.png?version=1&modificationDate=1479166894000&api=v2)  
+<!-- ![V-Ray Render History](https://docs.chaosgroup.com/download/attachments/21793409/max2016_3.45_VFB_Compare_AB.png?version=1&modificationDate=1479166894000&api=v2)
 (V-Ray Render History &mdash; [Source](https://docs.chaosgroup.com/display/VRAYMAXBETA/V-Ray+Frame+Buffer+%7C+VFB)) -->
 
 Finding the right trade-off between render time and quality, lighting setup, or material parameters can involve a large number of "proof" renders. A tool that would saving a render to some kind of render history and compare renders from the history would be very helpful to both users and developers.
@@ -330,7 +331,7 @@ Possible follow-ups:
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
-<!-- ![Screenshot of Blender showing the Python console](http://yorik.uncreated.net/images/2013/python-blender01.jpg)  
+<!-- ![Screenshot of Blender showing the Python console](http://yorik.uncreated.net/images/2013/python-blender01.jpg)
 (Screenshot of Blender showing the Python console &mdash; [Source](http://yorik.uncreated.net/guestblog.php?2013=314).) -->
 
 Integrating a Python interpreter will allow users of appleseed.studio to use scripting to generate, inspect, and edit scenes, and to customize the application for their specific needs.
