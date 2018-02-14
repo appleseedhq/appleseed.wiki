@@ -2,17 +2,18 @@ You are a student, and you would like to participate to this year's Google Summe
 
 ### 1. Get in touch
 
-Join [appleseed-dev](https://groups.google.com/forum/#!forum/appleseed-dev), the mailing list dedicated to the development of appleseed. This is the central place for all discussions related to the development of appleseed at large. We also occasionally discuss more general rendering topics such as new techniques, other renderers, etc. Everyone is pretty relaxed, but we all act in a civilized, professional manner (and we expect the same from everyone, including you of course).
+Join [Slack](https://slackin-naplrzjfoz.now.sh/), the central place for all discussions related to the development of appleseed at large. We also occasionally discuss more general rendering topics such as new techniques, interesting papers and open source projects, other renderers, etc. When joining Slack, feel free to choose any nickname but **please fill in your real first and last names**.
 
-We have put two measures in place to prevent spam: you will need to apply for membership (which we will grant unconditionally), and your first post will be moderated. After that you'll be free to post.
+Slack is a safe, welcoming place. Everyone is quite relaxed but we all act in a civilized, professional manner (and we expect the same from everyone, including you of course).
 
 ### 2. Introduce yourself
 
-Use your first post on appleseed-dev to introduce yourself. Don't be shy, and be honest. Here are some things we would love to know:
+When connecting to Slack for the first time, you will automatically join two channels: #general for general discussions that don't fit anywhere else, and #help for all help requests and questions related to building and running appleseed, etc.
+
+Please join the #gsoc-general channel which will be the central place for all GSoC-related discussions, and introduce yourself there. Don't be shy, and be honest. Here are some things we would love to know:
 
 About yourself:
-* What is your first name?
-* Where are you from?
+* Where are you from? (Asked out of pure curiosity, and maybe you'll meet other people from your country or city!)
 * What are you studying?
 * Where are your interests in general? In programming?
 * Do you already know what you would like to do after your studies?
