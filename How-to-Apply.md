@@ -71,9 +71,7 @@ If something goes wrong or seems incorrect, get in touch on Slack in the #help c
 
 #### Find a small bug/feature
 
-These small coding tasks are tagged with the "Good First Issue" label in our issue tracker: <br/>https://github.com/appleseedhq/appleseed/issues?q=is%3Aissue+is%3Aopen+label%3A%22Good+First+Issue%22.
-
-Let us know which you would like to tackle so that we can explain what it is about.
+These small coding tasks are tagged as [Good First Issue](https://github.com/appleseedhq/appleseed/issues?q=is%3Aissue+is%3Aopen+label%3A%22Good+First+Issue%22) in our issue tracker. Let us know which you would like to tackle so that we can explain what it is about.
 
 #### Complete the task
 
