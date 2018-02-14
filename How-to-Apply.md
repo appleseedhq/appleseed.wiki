@@ -61,7 +61,7 @@ Finally:
 
 ### 3. Complete a small coding task
 
-Beside introducing yourself, we will ask you to build appleseed on your machine and fix a small bug or implement a small feature. These are supposed to be very easy: it would take someone used to the code base mere minutes to complete. However it will undoubtly require a bit more effort on your side, so don't panic if it seems difficult at first.
+Beside introducing yourself, we will ask you to build appleseed on your machine and fix a small bug or implement a small feature. These are supposed to be very easy: it should take someone used to the code base from mere minutes to an hour to complete. However it will undoubtly require a bit more effort on your side, so don't panic if it seems difficult at first.
 
 #### Build appleseed on your machine
 
