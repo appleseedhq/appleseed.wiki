@@ -32,7 +32,7 @@ appleseed projects:
 * [Project 5: Implicit shapes](#project-5-implicit-shapes)
 * [Project 6: Unbiased Photon Gathering](#project-6-unbiased-photon-gathering)
 * [Project 7: Spectral rendering using tristimulus colours](#project-7-spectral-rendering-using-tristimulus-colours)
-* [Project 8: Hair rendering II](#project-8-hair-rendering-2)
+* [Project 8: Hair rendering II](#project-8-hair-rendering-ii)
 
 appleseed.studio projects:
 * [Project 9: Material library and browser](#project-9-material-library-and-browser)
