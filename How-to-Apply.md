@@ -4,7 +4,7 @@ You are a student, and you would like to participate to this year's Google Summe
 
 Join [Slack](https://slackin-naplrzjfoz.now.sh/), the central place for all discussions related to the development of appleseed at large. We also occasionally discuss more general rendering topics such as new techniques, interesting papers and open source projects, other renderers, etc. When joining Slack, feel free to choose any nickname but **please fill in your real first and last names**.
 
-Slack is a safe, welcoming place. Everyone is quite relaxed but we all act in a civilized, professional manner (and we expect the same from everyone, including you of course).
+Slack is a safe, welcoming place. Everyone is quite relaxed but we all act in a civilized, professional manner. We expect the same from everyone, including you of course.
 
 ### 2. Introduce yourself
 
