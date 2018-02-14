@@ -67,7 +67,7 @@ Beside introducing yourself, we will ask you to build appleseed on your machine 
 
 We have [detailed, step-by-step instructions](Building-appleseed) in our wiki: please follow them closely. 
 
-If something goes wrong or seems incorrect, get in touch on [appleseed-dev](https://groups.google.com/forum/#!forum/appleseed-dev).
+If something goes wrong or seems incorrect, get in touch on Slack in the #help channel.
 
 #### Find a small bug/feature
 
@@ -81,4 +81,4 @@ Start by reading our [[Coding Philosophy and Guidelines]]. We will ask you to fo
 
 We will help you find your way through the code base and complete the task. **However we kindly ask you to investigate on your own first.**
 
-As usual, questions are best asked on [appleseed-dev](https://groups.google.com/forum/#!forum/appleseed-dev).
+As usual, questions are best asked on Slack in the #help channel.
