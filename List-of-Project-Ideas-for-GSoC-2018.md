@@ -97,7 +97,7 @@ Possible follow-ups:
 <!-- ![IES light profiles in Cycles](https://i.imgur.com/BZ8u0Z4.png)
 (IES light profiles in Cycles &mdash; [Source](https://blenderartists.org/forum/showthread.php?276063-IES-Lamps-to-Cycles)) -->
 
-IES light profiles describe light distribution in luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information on the topic. IES light profile specifications can be found on [this page](http://www.ltblight.com/English.lproj/LTBLhelp/pages/iesformat.html). Many IES profiles can be downloaded from [this page](http://www.americanelectriclighting.com/Library/Photometry/default.asp).
+IES light profiles describe light distribution in luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information on the topic. IES light profile specifications can be found on [this page](https://web.archive.org/web/20130624194355/http://www.ltblight.com:80/English.lproj/LTBLhelp/pages/iesformat.html). Many IES profiles can be downloaded from [this page](http://www.americanelectriclighting.com/Library/Photometry/default.asp).
 
 There are no particular difficulties with this project. The parsing code can be a bit hairy but there are many open source implementations that can be leveraged or peeked at in case of ambiguity. The sampling code is probably the most interesting part but it shouldn't be difficult.
 
