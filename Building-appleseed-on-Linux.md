@@ -44,9 +44,10 @@ You will need Qt 4.8 (or later in the 4.x series) and OpenColorIO 1.0.9 if you w
    cd /directory/with/appleseed/code
 
    export APPLESEED_DEPENDENCIES=/directory/with/precompiled/dependencies
+   export APPLESEED=/repository/directory
    export CMAKE_INCLUDE_PATH=$APPLESEED_DEPENDENCIES/include
    export CMAKE_LIBRARY_PATH=$APPLESEED_DEPENDENCIES/lib
-   export LD_LIBRARY_PATH=$APPLESEED_DEPENDENCIES/lib
+   export LD_LIBRARY_PATH=$APPLESEED_DEPENDENCIES/lib:$APPLESEED/sandbox/lib/Release:$LD_LIBRARY_PATH
    ```
 
 4. Build appleseed (here with SSE4.2 support, you might want to leave this out depending on your CPU):
