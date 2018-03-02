@@ -20,7 +20,11 @@ If this returns anything older than `Python 2.7.11` then install the latest vers
 
     brew install python
 
-We assume in the remaining of this document that Python 2.7.14 is installed in `/usr/local/Cellar/python/2.7.14`. Adjust instructions if a different version of Python is installed in your system.
+We assume in the remaining of this document that Python 2.7.14 is installed in `/usr/local/Cellar/python/2.7.14`. If you install Python 2.7.14 via Homebrew, you can check where it is installed:
+
+    brew info python2
+
+Adjust instructions if a different version of Python is installed in your system.
 
 ### Libraries available through Homebrew
 
