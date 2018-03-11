@@ -93,6 +93,16 @@ When overriding a virtual methods, always tag the method with [`override`](http:
 * No space before commas, one space after commas.
 * During definition, `template <...>` statements go on their one line.
 
+### Header Files and Forward Declarations
+
+Whenever possible, forward declarations are preferred.
+
+We follow the IWYU ("Include What You Use") rule. This rule states that every C++ source file (`.h` and `.cpp`) _must_ include all header files it relies on, _even_ if those already included indirectly via other header files.
+
+The only exception is that `.cpp` files must not repeat includes already present in their "interface" header file, i.e. `foo.cpp` must not repeat includes from `foo.h`.
+
+The IWYU rule, or at least the term, was popularized by Google via their iwyu tool: https://include-what-you-use.org/
+
 ### User Interfaces
 
 As far as possible, we are following [Apple Human Interface Guidelines](https://developer.apple.com/library/mac/documentation/userexperience/conceptual/applehiguidelines/).
