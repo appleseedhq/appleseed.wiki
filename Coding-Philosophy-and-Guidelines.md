@@ -81,6 +81,7 @@ When overriding a virtual methods, always tag the method with [`override`](http:
 * Curly braces on their own line.
 * Keywords `public`, `protected` and `private` indented with two spaces.
 * Preprocessor directives such as `#ifdef`, `#endif`, `#pragma`, etc. must be left-aligned (no indentation).
+* Namespaces: the contents of all namespaces (including anonymous namespaces) must be indented, _except_ for top-level namespaces where that would result in the entire file being indented, wasting a level of indentation without any benefit.
 
 #### Spacing
 
