@@ -51,7 +51,7 @@ We were accepted into the program and our participation was a success.
 * [[Alembic Assembly]]
 * [[Alembic Camera]]
 * [[ParticleObject Design Document]]
-* [[Bezier Shutter Curves]]
+* [Bezier Shutter Curves](https://github.com/appleseedhq/appleseed-wiki/blob/master/documents/Shutter%20Curve.pdf)
 
 ### Internal Documentation
 
