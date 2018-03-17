@@ -32,7 +32,7 @@ We were accepted into the program, and our participation was once again a succes
 
 ### Google Summer of Code 2015
 
-Sadly, we didn't get in this year.
+We didn't get in this year.
 
 * [[List of Project Ideas for GSoC 2015]]
 
@@ -51,6 +51,7 @@ We were accepted into the program and our participation was a success.
 * [[Alembic Assembly]]
 * [[Alembic Camera]]
 * [[ParticleObject Design Document]]
+* [[Bezier Shutter Curves]]
 
 ### Internal Documentation
 
