@@ -10,7 +10,7 @@ In order to improve the quality of this document, please report (or better, fix!
 
 * [1. Introduction](#introduction)
 * [2. Conventions](#conventions)
-* [3. Concepts](#conventions)
+* [3. Concepts](#concepts)
 * [4. File Structure](#file-structure)
 
 <a name="introduction"/>
