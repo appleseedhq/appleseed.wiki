@@ -10,7 +10,7 @@
 
 * [[Terminology]]
 * [[Project File Format]]
-* [[AsPaths File Format]]
+* [[Light Paths File Format]]
 * [[Built-in Entities]]
 * [[Renderer Components]]
 * [[Log Format]]
