@@ -33,7 +33,7 @@ A valid AsPaths file contains the following blocks, in this order:
 
 #### Index
 
-The index is a simple data structure that allows to map pixels of a rendered image to light paths that contributed to that pixel. The index is a 2D rectangular array of W \* H entries.
+The *index* is a simple data structure that allows to map pixels of a rendered image to light paths that contributed to that pixel. The index is a 2D rectangular array of W \* H entries.
 
 An entry in the index is a structure containing two fields:
 
@@ -46,8 +46,6 @@ Layout of a **single** index entry:
 | :----------- | :----------- | :--------- | :-------------------------------------------------- |
 | N            | 8            | uint64     | Offset in the file of the first path for that pixel. |
 | N + 8        | 2            | uint16     | Number of paths for that pixel. |
-
-Each index entry occupies 10 bytes in the file.
 
 #### Name Table
 
@@ -63,3 +61,11 @@ Layout of a **single** name table entry:
 | :----------- | :----------- | :--------- | :-------------------------------------------------- |
 | N            | 2            | uint16     | Length (L) in characters of the name. |
 | N + 2        | L            | char       | Name. |
+
+#### Light Paths
+
+A light path is made of a *light path header* and a collection of *light path vertices*.
+
+| Field Offset | Field Length | Field Type | Description                                         |
+| :----------- | :----------- | :--------- | :-------------------------------------------------- |
+| N            | 4            | float      | Position in [Normalized Device Coordinates](https://github.com/appleseedhq/appleseed/wiki/Terminology#normalized-device-coordinates-ndc) of the intersection between this path and the camera's image (film) plane. This can also be understood as a floating point variant of the pixel coordinates for that path. |
