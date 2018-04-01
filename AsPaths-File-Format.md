@@ -80,6 +80,8 @@ Vertices of a light path are stored immediately after the light path's header. T
 
 The first vertex is always on a light emitter and the last vertex is always at the camera.
 
+The radiance at a vertex is expressed in Watt/steradian/m², assuming that the scene is modeled in meters (1 unit of distance = 1 meter) and that lights power are expressed in Watts.
+
 | Field Offset | Field Length | Field Type | Description                                         |
 | :----------- | :----------- | :--------- | :-------------------------------------------------- |
 | N            | 2            | uint16     | Index in the name table of the name of the object on which this vertex lies. For the first vertex of a path, this is the name of the light emitter. For the last vertex of a path, this is the name of the camera. |
