@@ -45,7 +45,7 @@ Layout of a **single** index entry:
 | Field Offset | Field Length | Field Type | Description                                         |
 | :----------- | :----------- | :--------- | :-------------------------------------------------- |
 | N            | 8            | uint64     | Offset in the file of the first path for that pixel. |
-| N + 8        | 2            | uint16     | Number of paths for that pixel. |
+| N&nbsp;+&nbsp;8        | 2            | uint16     | Number of paths for that pixel. |
 
 #### Name Table
 
@@ -60,7 +60,7 @@ Layout of a **single** name table entry:
 | Field Offset | Field Length | Field Type | Description                                         |
 | :----------- | :----------- | :--------- | :-------------------------------------------------- |
 | N            | 2            | uint16     | Length (L) in characters of the name. |
-| N + 2        | L            | char       | Name. |
+| N&nbsp;+&nbsp;2        | L            | char       | Name. |
 
 #### Light Paths
 
@@ -71,8 +71,8 @@ A light path is made of a *light path header* and a collection of *light path ve
 | Field Offset | Field Length | Field Type | Description                                         |
 | :----------- | :----------- | :--------- | :-------------------------------------------------- |
 | N            | 4            | float      | X coordinate in [Normalized Device Coordinates](https://github.com/appleseedhq/appleseed/wiki/Terminology#normalized-device-coordinates-ndc) of the image sample, i.e. the intersection between this path and the camera's image (film) plane. This can also be understood as a floating point expression of the pixel's X coordinates for that path. |
-| N + 4        | 4            | float      | Y coordinate in Normalized Device Coordinates of the image sample. |
-| N + 8        | 2            | uint16     | Number of vertices for that path. This number is always >= 2 since there is always at least one vertex on the light emitter and one vertex at the camera. |
+| N&nbsp;+&nbsp;4        | 4            | float      | Y coordinate in Normalized Device Coordinates of the image sample. |
+| N&nbsp;+&nbsp;8        | 2            | uint16     | Number of vertices for that path. This number is always >= 2 since there is always at least one vertex on the light emitter and one vertex at the camera. |
 
 ##### Light Path Vertices
 
@@ -81,9 +81,9 @@ Vertices of a light path are stored immediately after the light path's header. T
 | Field Offset | Field Length | Field Type | Description                                         |
 | :----------- | :----------- | :--------- | :-------------------------------------------------- |
 | N            | 2            | uint16     | Index in the name table of the name of the object on which this vertex lies. For the first vertex of a path, this is the name of the light emitter. For the last vertex of a path, this is the name of the camera. |
-| N + 2        | 4            | float      | X coordinate of the world space position of that vertex. |
-| N + 6        | 4            | float      | Y coordinate of the world space position of that vertex. |
-| N + 10       | 4            | float      | Z coordinate of the world space position of that vertex. |
-| N + 14       | 4            | float      | Red component of the radiance carried by the path up to this vertex. |
-| N + 18       | 4            | float      | Green component of the radiance carried by the path up to this vertex. |
-| N + 22       | 4            | float      | Blue component of the radiance carried by the path up to this vertex. |
+| N&nbsp;+&nbsp;2        | 4            | float      | X coordinate of the world space position of that vertex. |
+| N&nbsp;+&nbsp;6        | 4            | float      | Y coordinate of the world space position of that vertex. |
+| N&nbsp;+&nbsp;10       | 4            | float      | Z coordinate of the world space position of that vertex. |
+| N&nbsp;+&nbsp;14       | 4            | float      | Red component of the radiance carried by the path up to this vertex. |
+| N&nbsp;+&nbsp;18       | 4            | float      | Green component of the radiance carried by the path up to this vertex. |
+| N&nbsp;+&nbsp;22       | 4            | float      | Blue component of the radiance carried by the path up to this vertex. |
