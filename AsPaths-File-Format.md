@@ -76,7 +76,9 @@ A light path is made of a *light path header* and a collection of *light path ve
 
 ##### Light Path Vertices
 
-Vertices of a light path are stored immediately after the light path's header. They are ordered according to the direction of travel of the light: from a light emitter to the camera. The first vertex is always on a light emitter and the last vertex is always at the camera.
+Vertices of a light path are stored immediately after the light path's header. They are ordered according to the direction of travel of the light: from a light emitter to the camera.
+
+The first vertex is always on a light emitter and the last vertex is always at the camera.
 
 | Field Offset | Field Length | Field Type | Description                                         |
 | :----------- | :----------- | :--------- | :-------------------------------------------------- |
