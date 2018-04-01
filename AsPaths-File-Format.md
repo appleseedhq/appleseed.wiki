@@ -66,6 +66,24 @@ Layout of a **single** name table entry:
 
 A light path is made of a *light path header* and a collection of *light path vertices*.
 
+##### Light Path Header
+
 | Field Offset | Field Length | Field Type | Description                                         |
 | :----------- | :----------- | :--------- | :-------------------------------------------------- |
-| N            | 4            | float      | Position in [Normalized Device Coordinates](https://github.com/appleseedhq/appleseed/wiki/Terminology#normalized-device-coordinates-ndc) of the intersection between this path and the camera's image (film) plane. This can also be understood as a floating point variant of the pixel coordinates for that path. |
+| N            | 4            | float      | X coordinate in [Normalized Device Coordinates](https://github.com/appleseedhq/appleseed/wiki/Terminology#normalized-device-coordinates-ndc) of the image sample, i.e. the intersection between this path and the camera's image (film) plane. This can also be understood as a floating point expression of the pixel's X coordinates for that path. |
+| N + 4        | 4            | float      | Y coordinate in Normalized Device Coordinates of the image sample. |
+| N + 8        | 2            | uint16     | Number of vertices for that path. This number is always >= 2 since there is always at least one vertex on the light emitter and one vertex at the camera. |
+
+##### Light Path Vertices
+
+Vertices of a light path are stored immediately after the light path's header. They are ordered according to the direction of travel of the light: from a light emitter to the camera. The first vertex is always on a light emitter and the last vertex is always at the camera.
+
+| Field Offset | Field Length | Field Type | Description                                         |
+| :----------- | :----------- | :--------- | :-------------------------------------------------- |
+| N            | 2            | uint16     | Index in the name table of the name of the object on which this vertex lies. For the first vertex of a path, this is the name of the light emitter. For the last vertex of a path, this is the name of the camera. |
+| N + 2        | 4            | float      | X coordinate of the world space position of that vertex. |
+| N + 6        | 4            | float      | Y coordinate of the world space position of that vertex. |
+| N + 10       | 4            | float      | Z coordinate of the world space position of that vertex. |
+| N + 14       | 4            | float      | Red component of the radiance carried by the path up to this vertex. |
+| N + 18       | 4            | float      | Green component of the radiance carried by the path up to this vertex. |
+| N + 22       | 4            | float      | Blue component of the radiance carried by the path up to this vertex. |
