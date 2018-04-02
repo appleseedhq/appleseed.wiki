@@ -12,7 +12,10 @@ The following tools are required to build appleseed and the third-party librarie
 
 * [Python](https://www.python.org/) 2.x. Python is required by LLVM's build system. Python is also required to build appleseed.python and appleseed.studio. We currently only support the Python 2.x series, version 2.7 or later (it may or may not work with earlier versions). **We do not support Python 3.x at this time**. Make sure to use a 64-bit version of Python if you are building appleseed in 64-bit mode.
 
-**Make sure both Python and Git are in your PATH.**
+**Important:**
+
+- Make sure both Python and Git are in your PATH.
+- By Command Prompt, we really mean the Command Prompt (cmd.exe), not PowerShell!
 
 ### Disk Space
 
