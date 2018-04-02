@@ -41,6 +41,8 @@ bootstrap.bat
 b2 address-model=64 toolset=msvc-12.0
 ```
 
+(Replace `msvc-12.0` by `msvc-11.0` for VS 2012 or `msvc-14.0` for VS 2015.)
+
 #### Qt
 
 appleseed requires [Qt](https://www.qt.io/) 4.8.x. **We do not support Qt 5.x at this time**. You can download the latest Qt 4.8.x from the [Qt Downloads archive](https://download.qt.io/official_releases/qt/4.8/).
@@ -56,6 +58,8 @@ To build Qt, open a Visual Studio **x64 Native Tools** Command Prompt in Qt's ro
 configure -platform win32-msvc2013 -opensource
 nmake
 ```
+
+(Replace `win32-msvc2013` by `win32-msvc2012` for VS 2012 or `win32-msvc2015` for VS 2015.)
 
 Notes:
 
