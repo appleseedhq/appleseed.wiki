@@ -96,6 +96,7 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
    ```
    BuildAll.bat "Visual Studio 12 2013 Win64" C:\path\to\boost C:\path\to\qt\bin\qmake.exe C:\path\to\python\include C:\path\to\python27.lib
    ```
+   (Replace `"Visual Studio 12 2013 Win64"` by `"Visual Studio 11 2012 Win64"` or `"Visual Studio 14 2015 Win64"` based on the compiler version you are using.)
 
 ## Building appleseed
 
@@ -120,6 +121,7 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
           -DAPPLESEED_DEPS_STAGE_DIR=C:\path\to\appleseed-deps\stage\vc12
           ..
    ```
+   (Replace `"Visual Studio 12 2013 Win64"` by `"Visual Studio 11 2012 Win64"` or `"Visual Studio 14 2015 Win64"` based on the compiler version you are using.)
 
 4. Open the solution file `build\appleseed.sln`.
 
