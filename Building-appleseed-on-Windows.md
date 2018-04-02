@@ -15,7 +15,7 @@ The following tools are required to build appleseed and the third-party librarie
 **Important:**
 
 - Make sure both Python and Git are in your PATH.
-- By Command Prompt, we really mean the Command Prompt (cmd.exe), not PowerShell!
+- By "command prompt" we really mean Windows' Command Prompt (`cmd.exe`), not PowerShell! Moreover all commands below requires that you type them in a **x64 Native Tools Command Prompt**, i.e. a command prompt with Visual Studio's environment variables loaded.
 
 ### Disk Space
 
