@@ -112,14 +112,7 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
    ```
    mkdir build
    cd build
-   cmake -G "Visual Studio 12 Win64"
-          -DWITH_DISNEY_MATERIAL=ON
-          -DBOOST_ROOT=C:\path\to\boost
-          -DQT_QMAKE_EXECUTABLE=C:\path\to\qt\bin\qmake.exe
-          -DPYTHON_INCLUDE_DIR=C:\path\to\python\include
-          -DPYTHON_LIBRARY=C:\path\to\python27.lib
-          -DAPPLESEED_DEPS_STAGE_DIR=C:\path\to\appleseed-deps\stage\vc12
-          ..
+   cmake -G "Visual Studio 12 Win64" -DWITH_DISNEY_MATERIAL=ON -DBOOST_ROOT=C:\path\to\boost -DQT_QMAKE_EXECUTABLE=C:\path\to\qt\bin\qmake.exe -DPYTHON_INCLUDE_DIR=C:\path\to\python\include -DPYTHON_LIBRARY=C:\path\to\python27.lib -DAPPLESEED_DEPS_STAGE_DIR=C:\path\to\appleseed-deps\stage\vc12 ..
    ```
    (Replace `"Visual Studio 12 2013 Win64"` by `"Visual Studio 11 2012 Win64"` or `"Visual Studio 14 2015 Win64"` based on the compiler version you are using.)
 
