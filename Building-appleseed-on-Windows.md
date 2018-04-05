@@ -118,7 +118,12 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
 
 4. Open the solution file `build\appleseed.sln`.
 
-5. Go to *Build* and select *Rebuild Solution*.
+5. Select the configuration to build:
+   - **Debug** is a configuration suitable for debugging: all compiler optimizations are disabled and many correctness checks are performed. appleseed will run extremely slowly (50x slowdown compared to optimized builds is not unusual).
+   - **Release** is a configuration suitable for efficient rendering during development. Most optimizations are enabled and correctness checks are disabled.
+   - **Ship** is the configuration used to build shippable binaries: all optimizations are enabled, including expensive ones.
+   - **Profile** is a configuration suitable for profiling (e.g. with [Intel® VTune™ Amplifier](https://software.intel.com/en-us/intel-vtune-amplifier-xe)). All optimizations are enabled. It's basically the Ship build with debug symbols.
+6. Go to *Build* and select *Rebuild Solution*.
 
 ## Configuring the appleseed Visual Studio Solution
 
