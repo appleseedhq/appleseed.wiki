@@ -165,6 +165,7 @@ This would not solve the material/attribute assignment problem but it would decr
 
 # Known limitations
 
+* Appleseed doesn't support UV and normal animation so the Alembic assembly doesn't support it.
 * `Cyclic` and `Acyclic` `TimeSamplingType` are not supported, only `Uniform` is.
 * `HeterogeneousTopology` meshes (eg. realflow fluids) are not supported, only `ConstantTopology` (non deformed) and `HomogeneousTopology` (deformed with fixed number of vertices) are.
 
