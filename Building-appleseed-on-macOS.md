@@ -18,11 +18,11 @@ A reasonably recent version of Python 2.7 is required. Start by checking the ver
 
 If this returns anything older than `Python 2.7.11` then install the latest version of Python 2.7:
 
-    brew install python
+    brew install python@2
 
 We assume in the remaining of this document that Python 2.7.15 is installed in `/usr/local/Cellar/python@2/2.7.15`. If you install Python 2.7.15 via Homebrew, you can check where it is installed:
 
-    brew info python2
+    brew info python@2
 
 Adjust instructions if a different version of Python is installed in your system.
 
