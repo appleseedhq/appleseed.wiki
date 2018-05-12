@@ -112,7 +112,7 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
    ```
    mkdir build
    cd build
-   cmake -G "Visual Studio 12 Win64" -DWITH_DISNEY_MATERIAL=ON -DBOOST_ROOT=C:\path\to\boost -DQT_QMAKE_EXECUTABLE=C:\path\to\qt\bin\qmake.exe -DPYTHON_INCLUDE_DIR=C:\path\to\python\include -DPYTHON_LIBRARY=C:\path\to\python27.lib -DAPPLESEED_DEPS_STAGE_DIR=C:\path\to\appleseed-deps\stage\vc12 ..
+   cmake -G "Visual Studio 12 2013 Win64" -DWITH_DISNEY_MATERIAL=ON -DBOOST_ROOT=C:\path\to\boost -DQT_QMAKE_EXECUTABLE=C:\path\to\qt\bin\qmake.exe -DPYTHON_INCLUDE_DIR=C:\path\to\python\include -DPYTHON_LIBRARY=C:\path\to\python27.lib -DAPPLESEED_DEPS_STAGE_DIR=C:\path\to\appleseed-deps\stage\vc12 ..
    ```
    (Replace `"Visual Studio 12 2013 Win64"` by `"Visual Studio 11 2012 Win64"` or `"Visual Studio 14 2015 Win64"` based on the compiler version you are using.)
 
@@ -130,7 +130,7 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
 
 In order to run the various appleseed tools from within the Visual Studio solution, some things need to be adjusted.
 
-1. Select the projects of all the executable programs (at the time of writing: `animatecamera`, `appleseed.cli`, `appleseed.studio`, `convertmeshfile`, `dumpmetadata`, `makefluffy` and `projecttool`) in the Solution Explorer.
+1. Select the projects of all the executable programs (at the time of writing: `animatecamera`, `appleseed.cli`, `appleseed.studio`, `convertmeshfile`, `denoiser`, `dumpmetadata`, `makefluffy` and `projecttool`) in the Solution Explorer.
 
 2. Right-click on one of them, and select *Properties*.
 
