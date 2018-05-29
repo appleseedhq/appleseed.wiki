@@ -35,7 +35,7 @@ Let's start by installing as many dependendies with Homebrew:
     brew install xerces-c
     brew install llvm@3.9
 
-    brew tap homebrew/science
+    # brew tap homebrew/science  <- No longer necessary, openimageio is now in `homebrew/core`
     brew install openimageio
 
     brew tap cartr/qt4
