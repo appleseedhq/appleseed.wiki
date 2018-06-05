@@ -31,6 +31,7 @@ Adjust instructions if a different version of Python is installed in your system
 Let's start by installing as many dependendies with Homebrew:
 
     brew install boost --c++11 --without-single --without-static
+    brew install boost-python
     brew install zlib
     brew install xerces-c
     brew install llvm@3.9
