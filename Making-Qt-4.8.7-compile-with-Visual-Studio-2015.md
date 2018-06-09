@@ -1,6 +1,8 @@
 This patch comes from [user DarthFutuza's post on the Qt forum](https://forum.qt.io/post/338407).
 
-Apply the following patch with `patch -p0 < thispatch`:
+[Download the patch](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/documents/qt-patches/qt-486-patch2.patch) and apply it with `patch -p0 < qt-486-patch2.patch`.
+
+Content of the patch:
 
 ```diff
 diff --git a/src/3rdparty/clucene/src/CLucene/StdHeader.h b/src/3rdparty/clucene/src/CLucene/StdHeader.h
