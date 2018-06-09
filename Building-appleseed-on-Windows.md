@@ -29,11 +29,11 @@ appleseed requires [Boost C++ Libraries](http://www.boost.org/) 1.55 or later. B
 
 **There are a few patches you may need to apply, depending on the libraries and compiler versions:**
 
-* If you are using Boost 1.55 and Visual Studio 2013, you will need to [[patch Boost|Patching Boost 1.55 for Visual Studio 2013]] to make it compile, to work around a bug in Visual Studio 2013's runtime library, to fix a bug in Boost and to make recent versions of OpenImageIO and OpenShadingLanguage compile.
+* If you are using **Boost 1.55** and **Visual Studio 2013** or **Visual Studio 2015**, you will need to [[patch Boost|Patching Boost 1.55 for Visual Studio 2013]] to make it compile, to work around a bug in Visual Studio 2013's runtime library, to fix a bug in Boost and to make recent versions of OpenImageIO and OpenShadingLanguage compile.
 
-* If you are using Boost 1.55 and Visual Studio 2015, in addition to the patches above (Boost 1.55 + Visual Studio 2013), you will need to add support for Visual Studio 2015 to Boost with [[this patch|Patching Boost 1.55 for Visual Studio 2015]].
+* If you are using **Boost 1.55** and **Visual Studio 2015**, in addition to the patches above, you will need to add support for Visual Studio 2015 to Boost with [[this patch|Patching Boost 1.55 for Visual Studio 2015]].
 
-* If you are using Boost 1.61 and Visual Studio 2013, you will need to [[patch Boost|Patching Boost 1.61 for Visual Studio 2013]] to work around a bug in Visual Studio 2013's runtime library.
+* If you are using **Boost 1.61** and **Visual Studio 2013**, you will need to [[patch Boost|Patching Boost 1.61 for Visual Studio 2013]] to work around a bug in Visual Studio 2013's runtime library.
 
 To build Boost, open a Visual Studio **x64 Native Tools** Command Prompt in Boost's root directory and type:
 ```
