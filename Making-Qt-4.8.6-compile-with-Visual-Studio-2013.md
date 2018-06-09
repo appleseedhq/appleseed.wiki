@@ -1,6 +1,8 @@
 This patch was inspired by [this Qt ticket](https://bugreports.qt.io/browse/QTBUG-38025).
 
-Apply the following patch with `patch -p0 < thispatch`:
+[Download the patch](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/documents/qt-patches/qt-486-patch1.patch) and apply it with `patch -p0 < qt-486-patch1.patch`.
+
+Content of the patch:
 
 ```diff
 --- mkspecs/win32-msvc2013/qmake.conf
