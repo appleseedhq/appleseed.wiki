@@ -4,6 +4,8 @@ The Light Paths file format is a binary file format designed to efficiently stor
 
 Light Paths files conventionally use the `.aspaths` file extension (where *as* stands for *appleseed*).
 
+This specification is implemented in the form of [`aspaths2json.py`](https://github.com/appleseedhq/appleseed/blob/master/sandbox/share/aspaths2json.py), a command line utility written in Python that converts `.aspaths` files to JSON.
+
 ### File Layout
 
 #### Conventions
