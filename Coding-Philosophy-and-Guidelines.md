@@ -73,7 +73,7 @@ When overriding a virtual methods, always tag the method with [`override`](http:
 
 * Header files must have a `.h` extension and source files must have a `.cpp` extension.
 * All header and source files must begin and end with an empty line.
-* All header and source files must contain an up-to-date licensing information.
+* All header and source files must contain an up-to-date [copyright notice](https://github.com/appleseedhq/appleseed/wiki/Copyright-Notices).
 
 #### Indentation
 
@@ -91,7 +91,8 @@ When overriding a virtual methods, always tag the method with [`override`](http:
 * References and pointers: `int& x`, `int* p`.
 * No spaces around brackets.
 * No spaces around parentheses, excepted after control flow keywords (`if` `for` `while` `do`).
-* No space before commas, one space after commas.
+* No space before commas, one space after commas: `int x, y;`
+* No space between `delete` and `[]`: `delete[] array;`
 * During definition, `template <...>` statements go on their one line.
 
 ### Header Files and Forward Declarations
