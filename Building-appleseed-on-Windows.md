@@ -45,7 +45,7 @@ b2 address-model=64 toolset=msvc-12.0
 
 #### Qt
 
-appleseed requires [Qt](https://www.qt.io/) 4.8.x. **We do not support Qt 5.x at this time**. You can download the latest Qt 4.8.x from the [Qt Downloads archive](https://download.qt.io/official_releases/qt/4.8/).
+appleseed requires [Qt](https://www.qt.io/) 4.8.x. **We do not support Qt 5.x at this time**. You can download the latest Qt 4.8.x from the [Qt Downloads archive](https://download.qt.io/archive/qt/).
 
 **There are a few patches you may need to apply, depending on the libraries and compiler versions:**
 
