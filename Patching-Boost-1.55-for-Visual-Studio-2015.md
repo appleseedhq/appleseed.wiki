@@ -2,6 +2,15 @@
 
 [Download the patch](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/documents/boost-patches/boost-155-patch5.patch) and apply it with `patch -p0 < boost-155-patch5.patch`.
 
+If during Boost compilation you receive "Unknown compiler version - please run the configure tests and report the results" errors, modify these lines:
+```diff
++// last known and checked version is 19.00.24213 (VC15 update 3):
++#if (_MSC_VER > 1800 && _MSC_FULL_VER > 190024213)
+```
+with the version number of your Visual Studio 2015 install.  This can be determined by opening a Native Tools command window and typing "cl" (without parenthesis)
+
+<br>
+
 Content of the patch:
 ```diff
 --- boost/config/auto_link.hpp	2013-09-17 18:55:51.000000000 +0200
