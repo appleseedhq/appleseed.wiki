@@ -6,11 +6,11 @@ The following tools are required to build appleseed and the third-party librarie
 
 * [Git](https://git-scm.com/). Git is required to retrieve the source code from GitHub. On Windows, we recommend [Git Extensions](https://gitextensions.github.io/), [SourceTree](https://www.sourcetreeapp.com/) or [GitKraken](https://www.gitkraken.com/).
 
-* [Microsoft Visual Studio](https://www.visualstudio.com/) 2012, 2013 or 2015. The free Visual Studio Community is fully supported. It may or may not work with earlier or newer versions or with the Express edition of Visual Studio. appleseed has also compiled successfully under Visual Studio 2017 using the 2015 dependency package, however this is not guaranteed to work consistently.  **Unless stated explicitly, the instructions below assume Visual Studio 2013 (internally version 12.0): if you are using another version of Visual Studio, you will need to adapt the instructions accordingly.**
+* [Microsoft Visual Studio](https://www.visualstudio.com/) 2012, 2013 or 2015. The free Visual Studio Community is fully supported. It may or may not work with earlier or newer versions or with the Express edition of Visual Studio. appleseed has also compiled successfully under Visual Studio 2017 using the 2015 dependency package, however this is not guaranteed to work consistently. **Unless stated explicitly, the instructions below assume Visual Studio 2013 (internally version 12.0): if you are using another version of Visual Studio, you will need to adapt the instructions accordingly.**
 
 * [CMake](https://cmake.org/) 2.8.12 or later. Some people reported that they were successful in building appleseed with slightly older versions. It may or may not work. Version 2.8.12 is the earliest we officially support.
 
-* [Python](https://www.python.org/) 2.x. Python is required by LLVM's build system. Python is also required to build appleseed.python and appleseed.studio. We currently support Python 2.7 or later for appleseed.studio, however we also support 3.x for appleseed.python.  Make sure to use a 64-bit version(s) of Python if you are building appleseed in 64-bit mode.
+* [Python](https://www.python.org/) 2.x. Python is required by LLVM's build system. Python is also required to build appleseed.python and appleseed.studio. We currently support Python 2.7 or later for appleseed.studio, however we also support 3.x for appleseed.python. Make sure to use a 64-bit version of Python if you are building appleseed in 64-bit mode.
 
 **Important:**
 
