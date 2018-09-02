@@ -42,20 +42,20 @@ To build Boost, open a Visual Studio **x64 Native Tools** Command Prompt in Boos
 bootstrap.bat
 ```
 * If If you are using **Boost 1.55** and **Visual Studio 2015** or **Visual Studio 2017** you will need to make some modifications to the `project-config.jam` file for the next step to work. Open the file and add the following line:
-```
-using msvc : 14 ;
-```
-for VS 2015 or
-```
-using msvc : 14.1 ;
-```
-for VS 2017
+   ```
+   using msvc : 14 ;
+   ```
+   for VS 2015 or
+   ```
+   using msvc : 14.1 ;
+   ```
+   for VS 2017.
 
-* By default, Boost Python is compiled based on the highest version number on your system. To create the libraries for a specific Python version (or multiple versions) add the following line for each version you want to compile to the `project-config.jam` file:
-```
-using python : ## ;
-```
-(Replace ## with the version number, for example: 2.7, 3.5, 3.6)
+* By default, Boost.Python is compiled based on the highest version number on your system. To create the libraries for a specific Python version (or multiple versions) add the following line for each version you want to compile to the `project-config.jam` file:
+   ```
+   using python : ## ;
+   ```
+   (Replace ## with the version number, for example: 2.7, 3.5, 3.6)
 
 Next, enter the following command to build Boost (in this case with Python 2.7 bindings):
 ```
