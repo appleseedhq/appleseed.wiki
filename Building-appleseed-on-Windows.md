@@ -63,13 +63,13 @@ b2 address-model=64 toolset=msvc-12.0 python=2.7
 ```
 (Replace `msvc-12.0` by `msvc-11.0` for VS 2012, `msvc-14.0` for VS 2015, or `msvc-14.1` for VS 2017.)
 
-To compile additional Boost Python libraries, delete the `bin.v2` folder from the boost build directory and rerun the second step:
+To compile additional Boost.Python libraries, **delete the `bin.v2` folder from Boost's directory** and type:
 ```
 b2 address-model=64 toolset=msvc-12.0 --with-python python=3.5
 ```
 (Replace `msvc-12.0` by `msvc-11.0` for VS 2012, `msvc-14.0` for VS 2015, or `msvc-14.1` for VS 2017.)
 
-This will compile the additional Python library only.
+This will build the Boost.Python libraries only.
 
 #### Qt
 
