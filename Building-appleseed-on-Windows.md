@@ -8,9 +8,9 @@ The following tools are required to build appleseed and the third-party librarie
 
 * [Microsoft Visual Studio](https://www.visualstudio.com/) 2012, 2013, 2015 or 2017. The free Visual Studio Community is fully supported. It may or may not work with earlier or newer versions or with the Express edition of Visual Studio. **Unless stated explicitly, the instructions below assume Visual Studio 2013 (internally version 12.0): if you are using another version of Visual Studio, you will need to adapt the instructions accordingly.**
 
-* [CMake](https://cmake.org/) 2.8.12 or later. Some people reported that they were successful in building appleseed with slightly older versions. It may or may not work. Version 2.8.12 is the earliest we officially support.
+* [CMake](https://cmake.org/) 2.8.12 or later. Some people reported that they were successful in building appleseed with slightly older versions. It may or may not work. Version 2.8.12 is the earliest we officially support.  If you are using Boost 1.66 or above, you will need AT LEAST CMake 3.12.  If you do not, the Boost 1.66 libraries will not be found by the compiler and your appleseed build will fail.
 
-* [Python](https://www.python.org/) 2.x. Python is required by LLVM's build system. Python is also required to build appleseed.python and appleseed.studio. We currently support Python 2.7 or later for appleseed.studio, however we also support 3.x for appleseed.python. Make sure to use a 64-bit version of Python if you are building appleseed in 64-bit mode.
+* [Python](https://www.python.org/) Python is required by LLVM's build system. Python is also required to build appleseed.python and appleseed.studio.  Make sure to use a 64-bit version of Python if you are building appleseed in 64-bit mode.  appleseed.studio currently supports Python 2.7.  The appleseed.python bindings support 2.7 and, optionally, 3.x
 
 **Important:**
 
@@ -25,7 +25,7 @@ You will need a lot of free disk space on your machine; **50 GB** is a safe uppe
 
 #### Boost
 
-appleseed requires [Boost C++ Libraries](http://www.boost.org/) 1.55 or later. Boost 1.55 is the version used in the CY2015 and CY2016 [VFX Reference Platforms](http://www.vfxplatform.com/), while Boost 1.61 is the version used in the CY2017 VFX Reference Platform. **We recommend using Boost 1.55**. You can download a particular version of Boost from the [Boost Version History](http://www.boost.org/users/history/).
+appleseed requires [Boost C++ Libraries](http://www.boost.org/) 1.55 or later. Boost 1.55 is the version used in the CY2015 and CY2016 [VFX Reference Platforms](http://www.vfxplatform.com/)and the oldest version appleseed supports, while Boost 1.61 and 1.66 are the versions used in the CY2017 and CY2019 VFX Reference Platforms, respectively. **We recommend using Boost 1.66** as this version does not require the patching steps below to compile with VS2013, 2015 or 2017. You can download a particular version of Boost from the [Boost Version History](http://www.boost.org/users/history/).
 
 **There are a few patches you may need to apply, depending on the libraries and compiler versions:**
 
@@ -36,6 +36,10 @@ appleseed requires [Boost C++ Libraries](http://www.boost.org/) 1.55 or later. B
 * If you are using **Boost 1.55** and **Visual Studio 2017**, in addition to the patches listed above, you will also need to apply [[this patch|Patching Boost 1.55 for Visual Studio 2017]].
 
 * If you are using **Boost 1.61** and **Visual Studio 2013**, you will need to [[patch Boost|Patching Boost 1.61 for Visual Studio 2013]] to work around a bug in Visual Studio 2013's runtime library.
+
+* If you are using **Boost 1.66** and a newer revision of **Visual Studio 2017** you may see a warning stating that 'boost.config is older than your compiler version'.  This warning is harmless, however if you want to keep it from being displayed, you can follow [[these instructions|Removing compiler warning from Boost 1.66]].
+
+**Building Boost with Python 2.7 support only**
 
 To build Boost, open a Visual Studio **x64 Native Tools** Command Prompt in Boost's root directory and type:
 ```
@@ -51,25 +55,27 @@ bootstrap.bat
    ```
    for VS 2017.
 
-* By default, Boost.Python is compiled based on the highest version number on your system. To create the libraries for a specific Python version (or multiple versions) add the following line for each version you want to compile to the `project-config.jam` file:
-   ```
-   using python : ## ;
-   ```
-   (Replace ## with the version number, for example: 2.7, 3.5, 3.6)
-
-Next, enter the following command to build Boost (in this case with Python 2.7 bindings):
+Next, enter the following command to build Boost:
 ```
-b2 address-model=64 toolset=msvc-12.0 python=2.7
+b2 address-model=64 toolset=msvc-12.0
 ```
 (Replace `msvc-12.0` by `msvc-11.0` for VS 2012, `msvc-14.0` for VS 2015, or `msvc-14.1` for VS 2017.)
 
-To compile additional Boost.Python libraries, **delete the `bin.v2` folder from Boost's directory** and type:
+**Building Boost with Python 3 support**
+Python 3 support for Boost and appleseed.python is needed only if you are using or developing for the blenderseed plugin.  Compiling this library correctly requires some additional steps:
+- Make sure when you do your initial Boost compile (following the steps above) that ONLY Python 2.7 is in your system PATH.  It doesn't matter how many versions of Python you have installed, just make sure no other versions are in PATH.
+- Compile Boost using the steps above.
+- Go into your Boost folder and DELETE the bin.v2 folder.  This is essential for the next steps to work properly.
+- Remove Python 2.7 from your system PATH and add whatever version of Python 3 you want to use.  Make sure this is the ONLY version in PATH.
+- Re-compile Boost with the following command:
 ```
-b2 address-model=64 toolset=msvc-12.0 --with-python python=3.5
+b2 address-model=64 toolset=msvc-12.0 --with-python
 ```
 (Replace `msvc-12.0` by `msvc-11.0` for VS 2012, `msvc-14.0` for VS 2015, or `msvc-14.1` for VS 2017.)
 
-This will build the Boost.Python libraries only.
+This will re-compile Boost Python for version 3 only.
+
+- If you do not follow these steps exactly, the resulting Boost Python libraries may not link correctly during your appleseed build.
 
 #### Qt
 
@@ -111,7 +117,7 @@ We provide prebuild third-party libraries for Visual Studio 2012, 2013 and 2015.
 
 #### Alternative 2: Building Third-Party Libraries
 
-If you want to use a compiler other than the ones for which we provide prebuilt third-party libraries, you will need to build the third-party libraries yourself.
+If you want to use a compiler other than the ones for which we provide prebuilt third-party libraries (or a different Boost version), you will need to build the third-party libraries yourself.
 
 1. Clone this repository on your machine:
    ```
@@ -144,6 +150,13 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
    cmake -G "Visual Studio 12 2013 Win64" -DWITH_DISNEY_MATERIAL=ON -DBOOST_ROOT=C:\path\to\boost -DQT_QMAKE_EXECUTABLE=C:\path\to\qt\bin\qmake.exe -DPYTHON_INCLUDE_DIR=C:\path\to\python\include -DPYTHON_LIBRARY=C:\path\to\python27.lib -DAPPLESEED_DEPS_STAGE_DIR=C:\path\to\appleseed-deps\stage\vc12 ..
    ```
    (Replace `"Visual Studio 12 2013 Win64"` by `"Visual Studio 11 2012 Win64"` `"Visual Studio 14 2015 Win64"` or `"Visual Studio 15 2017 Win64"` based on the compiler version you are using.)
+
+- Building appleseed.python with support for Python 3:
+If you are interested in building appleseed.python with support for version 3, add the following lines to the cmake command:
+```
+-DWITH_PYTHON3_BINDINGS=ON -DPYTHON3_INCLUDE_DIR=Path\to\Python35\include -DPYTHON3_LIBRARY=Path\to\Python35\libs\python35.lib -DBOOST_PYTHON3_LIBRARY=Path\to\boost\stage\lib\Boost Python 3 lib
+```
+The Python 3 Boost libraries will usually begin with "libboost_python3" and then a number of suffixes depending on the compiler used.  At this point you will need to explicitly link either the release or debug library (contains -gd-) depending on the appleseed build type.
 
 4. Open the solution file `build\appleseed.sln`.
 
