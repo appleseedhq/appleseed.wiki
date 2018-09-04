@@ -153,12 +153,11 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
    ```
    (Replace `"Visual Studio 12 2013 Win64"` by `"Visual Studio 11 2012 Win64"` `"Visual Studio 14 2015 Win64"` or `"Visual Studio 15 2017 Win64"` based on the compiler version you are using.)
 
-- Building appleseed.python with support for Python 3:
-If you are interested in building appleseed.python with support for version 3, add the following lines to the cmake command:
-```
--DWITH_PYTHON3_BINDINGS=ON -DPYTHON3_INCLUDE_DIR=path\to\Python35\include -DPYTHON3_LIBRARY=path\to\Python35\libs\python35.lib -DBOOST_PYTHON3_LIBRARY=path\to\boost\stage\lib\Boost Python 3 lib
-```
-The Python 3 Boost libraries will usually begin with "libboost_python3" and then a number of suffixes depending on the compiler used.  At this point you will need to explicitly link either the release or debug library (the version that contains -gd- in the filename) depending on the appleseed build type.
+   **Building appleseed.python with support for Python 3:** If you are interested in building appleseed.python with support for version 3, add the following lines to the cmake command:
+   ```
+   -DWITH_PYTHON3_BINDINGS=ON -DPYTHON3_INCLUDE_DIR=path\to\Python35\include -DPYTHON3_LIBRARY=path\to\Python35\libs\python35.lib -DBOOST_PYTHON3_LIBRARY=path\to\boost\stage\lib\libboost_python3-XXX.lib
+   ```
+   The Python 3 Boost libraries will usually begin with "libboost_python3" and then a number of suffixes depending on the compiler used. At this point you will need to explicitly link either the release or debug library (the version that contains `-gd-` in the filename) depending on the appleseed build type.
 
 4. Open the solution file `build\appleseed.sln`.
 
@@ -168,9 +167,7 @@ The Python 3 Boost libraries will usually begin with "libboost_python3" and then
    - **Ship** is the configuration used to build shippable binaries: all optimizations are enabled, including expensive ones.
    - **Profile** is a configuration suitable for profiling (e.g. with [Intel® VTune™ Amplifier](https://software.intel.com/en-us/intel-vtune-amplifier-xe)). All optimizations are enabled. It's basically the Ship build with debug symbols.
 
-6. Go to *Build* and select *Rebuild Solution*.
-
-* If you are updating an existing build, you should choose *Build Solution* instead.
+6. Go to *Build* and select *Rebuild Solution*. If you are updating an existing build, you should choose *Build Solution* instead.
 
 ## Configuring the appleseed Visual Studio Solution
 
