@@ -37,7 +37,7 @@ appleseed requires [Boost C++ Libraries](http://www.boost.org/) 1.55 or later. B
 
 * If you are using **Boost 1.61** and **Visual Studio 2013**, you will need to [[patch Boost|Patching Boost 1.61 for Visual Studio 2013]] to work around a bug in Visual Studio 2013's runtime library.
 
-* If you are using **Boost 1.66** and a newer revision of **Visual Studio 2017** you may see a warning stating that 'boost.config is older than your compiler version'.  This warning is harmless, however if you want to keep it from being displayed, you can follow [[these instructions|Removing compiler warning from Boost 1.66]].
+* If you are using **Boost 1.66** and a newer revision of **Visual Studio 2017** you may see a warning stating that 'Boost.Config is older than your compiler version'.  This warning is harmless, however if you want to keep it from being displayed, you can follow [[these instructions|Removing compiler warning from Boost 1.66]].
 
 **Building Boost with Python 2.7 support only**
 
