@@ -76,7 +76,7 @@ b2 address-model=64 toolset=msvc-12.0 --with-python
 
 This will re-compile Boost Python for version 3 only.
 
-- If you do not follow these steps exactly, the resulting Boost Python libraries may not link correctly during your appleseed build.
+If you do not follow these steps exactly, the resulting Boost Python libraries may not link correctly during your appleseed build.
 
 #### Qt
 
