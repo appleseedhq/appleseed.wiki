@@ -45,15 +45,16 @@ To build Boost, open a Visual Studio **x64 Native Tools** Command Prompt in Boos
 ```
 bootstrap.bat
 ```
-* If If you are using **Boost 1.55** and **Visual Studio 2015** or **Visual Studio 2017** you will need to make some modifications to the `project-config.jam` file for the next step to work. Open the file and add the following line:
-   ```
-   using msvc : 14 ;
-   ```
-   for VS 2015 or
-   ```
-   using msvc : 14.1 ;
-   ```
-   for VS 2017.
+
+If If you are using **Boost 1.55** and **Visual Studio 2015** or **Visual Studio 2017** you will need to make some modifications to the `project-config.jam` file for the next step to work. Open the file and add the following line:
+```
+using msvc : 14 ;
+```
+for VS 2015 or
+```
+using msvc : 14.1 ;
+```
+for VS 2017.
 
 Next, enter the following command to build Boost:
 ```
