@@ -21,17 +21,12 @@ You will need Qt 4.8 (or later in the 4.x series) and OpenColorIO 1.0.9 if you w
 
 ## Building appleseed
 
-1. Clone the prebuilt dependencies repository.
+1. Download the prebuilt dependencies package and unpack it.
    ```
-   git clone git://github.com/appleseedhq/prebuilt-linux-deps.git
-   ```
-
-2. Clone the appleseed repository:
-   ```
-   git clone git://github.com/appleseedhq/appleseed.git
+   https://github.com/appleseedhq/prebuilt-linux-deps/releases/download/binaries/appleseed-deps-shared-2.0.tgz
    ```
 
-3. **If you are using gcc 5.x or newer**:
+2. **If you are using gcc 5.x or newer**:
    1. Edit the top-level `CMakeLists.txt` file.
    2. Locate the `Platform-specific settings` section.
    3. Add the following line:
