@@ -1,4 +1,4 @@
-###Removing the 'Boost.config is older than your compiler' warning.
+## Removing the 'Boost.config is older than your compiler' warning.
 
 - First, find the exact version number of the VS C++ compiler.  This can be determined by opening an x64 native tools command prompt and typing 'cl' (without parenthesis).
 
