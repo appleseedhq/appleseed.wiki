@@ -55,6 +55,7 @@ You will need Qt 4.8 (or later in the 4.x series) and OpenColorIO 1.0.9 if you w
    cd build
    cmake \
      -DCMAKE_BUILD_TYPE=Release \
+     -DWITH_EMBREE=ON \
      -DWITH_DISNEY_MATERIAL=ON \
      -DUSE_STATIC_BOOST=OFF \
      -DBOOST_INCLUDEDIR=$APPLESEED_DEPENDENCIES/include/boost_1_61_0 \
@@ -84,6 +85,9 @@ You will need Qt 4.8 (or later in the 4.x series) and OpenColorIO 1.0.9 if you w
      -DUSE_EXTERNAL_ZLIB=ON \
      -DUSE_EXTERNAL_PNG=ON \
      -DUSE_EXTERNAL_XERCES=ON \
+     -DUSE_EXTERNAL_EMBREE=ON \
+     -DEMBREE_INCLUDE_DIR=$APPLESEED_DEPENDENCIES/include \
+     -DEMBREE_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libembree3.so \
      -DUSE_SSE=ON \
      -DUSE_SSE42=ON \
      ..
