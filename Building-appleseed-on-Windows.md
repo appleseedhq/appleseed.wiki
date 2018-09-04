@@ -8,7 +8,7 @@ The following tools are required to build appleseed and the third-party librarie
 
 * [Microsoft Visual Studio](https://www.visualstudio.com/) 2012, 2013, 2015 or 2017. The free Visual Studio Community is fully supported. It may or may not work with earlier or newer versions or with the Express edition of Visual Studio. **Unless stated explicitly, the instructions below assume Visual Studio 2013 (internally version 12.0): if you are using another version of Visual Studio, you will need to adapt the instructions accordingly.**
 
-* [CMake](https://cmake.org/) 2.8.12 or later. Some people reported that they were successful in building appleseed with slightly older versions. It may or may not work. Version 2.8.12 is the earliest we officially support.  If you are using Boost 1.66 or above, you will need AT LEAST CMake 3.12.  If you do not, the Boost 1.66 libraries will not be found by the compiler and your appleseed build will fail.
+* [CMake](https://cmake.org/) 2.8.12 or later. Some people reported that they were successful in building appleseed with slightly older versions. It may or may not work. Version 2.8.12 is the earliest we officially support.  If you are using Boost 1.66 or above, you will need AT LEAST CMake 3.12.  If you use an older version, the Boost 1.66 libraries may not be found by the compiler and your appleseed build will fail.
 
 * [Python](https://www.python.org/) Python is required by LLVM's build system. Python is also required to build appleseed.python and appleseed.studio.  Make sure to use a 64-bit version of Python if you are building appleseed in 64-bit mode.  appleseed.studio currently supports Python 2.7.  The appleseed.python bindings support 2.7 and, optionally, 3.x
 
@@ -25,7 +25,7 @@ You will need a lot of free disk space on your machine; **50 GB** is a safe uppe
 
 #### Boost
 
-appleseed requires [Boost C++ Libraries](http://www.boost.org/) 1.55 or later. Boost 1.55 is the version used in the CY2015 and CY2016 [VFX Reference Platforms](http://www.vfxplatform.com/)and the oldest version appleseed supports, while Boost 1.61 and 1.66 are the versions used in the CY2017 and CY2019 VFX Reference Platforms, respectively. **We recommend using Boost 1.66** as this version does not require the patching steps below to compile with VS2013, 2015 or 2017. You can download a particular version of Boost from the [Boost Version History](http://www.boost.org/users/history/).
+appleseed requires [Boost C++ Libraries](http://www.boost.org/) 1.55 or later. Boost 1.55 is the version used in the CY2015 and CY2016 [VFX Reference Platforms](http://www.vfxplatform.com/) and the oldest version appleseed supports, while Boost 1.61 and 1.66 are used in CY2017 and CY2019, respectively. **We recommend using Boost 1.55** for now, as the precompiled dependencies are done with this version.  If you are building your own dependencies, we recommend **Boost 1.66** as this version does not require the patching steps below to compile with VS2013, 2015 or 2017. You can download a particular version of Boost from the [Boost Version History](http://www.boost.org/users/history/).
 
 **There are a few patches you may need to apply, depending on the libraries and compiler versions:**
 
@@ -154,9 +154,9 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
 - Building appleseed.python with support for Python 3:
 If you are interested in building appleseed.python with support for version 3, add the following lines to the cmake command:
 ```
--DWITH_PYTHON3_BINDINGS=ON -DPYTHON3_INCLUDE_DIR=Path\to\Python35\include -DPYTHON3_LIBRARY=Path\to\Python35\libs\python35.lib -DBOOST_PYTHON3_LIBRARY=Path\to\boost\stage\lib\Boost Python 3 lib
+-DWITH_PYTHON3_BINDINGS=ON -DPYTHON3_INCLUDE_DIR=path\to\Python35\include -DPYTHON3_LIBRARY=path\to\Python35\libs\python35.lib -DBOOST_PYTHON3_LIBRARY=path\to\boost\stage\lib\Boost Python 3 lib
 ```
-The Python 3 Boost libraries will usually begin with "libboost_python3" and then a number of suffixes depending on the compiler used.  At this point you will need to explicitly link either the release or debug library (contains -gd-) depending on the appleseed build type.
+The Python 3 Boost libraries will usually begin with "libboost_python3" and then a number of suffixes depending on the compiler used.  At this point you will need to explicitly link either the release or debug library (the version that contains -gd- in the filename) depending on the appleseed build type.
 
 4. Open the solution file `build\appleseed.sln`.
 
