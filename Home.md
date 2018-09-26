@@ -15,12 +15,20 @@
 * [[Renderer Components]]
 * [[Log Format]]
 
+### Google Summer of Code 2019
+
+This is entirely provisional at this point.
+
+* [[How to Apply]]
+
 ### Google Summer of Code 2018
 
-We're participating to [Google Summer of Code 2018](https://summerofcode.withgoogle.com/)!
+We were accepted into the program, and our participation was once again a success!
 
 * [[List of Project Ideas for GSoC 2018]]
-* [[How to Apply]]
+* [Kevin's Final Report](https://github.com/oktomus/gsoc-2018/blob/master/appleseed-final-report.md)
+* [Fedor's Final Report](https://docs.google.com/document/d/1BBKFKzQWjTVDoqYZ9ndKE8jHCdYyCv1IB1r6lNseDLQ/edit#heading=h.xexoeq93i8sj)
+* [Girish's Final Report](https://docs.google.com/document/d/1PwRI3yieYznrLBfh0sA5sI6AHinuv7MV7mva0EspN6o/edit#heading=h.xexoeq93i8sj)
 
 ### Google Summer of Code 2017
 
