@@ -28,7 +28,7 @@ Adjust instructions if a different version of Python is installed in your system
 
 ### Libraries available through Homebrew
 
-Let's start by installing as many dependendies with Homebrew:
+Let's start by installing as many dependendies as we can with Homebrew:
 
     brew install boost --c++11 --without-single --without-static
     brew install boost-python
