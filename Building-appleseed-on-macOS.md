@@ -96,7 +96,7 @@ Move to the directory of your choice, then retrieve, build and install SeExpr by
 
 ## Building appleseed
 
-You can finally clone appleseed's repository and build appleseed. Move to the directory of your choice then run the following commands:
+You can finally clone appleseed's repository and build appleseed. Move to the directory of your choice, then retrieve and build appleseed by running the following commands:
 
     git clone https://github.com/appleseedhq/appleseed.git
     cd appleseed
