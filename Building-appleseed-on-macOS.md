@@ -10,9 +10,15 @@ You may already have Homebrew installed on your system. If `brew help` returns s
 
     /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
+#### CMake
+
+CMake 2.8.12 or later is required. You can install it with Homebrew:
+
+    brew install cmake
+
 #### Python
 
-A reasonably recent version of Python 2.7 is required. Start by checking the version of Python currently installed in your system:
+Python 2.7.11 or a newer version of Python 2.7 is required. Start by checking the version of Python currently installed in your system:
 
     python --version
 
@@ -20,11 +26,11 @@ If this returns anything older than `Python 2.7.11` then install the latest vers
 
     brew install python@2
 
-You might already have the right version of Python but it just needs to be linked:
+In case you already have a recent version of Python but it just needs to be linked:
 
     brew link python@2
 
-We assume in the remaining of this document that Python 2.7.15 is installed in `/usr/local/Cellar/python@2/2.7.15`. If you installed Python 2.7.15 via Homebrew, you can check where it is installed:
+We assume in the remaining of this document that Python 2.7.15 is installed in `/usr/local/Cellar/python@2/2.7.15`. If you installed Python via Homebrew, you can check where it is installed:
 
     brew info python@2
 
@@ -34,13 +40,11 @@ Adjust instructions if a different version of Python is installed in your system
 
 Let's start by installing as many dependendies as we can with Homebrew:
 
-    brew install boost --c++11 --without-single --without-static
+    brew install boost --without-single --without-static
     brew install boost-python
     brew install zlib
     brew install xerces-c
     brew install llvm@3.9
-
-    # brew tap homebrew/science  <- No longer necessary, openimageio is now in `homebrew/core`
     brew install openimageio
 
     brew tap cartr/qt4
@@ -55,7 +59,7 @@ Let's start by installing as many dependendies as we can with Homebrew:
 
 [OpenShadingLanguage](https://github.com/imageworks/OpenShadingLanguage/) (OSL in short) is an advanced shading language for production renderers developed by Sony Pictures Imageworks. OSL is the shading language of appleseed.
 
-Clone the OSL repository and switch to the correct branch:
+Move to the directory of your choice, then clone the OSL repository and switch to the correct branch:
 
     git clone https://github.com/imageworks/OpenShadingLanguage.git
     cd OpenShadingLanguage
