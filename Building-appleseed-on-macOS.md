@@ -106,3 +106,15 @@ You can finally clone appleseed's repository and build appleseed. Move to the di
     make
 
 This will install appleseed binaries under the `sandbox/bin/Ship/` directory.
+
+## Running appleseed
+
+appleseed.studio needs to find a Python 2.7 installation at startup. Official releases of appleseed embed Python 2.7 and thus work out of the box, but developer builds don't.
+
+You can instruct appleseed.studio to use a given Python 2.7 installation via the `PYTHONHOME` environment variable:
+
+    export PYTHONHOME=/usr/local/Cellar/python@2/2.7.15/Frameworks/Python.framework/Versions/2.7/
+
+You can then start appleseed.studio from `sandbox/bin/Ship/` normally by running:
+
+    ./appleseed.studio
