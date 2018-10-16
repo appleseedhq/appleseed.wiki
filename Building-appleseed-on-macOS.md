@@ -73,7 +73,7 @@ to
 
     cmake_policy (SET CMP0042 OLD)
 
-Then build OSL and install:
+Then build and install OSL:
 
     mkdir build
     cd build
