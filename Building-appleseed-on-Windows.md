@@ -69,7 +69,7 @@ Python 3 support for Boost and appleseed.python is needed only if you are using 
 - Compile Boost using the steps above.
 - Go into your Boost folder and **delete the `bin.v2` folder**. This is essential for the next steps to work properly.
 - Remove Python 2.7 from your system PATH and add whatever version of Python 3 you want to use. Make sure this is the **only** version in PATH.
-- Re-compile Boost with the following command:
+- Re-compile Boost with the following command (`--with-python` causes only Boost.Python to be built):
   ```
   b2 address-model=64 toolset=msvc-12.0 --with-python
   ```
