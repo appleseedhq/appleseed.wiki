@@ -62,22 +62,21 @@ b2 address-model=64 toolset=msvc-12.0
 ```
 (Replace `msvc-12.0` by `msvc-11.0` for VS 2012, `msvc-14.0` for VS 2015, or `msvc-14.1` for VS 2017.)
 
-##### Building Boost with Python 3 support
+##### Building Boost with Python 2.7 and Python 3.x support
 
-Python 3 support for Boost and appleseed.python is needed only if you are using or developing for the blenderseed plugin. Compiling this library correctly requires some additional steps:
-- Make sure when you do your initial Boost compile (following the steps above) that **only** Python 2.7 is in your system PATH.  It doesn't matter how many versions of Python you have installed, just make sure no other versions are in PATH.
-- Compile Boost using the steps above.
-- Go into your Boost folder and **delete the `bin.v2` folder**. This is essential for the next steps to work properly.
-- Remove Python 2.7 from your system PATH and add whatever version of Python 3 you want to use. Make sure this is the **only** version in PATH.
-- Re-compile Boost with the following command (`--with-python` causes only Boost.Python to be built):
-  ```
-  b2 address-model=64 toolset=msvc-12.0 --with-python
-  ```
-  (Replace `msvc-12.0` by `msvc-11.0` for VS 2012, `msvc-14.0` for VS 2015, or `msvc-14.1` for VS 2017.)
-  
-  This will re-compile Boost Python for version 3 only.
+Python 3.x support for Boost and appleseed.python is needed only if you are using or developing for the blenderseed plugin. 
 
-If you do not follow these steps exactly, the resulting Boost Python libraries may not link correctly during your appleseed build.
+You must proceed as follow:
+1. Make sure that _only_ Python 3.x is in your PATH.
+2. Make sure there is no `bin.v2` directory in Boost. Delete it if it exists.
+3. Build Boost by follow the steps from the section above ("Building Boost with Python 2.7 support only").
+4. Edit your PATH to make sure this time _only_ Python 2.7 is in your PATH.
+5. Delete the `bin.v2` directory from Boost.
+6. Build Boost.Python only with the following command:
+```
+b2 address-model=64 toolset=msvc-12.0 --with-python
+```
+(Replace `msvc-12.0` by `msvc-11.0` for VS 2012, `msvc-14.0` for VS 2015, or `msvc-14.1` for VS 2017.)
 
 #### Qt
 
