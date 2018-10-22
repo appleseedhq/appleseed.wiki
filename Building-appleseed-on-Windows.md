@@ -25,7 +25,15 @@ You will need a lot of free disk space on your machine; **50 GB** is a safe uppe
 
 #### Boost
 
-appleseed requires [Boost C++ Libraries](http://www.boost.org/) 1.55 or later. Boost 1.55 is the version used in the CY2015 and CY2016 [VFX Reference Platforms](http://www.vfxplatform.com/) and the oldest version appleseed supports, while Boost 1.61 and 1.66 are used in CY2017 and CY2019, respectively. **We recommend using Boost 1.55** for now, as the precompiled dependencies are done with this version.  If you are building your own dependencies, we recommend **Boost 1.66** as this version does not require the patching steps below to compile with VS2013, 2015 or 2017. You can download a particular version of Boost from the [Boost Version History](http://www.boost.org/users/history/).
+appleseed requires [Boost C++ Libraries](http://www.boost.org/) 1.55 or later. Boost 1.55 is the version used in the CY2015 and CY2016 [VFX Reference Platforms](http://www.vfxplatform.com/) and the oldest version appleseed supports, while Boost 1.61 and 1.66 are used in CY2017 and CY2019, respectively.
+
+- You must use **Boost 1.55** if you intend to use the precompiled dependencies with Visual Studio 2012, 2013 or 2015.
+- You must use **Boost 1.66** if you intend to use the precompiled dependencies with Visual Studio 2017.
+- If you are building your own dependencies, we recommend **Boost 1.66** as this version compiles cleanly with VS 2013, 2015 and 2017 without requiring the patching steps described below.
+
+You can download a particular version of Boost from the [Boost Version History](http://www.boost.org/users/history/).
+
+##### Patching Boost
 
 **There are a few patches you may need to apply, depending on the libraries and compiler versions:**
 
