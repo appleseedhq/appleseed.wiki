@@ -39,9 +39,9 @@ appleseed requires [Boost C++ Libraries](http://www.boost.org/) 1.55 or later. B
 
 * If you are using **Boost 1.66** and a newer revision of **Visual Studio 2017** you may see a warning stating that 'Boost.Config is older than your compiler version'.  This warning is harmless, however if you want to keep it from being displayed, you can follow [[these instructions|Removing compiler warning from Boost 1.66]].
 
-##### Building Boost with Python 2.7 support only
+##### Preparing for building Boost
 
-To build Boost, open a Visual Studio **x64 Native Tools** Command Prompt in Boost's root directory and type:
+Open a Visual Studio **x64 Native Tools** Command Prompt in Boost's root directory and type:
 ```
 bootstrap.bat
 ```
@@ -56,27 +56,34 @@ using msvc : 14.1 ;
 ```
 for VS 2017.
 
-Next, enter the following command to build Boost:
-```
-b2 address-model=64 toolset=msvc-12.0
-```
-(Replace `msvc-12.0` by `msvc-11.0` for VS 2012, `msvc-14.0` for VS 2015, or `msvc-14.1` for VS 2017.)
+##### Building Boost with Python 2.7 support only
+
+1. Make sure that _only_ Python 2.7 is in your PATH.
+2. Make sure there is no `bin.v2` directory in Boost. Delete it if it exists.
+3. Type:
+   ```
+   b2 address-model=64 toolset=msvc-12.0
+   ```
+   (Replace `msvc-12.0` by `msvc-11.0` for VS 2012, `msvc-14.0` for VS 2015, or `msvc-14.1` for VS 2017.)
 
 ##### Building Boost with Python 2.7 and Python 3.x support
 
-Python 3.x support for Boost and appleseed.python is needed only if you are using or developing for the blenderseed plugin. 
+Python 3.x support for Boost and appleseed.python is needed only if you intend to develop the blenderseed plugin. 
 
-You must proceed as follow:
 1. Make sure that _only_ Python 3.x is in your PATH.
 2. Make sure there is no `bin.v2` directory in Boost. Delete it if it exists.
-3. Build Boost by follow the steps from the section above ("Building Boost with Python 2.7 support only").
+3. Type:
+   ```
+   b2 address-model=64 toolset=msvc-12.0
+   ```
+   (Replace `msvc-12.0` by `msvc-11.0` for VS 2012, `msvc-14.0` for VS 2015, or `msvc-14.1` for VS 2017.)
 4. Edit your PATH to make sure this time _only_ Python 2.7 is in your PATH.
 5. Delete the `bin.v2` directory from Boost.
 6. Build Boost.Python only with the following command:
-```
-b2 address-model=64 toolset=msvc-12.0 --with-python
-```
-(Replace `msvc-12.0` by `msvc-11.0` for VS 2012, `msvc-14.0` for VS 2015, or `msvc-14.1` for VS 2017.)
+   ```
+   b2 address-model=64 toolset=msvc-12.0 --with-python
+   ```
+   (Replace `msvc-12.0` by `msvc-11.0` for VS 2012, `msvc-14.0` for VS 2015, or `msvc-14.1` for VS 2017.)
 
 #### Qt
 
