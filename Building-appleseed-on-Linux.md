@@ -88,9 +88,13 @@ You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed
 
 #### A note regarding compiler warnings
 
-If you decide to build appleseed in `Debug` or `Release` configurations, any compiler warning will be treated as an error and builds will fail. In `Ship` and `Profile` configurations, warnings are not treated as errors and won't cause builds to fail.
+The default build configuration (or build type in CMake's terminology) is `Ship` (check [[Build Configurations]] for details).
 
-We always make sure that the `master` branch of appleseed builds cleanly (without any error or warning) on all platforms and with all supported compiler and compiler versions. **However your compiler may emit new warnings which will cause builds to fail.**
+In `Ship` and `Profile` configurations, warnings emitted by the compiler don't cause builds to fail.
+
+However, if you decide to build appleseed in `Debug` or `Release` configurations, any compiler warning will be treated as an error and will cause builds to fail. 
+
+We always make sure that the `master` branch of appleseed builds cleanly (without any warning) on all platforms and with all supported compiler and compiler versions. **However your compiler may emit new warnings which will cause builds to fail.**
 
 Ideally, we would appreciate that you investigate the cause of these warnings and submit a pull request that fix them. Alternatively, you can add `-DWARNINGS_AS_ERRORS=OFF` to CMake's command line, then run `make` again. Warnings will still be emitted by the compiler but they won't cause builds to fail anymore.
 
