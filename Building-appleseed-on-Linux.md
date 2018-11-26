@@ -47,6 +47,7 @@ You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed
    mkdir build
    cd build
    cmake \
+     -Wno-dev \
      -DWITH_EMBREE=ON \
      -DWITH_DISNEY_MATERIAL=ON \
      -DUSE_STATIC_BOOST=OFF \
@@ -85,6 +86,8 @@ You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed
      ..
    make
    ```
+
+This will install appleseed binaries under the `sandbox/bin/Ship/` directory.
 
 ### A note regarding compiler warnings
 
