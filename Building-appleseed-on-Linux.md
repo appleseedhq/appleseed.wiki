@@ -24,7 +24,13 @@ You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed
 1. Download the prebuilt dependencies package and unpack it:  
    https://github.com/appleseedhq/prebuilt-linux-deps/releases/download/binaries/appleseed-deps-shared-2.0.tgz
 
-2. **If you are using gcc 5.x or newer**:
+2. Get appleseed:
+   ```
+   git clone https://github.com/appleseedhq/appleseed.git
+   cd appleseed
+   ```
+
+3. **If you are using gcc 5.x or newer**:
    1. Edit the top-level `CMakeLists.txt` file.
    2. Locate the `Platform-specific settings` section.
    3. Add the following line:
@@ -32,7 +38,7 @@ You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed
       add_definitions (-D_GLIBCXX_USE_CXX11_ABI=0)
       ```
 
-4. Prepare the environment (**make sure to replace the placeholder paths**):
+4. Prepare the environment (**make sure to replace placeholder paths**):
    ```
    cd /directory/with/appleseed/code
 
@@ -42,7 +48,7 @@ You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed
    export LD_LIBRARY_PATH=$APPLESEED_DEPENDENCIES/lib
    ```
 
-4. Build appleseed:
+5. Build appleseed:
    ```
    mkdir build
    cd build
