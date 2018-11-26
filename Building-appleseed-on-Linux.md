@@ -90,7 +90,7 @@ You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed
 
 The default build configuration (or build type in CMake's terminology) is `Ship` (check [[Build Configurations]] for details). In `Ship` and `Profile` configurations, warnings emitted by the compiler don't cause builds to fail.
 
-However, if you decide to build appleseed in `Debug` or `Release` configurations, any compiler warning will be treated as an error and will cause builds to fail. 
+However, if you decide to build appleseed in `Debug` or `Release` configurations, **any compiler warning will be treated as an error and will cause builds to fail.**
 
 We always make sure that the `master` branch of appleseed builds cleanly (without any warning) on all platforms and with all supported compiler and compiler versions. **However your compiler may emit new warnings which will cause builds to fail.**
 
