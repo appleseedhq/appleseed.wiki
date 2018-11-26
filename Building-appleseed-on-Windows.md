@@ -159,7 +159,7 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
 
 2. Open a Visual Studio **x64 Native Tools** Command Prompt and navigate to the `appleseed\` directory.
 
-3. Type (make sure to replace the placeholder paths):
+3. Type (**make sure to replace placeholder paths**):
    ```
    mkdir build
    cd build
