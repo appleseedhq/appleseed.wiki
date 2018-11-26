@@ -171,7 +171,7 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
    ```
    -DWITH_PYTHON3_BINDINGS=ON -DPYTHON3_INCLUDE_DIR=path\to\Python35\include -DPYTHON3_LIBRARY=path\to\Python35\libs\python35.lib -DBOOST_PYTHON3_LIBRARY=path\to\boost\stage\lib\libboost_python3-XXX.lib
    ```
-   The Python 3 Boost libraries will usually begin with "libboost_python3" and then a number of suffixes depending on the compiler used. At this point you will need to explicitly link either the release or debug library (the version that contains `-gd-` in the filename) depending on the appleseed build type.
+   The Python 3 Boost libraries will usually begin with `libboost_python3` and then a number of suffixes depending on the compiler used. At this point you will need to explicitly link either the release or debug library (the version that contains `-gd-` in the filename) depending on the build configuration.
 
 4. Open the solution file `build\appleseed.sln`.
 
