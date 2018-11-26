@@ -9,6 +9,7 @@
 ### Reference Documentation
 
 * [[Terminology]]
+* [[Build Configurations]]
 * [[Project File Format]]
 * [[Light Paths File Format]]
 * [[Built-in Entities]]
