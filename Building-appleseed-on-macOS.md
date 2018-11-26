@@ -107,6 +107,16 @@ You can finally clone appleseed's repository and build appleseed. Move to the di
 
 This will install appleseed binaries under the `sandbox/bin/Ship/` directory.
 
+### A note regarding compiler warnings
+
+The default build configuration (or build type in CMake's terminology) is `Ship` (check [[Build Configurations]] for details). In `Ship` and `Profile` configurations, warnings emitted by the compiler don't cause builds to fail.
+
+However, if you decide to build appleseed in `Debug` or `Release` configurations, **any compiler warning will be treated as an error and will cause builds to fail.**
+
+We always make sure that the `master` branch of appleseed builds cleanly (without any warning) on all platforms and with all supported compiler and compiler versions. **However your compiler may emit new warnings which will cause builds to fail.**
+
+Ideally, we would appreciate that you investigate the cause of these warnings and submit a pull request that fix them. Alternatively, you can add `-DWARNINGS_AS_ERRORS=OFF` to CMake's command line, then run `make` again. Warnings will still be emitted by the compiler but they won't cause builds to fail anymore.
+
 ## Running appleseed
 
 appleseed.studio needs to find a Python 2.7 installation at startup. Official releases of appleseed embed Python 2.7 and thus work out of the box, but developer builds don't.
