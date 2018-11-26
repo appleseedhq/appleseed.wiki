@@ -24,7 +24,7 @@ You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed
 1. Download the prebuilt dependencies package and unpack it:  
    https://github.com/appleseedhq/prebuilt-linux-deps/releases/download/binaries/appleseed-deps-shared-2.0.tgz
 
-2. Get appleseed:
+2. Clone the appleseed repository:
    ```
    git clone https://github.com/appleseedhq/appleseed.git
    cd appleseed
