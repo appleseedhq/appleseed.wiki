@@ -42,7 +42,7 @@ You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed
    export LD_LIBRARY_PATH=$APPLESEED_DEPENDENCIES/lib
    ```
 
-4. Build appleseed (here with SSE4.2 support, you might want to leave this out depending on your CPU):
+4. Build appleseed:
    ```
    mkdir build
    cd build
@@ -81,8 +81,6 @@ You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed
      -DUSE_EXTERNAL_EMBREE=ON \
      -DEMBREE_INCLUDE_DIR=$APPLESEED_DEPENDENCIES/include \
      -DEMBREE_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libembree3.so \
-     -DUSE_SSE=ON \
-     -DUSE_SSE42=ON \
      ..
    make
    ```
