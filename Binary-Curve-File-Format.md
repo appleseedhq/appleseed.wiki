@@ -20,7 +20,7 @@ Binary Curve files conventionally use the `.binarycurve` file extension.
 | 2            | uint16     | File format version                                                                               |
 | variable     | composite  | Data block (see below)                                                                            |
 
-The format of the Data block depends on the value of the Version field.
+The format of the data block depends on the value of the file format version field.
 
 #### Data Block Format Version 1
 
