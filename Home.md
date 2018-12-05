@@ -8,14 +8,19 @@
 
 ### Reference Documentation
 
+#### General Documentation
+
 * [[Terminology]]
 * [[Build Configurations]]
-* [[Project File Format]]
-* [[Binary Mesh File Format]]
-* [[Light Paths File Format]]
 * [[Built-in Entities]]
 * [[Renderer Components]]
 * [[Log Format]]
+
+#### File Formats
+
+* [[Project File Format]]
+* [[Binary Mesh File Format]]
+* [[Light Paths File Format]]
 
 ### Google Summer of Code 2019
 
