@@ -24,24 +24,24 @@ The format of the Data block depends on the value of the Version field.
 
 #### Data Block Format Version 1
 
-| Field&nbsp;Length | Field&nbsp;Type | Description                                                   |
-|--------------|------------|---------------------------------------------------------------|
-| 1            | uint8      | Basis: 1 = Linear, 2 = Bézier, 3 = B-spline, 4 = Catmull-Rom  |
-| 4            | uint32     | Number of curves                                              |
-| 4            | uint32     | Number of vertices of curve #1                                |
-| 4            | float      | X coordinate of vertex #1                                     |
-| 4            | float      | Y coordinate of vertex #1                                     |
-| 4            | float      | Z coordinate of vertex #1                                     |
-| 4            | float      | X coordinate of vertex #2                                     |
-|              |            | ...                                                           |
-| 4            | float      | Curve width at vertex #1                                      |
-| 4            | float      | Curve width at vertex #2                                      |
-|              |            | ...                                                           |
-| 4            | float      | Curve opacity at vertex #1                                    |
-| 4            | float      | Curve opacity at vertex #2                                    |
-|              |            | ...                                                           |
-| 4            | float      | Red component of curve color at vertex #1                     |
-| 4            | float      | Green component of curve color at vertex #1                   |
-| 4            | float      | Blue component of curve color at vertex #1                    |
-| 4            | float      | Red component of curve color at vertex #2                     |
-|              |            | ...                                                           |
+| Field&nbsp;Length | Field&nbsp;Type | Description                                                        |
+|--------------|------------|--------------------------------------------------------------------|
+| 1            | uint8      | Curve basis: 1 = Linear, 2 = Bézier, 3 = B-spline, 4 = Catmull-Rom |
+| 4            | uint32     | Number of curves                                                   |
+| 4            | uint32     | Number of vertices of curve #1                                     |
+| 4            | float      | X coordinate of vertex #1                                          |
+| 4            | float      | Y coordinate of vertex #1                                          |
+| 4            | float      | Z coordinate of vertex #1                                          |
+| 4            | float      | X coordinate of vertex #2                                          |
+|              |            | ...                                                                |
+| 4            | float      | Curve width at vertex #1                                           |
+| 4            | float      | Curve width at vertex #2                                           |
+|              |            | ...                                                                |
+| 4            | float      | Curve opacity at vertex #1                                         |
+| 4            | float      | Curve opacity at vertex #2                                         |
+|              |            | ...                                                                |
+| 4            | float      | Red component of curve color at vertex #1                          |
+| 4            | float      | Green component of curve color at vertex #1                        |
+| 4            | float      | Blue component of curve color at vertex #1                         |
+| 4            | float      | Red component of curve color at vertex #2                          |
+|              |            | ...                                                                |
