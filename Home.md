@@ -40,6 +40,10 @@ We were accepted into the program, and our participation was once again a succes
 * [Artem's Final Report](https://github.com/biart/appleseed-volumetric-rendering-final-report/blob/master/report.md)
 * [Gleb's Final Report](https://github.com/glebmish/GSoC-appleseed-final-report/blob/master/Readme.md)
 
+### Google Summer of Code 2016
+
+We didn't participate this year.
+
 ### Google Summer of Code 2015
 
 We didn't get in this year.
