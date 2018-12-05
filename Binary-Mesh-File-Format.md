@@ -1,6 +1,6 @@
 ### Introduction
 
-The purpose of the BinaryMesh file format is to store 3D geometry in a compact and efficient-to-read form.
+The purpose of the BinaryMesh file format is to store tessellated 3D surfaces in a compact and efficient-to-read form.
 
 Binary Mesh files conventionally use the `.binarymesh` file extension.
 
