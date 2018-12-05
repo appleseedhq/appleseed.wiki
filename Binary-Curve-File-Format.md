@@ -1,6 +1,6 @@
 ### Introduction
 
-The purpose of the BinaryCurve file format is to store 3D curve geometry in a compact and efficient-to-read form.
+The purpose of the BinaryCurve file format is to store 3D curves in a compact and efficient-to-read form.
 
 Binary Curve files conventionally use the `.binarycurve` file extension.
 
