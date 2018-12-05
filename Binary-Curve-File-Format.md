@@ -14,34 +14,34 @@ Binary Curve files conventionally use the `.binarycurve` file extension.
 
 #### High-Level Structure
 
-| Field Offset | Field Length | Field Type | Description                                                                                       |
-|--------------|--------------|------------|---------------------------------------------------------------------------------------------------|
-| 0            | 11           | string     | File signature. Must be equal to `BINARYCURVE` (in capitals) for the file to be considered valid. |
-| 11           | 2            | uint16     | File format version                                                                               |
-| 13           | variable     | composite  | Data block (see below)                                                                            |
+| Field Length | Field Type | Description                                                                                       |
+|--------------|------------|---------------------------------------------------------------------------------------------------|
+| 11           | string     | File signature. Must be equal to `BINARYCURVE` (in capitals) for the file to be considered valid. |
+| 2            | uint16     | File format version                                                                               |
+| variable     | composite  | Data block (see below)                                                                            |
 
 The format of the Data block depends on the value of the Version field.
 
 #### Data Block Format Version 1
 
-| Field Offset | Field Length | Field Type | Description                                                   |
-|--------------|--------------|------------|---------------------------------------------------------------|
-| 0            | 1            | uint8      | Basis: - 1: Linear - 2: Bézier - 3: B-spline - 4: Catmull-Rom |
-| 1            | 4            | uint32     | Number of curves                                              |
-| 5            | 4            | uint32     | Number of vertices of curve #1                                |
-| 9            | 4            | float      | X coordinate of vertex #1                                     |
-| 13           | 4            | float      | Y coordinate of vertex #1                                     |
-| 17           | 4            | float      | Z coordinate of vertex #1                                     |
-| 21           | 4            | float      | X coordinate of vertex #2                                     |
-|              |              |            | ...                                                           |
-|              | 4            | float      | Curve width at vertex #1                                      |
-|              | 4            | float      | Curve width at vertex #2                                      |
-|              |              |            | ...                                                           |
-|              | 4            | float      | Curve opacity at vertex #1                                    |
-|              | 4            | float      | Curve opacity at vertex #2                                    |
-|              |              |            | ...                                                           |
-|              | 4            | float      | Red component of curve color at vertex #1                     |
-|              | 4            | float      | Green component of curve color at vertex #1                   |
-|              | 4            | float      | Blue component of curve color at vertex #1                    |
-|              | 4            | float      | Red component of curve color at vertex #2                     |
-|              |              |            | ...                                                           |
+| Field Length | Field Type | Description                                                   |
+|--------------|------------|---------------------------------------------------------------|
+| 1            | uint8      | Basis: 1 = Linear, 2 = Bézier, 3 = B-spline, 4 = Catmull-Rom  |
+| 4            | uint32     | Number of curves                                              |
+| 4            | uint32     | Number of vertices of curve #1                                |
+| 4            | float      | X coordinate of vertex #1                                     |
+| 4            | float      | Y coordinate of vertex #1                                     |
+| 4            | float      | Z coordinate of vertex #1                                     |
+| 4            | float      | X coordinate of vertex #2                                     |
+|              |            | ...                                                           |
+| 4            | float      | Curve width at vertex #1                                      |
+| 4            | float      | Curve width at vertex #2                                      |
+|              |            | ...                                                           |
+| 4            | float      | Curve opacity at vertex #1                                    |
+| 4            | float      | Curve opacity at vertex #2                                    |
+|              |            | ...                                                           |
+| 4            | float      | Red component of curve color at vertex #1                     |
+| 4            | float      | Green component of curve color at vertex #1                   |
+| 4            | float      | Blue component of curve color at vertex #1                    |
+| 4            | float      | Red component of curve color at vertex #2                     |
+|              |            | ...                                                           |
