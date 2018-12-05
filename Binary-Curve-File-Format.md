@@ -45,3 +45,15 @@ The format of the data block depends on the value of the file format version fie
 | 4            | float      | Blue component of curve color at vertex #1                         |
 | 4            | float      | Red component of curve color at vertex #2                          |
 |              |            | ...                                                                |
+
+#### Data Block Format Version 2
+
+In version 2, the data block has the same format as in version 1 but it is compressed with the [LZ4 library](https://github.com/lz4/lz4).
+
+The data block is split into multiple sub-blocks that are compressed independently. Each sub-block has the following format:
+
+| Field&nbsp;Length | Field&nbsp;Type | Description                      |
+|--------------|------------|----------------------------------|
+| 8            | uint64     | Length of uncompressed sub-block |
+| 8            | uint64     | Length of compressed sub-block   |
+| variable     | bytes[]    | Compressed sub-block             |
