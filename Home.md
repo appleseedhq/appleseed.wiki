@@ -11,6 +11,7 @@
 * [[Terminology]]
 * [[Build Configurations]]
 * [[Project File Format]]
+* [[Binary Mesh File Format]]
 * [[Light Paths File Format]]
 * [[Built-in Entities]]
 * [[Renderer Components]]
