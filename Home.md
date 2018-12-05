@@ -20,6 +20,7 @@
 
 * [[Project File Format]]
 * [[Binary Mesh File Format]]
+* [[Binary Curve File Format]]
 * [[Light Paths File Format]]
 
 ### Google Summer of Code 2019
