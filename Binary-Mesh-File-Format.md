@@ -16,9 +16,9 @@ Binary Mesh files conventionally use the `.binarymesh` file extension.
 
 | Field Offset | Field Length | Field Type | Description                                                                                      |
 |--------------|--------------|------------|--------------------------------------------------------------------------------------------------|
-| 0            | 10           | string     | File signature. Must be equal to `BINARYMESH` (in capitals) for the file to be considered valid |
-| 10           | 2            | uint16     | File format version                                                                             |
-| 12           | variable     | composite  | Data block (see below)                                                                          |
+| 0            | 10           | string     | File signature. Must be equal to `BINARYMESH` (in capitals) for the file to be considered valid. |
+| 10           | 2            | uint16     | File format version                                                                              |
+| 12           | variable     | composite  | Data block (see below)                                                                           |
 
 The format of the Data block depends on the value of the Version field.
 
