@@ -14,7 +14,7 @@ Binary Curve files conventionally use the `.binarycurve` file extension.
 
 #### High-Level Structure
 
-| Field Length | Field Type | Description                                                                                       |
+| Field&nbsp;Length | Field&nbsp;Type | Description                                                                                       |
 |--------------|------------|---------------------------------------------------------------------------------------------------|
 | 11           | string     | File signature. Must be equal to `BINARYCURVE` (in capitals) for the file to be considered valid. |
 | 2            | uint16     | File format version                                                                               |
@@ -24,7 +24,7 @@ The format of the Data block depends on the value of the Version field.
 
 #### Data Block Format Version 1
 
-| Field Length | Field Type | Description                                                   |
+| Field&nbsp;Length | Field&nbsp;Type | Description                                                   |
 |--------------|------------|---------------------------------------------------------------|
 | 1            | uint8      | Basis: 1 = Linear, 2 = Bézier, 3 = B-spline, 4 = Catmull-Rom  |
 | 4            | uint32     | Number of curves                                              |
