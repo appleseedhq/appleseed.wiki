@@ -2,13 +2,11 @@ You are a student, and you would like to participate to this year's Google Summe
 
 ### 1. Get in touch
 
-Join [Slack](https://slackin-naplrzjfoz.now.sh/), the central place for all discussions related to the development of appleseed at large. We also occasionally discuss more general rendering topics such as new techniques, interesting papers and open source projects, other renderers, etc. When joining Slack, feel free to choose any nickname but **please fill in your real first and last names**.
+Join [appleseed's Discord server](https://discord.gg/dNCE5J8), the central place for all discussions related to the development of appleseed at large. We also occasionally discuss more general rendering topics such as new techniques, interesting papers and open source projects, other renderers, etc. When joining Discord, feel free to choose any nickname but **please fill in your real first and last names**.
 
-Slack is a safe, welcoming place. Everyone is quite relaxed but we all act in a civilized, professional manner. We expect the same from everyone, including you of course.
+Discord is a safe, welcoming place. Everyone is quite relaxed but we all act in a civilized, professional manner. We expect the same from everyone, including you of course.
 
 ### 2. Introduce yourself
-
-When connecting to Slack for the first time, you will automatically join two channels: #general for general discussions that don't fit anywhere else, and #help for all help requests and questions related to building and running appleseed, etc.
 
 Please join the #gsoc-general channel which will be the central place for all GSoC-related discussions, and introduce yourself there. Don't be shy, and be honest. Here are some things we would love to know:
 
@@ -79,4 +77,4 @@ Start by reading our [[Coding Philosophy and Guidelines]]. We will ask you to fo
 
 We will help you find your way through the code base and complete the task. **However we kindly ask you to investigate on your own first.**
 
-As usual, questions are best asked on Slack in the #help channel.
+As usual, questions are best asked on Discord in the *help* sub-channels.
