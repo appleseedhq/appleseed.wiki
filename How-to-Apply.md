@@ -65,7 +65,7 @@ Beside introducing yourself, we will ask you to build appleseed on your machine 
 
 We have [detailed, step-by-step instructions](Building-appleseed) in our wiki: please follow them closely. 
 
-If something goes wrong or seems incorrect, get in touch on Slack in the #help channel.
+If something goes wrong or seems incorrect, get in touch on Discord in the #help channel.
 
 #### Find a small bug/feature
 
