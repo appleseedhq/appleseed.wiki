@@ -2,7 +2,7 @@
 
 Boost 1.66 does not compile with Python 3.7 out of the box.  In order to do so, you must patch one of the Boost.python files before compiling.
 
-[Download the patch](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/blob/master/documents/boost-patches/boost_166_py37.patch) and apply it with `patch -p0 < boost_166_py37.patch`.
+[Download the patch](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/documents/boost-patches/boost_166_py37.patch) and apply it with `patch -p0 < boost_166_py37.patch`.
 
 Content of the patch:
 ```diff
