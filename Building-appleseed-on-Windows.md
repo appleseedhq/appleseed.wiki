@@ -47,6 +47,8 @@ You can download a particular version of Boost from the [Boost Version History](
 
 * If you are using **Boost 1.66** and a newer revision of **Visual Studio 2017** you may see a warning stating that 'Boost.Config is older than your compiler version'.  This warning is harmless, however if you want to keep it from being displayed, you can follow [[these instructions|Removing compiler warning from Boost 1.66]].
 
+* If you are compiling **Boost 1.66** with support for Python 3.7 (for the latest Blender builds), you will need to apply [[this patch|Patching Boost 1.66 for Python 3.7]].
+
 ##### Preparing for building Boost
 
 Open a Visual Studio **x64 Native Tools** Command Prompt in Boost's root directory and type:
