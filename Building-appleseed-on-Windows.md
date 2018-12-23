@@ -171,10 +171,8 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
 
    **Building appleseed.python with support for Python 3:** If you are interested in building appleseed.python with support for version 3, add the following lines to the cmake command:
    ```
-   -DWITH_PYTHON3_BINDINGS=ON -DPYTHON3_INCLUDE_DIR=path\to\Python35\include -DPYTHON3_LIBRARY=path\to\Python35\libs\python35.lib -DBOOST_PYTHON3_LIBRARY=path\to\boost\stage\lib\libboost_python3-XXX.lib
+   -DWITH_PYTHON3_BINDINGS=ON -DPYTHON3_INCLUDE_DIR=path\to\Python3x\include -DPYTHON3_LIBRARY=path\to\Python3x\libs\python35.lib
    ```
-   The Python 3 Boost libraries will usually begin with `libboost_python3` and then a number of suffixes depending on the compiler used. At this point you will need to explicitly link either the release or debug library (the version that contains `-gd-` in the filename) depending on the build configuration.
-
 4. Open the solution file `build\appleseed.sln`.
 
 5. Select the configuration to build (check [[Build Configurations]] for details).
