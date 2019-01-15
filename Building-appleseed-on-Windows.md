@@ -56,7 +56,7 @@ Open a Visual Studio **x64 Native Tools** Command Prompt in Boost's root directo
 bootstrap.bat
 ```
 
-If If you are using **Boost 1.55** and **Visual Studio 2015** or **Visual Studio 2017** you will need to make some modifications to the `project-config.jam` file for the next step to work. Open the file and add the following line:
+If you are using **Boost 1.55** and **Visual Studio 2015** or **Visual Studio 2017** you will need to make some modifications to the `project-config.jam` file for the next step to work. Open the file and add the following line:
 ```
 using msvc : 14 ;
 ```
