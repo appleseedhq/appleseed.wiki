@@ -28,6 +28,4 @@ Content of the patch:
  #else
    void* convert_to_cstring(PyObject* obj)
    {
--- 
-2.20.1.windows.1
 ```
