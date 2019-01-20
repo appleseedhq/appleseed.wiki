@@ -87,7 +87,7 @@ Python 3.x support for Boost and appleseed.python is needed only if you intend t
    b2 address-model=64 toolset=msvc-12.0
    ```
    (Replace `msvc-12.0` by `msvc-11.0` for VS 2012, `msvc-14.0` for VS 2015, or `msvc-14.1` for VS 2017.)
-4. Edit your PATH to make sure this time _only_ Python 2.7 is in your PATH.
+4. Edit your PATH to make sure this time _only_ Python 2.7 is present.
 5. Delete the `bin.v2` directory from Boost.
 6. Build Boost.Python only with the following command:
    ```
