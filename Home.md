@@ -23,6 +23,10 @@
 * [[Binary Curve File Format]]
 * [[Light Paths File Format]]
 
+#### OSL Shaders
+
+* [[Rules and Conventions]]
+
 ### Google Summer of Code 2019
 
 This is entirely provisional at this point.
