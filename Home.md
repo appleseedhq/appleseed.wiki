@@ -63,7 +63,7 @@ We didn't get in this year.
 
 * [[List of Project Ideas for GSoC 2015]]
 
-### 2014 Edition
+#### 2014 Edition
 
 We were accepted into the program and our participation was a success.
 
