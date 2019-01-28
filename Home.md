@@ -27,13 +27,15 @@
 
 * [[Rules and Conventions]]
 
-### Google Summer of Code 2019
+### Google Summer of Code
+
+#### 2019 Edition
 
 This is entirely provisional at this point.
 
 * [[How to Apply]]
 
-### Google Summer of Code 2018
+#### 2018 Edition
 
 We were accepted into the program, and our participation was once again a success!
 
@@ -42,7 +44,7 @@ We were accepted into the program, and our participation was once again a succes
 * [Fedor's Final Report](https://docs.google.com/document/d/1BBKFKzQWjTVDoqYZ9ndKE8jHCdYyCv1IB1r6lNseDLQ/edit#heading=h.xexoeq93i8sj)
 * [Girish's Final Report](https://docs.google.com/document/d/1PwRI3yieYznrLBfh0sA5sI6AHinuv7MV7mva0EspN6o/edit#heading=h.xexoeq93i8sj)
 
-### Google Summer of Code 2017
+#### 2017 Edition
 
 We were accepted into the program, and our participation was once again a success!
 
@@ -51,17 +53,17 @@ We were accepted into the program, and our participation was once again a succes
 * [Artem's Final Report](https://github.com/biart/appleseed-volumetric-rendering-final-report/blob/master/report.md)
 * [Gleb's Final Report](https://github.com/glebmish/GSoC-appleseed-final-report/blob/master/Readme.md)
 
-### Google Summer of Code 2016
+#### 2016 Edition
 
 We didn't participate this year.
 
-### Google Summer of Code 2015
+#### 2015 Edition
 
 We didn't get in this year.
 
 * [[List of Project Ideas for GSoC 2015]]
 
-### Google Summer of Code 2014
+### 2014 Edition
 
 We were accepted into the program and our participation was a success.
 
