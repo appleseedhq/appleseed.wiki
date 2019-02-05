@@ -33,6 +33,7 @@
 
 This is entirely provisional at this point.
 
+* [[List of Project Ideas for GSoC 2019]]
 * [[How to Apply]]
 
 #### 2018 Edition
