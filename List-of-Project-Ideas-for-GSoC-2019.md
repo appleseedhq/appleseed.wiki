@@ -46,9 +46,6 @@ appleseed-max projects:
 appleseed-maya projects:
 * [Project 14: Interactive rendering](#project-14-interactive-rendering)
 
-New standalone tools:
-* [Project 15: Small standalone render viewer](#project-15-small-standalone-render-viewer)
-
 (Renders and photographs below used with permission of the authors.)
 
 # appleseed Projects
@@ -454,33 +451,3 @@ The goal of this project is to enable interactive appleseed rendering inside May
 2. Implement a first version of interactive rendering limited to camera movements.
 3. Add support for live material and light adjustements.
 4. Add support for object movements and deformations.
-
-# New Standalone Tools
-
-## Medium Difficulty
-
-### Project 15: Small standalone render viewer
-
-* **Required skills**: C++, Qt
-* **Challenges**: Building a new tool from scratch
-* **Primary mentor**: Esteban
-* **Secondary mentor**: Franz
-
-<!-- ![Monotone Minimal's VFB+](http://www.monotoneminimal.com/wp-content/uploads/2012/06/VFB_v2.6_A1.jpg)
-(Monotone Minimal's VFB+ &mdash; [Source](http://www.monotoneminimal.com/vfb)) -->
-
-The goal of this project is to implement a small standalone render viewer tool. The tool would communicate with the renderer using sockets and would display the image currently being rendered.
-
-The viewer would be handy for appleseed users and also could be integrated in future versions of our integration plugins with Maya and 3ds Max.
-
-Tasks:
-
-1. Design a protocol that the renderer and the viewer would use to communicate.
-2. Write a tile callback class that sends appleseed image data to the viewer.
-3. Display the image as it is being rendered in the viewer.
-
-Possible follow-ups:
-
-1. Add basic image pan and zoom controls.
-2. Implement simple tone mapping operators.
-3. Implement basic support for LUTs or OpenColorIO color management.
