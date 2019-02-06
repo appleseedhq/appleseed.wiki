@@ -347,26 +347,21 @@ Possible follow-ups:
 
 
 
-### Project 11: Python scripting
+### Project 11: Transform Widgets
 
-* **Required skills**: C++, Python, Qt
-* **Challenges**: Impacts the build system and the deployment story
-* **Primary mentor**: Esteban
-* **Secondary mentor**: Franz
+* **Required skills**: C++, Qt, OpenGL
+* **Challenges**: Interacting with the Project Explorer
+* **Primary mentor**: Franz
+* **Secondary mentor**: Esteban
 
-<!-- ![Screenshot of Blender showing the Python console](http://yorik.uncreated.net/images/2013/python-blender01.jpg)
-(Screenshot of Blender showing the Python console &mdash; [Source](http://yorik.uncreated.net/guestblog.php?2013=314).) -->
-
-Integrating a Python interpreter will allow users of appleseed.studio to use scripting to generate, inspect, and edit scenes, and to customize the application for their specific needs.
-
-In addition it will allow future parts of appleseed.studio to be written in Python, speeding up the development process and making it easier to contribute.
+The goal of this project is to allow a user to translate, rotate and scale assembly instances, object instances and lights using visual widgets rendered with OpenGL on top of the raytraced output.
 
 Tasks:
 
-1. Integrate a Python interpreter in appleseed.studio.
-2. Import appleseed.python at application startup and write code to make the currently open scene in appleseed.studio accessible from Python.
-3. Add a basic script editor and console widget to appleseed.studio using Qt.
-4. Allow limited customization of appleseed.studio (such as custom menu items) in Python.
+1. Add a way to layer a framebuffer rendered with OpenGL on top of the raytraced output with as little an impact on performances as possible.
+2. Draw translation/rotation/scaling widgets when a transformable entity (assembly instance, object instance, light) is selected.
+3. Handle user interaction with these widgets.
+4. Update the entity's transformation during interaction.
 
 
 
