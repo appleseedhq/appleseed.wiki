@@ -261,7 +261,9 @@ Tasks:
 
 Hair rendering has been the subject of two of our past GSoC participations. A first student implemented high performance ray-curve intersection into the engine, and a second student added the infrastructure necessary to efficiently handle curves such as high performance curve file format and I/O.
 
-The goal of this project is to "close the loop" by implementing at least one production-ready hair shading model.
+The goal of this project is to "close the loop" by implementing at least one production-ready hair shading model. This project implies implementing one or several BCSDF (Bidirectional Curve Scattering Distribution Function) in appleseed and writing one or several artist-friendly OSL (OpenShadingLanguage) shaders.
+
+One possible starting point for this work is the paper [Importance Sampling for Physically-Based Hair Fiber Models](https://cg.ivd.kit.edu/publications/pubhanika/2013_hairbrief.pdf).
 
 Tasks:
 
@@ -269,6 +271,12 @@ Tasks:
 2. Implement the chosen algorithm(s).
 3. Add regression test scenes.
 4. Create one or a couple "eye candy" scenes and renders to showcase the long awaited hair rendering feature.
+
+Possible follow-ups:
+
+* Add support for curve rendering in appleseed for 3ds Max.
+* Add support for curve rendering in appleseed for Maya.
+* Add support for curve rendering in appleseed for Blender.
 
 
 
