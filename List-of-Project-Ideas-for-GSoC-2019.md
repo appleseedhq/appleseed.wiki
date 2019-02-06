@@ -37,7 +37,7 @@ appleseed projects:
 appleseed.studio projects:
 * [Project 9: Material library and browser](#project-9-material-library-and-browser)
 * [Project 10: Render history and render comparisons](#project-10-render-history-and-render-comparisons)
-* [Project 11: Translation/Rotation/Scaling Widgets](#project-11-python-scripting)
+* [Project 11: Translation/Rotation/Scaling Widgets](#project-11-translationrotationscaling-widgets)
 
 appleseed-max projects:
 * [Project 12: appleseed camera](#project-12-appleseed-camera)
