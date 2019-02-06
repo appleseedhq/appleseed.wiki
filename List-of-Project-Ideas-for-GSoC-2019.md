@@ -357,6 +357,10 @@ Possible follow-ups:
 
 The goal of this project is to allow a user to translate, rotate and scale assembly instances, object instances and lights using visual widgets rendered with OpenGL on top of the raytraced output.
 
+For example, here are the manipulator widgets of Autodesk 3ds Max 2019:
+
+![Manipulator widgets of Autodesk 3ds Max 2019](https://github.com/appleseedhq/appleseed-wiki/blob/master/images/3ds-max-manipulator-widgets.png)
+
 Tasks:
 
 1. Add a way to layer a framebuffer rendered with OpenGL on top of the raytraced output with as little an impact on performances as possible.
