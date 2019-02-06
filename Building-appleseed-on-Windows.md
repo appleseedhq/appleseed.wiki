@@ -10,7 +10,7 @@ The following tools are required to build appleseed and the third-party librarie
 
 * [CMake](https://cmake.org/) 3.1 or later. Some people reported that they were successful in building appleseed with slightly older versions. It may or may not work. Version 3.1 is the earliest we officially support. If you are using Boost 1.66 or above, you will need _at least_ CMake 3.12 (if you use an older version, the Boost 1.66 libraries may not be found by the compiler and your appleseed build will fail).
 
-* [Python](https://www.python.org/) Python is required by LLVM's build system. Python is also required to build appleseed.python (appleseed's Python bindings) and appleseed.studio. Make sure to use a 64-bit version of Python if you are building appleseed in 64-bit mode. You will need at least Python 2.7. If you intend to build appleseed.python for Python 3.x, you will also need Python 3.x.
+* [Python](https://www.python.org/) 2.x. Python is required by LLVM's build system. Python is also required to build appleseed.python (appleseed's Python bindings) and appleseed.studio. Make sure to use a 64-bit version of Python if you are building appleseed in 64-bit mode. You will need a recent version of Python 2.7 (2.7.6 is known to cause problem, Python 2.7.14 is known to work). If you intend to build appleseed.python for Python 3.x, you will also need Python 3.x.
 
 **Important:**
 
