@@ -37,7 +37,7 @@ appleseed projects:
 appleseed.studio projects:
 * [Project 9: Material library and browser](#project-9-material-library-and-browser)
 * [Project 10: Render history and render comparisons](#project-10-render-history-and-render-comparisons)
-* [Project 11: Python scripting](#project-11-python-scripting)
+* [Project 11: Translation/Rotation/Scaling Widgets](#project-11-python-scripting)
 
 appleseed-max projects:
 * [Project 12: appleseed camera](#project-12-appleseed-camera)
@@ -347,7 +347,7 @@ Possible follow-ups:
 
 
 
-### Project 11: Transform Widgets
+### Project 11: Translation/Rotation/Scaling Widgets
 
 * **Required skills**: C++, Qt, OpenGL
 * **Challenges**: Interacting with the Project Explorer
