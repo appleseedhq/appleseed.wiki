@@ -32,7 +32,7 @@ appleseed projects:
 * [Project 5: Implicit shapes](#project-5-implicit-shapes)
 * [Project 6: Unbiased Photon Gathering](#project-6-unbiased-photon-gathering)
 * [Project 7: Spectral rendering using tristimulus colours](#project-7-spectral-rendering-using-tristimulus-colours)
-* [Project 8: Hair rendering II](#project-8-hair-rendering-ii)
+* [Project 8: Hair shading](#project-8-hair-shading)
 
 appleseed.studio projects:
 * [Project 9: Material library and browser](#project-9-material-library-and-browser)
@@ -252,32 +252,25 @@ Tasks:
 2. Add unit tests and test scenes.
 3. Render the whole test suite, identify differences due to the new color conversion code and update reference images as appropriate.
 
-### Project 8: Hair rendering II
+### Project 8: Hair shading
 
 * **Required skills**: C++
-* **Challenges**: Refactoring
+* **Challenges**: Understanding scientific papers and dealing with errors
 * **Primary mentor**: Esteban
 * **Secondary mentor**: Franz
 
-In a previous GSoC basic support for curves primitives was added to appleseed.
-While it was a good starting point, there are some missing features that are
-required to be able to render scenes containing hair and fur.
+Hair rendering has been the subject of two of our past GSoC participations. A first student implemented high performance ray-curve intersection into the engine, and a second student added the infrastructure necessary to efficiently handle curves such as high performance curve file format and I/O.
 
-The goal of this project would be to move appleseed's support for hair and fur rendering
-closer to being useful in production.
+The goal of this project is to "close the loop" by implementing at least one production-ready hair shading model.
 
 Tasks:
 
-1. Implement a binary file format for curve primitives similar to the existing binarymesh format.
-2. Extend our curves primitives to store and use colors and opacities per control vertex.
-3. Add support for motion blur to curve primitives.
+1. Survey the state-of-the-art in hair rendering.
+2. Implement the chosen algorithm(s).
+3. Add regression test scenes.
+4. Create one or a couple "eye candy" scenes and renders to showcase the long awaited hair rendering feature.
 
-Possible follow-ups:
 
-* Implement a hair shading model.
-* Investigate alternative ray - curve intersection algorithms.
-* Implement the ability to export hair from one of our DCC plugins.
-* Investigate alternative BVHs optimized for curve primitives.
 
 # appleseed.studio Projects
 
