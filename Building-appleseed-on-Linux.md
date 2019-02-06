@@ -52,42 +52,42 @@ You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed
    ```
    mkdir build
    cd build
-    cmake \
-      -Wno-dev \
-      -DWITH_EMBREE=ON \
-      -DWITH_DISNEY_MATERIAL=ON \
-      -DUSE_STATIC_BOOST=OFF \
-      -DUSE_SYSTEM_ZLIB=ON \
-      -DUSE_SYSTEM_PNG=ON \
-      -DUSE_SYSTEM_EXR=ON \
-      -DUSE_SYSTEM_XERCES=ON \
-      -DUSE_SYSTEM_SEEXPR=ON \
-      -DUSE_SYSTEM_OIIO=ON \
-      -DUSE_SYSTEM_OCIO=ON \
-      -DUSE_SYSTEM_OSL=ON \
-      -DUSE_SYSTEM_EMBREE=ON \
-      -DBOOST_INCLUDEDIR=$APPLESEED_DEPENDENCIES/include/boost_1_61_0 \
-      -DBOOST_LIBRARYDIR=$APPLESEED_DEPENDENCIES/lib/ \
-      -DBoost_ATOMIC_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_atomic-gcc48-mt-1_61.so.1.61.0 \
-      -DBoost_CHRONO_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_chrono-gcc48-mt-1_61.so.1.61.0 \
-      -DBoost_DATE_TIME_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_date_time-gcc48-mt-1_61.so.1.61.0 \
-      -DBoost_FILESYSTEM_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_filesystem-gcc48-mt-1_61.so.1.61.0 \
-      -DBoost_PYTHON_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libboost_python-gcc48-mt-1_61.so.1.61.0 \
-      -DBoost_PYTHON_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_python-gcc48-mt-1_61.so.1.61.0 \
-      -DBoost_REGEX_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_regex-gcc48-mt-1_61.so.1.61.0 \
-      -DBoost_SYSTEM_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_system-gcc48-mt-1_61.so.1.61.0 \
-      -DBoost_SERIALIZATION_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_serialization-gcc48-mt-1_61.so.1.61.0 \
-      -DBoost_THREAD_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_thread-gcc48-mt-1_61.so.1.61.0 \
-      -DBoost_WAVE_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_wave-gcc48-mt-1_61.so.1.61.0 \
-      -DSEEXPREDITOR_INCLUDE_DIR=$APPLESEED_DEPENDENCIES/include \
-      -DSEEXPREDITOR_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libSeExprEditor.so \
-      -DOSL_COMPILER=$APPLESEED_DEPENDENCIES/bin/oslc \
-      -DOSL_MAKETX=$APPLESEED_DEPENDENCIES/bin/maketx \
-      -DOSL_QUERY_INFO=$APPLESEED_DEPENDENCIES/bin/oslinfo \
-      -DOPENIMAGEIO_OIIOTOOL=$APPLESEED_DEPENDENCIES/bin/oiiotool \
-      -DEMBREE_INCLUDE_DIR=$APPLESEED_DEPENDENCIES/include \
-      -DEMBREE_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libembree3.so \
-      ..
+   cmake \
+     -Wno-dev \
+     -DWITH_EMBREE=ON \
+     -DWITH_DISNEY_MATERIAL=ON \
+     -DUSE_STATIC_BOOST=OFF \
+     -DUSE_SYSTEM_ZLIB=ON \
+     -DUSE_SYSTEM_PNG=ON \
+     -DUSE_SYSTEM_EXR=ON \
+     -DUSE_SYSTEM_XERCES=ON \
+     -DUSE_SYSTEM_SEEXPR=ON \
+     -DUSE_SYSTEM_OIIO=ON \
+     -DUSE_SYSTEM_OCIO=ON \
+     -DUSE_SYSTEM_OSL=ON \
+     -DUSE_SYSTEM_EMBREE=ON \
+     -DBOOST_INCLUDEDIR=$APPLESEED_DEPENDENCIES/include/boost_1_61_0 \
+     -DBOOST_LIBRARYDIR=$APPLESEED_DEPENDENCIES/lib/ \
+     -DBoost_ATOMIC_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_atomic-gcc48-mt-1_61.so.1.61.0 \
+     -DBoost_CHRONO_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_chrono-gcc48-mt-1_61.so.1.61.0 \
+     -DBoost_DATE_TIME_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_date_time-gcc48-mt-1_61.so.1.61.0 \
+     -DBoost_FILESYSTEM_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_filesystem-gcc48-mt-1_61.so.1.61.0 \
+     -DBoost_PYTHON_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libboost_python-gcc48-mt-1_61.so.1.61.0 \
+     -DBoost_PYTHON_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_python-gcc48-mt-1_61.so.1.61.0 \
+     -DBoost_REGEX_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_regex-gcc48-mt-1_61.so.1.61.0 \
+     -DBoost_SYSTEM_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_system-gcc48-mt-1_61.so.1.61.0 \
+     -DBoost_SERIALIZATION_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_serialization-gcc48-mt-1_61.so.1.61.0 \
+     -DBoost_THREAD_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_thread-gcc48-mt-1_61.so.1.61.0 \
+     -DBoost_WAVE_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_wave-gcc48-mt-1_61.so.1.61.0 \
+     -DSEEXPREDITOR_INCLUDE_DIR=$APPLESEED_DEPENDENCIES/include \
+     -DSEEXPREDITOR_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libSeExprEditor.so \
+     -DOSL_COMPILER=$APPLESEED_DEPENDENCIES/bin/oslc \
+     -DOSL_MAKETX=$APPLESEED_DEPENDENCIES/bin/maketx \
+     -DOSL_QUERY_INFO=$APPLESEED_DEPENDENCIES/bin/oslinfo \
+     -DOPENIMAGEIO_OIIOTOOL=$APPLESEED_DEPENDENCIES/bin/oiiotool \
+     -DEMBREE_INCLUDE_DIR=$APPLESEED_DEPENDENCIES/include \
+     -DEMBREE_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libembree3.so \
+     ..
    make
    ```
 
