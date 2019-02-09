@@ -169,10 +169,11 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
    ```
    (Replace `"Visual Studio 12 2013 Win64"` by `"Visual Studio 11 2012 Win64"` `"Visual Studio 14 2015 Win64"` or `"Visual Studio 15 2017 Win64"` based on the compiler version you are using.)
 
-   **Building appleseed.python with support for Python 3:** If you are interested in building appleseed.python with support for version 3, add the following lines to the cmake command:
+   **Building appleseed.python with support for Python 3.x:** If you are interested in building appleseed.python with support for Python 3.x, add the following lines to the CMake command:
    ```
-   -DWITH_PYTHON3_BINDINGS=ON -DPYTHON3_INCLUDE_DIR=path\to\Python3x\include -DPYTHON3_LIBRARY=path\to\Python3x\libs\python35.lib
+   -DWITH_PYTHON3_BINDINGS=ON -DPYTHON3_INCLUDE_DIR=C:\path\to\python3x\include -DPYTHON3_LIBRARY=C:\path\to\python3x\libs\python3x.lib
    ```
+
 4. Open the solution file `build\appleseed.sln`.
 
 5. Select the configuration to build (check [[Build Configurations]] for details).
