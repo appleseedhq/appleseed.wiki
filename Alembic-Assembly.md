@@ -111,6 +111,7 @@ Those are other parameters ideas. Somes could complexify the alembic assembly co
 * [Houdini - Alembic Xform object node](http://www.sidefx.com/docs/houdini/nodes/obj/alembicxform)
 * [Houdini - Alembic Archive object node](http://www.sidefx.com/docs/houdini/nodes/obj/alembicarchive)
 * [Houdini - Alembic Working with Maya cameras ](http://www.sidefx.com/docs/houdini/io/alembic#working-with-maya-cameras)
+* [Arnold - Alembic shape node](https://docs.arnoldrenderer.com/display/A5NodeRef/alembic)
 
 # Alembic custom attribute support
 
