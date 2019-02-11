@@ -104,8 +104,8 @@ You can finally clone appleseed's repository and build appleseed. Move to the di
     cd build
     cmake \
       -Wno-dev \
-      -DWITH_EMBREE=OFF \
       -DWITH_DISNEY_MATERIAL=ON \
+      -DWITH_EMBREE=OFF \
       -DUSE_STATIC_BOOST=OFF \
       -DZLIB_INCLUDE_DIR=/usr/local/opt/zlib/include \
       -DZLIB_LIBRARY=/usr/local/opt/zlib/lib/libz.dylib \
