@@ -129,12 +129,16 @@ Ideally, we would appreciate that you investigate the cause of these warnings an
 
 ## Running appleseed
 
-appleseed.studio needs to find a Python 2.7 installation at startup. Official releases of appleseed embed Python 2.7 and thus work out of the box, but developer builds don't.
+appleseed binaries, appleseed.studio in particular, need an "environment" with a specific directory structure and a number of support files in order to run properly. We call this environment the *sandbox*. The appleseed repository comes with a fully configured sandbox in the `sandbox/` directory.
 
-You can instruct appleseed.studio to use a given Python 2.7 installation via the `PYTHONHOME` environment variable:
+When appleseed is built, binaries get automatically deployed to `sandbox/bin/<config>` where `<config>` is the build configuration you selected with CMake's `CMAKE_BUILD_TYPE` option.
+
+In addition to the sandbox, developer builds of appleseed.studio need to find the standard library of a Python 2.7 installation for the embedded Python 2.7 to function properly. They rely on the `PYTHONHOME` environment to find it. To set this variable, type
 
     export PYTHONHOME=/usr/local/Cellar/python@2/2.7.15/Frameworks/Python.framework/Versions/2.7/
 
-You can then start appleseed.studio from `sandbox/bin/Ship/` normally by running:
+You should now be able to run appleseed.studio: navigate to `sandbox/bin/<config>` (e.g. `sandbox/bin/Ship`) and type
 
     ./appleseed.studio
+
+Note that official builds of appleseed ship with a Python 2.7 standard library so they don't need one to exist on the user's system.
