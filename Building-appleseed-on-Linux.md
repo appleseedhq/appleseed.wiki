@@ -105,7 +105,7 @@ In addition to the sandbox, developer builds of appleseed.studio need to find th
 
     export PYTHONHOME=/usr
 
-You should now be able to run appleseed.studio: navigate to `sandbox/bin/<config>` (e.g. `sandbox/bin/Release`) and type
+You should now be able to run appleseed.studio: navigate to `sandbox/bin/<config>` (e.g. `sandbox/bin/Ship`) and type
 
     ./appleseed.studio
 
