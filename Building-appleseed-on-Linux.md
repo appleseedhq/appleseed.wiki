@@ -54,8 +54,9 @@ You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed
    cd build
    cmake \
      -Wno-dev \
-     -DWITH_EMBREE=ON \
      -DWITH_DISNEY_MATERIAL=ON \
+     -DWITH_EMBREE=ON \
+     -DUSE_SSE42=ON \
      -DUSE_STATIC_BOOST=OFF \
      -DBOOST_INCLUDEDIR=$APPLESEED_DEPENDENCIES/include/boost_1_61_0 \
      -DBOOST_LIBRARYDIR=$APPLESEED_DEPENDENCIES/lib/ \
