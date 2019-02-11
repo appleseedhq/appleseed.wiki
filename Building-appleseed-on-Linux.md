@@ -101,4 +101,12 @@ appleseed binaries, appleseed.studio in particular, need an "environment" with a
 
 When appleseed is built, binaries get automatically deployed to `sandbox/bin/<config>` where `<config>` is the build configuration you selected with CMake's `CMAKE_BUILD_TYPE` option.
 
-To start appleseed.studio, navigate to `sandbox/bin/<config>` (e.g. `sandbox/bin/Release`) and type `./appleseed.studio`.
+In addition to the sandbox, developer builds of appleseed.studio need to find the standard library of a Python 2.7 installation for the embedded Python 2.7 to function properly. They rely on the `PYTHONHOME` environment to find it. To set this variable, type
+
+    export PYTHONHOME=/usr
+
+You should now be able to run appleseed.studio: navigate to `sandbox/bin/<config>` (e.g. `sandbox/bin/Release`) and type
+
+    ./appleseed.studio
+
+Note that official builds of appleseed ship with a Python 2.7 standard library so they don't need one to exist on the user's system.
