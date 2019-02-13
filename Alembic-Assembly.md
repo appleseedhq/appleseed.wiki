@@ -13,6 +13,7 @@ Here is the list of `alembic_assembly`'s parameters:
 * [`file_path`](#file_path-string)
 * [`shutter_open_time` and `shutter_close_time`](#shutter_open_time-and-shutter_close_time-float-optional)
 * [`time_offset`](#time_offset-float-optional)
+* [`implicit_instancing`](#implicit_instancing-bool-optional)
 
 ## `file_path` (`string`)
 
@@ -75,6 +76,24 @@ Time offset applied to shutters before gather animation samples (0.0 by default)
 <assembly name="my_alembic_assembly" model="alembic_assembly">
     <!-- offset 2 frames (at 24 FPS): 2/24 = 0.083333 -->
     <parameter name="time_offset" value="0.0833333" />
+</assembly>
+```
+
+## `implicit_instancing` (`bool`) (optional)
+
+### Description
+
+Implicitly instantiate identical polymesh (true by default).
+
+Alembic file format calculate and store a [Murmur3](https://en.wikipedia.org/wiki/MurmurHash) 128 bit hash per data sample on write.
+
+This hash is used by `AlembicAssembly` to detect identical polymesh and store them only once.
+
+### Example
+
+```xml
+<assembly name="my_alembic_assembly" model="alembic_assembly">
+    <parameter name="implicit_instancing" value="false" />
 </assembly>
 ```
 
