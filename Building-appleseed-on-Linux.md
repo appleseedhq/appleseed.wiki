@@ -11,11 +11,19 @@ https://github.com/appleseedhq/prebuilt-linux-deps
 
 They are the same dependencies used to build appleseed on [Travis, our continuous integration server](https://travis-ci.org/appleseedhq/appleseed).
 
-You might also need to install the `zlib` and `zlib-devel` packages if they are not already installed (they usually are).
+You must also have the following packages installed: `liblz4-dev`, `zlib` and `zlib-devel` (the latter two are usually already installed).
+
+On Ubuntu, you can install these packages with the following commands:
+
+    sudo apt install liblz4-dev
+    sudo apt install zlib
+    sudo apt install zlib-devel
 
 ## Optional Dependencies
 
-You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed.studio, the graphical user interface to appleseed. On Ubuntu for instance, the Qt 4 SDK can be installed with the command
+You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed.studio, the graphical user interface to appleseed.
+
+On Ubuntu, the Qt 4 SDK can be installed with the following command:
 
     sudo apt install qt4-dev-tools
 
