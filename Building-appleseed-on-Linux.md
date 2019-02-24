@@ -15,9 +15,11 @@ You might also need to install the `zlib` and `zlib-devel` packages if they are 
 
 ## Optional Dependencies
 
-You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed.studio, the graphical user interface to appleseed.
+You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed.studio, the graphical user interface to appleseed. On Ubuntu for instance, the Qt 4 SDK can be installed with the command
 
-**appleseed will not build using Qt 5.x or later, you do need a 4.x version of Qt.**
+    sudo apt install qt4-dev-tools
+
+**appleseed will not build using Qt 5.x or later, you DO need a 4.x version of Qt.**
 
 ## Building appleseed
 
