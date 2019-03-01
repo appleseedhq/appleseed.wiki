@@ -11,11 +11,8 @@ https://github.com/appleseedhq/prebuilt-linux-deps
 
 They are the same dependencies used to build appleseed on [Travis, our continuous integration server](https://travis-ci.org/appleseedhq/appleseed).
 
-You must also have the following packages installed: `liblz4-dev`, `zlib` and `zlib-devel` (the latter two are usually already installed).
+You must also have the `zlib` and `zlib-devel` packages installed (they are usually already installed). On Ubuntu, you can install these packages with the following commands:
 
-On Ubuntu, you can install these packages with the following commands:
-
-    sudo apt install liblz4-dev
     sudo apt install zlib
     sudo apt install zlib-devel
 
