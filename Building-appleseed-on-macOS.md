@@ -100,13 +100,12 @@ You can finally clone appleseed's repository and build appleseed. Move to the di
     cmake \
       -Wno-dev \
       -DWITH_DISNEY_MATERIAL=ON \
-      -DWITH_EMBREE=OFF \
       -DUSE_STATIC_BOOST=OFF \
-      -DZLIB_INCLUDE_DIR=/usr/local/opt/zlib/include \
-      -DZLIB_LIBRARY=/usr/local/opt/zlib/lib/libz.dylib \
+      -DBoost_PYTHON_LIBRARY_RELEASE=/usr/local/lib/libboost_python27.dylib \
       -DPYTHON_INCLUDE_DIR=/usr/local/Cellar/python@2/2.7.15/Frameworks/Python.framework/Versions/2.7/include/python2.7/ \
       -DPYTHON_LIBRARY=/usr/local/Cellar/python@2/2.7.15/Frameworks/Python.framework/Versions/2.7/lib/libpython2.7.dylib \
-      -DBoost_PYTHON_LIBRARY_RELEASE=/usr/local/lib/libboost_python27.dylib \
+      -DZLIB_INCLUDE_DIR=/usr/local/opt/zlib/include \
+      -DZLIB_LIBRARY=/usr/local/opt/zlib/lib/libz.dylib \
       ..
     make
 
