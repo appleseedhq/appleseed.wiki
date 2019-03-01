@@ -31,7 +31,7 @@
 
 #### 2019 Edition
 
-This is entirely provisional at this point.
+We have been selected as a Google Summer of COde 2019 mentor organization!
 
 * [[List of Project Ideas for GSoC 2019]]
 * [[How to Apply]]
