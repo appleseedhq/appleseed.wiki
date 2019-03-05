@@ -1,28 +1,46 @@
 For convenience, appleseed includes a number of built-in entity models, providing a robust foundation with no external dependencies. This document describes these built-in entity models in details.
 
-This document was generated automatically using the `dumpmetadata` tool that ships with appleseed.
+This document was generated automatically using the `dumpmetadata` tool that ships with appleseed. 
 
 ### 1. Built-in AOV Models
 
-#### 1.1. The `depth_aov` Model
+#### 1.1. The `albedo_aov` Model
 
-#### 1.2. The `diffuse_aov` Model
+#### 1.2. The `depth_aov` Model
 
-#### 1.3. The `direct_diffuse_aov` Model
+#### 1.3. The `diffuse_aov` Model
 
-#### 1.4. The `direct_glossy_aov` Model
+#### 1.4. The `direct_diffuse_aov` Model
 
-#### 1.5. The `emission_aov` Model
+#### 1.5. The `direct_glossy_aov` Model
 
-#### 1.6. The `glossy_aov` Model
+#### 1.6. The `emission_aov` Model
 
-#### 1.7. The `indirect_diffuse_aov` Model
+#### 1.7. The `glossy_aov` Model
 
-#### 1.8. The `indirect_glossy_aov` Model
+#### 1.8. The `indirect_diffuse_aov` Model
 
-#### 1.9. The `normal_aov` Model
+#### 1.9. The `indirect_glossy_aov` Model
 
-#### 1.10. The `uv_aov` Model
+#### 1.10. The `invalid_samples_aov` Model
+
+#### 1.11. The `normal_aov` Model
+
+#### 1.12. The `npr_contour_aov` Model
+
+#### 1.13. The `npr_shading_aov` Model
+
+#### 1.14. The `pixel_sample_count_aov` Model
+
+#### 1.15. The `pixel_time_aov` Model
+
+#### 1.16. The `pixel_variation_aov` Model
+
+#### 1.17. The `position_aov` Model
+
+#### 1.18. The `screen_space_velocity_aov` Model
+
+#### 1.19. The `uv_aov` Model
 
 ### 2. Built-in BSDF Models
 
@@ -104,6 +122,7 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `volume_absorption` | Volume Absorption | optional | 0.0 |  |
 | `volume_density` | Volume Density | optional | 0.0 |  |
 | `volume_scale` | Volume Scale | optional | 1.0 |  |
+| `energy_compensation` | Energy Compensation | optional | 0.0 |  |
 
 #### 2.8. The `glossy_brdf` Model
 
@@ -116,6 +135,8 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `highlight_falloff` | Highlight Falloff | optional | 0.4 |  |
 | `anisotropy` | Anisotropy | optional | 0.0 |  |
 | `ior` | Index of Refraction | **required** | 1.5 |  |
+| `fresnel_weight` | Fresnel Weight | optional | 1.0 |  |
+| `energy_compensation` | Energy Compensation | optional | 0.0 |  |
 
 #### 2.9. The `kelemen_brdf` Model
 
@@ -145,6 +166,7 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `roughness` | Roughness | optional | 0.15 |  |
 | `highlight_falloff` | Highlight Falloff | optional | 0.4 |  |
 | `anisotropy` | Anisotropy | optional | 0.0 |  |
+| `energy_compensation` | Energy Compensation | optional | 0.0 |  |
 
 #### 2.12. The `orennayar_brdf` Model
 
@@ -159,13 +181,13 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
 | `mdf` | Microfacet Distribution Function | **required** | `ggx` |  Possible values are: `beckmann` (Beckmann), `ggx` (GGX), `gtr1` (GTR1), `std` (STD). |
+| `diffuse_reflectance` | Diffuse Reflectance | **required** | 0.5 |  |
+| `diffuse_reflectance_multiplier` | Diffuse Reflectance Multiplier | optional | 1.0 |  |
 | `specular_reflectance` | Specular Reflectance | **required** | 1.0 |  |
 | `specular_reflectance_multiplier` | Specular Reflectance Multiplier | optional | 1.0 |  |
 | `roughness` | Roughness | optional | 0.15 |  |
 | `highlight_falloff` | Highlight Falloff | optional | 0.4 |  |
 | `ior` | Index of Refraction | **required** | 1.5 |  |
-| `diffuse_reflectance` | Diffuse Reflectance | **required** | 0.5 |  |
-| `diffuse_reflectance_multiplier` | Diffuse Reflectance Multiplier | optional | 1.0 |  |
 | `internal_scattering` | Internal Scattering | optional | 1.0 |  |
 
 #### 2.14. The `sheen_brdf` Model
@@ -245,7 +267,22 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `ior` | Index of Refraction | **required** | 1.3 |  |
 | `fresnel_weight` | Fresnel Weight | optional | 1.0 |  |
 
-#### 3.5. The `standard_dipole_bssrdf` Model
+#### 3.5. The `randomwalk_bssrdf` Model
+
+| Parameter | Label | Presence | Default | Description |
+| :-------- | :---- | :------- | :------ | :---------- |
+| `weight` | Weight | optional | 1.0 |  |
+| `reflectance` | Diffuse Surface Reflectance | **required** | 0.5 |  |
+| `reflectance_multiplier` | Diffuse Surface Reflectance Multiplier | optional | 1.0 |  |
+| `mfp` | Mean Free Path | **required** | 0.5 |  |
+| `mfp_multiplier` | Mean Free Path Multiplier | optional | 1.0 |  |
+| `ior` | Index of Refraction | **required** | 1.3 |  |
+| `fresnel_weight` | Fresnel Weight | optional | 1.0 |  |
+| `volume_anisotropy` | Volume Anisotropy | optional | 0.0 |  |
+| `surface_bsdf_model` | Surface BSDF Model | optional | `diffuse` |  Possible values are: `diffuse` (Diffuse BTDF), `glass` (Glass BSDF). |
+| `surface_roughness` | Surface Roughness | optional | 1.0 |  |
+
+#### 3.6. The `standard_dipole_bssrdf` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
@@ -263,8 +300,11 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
-| `shutter_open_time` | Shutter Open Time | optional | 0.0 |  |
-| `shutter_close_time` | Shutter Close Time | optional | 1.0 |  |
+| `shutter_open_begin_time` | Shutter Open Begin Time | optional | 0.0 |  |
+| `shutter_open_end_time` | Shutter Open End Time | optional | 0.0 |  |
+| `shutter_close_begin_time` | Shutter Close Begin Time | optional | 1.0 |  |
+| `shutter_close_end_time` | Shutter Close End Time | optional | 1.0 |  |
+| `shutter_curve_control_points` | Shutter Curve Control Points | optional | _None_ |  |
 | `film_dimensions` | Film Dimensions | **required** | _None_ |  |
 | `film_width` | Film Width | **required** | _None_ |  |
 | `film_height` | Film Height | **required** | _None_ |  |
@@ -275,8 +315,11 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
-| `shutter_open_time` | Shutter Open Time | optional | 0.0 |  |
-| `shutter_close_time` | Shutter Close Time | optional | 1.0 |  |
+| `shutter_open_begin_time` | Shutter Open Begin Time | optional | 0.0 |  |
+| `shutter_open_end_time` | Shutter Open End Time | optional | 0.0 |  |
+| `shutter_close_begin_time` | Shutter Close Begin Time | optional | 1.0 |  |
+| `shutter_close_end_time` | Shutter Close End Time | optional | 1.0 |  |
+| `shutter_curve_control_points` | Shutter Curve Control Points | optional | _None_ |  |
 | `film_dimensions` | Film Dimensions | **required** | _None_ |  |
 | `film_width` | Film Width | **required** | _None_ |  |
 | `film_height` | Film Height | **required** | _None_ |  |
@@ -284,33 +327,44 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `focal_length` | Focal Length | **required** | _None_ |  |
 | `horizontal_fov` | Horizontal FOV | **required** | _None_ |  |
 | `near_z` | Near Z | optional | -0.001 |  |
+| `shift_x` | Shift X | optional | 0.0 |  |
+| `shift_y` | Shift Y | optional | 0.0 |  |
 
 #### 4.3. The `spherical_camera` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
-| `shutter_open_time` | Shutter Open Time | optional | 0.0 |  |
-| `shutter_close_time` | Shutter Close Time | optional | 1.0 |  |
+| `shutter_open_begin_time` | Shutter Open Begin Time | optional | 0.0 |  |
+| `shutter_open_end_time` | Shutter Open End Time | optional | 0.0 |  |
+| `shutter_close_begin_time` | Shutter Close Begin Time | optional | 1.0 |  |
+| `shutter_close_end_time` | Shutter Close End Time | optional | 1.0 |  |
+| `shutter_curve_control_points` | Shutter Curve Control Points | optional | _None_ |  |
 
 #### 4.4. The `thinlens_camera` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
-| `shutter_open_time` | Shutter Open Time | optional | 0.0 |  |
-| `shutter_close_time` | Shutter Close Time | optional | 1.0 |  |
+| `shutter_open_begin_time` | Shutter Open Begin Time | optional | 0.0 |  |
+| `shutter_open_end_time` | Shutter Open End Time | optional | 0.0 |  |
+| `shutter_close_begin_time` | Shutter Close Begin Time | optional | 1.0 |  |
+| `shutter_close_end_time` | Shutter Close End Time | optional | 1.0 |  |
+| `shutter_curve_control_points` | Shutter Curve Control Points | optional | _None_ |  |
 | `film_dimensions` | Film Dimensions | **required** | _None_ |  |
 | `film_width` | Film Width | **required** | _None_ |  |
 | `film_height` | Film Height | **required** | _None_ |  |
 | `aspect_ratio` | Aspect Ratio | **required** | _None_ |  |
 | `focal_length` | Focal Length | **required** | _None_ |  |
 | `horizontal_fov` | Horizontal FOV | **required** | _None_ |  |
-| `f_stop` | F-Number | **required** | 8.0 |  |
+| `f_stop` | F-number | **required** | 8.0 |  |
+| `autofocus_enabled` | Enable autofocus | optional | `true` |  |
 | `focal_distance` | Focal Distance | optional | 1.0 |  |
 | `autofocus_target` | Autofocus Target | optional | `0.5 0.5` |  |
 | `diaphragm_blades` | Diaphragm Blades | optional | 0 |  |
 | `diaphragm_tilt_angle` | Diaphragm Tilt Angle | optional | 0.0 |  |
 | `diaphragm_map` | Diaphragm Map | optional | _None_ |  |
 | `near_z` | Near Z | optional | -0.001 |  |
+| `shift_x` | Shift X | optional | 0.0 |  |
+| `shift_y` | Shift Y | optional | 0.0 |  |
 
 #### 5.1. The `color` Model
 
@@ -332,8 +386,8 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `radiance_multiplier` | Radiance Multiplier | optional | 1.0 |  |
 | `exposure` | Exposure | optional | 0.0 | Exposure |
 | `angle` | Angle | **required** | 90.0 |  |
-| `cast_indirect_light` | Cast Indirect Light | optional | `true` |  |
-| `importance_multiplier` | Importance Multiplier | optional | 1.0 |  |
+| `cast_indirect_light` | Cast Indirect Light | optional | `true` | If enabled, area lights using this material contribute to indirect lighting |
+| `importance_multiplier` | Importance Multiplier | optional | 1.0 | Adjust the sampling effort for area lights using this material with respect to the other area lights |
 | `light_near_start` | Light Near Start | optional | 0.0 |  |
 
 #### 6.2. The `diffuse_edf` Model
@@ -343,8 +397,8 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `radiance` | Radiance | **required** | 1.0 |  |
 | `radiance_multiplier` | Radiance Multiplier | optional | 1.0 |  |
 | `exposure` | Exposure | optional | 0.0 | Exposure |
-| `cast_indirect_light` | Cast Indirect Light | optional | `true` |  |
-| `importance_multiplier` | Importance Multiplier | optional | 1.0 |  |
+| `cast_indirect_light` | Cast Indirect Light | optional | `true` | If enabled, area lights using this material contribute to indirect lighting |
+| `importance_multiplier` | Importance Multiplier | optional | 1.0 | Adjust the sampling effort for area lights using this material with respect to the other area lights |
 | `light_near_start` | Light Near Start | optional | 0.0 |  |
 
 #### 7.1. The `generic_environment` Model
@@ -387,7 +441,7 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `luminance_multiplier` | Luminance Multiplier | optional | 1.0 | Sky luminance multiplier |
 | `luminance_gamma` | Luminance Gamma | optional | 1.0 | Sky luminance gamma |
 | `saturation_multiplier` | Saturation Multiplier | optional | 1.0 | Sky color saturation multiplier |
-| `horizon_shift` | Horizon Shift | optional | 0.0 | Rotate the sky horizontally by a given number of degrees |
+| `horizon_shift` | Horizon Shift | optional | 0.0 | Shift the horizon vertically |
 | `ground_albedo` | Ground Albedo | optional | 0.3 | Ground albedo (reflection coefficient of the ground) |
 
 #### 8.5. The `latlong_map_environment_edf` Model
@@ -397,6 +451,7 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `radiance` | Radiance | **required** | 1.0 | Environment texture |
 | `radiance_multiplier` | Radiance Multiplier | optional | 1.0 | Environment texture radiance multiplier |
 | `exposure` | Exposure | optional | 0.0 | Environment exposure |
+| `exposure_multiplier` | Exposure Multiplier | optional | 1.0 | Environment exposure multiplier |
 | `horizontal_shift` | Horizontal Shift | optional | 0.0 | Environment texture horizontal shift in degrees |
 | `vertical_shift` | Vertical Shift | optional | 0.0 | Environment texture vertical shift in degrees |
 
@@ -406,6 +461,8 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | :-------- | :---- | :------- | :------ | :---------- |
 | `radiance` | Radiance | **required** | 1.0 | Environment texture |
 | `radiance_multiplier` | Radiance Multiplier | optional | 1.0 | Environment texture radiance multiplier |
+| `exposure` | Exposure | **required** | 0.0 | Environment exposure |
+| `exposure_multiplier` | Exposure Multiplier | optional | 1.0 | Environment exposure multiplier |
 
 #### 8.7. The `osl_environment_edf` Model
 
@@ -424,7 +481,7 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `luminance_multiplier` | Luminance Multiplier | optional | 1.0 | Sky luminance multiplier |
 | `luminance_gamma` | Luminance Gamma | optional | 1.0 | Sky luminance gamma |
 | `saturation_multiplier` | Saturation Multiplier | optional | 1.0 | Sky color saturation multiplier |
-| `horizon_shift` | Horizon Shift | optional | 0.0 | Rotate the sky horizontally by a given number of degrees |
+| `horizon_shift` | Horizon Shift | optional | 0.0 | Shift the horizon vertically |
 
 ### 9. Built-in Environment Shader Models
 
@@ -452,6 +509,16 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `tile_size` | Tile Size | **required** | _None_ |  |
 | `filter` | Filter | optional | `blackman-harris` |  Possible values are: `blackman-harris` (Blackman-Harris), `box` (Box), `catmull` (Catmull-Rom Spline), `bspline` (Cubic B-spline), `gaussian` (Gaussian), `lanczos` (Lanczos), `mitchell` (Mitchell-Netravali), `triangle` (Triangle). |
 | `filter_size` | Filter Size | optional | 1.5 |  |
+| `noise_seed` | Noise Seed | optional | 0 |  |
+| `enable_dithering` | Dithering | optional | `true` |  |
+| `denoiser` | Denoiser | **required** | `off` |  Possible values are: `off` (Off), `on` (On), `write_outputs` (Write Outputs). |
+| `skip_denoised` | Skip Denoised Pixels | optional | `true` |  |
+| `random_pixel_order` | Random Pixel Order | optional | `true` |  |
+| `prefilter_spikes` | Prefilter Spikes | optional | `true` |  |
+| `spike_threshold` | Spike Threshold | optional | 2.0 |  |
+| `patch_distance_threshold` | Patch Distance | optional | 1.0 |  |
+| `denoise_scales` | Denoise Scales | optional | 3 |  |
+| `mark_invalid_pixels` | Mark Invalid Pixels | optional | `false` |  |
 
 ### 11. Built-in Light Models
 
@@ -507,6 +574,7 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `intensity` | Intensity | **required** | 1.0 | Light intensity |
 | `intensity_multiplier` | Intensity Multiplier | optional | 1.0 | Light intensity multiplier |
 | `exposure` | Exposure | optional | 0.0 | Light exposure |
+| `exposure_multiplier` | Exposure Multiplier | optional | 1.0 | Spotlight exposure multiplier |
 | `inner_angle` | Inner Angle | **required** | 20.0 | Cone distribution inner angle |
 | `outer_angle` | Outer Angle | **required** | 30.0 | Cone distribution outer angle |
 | `tilt_angle` | Tilt Angle | optional | 0.0 | Rotate the spot light around its axis; only useful when using the light intensity is textured (gobo) |
@@ -518,7 +586,7 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
 | `environment_edf` | Bind To | optional | _None_ | If an environment EDF is bound, use the sun angles and turbidity values from the environment |
-| `turbidity` | Turbidity | **required** | 4.0 | Atmospheric haziness |
+| `turbidity` | Turbidity | **required** | 2.0 | Atmospheric haziness |
 | `radiance_multiplier` | Radiance Multiplier | optional | 1.0 | Light intensity multiplier |
 | `size_multiplier` | Size Multiplier | optional | 1.0 | The size multiplier allows to make the sun bigger or smaller, hence making it cast softer or harder shadows |
 | `distance` | Distance | optional | 149.6 | Distance between Sun and scene (millions of km) |
@@ -574,9 +642,33 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | :-------- | :---- | :------- | :------ | :---------- |
 | `alpha_map` | Alpha Map | optional | _None_ |  |
 
-### 14. Built-in Surface Shader Models
+### 14. Built-in Post-Processing Stage Models
 
-#### 14.1. The `ao_surface_shader` Model
+#### 14.1. The `color_map_post_processing_stage` Model
+
+| Parameter | Label | Presence | Default | Description |
+| :-------- | :---- | :------- | :------ | :---------- |
+| `order` | Order | **required** | 0 |  |
+| `color_map` | Color Map | **required** | `inferno` |  Possible values are: `custom` (Custom), `inferno` (Inferno), `jet` (Jet), `magma` (Magma), `plasma` (Plasma), `viridis` (Viridis). |
+| `color_map_file_path` | Colormap File Path | optional | _None_ |  |
+| `auto_range` | Auto Range | optional | `true` |  |
+| `range_min` | Range Min | optional | 0.0 |  |
+| `range_max` | Range Max | optional | 1.0 |  |
+| `add_legend_bar` | Add Legend Bar | optional | `true` |  |
+| `legend_bar_ticks` | Legend Bar Ticks | optional | 8 |  |
+| `render_isolines` | Render Isolines | optional | `false` |  |
+| `line_thickness` | Line Thickness | optional | 1.0 |  |
+
+#### 14.2. The `render_stamp_post_processing_stage` Model
+
+| Parameter | Label | Presence | Default | Description |
+| :-------- | :---- | :------- | :------ | :---------- |
+| `order` | Order | **required** | 0 |  |
+| `format_string` | Format String | optional | `appleseed {lib-version} | Time: {render-time}` |  |
+
+### 15. Built-in Surface Shader Models
+
+#### 15.1. The `ao_surface_shader` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
@@ -584,7 +676,7 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `samples` | Samples | **required** | 16 |  |
 | `max_distance` | Maximum Occlusion Distance | **required** | 1.0 |  |
 
-#### 14.2. The `constant_surface_shader` Model
+#### 15.2. The `constant_surface_shader` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
@@ -593,36 +685,36 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `color_multiplier` | Color Multiplier | optional | 1.0 |  |
 | `alpha_multiplier` | Alpha Multiplier | optional | 1.0 |  |
 
-#### 14.3. The `diagnostic_surface_shader` Model
+#### 15.3. The `diagnostic_surface_shader` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
-| `mode` | Mode | **required** | `coverage` |  Possible values are: `ambient_occlusion` (Ambient Occlusion), `assembly_instances` (Assembly Instances), `barycentric` (Barycentric Coordinates), `bitangent` (Bitangents), `color` (Color), `coverage` (Coverage), `depth` (Depth), `facing_ratio` (Facing Ratio), `geometric_normal` (Geometric Normals), `materials` (Materials), `object_instances` (Object Instances), `original_shading_normal` (Original Shading Normals), `primitives` (Primitives), `ray_spread` (Ray Spread), `regions` (Regions), `screen_space_wireframe` (Screen-space Wireframe), `shading_normal` (Shading Normals), `sides` (Sides), `tangent` (Tangents), `uv` (UV Coordinates), `world_space_position` (World Space Position), `world_space_wireframe` (World-space Wireframe). |
+| `mode` | Mode | **required** | `coverage` |  Possible values are: `albedo` (Albedo), `ambient_occlusion` (Ambient Occlusion), `assembly_instances` (Assembly Instances), `barycentric` (Barycentric Coordinates), `bitangent` (Bitangents), `coverage` (Coverage), `depth` (Depth), `facing_ratio` (Facing Ratio), `geometric_normal` (Geometric Normals), `materials` (Materials), `object_instances` (Object Instances), `original_shading_normal` (Original Shading Normals), `primitives` (Primitives), `ray_spread` (Ray Spread), `screen_space_velocity` (Screen-Space Velocity), `screen_space_wireframe` (Screen-Space Wireframe), `shading_normal` (Shading Normals), `sides` (Sides), `tangent` (Tangents), `uv` (UV Coordinates), `world_space_position` (World-Space Position), `world_space_velocity` (World-Space Velocity), `world_space_wireframe` (World-Space Wireframe). |
 
-#### 14.4. The `physical_surface_shader` Model
+#### 15.4. The `physical_surface_shader` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
 | `lighting_samples` | Lighting Samples | optional | 1 |  |
 
-### 15. Built-in Texture Models
+### 16. Built-in Texture Models
 
-#### 15.1. The `disk_texture_2d` Model
+#### 16.1. The `disk_texture_2d` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
 | `filename` | File Path | **required** | _None_ |  |
 | `color_space` | Color Space | **required** | `srgb` |  Possible values are: `ciexyz` (CIE XYZ), `linear_rgb` (Linear RGB), `srgb` (sRGB). |
 
-#### 15.2. The `memory_texture_2d` Model
+#### 16.2. The `memory_texture_2d` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
 | `color_space` | Color Space | **required** | `srgb` |  Possible values are: `ciexyz` (CIE XYZ), `linear_rgb` (Linear RGB), `srgb` (sRGB). |
 
-### 16. Built-in Volume Models
+### 17. Built-in Volume Models
 
-#### 16.1. The `generic_volume` Model
+#### 17.1. The `generic_volume` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
