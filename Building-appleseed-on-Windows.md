@@ -25,7 +25,7 @@ You will need a lot of free disk space on your machine; **50 GB** is a safe uppe
 
 #### Boost
 
-appleseed requires [Boost C++ Libraries](http://www.boost.org/) 1.55 or later. Boost 1.55 is the version used in the CY2015 and CY2016 [VFX Reference Platforms](http://www.vfxplatform.com/) and is the oldest version appleseed supports, while Boost 1.61 and 1.66 are used in CY2017 and CY2019, respectively.
+appleseed requires [Boost C++ Libraries](http://www.boost.org/) 1.55 or later. Boost 1.55 is the oldest version appleseed supports.
 
 - You must use **Boost 1.55** if you intend to use the precompiled dependencies with Visual Studio 2012, 2013 or 2015.
 - You must use **Boost 1.66** if you intend to use the precompiled dependencies with Visual Studio 2017.
@@ -47,7 +47,7 @@ You can download a particular version of Boost from the [Boost Version History](
 
 * If you are using **Boost 1.66** and a newer revision of **Visual Studio 2017** you may see a warning stating that 'Boost.Config is older than your compiler version'.  This warning is harmless, however if you want to keep it from being displayed, you can follow [[these instructions|Removing compiler warning from Boost 1.66]].
 
-* If you are compiling **Boost 1.66** with support for Python 3.7 (for the latest Blender builds), you will need to apply [[this patch|Patching Boost 1.66 for Python 3.7]].
+* If you are compiling **Boost 1.66** with support for Python 3.7 (for the latest Blender builds), you will need to apply [[this patch|Patching Boost 1.66 for Python 3.7]]. For **Boost 1.67** or newer versions this is not necessary.
 
 ##### Preparing for building Boost
 
