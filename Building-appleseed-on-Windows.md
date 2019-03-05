@@ -117,7 +117,7 @@ Notes:
 
 * You will need Perl to build Qt.
 * `sh.exe` must not be in your PATH.
-* Qt 4.8.x will not build with the VS 2017 toolset.  Instead you can use 'win32-msvc2015' to compile with the 2015 toolset even when using the 2017 command line.
+* Qt 4.8.x will not build with the VS 2017 toolset.  Instead you can use 'win32-msvc2015' to compile with the 2015 toolset even when using the 2017 command line. Make sure to apply the patches specified for Visual Studio 2015 above. 
 
 If you encounter any issue when building Qt, please refer to the [official Qt build instructions](http://doc.qt.io/qt-4.8/install-win.html).
 
