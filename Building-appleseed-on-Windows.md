@@ -125,7 +125,7 @@ If you encounter any issue when building Qt, please refer to the [official Qt bu
 
 #### Alternative 1: Using Prebuilt Third-Party Libraries
 
-We provide prebuild third-party libraries for Visual Studio 2012, 2013 and 2015. This is the easiest, quickest of the two alternatives.
+We provide prebuild third-party libraries for Visual Studio 2012, 2013, 2015 and 2017. This is the easiest, quickest of the two alternatives.
 
 1. Download the latest version of the prebuilt third-party libraries package from the [Releases](https://github.com/appleseedhq/appleseed-deps/releases) page.
 
