@@ -12,7 +12,6 @@ Projects are first sorted by application:
 * appleseed.studio: a graphical application to build, edit, render and debug scenes
 * appleseed-max: a native plugin for Autodesk 3ds Max [1]
 * appleseed-maya: a native plugin for Autodesk Maya [2]
-* New standalone tools
 
 [1] Student versions of Autodesk 3ds Max can be downloaded freely from [Autodesk website](https://www.autodesk.com/education/free-software/3ds-max).
 
