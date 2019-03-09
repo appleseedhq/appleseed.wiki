@@ -24,7 +24,7 @@ Similarly, easy difficulty doesn't necessarily mean the project will be a walk i
 
 Several projects are only starting point for bigger adventures. For those, we give an overview of possible avenues to expand on them after the summer.
 
-appleseed projects:
+**appleseed projects**:
 
 * Easy difficulty:
   * [Project 1: XXX](#project-1-XXX)
@@ -38,7 +38,7 @@ appleseed projects:
   * [Project 7: Spectral Rendering using Tristimulus Colors](#project-7-spectral-rendering-using-tristimulus-colors)
   * [Project 8: XXX](#project-8-XXX)
 
-appleseed.studio projects:
+**appleseed.studio projects**:
 
 * Easy difficulty:
   * [Project 9: Material Library and Browser](#project-9-material-library-and-browser)
@@ -47,7 +47,7 @@ appleseed.studio projects:
   * [Project 11: Translation/Rotation/Scaling Widgets](#project-11-translationrotationscaling-widgets)
   * [Project 12: Improve Light Paths Visualization](#project-12-improve-light-paths-visualization)
 
-appleseed-max projects:
+**appleseed-max projects**:
 
 * Easy difficulty:
   * [Project 13: Deformation Motion Blur](#project-13-deformation-motion-blur)
@@ -56,7 +56,7 @@ appleseed-max projects:
 * Hard difficulty:
   * [Project 15: Interactive Rendering](#project-15-interactive-rendering)
 
-appleseed-maya projects:
+**appleseed-maya projects**:
 
 * Hard difficulty:
   * [Project 16: Interactive Rendering](#project-16-interactive-rendering)
