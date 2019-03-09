@@ -327,8 +327,8 @@ Possible followup:
 
 * **Required skills**: C++
 * **Challenges**: Using the 3ds Max API
-* **Primary mentor**: Franz
-* **Secondary mentor**: Esteban
+* **Primary mentor**: Herbert
+* **Secondary mentor**: Franz
 
 Currently, the appleseed plugin for Autodesk 3ds Max translates native 3ds Max cameras into appleseed cameras when rendering begins or when the scene is exported. While this works and is enough for simple scenes, native 3ds Max camera is lacking many features that are required for realistic renderings, such as [depth of field](https://en.wikipedia.org/wiki/Depth_of_field) and custom [bokeh](https://en.wikipedia.org/wiki/Bokeh) shapes.
 
