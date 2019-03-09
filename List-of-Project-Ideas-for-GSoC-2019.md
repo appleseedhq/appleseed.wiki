@@ -259,6 +259,8 @@ Tasks:
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
+![Light Paths Visualization on HUBBLE Space Telescope Model by NASA](https://github.com/appleseedhq/appleseed-wiki/blob/master/images/light-paths-visualization1.png)
+
 appleseed has a unique feature: it can record the light paths that contributed to any pixel, accurately and with little overhead. This feature has many uses. In the animation and VFX world, it can be used to understand the cause and the source of fireflies (overly bright pixels caused by the sampling process). In the industrial visualization world, it can be used to  determining the source of unwanted reflections or to better understand how surfaces are illuminated.
 
 While the light path recording framework is solid, it's still missing some features such as the ability to visualize other physical quantities (e.g. irradiance), and the actual visualization is lacking in several ways:
