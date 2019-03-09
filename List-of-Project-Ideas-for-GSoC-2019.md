@@ -26,14 +26,17 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 appleseed projects:
 
-* [Project 1: XXX](#project-1-XXX)
-* [Project 2: IES Light Profiles, Part 2](#project-2-ies-light-profiles-part-2)
-* [Project 3: XXX](#project-3-XXX)
-* [Project 4: Switch to Embree](#project-4-switch-to-embree)
-* [Project 5: XXX](#project-5-XXX)
-* [Project 6: Unbiased Photon Gathering](#project-6-unbiased-photon-gathering)
-* [Project 7: Spectral Rendering using Tristimulus Colors](#project-7-spectral-rendering-using-tristimulus-colors)
-* [Project 8: XXX](#project-8-XXX)
+* Easy difficulty:
+  * [Project 1: XXX](#project-1-XXX)
+  * [Project 2: IES Light Profiles, Part 2](#project-2-ies-light-profiles-part-2)
+* Medium difficulty:
+  * [Project 3: XXX](#project-3-XXX)
+* Hard difficulty:
+  * [Project 4: Switch to Embree](#project-4-switch-to-embree)
+  * [Project 5: XXX](#project-5-XXX)
+  * [Project 6: Unbiased Photon Gathering](#project-6-unbiased-photon-gathering)
+  * [Project 7: Spectral Rendering using Tristimulus Colors](#project-7-spectral-rendering-using-tristimulus-colors)
+  * [Project 8: XXX](#project-8-XXX)
 
 appleseed.studio projects:
 
@@ -276,7 +279,7 @@ Tasks:
 3. Render light sources and cameras.
 4. Determine with the community and potential industrial users which additional quantities we should be able to visualize. Check what existing open source and commercial tools are doing.
 5. Record these new quantities and make sure they can be visualized.
-6. Improve the visualization code (transparency, better light paths filtering tools, etc.)
+6. Improve the visualization code (transparency, better shading model, better light paths filtering tools, brightness controls, etc.)
 
 ## Hard Difficulty
 
