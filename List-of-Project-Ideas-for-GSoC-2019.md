@@ -26,7 +26,7 @@ Several projects are only starting point for bigger adventures. For those, we gi
 **appleseed projects**:
 
 * Easy difficulty:
-  * [Project 1: XXX](#project-1-XXX)
+  * [Project 1: New Post-Processing Stages](#project-1-new-post-processing-stages)
   * [Project 2: IES Light Profiles, Part 2](#project-2-ies-light-profiles-part-2)
 * Medium difficulty:
   * [Project 3: XXX](#project-3-XXX)
@@ -66,8 +66,16 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ## Easy Difficulty
 
-### Project 1: XXX
+### Project 1: New Post-Processing Stages
 
+* **Required skills**: C++
+* **Challenges**: Reading and understanding scientific papers
+* **Primary mentor**: Franz
+* **Secondary mentor**: Esteban
+
+![Cornell Box, false colors and relative luminance isolines](https://user-images.githubusercontent.com/321290/47707675-b8173300-dc2c-11e8-9ae4-a8bb98bad3ea.png)
+
+appleseed implements a stack of post-processing stages which are applied in a specific order at the end of a render. Two post-processing stages are currently available: a false color visualization stage, and a render stamp stage that allows to add an appleseed logo and various text information to a render.
 
 ### Project 2: IES Light Profiles, Part 2
 
