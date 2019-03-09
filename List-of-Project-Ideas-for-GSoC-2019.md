@@ -40,6 +40,7 @@ appleseed.studio projects:
 * [Project 9: Material Library and Browser](#project-9-material-library-and-browser)
 * [Project 10: Render History and Render Comparisons](#project-10-render-history-and-render-comparisons)
 * [Project 11: Translation/Rotation/Scaling Widgets](#project-11-translationrotationscaling-widgets)
+* [Project 12: Improve Light Paths Visualization](#project-12-improve-light-paths-visualization)
 
 appleseed-max projects:
 
