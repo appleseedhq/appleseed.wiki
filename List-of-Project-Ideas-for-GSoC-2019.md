@@ -27,7 +27,7 @@ Several projects are only starting point for bigger adventures. For those, we gi
 appleseed projects:
 
 * [Project 1: XXX](#project-1-XXX)
-* [Project 2: IES Light Profiles](#project-2-ies-light-profiles-part-2)
+* [Project 2: IES Light Profiles, Part 2](#project-2-ies-light-profiles-part-2)
 * [Project 3: XXX](#project-3-XXX)
 * [Project 4: Switch to Embree](#project-4-switch-to-embree)
 * [Project 5: XXX](#project-5-XXX)
