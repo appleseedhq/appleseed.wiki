@@ -40,19 +40,26 @@ appleseed projects:
 
 appleseed.studio projects:
 
-* [Project 9: Material Library and Browser](#project-9-material-library-and-browser)
-* [Project 10: Render History and Render Comparisons](#project-10-render-history-and-render-comparisons)
-* [Project 11: Translation/Rotation/Scaling Widgets](#project-11-translationrotationscaling-widgets)
-* [Project 12: Improve Light Paths Visualization](#project-12-improve-light-paths-visualization)
+* Easy difficulty:
+  * [Project 9: Material Library and Browser](#project-9-material-library-and-browser)
+  * [Project 10: Render History and Render Comparisons](#project-10-render-history-and-render-comparisons)
+* Medium difficulty:
+  * [Project 11: Translation/Rotation/Scaling Widgets](#project-11-translationrotationscaling-widgets)
+  * [Project 12: Improve Light Paths Visualization](#project-12-improve-light-paths-visualization)
 
 appleseed-max projects:
 
-* [Project 12: appleseed Camera](#project-12-appleseed-camera)
-* [Project 13: Interactive Rendering](#project-13-interactive-rendering)
+* Easy difficulty:
+  * [Project 13: Deformation Motion Blur](#project-13-deformation-motion-blur)
+* Medium difficulty:
+  * [Project 14: appleseed Camera](#project-14-appleseed-camera)
+* Hard difficulty:
+  * [Project 15: Interactive Rendering](#project-15-interactive-rendering)
 
 appleseed-maya projects:
 
-* [Project 14: Interactive Rendering](#project-14-interactive-rendering)
+* Hard difficulty:
+  * [Project 16: Interactive Rendering](#project-16-interactive-rendering)
 
 (Renders and photographs below used with permission of the authors.)
 
@@ -281,15 +288,37 @@ Tasks:
 5. Record these new quantities and make sure they can be visualized.
 6. Improve the visualization code (transparency, better shading model, better light paths filtering tools, brightness controls, etc.)
 
-## Hard Difficulty
-
 # appleseed-max Projects
+
+## Easy Difficulty
+
+### Project 13: Deformation Motion Blur
+
+* **Required skills**: C++
+* **Challenges**: Using the 3ds Max API
+* **Primary mentor**: Franz
+* **Secondary mentor**: Esteban
+
+We almost have transformation (rigid) motion blur support in the 3ds Max plugin, the pull request is currently in review: https://github.com/appleseedhq/appleseed-max/pull/260.
+
+The goal of this project is to add deformation motion blur support to the plugin. Deformation motion blur happens when an object changes its shape (but never its topology), i.e. when its vertices move from one frame to the other. A typical example of deformation motion blur is a walking human character.
+
+Tasks:
+
+1. Understand how deformation motion blur is specified in appleseed.
+2. Understand how to access geometry at various points in time using the 3ds Max SDK.
+3. Implement support for deformation motion blur.
+4. Create a few test scenes demonstrating the results.
+
+Possible followup:
+
+5. Create an eye candy scene to demonstrate the feature in future release notes.
 
 ## Medium Difficulty
 
-### Project 12: appleseed Camera
+### Project 14: appleseed Camera
 
-* **Required skills**: C++, Win32
+* **Required skills**: C++
 * **Challenges**: Using the 3ds Max API
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
@@ -309,9 +338,9 @@ Possible follow-ups:
 
 ## Hard Difficulty
 
-### Project 13: Interactive Rendering
+### Project 15: Interactive Rendering
 
-* **Required skills**: C++, Win32
+* **Required skills**: C++
 * **Challenges**: Using the 3ds Max API
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
@@ -335,7 +364,7 @@ The goal of this project is to enable interactive appleseed rendering inside 3ds
 
 ## Hard Difficulty
 
-### Project 14: Interactive Rendering
+### Project 16: Interactive Rendering
 
 * **Required skills**: C++
 * **Challenges**: Using the Maya API
