@@ -25,26 +25,30 @@ Similarly, easy difficulty doesn't necessarily mean the project will be a walk i
 Several projects are only starting point for bigger adventures. For those, we give an overview of possible avenues to expand on them after the summer.
 
 appleseed projects:
-* [Project 1: Resumable renders](#project-1-resumable-renders)
-* [Project 2: IES light profiles](#project-2-ies-light-profiles)
-* [Project 3: Adaptive image plane sampling](#project-3-adaptive-image-plane-sampling)
+
+* [Project 1: XXX](#project-1-XXX)
+* [Project 2: IES Light Profiles](#project-2-ies-light-profiles)
+* [Project 3: XXX](#project-3-XXX)
 * [Project 4: Switch to Embree](#project-4-switch-to-embree)
-* [Project 5: Implicit shapes](#project-5-implicit-shapes)
+* [Project 5: XXX](#project-5-XXX)
 * [Project 6: Unbiased Photon Gathering](#project-6-unbiased-photon-gathering)
-* [Project 7: Spectral rendering using tristimulus colours](#project-7-spectral-rendering-using-tristimulus-colours)
-* [Project 8: Hair shading](#project-8-hair-shading)
+* [Project 7: Spectral Rendering using Tristimulus Colors](#project-7-spectral-rendering-using-tristimulus-colors)
+* [Project 8: XXX](#project-8-XXX)
 
 appleseed.studio projects:
-* [Project 9: Material library and browser](#project-9-material-library-and-browser)
-* [Project 10: Render history and render comparisons](#project-10-render-history-and-render-comparisons)
+
+* [Project 9: Material Library and Browser](#project-9-material-library-and-browser)
+* [Project 10: Render History and Render Comparisons](#project-10-render-history-and-render-comparisons)
 * [Project 11: Translation/Rotation/Scaling Widgets](#project-11-translationrotationscaling-widgets)
 
 appleseed-max projects:
-* [Project 12: appleseed camera](#project-12-appleseed-camera)
-* [Project 13: Interactive rendering](#project-13-interactive-rendering)
+
+* [Project 12: appleseed Camera](#project-12-appleseed-camera)
+* [Project 13: Interactive Rendering](#project-13-interactive-rendering)
 
 appleseed-maya projects:
-* [Project 14: Interactive rendering](#project-14-interactive-rendering)
+
+* [Project 14: Interactive Rendering](#project-14-interactive-rendering)
 
 (Renders and photographs below used with permission of the authors.)
 
@@ -52,99 +56,38 @@ appleseed-maya projects:
 
 ## Easy Difficulty
 
+### Project 1: XXX
 
 
-### Project 1: Resumable renders
+### Project 2: IES Light Profiles, Part 2
 
 * **Required skills**: C++
 * **Challenges**: None in particular
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
-
-Rendering a single image can take a very long time, depending on image resolution, scene complexity and desired level of quality.
-
-It would be convenient to allow stopping a render and restarting it later. This would, for instance, enable the following typical workflow:
-
-1. Render for a few seconds, or a few minutes, then interrupt the render.
-2. Work with the low quality render as if it was high quality: apply tone mapping or other forms of post-processing, preview the entire animation, etc.
-3. When time allows, resume rendering where it left off to get a smoother result.
-
-Tasks:
-
-1. Determine what needs to be persisted to disk to allow resuming an interrupted render.
-2. Define a portable file format for interrupted renders. Can we reuse an existing format? For instance, could we store resume information as metadata in an [OpenEXR](http://www.openexr.com/) (*.exr) file?
-3. When rendering is stopped, write an "interrupted render file".
-4. Allow appleseed.cli (the command line client) to start rendering from a given "interrupted render file".
-
-Possible follow-ups:
-
-1. Expose the feature in appleseed.studio.
-2. List and present all available interrupted renders when opening a project.
-3. Identify when a render cannot be resumed, e.g., because the scene has changed in the meantime.
-
-
-
-### Project 2: IES light profiles
-
-* **Required skills**: C++
-* **Challenges**: None in particular
-* **Primary mentor**: Esteban
-* **Secondary mentor**: Franz
 
 <!-- ![IES light profiles in Cycles](https://i.imgur.com/BZ8u0Z4.png)
 (IES light profiles in Cycles &mdash; [Source](https://blenderartists.org/forum/showthread.php?276063-IES-Lamps-to-Cycles)) -->
 
 IES light profiles describe light distribution in luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information on the topic. IES light profile specifications can be found on [this page](https://web.archive.org/web/20130624194355/http://www.ltblight.com:80/English.lproj/LTBLhelp/pages/iesformat.html). Many IES profiles can be downloaded from [this page](http://www.americanelectriclighting.com/Library/Photometry/default.asp).
 
-There are no particular difficulties with this project. The parsing code can be a bit hairy but there are many open source implementations that can be leveraged or peeked at in case of ambiguity. The sampling code is probably the most interesting part but it shouldn't be difficult.
+We already have the parsing code ([iesparser.h](https://github.com/appleseedhq/appleseed/blob/master/src/appleseed/foundation/utility/iesparser.h), [iesparser.cpp](https://github.com/appleseedhq/appleseed/blob/master/src/appleseed/foundation/utility/iesparser.cpp)).
 
 Tasks:
 
 1. Learn about IES profiles and understand the concepts involved.
-2. Determine what subset of the IES-NA specification needs to be supported.
-3. Investigate whether libraries exist to parse IES files.
-4. If no suitable library can be found, implement our own parsing code (IES profiles are text files with a *mostly* parsable structure).
-5. Add a new light type that implements sampling of IES profiles.
-6. Create a few test scenes demonstrating the results.
-
-
+2. Review the parsing code: Does it work? Is it complete? Is it accurate?
+3. Finish/fix/refactor the parsing code, as necessary.
+4. Add a new light type that implements sampling of IES profiles.
+5. Create a few test scenes demonstrating the results.
+6. Create an eye candy scene to illustrate the feature in future release notes.
 
 ## Medium Difficulty
 
-
-
-### Project 3: Adaptive image plane sampling
-
-* **Required skills**: C++, reading and understanding scientific papers
-* **Challenges**: None in particular
-* **Primary mentor**: Franz
-* **Secondary mentor**: Esteban
-
-![Illustration by Yining Karl Li](http://blog.yiningkarlli.com/content/images/2015/Mar/adaptive_globe_baseline_vcm.png)
-(Illustration from [Adaptive Sampling](http://blog.yiningkarlli.com/2015/03/adaptive-sampling.html) by Yining Karl Li.)
-
-Like most renderers, appleseed has two types of "image plane sampler", i.e., it has two ways of allocating samples (which is the basic unit of work) to pixels:
-
-- The *uniform* sampler allocates a fixed, equal number of samples to every pixel. This is simple and works well, but a lot of resources are wasted in "easy" areas that don't require many samples to get a smooth result, while "difficult" area remain noisy.
-- The *adaptive* sampler tries to allocate more samples to difficult pixels and fewer samples to easy pixels. While it may work acceptably with a bit of patience, it's hard to adjust, and it can lead to flickering in animations.
-
-The idea of this project is to replace the existing adaptive sampler by a new one based on a more rigorous theory. We settled for now on a technique described in [Adaptive Sampling](http://blog.yiningkarlli.com/2015/03/adaptive-sampling.html) by Yining Karl Li. However, the project should start with a quick survey of available techniques.
-
-Tasks:
-
-1. Survey available modern techniques to adaptively sample the image plane.
-2. Implement the chosen adaptive sampling algorithm.
-3. Make sure the new adaptive sampler works well in animation (absence of objectionable flickering).
-4. Determine which settings should be used as default.
-5. Expose adaptive sampler settings in appleseed.studio.
-6. Compare quality and render times with the uniform image sampler.
-7. Remove the old sampler, and add an automatic project migration step to maintain backward compatibility.
-
+### Project 3: XXX
 
 
 ## Hard Difficulty
-
-
 
 ### Project 4: Switch to Embree
 
@@ -175,32 +118,7 @@ Possible follow-ups:
 8. Run whole test suite and investigate regressions if any.
 9. Clean up integration.
 
-
-
-### Project 5: Implicit shapes
-
-* **Required skills**: C++
-* **Challenges**: Heavy refactoring
-* **Primary mentor**: Esteban
-* **Secondary mentor**: Franz
-
-Currently appleseed only supports geometry defined by triangle meshes and curves. While this is very flexible it's rather inefficient for simple shapes like spheres and cylinders.
-
-The objective of this project would be to add support for ray tracing simple shapes directly without converting them into triangle meshes.
-
-In addition it would allow, in the future, the use of these shapes as light sources and use specialized light sampling algorithms whenever possible.
-
-Tasks:
-
-1. Determine the best way to generalize scene intersection code to handle implicit shapes.
-2. Refactor existing code.
-3. Write intersection routines for simple shapes like spheres, disks and rectangles.
-
-Possible follow-ups:
-
-1. Better sampling of lights defined by implicit shapes (rectangles, disks, spheres...)
-2. Rendering particle systems as a collection of implicit shapes.
-
+### Project 5: XXX
 
 
 ### Project 6: Unbiased Photon Gathering
@@ -226,9 +144,7 @@ Tasks:
 3. Trace camera paths. At the extreme end of these paths lookup the nearest photon and establish a connection.
 4. Render simple scenes, such as the built-in Cornell Box, for which we know exactly what to expect, and carefully compare results of the new algorithm with ground truth images.
 
-
-
-### Project 7: Spectral rendering using tristimulus colours
+### Project 7: Spectral Rendering using Tristimulus Colors
 
 * **Required skills**: C++, reading and understanding scientific papers
 * **Challenges**: Refactoring
@@ -252,41 +168,14 @@ Tasks:
 2. Add unit tests and test scenes.
 3. Render the whole test suite, identify differences due to the new color conversion code and update reference images as appropriate.
 
-### Project 8: Hair shading
-
-* **Required skills**: C++
-* **Challenges**: Understanding scientific papers and dealing with errors
-* **Primary mentor**: Esteban
-* **Secondary mentor**: Franz
-
-Hair rendering has been the subject of two of our past GSoC participations. A first student implemented high performance ray-curve intersection into the engine, and a second student added the infrastructure necessary to efficiently handle curves such as high performance curve file format and I/O.
-
-The goal of this project is to "close the loop" by implementing at least one production-ready hair shading model. This project implies implementing one or several BCSDF (Bidirectional Curve Scattering Distribution Function) in appleseed and writing one or several artist-friendly OSL (OpenShadingLanguage) shaders.
-
-One possible starting point for this work is the paper [Importance Sampling for Physically-Based Hair Fiber Models](https://cg.ivd.kit.edu/publications/pubhanika/2013_hairbrief.pdf).
-
-Tasks:
-
-1. Survey the state-of-the-art in hair rendering.
-2. Implement the chosen algorithm(s).
-3. Add regression test scenes.
-4. Create one or a couple "eye candy" scenes and renders to showcase the long awaited hair rendering feature.
-
-Possible follow-ups:
-
-* Add support for curve rendering in appleseed for 3ds Max.
-* Add support for curve rendering in appleseed for Maya.
-* Add support for curve rendering in appleseed for Blender.
-
+### Project 8: XXX
 
 
 # appleseed.studio Projects
 
 ## Easy Difficulty
 
-
-
-### Project 9: Material library and browser
+### Project 9: Material Library and Browser
 
 * **Required skills**: C++, Qt
 * **Challenges**: None in particular
@@ -313,9 +202,7 @@ Possible follow-ups:
 * Allow for adding "material library sources" (e.g., GitHub repositories) to a material library. This would allow people to publish and share their own collections of materials, in a decentralized manner.
 * Integrate the material library from appleseed.studio into appleseed plugins for 3ds Max and Maya.
 
-
-
-### Project 10: Render history and render comparisons
+### Project 10: Render History and Render Comparisons
 
 * **Required skills**: C++, Qt
 * **Challenges**: None in particular
@@ -342,11 +229,7 @@ Possible follow-ups:
 6. Add more comparison modes (side-by-side, toggle, overlay, slider).
 7. Add a way to attach arbitrary comments to renders.
 
-
-
 ## Medium Difficulty
-
-
 
 ### Project 11: Translation/Rotation/Scaling Widgets
 
@@ -355,7 +238,7 @@ Possible follow-ups:
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-The goal of this project is to allow a user to translate, rotate and scale assembly instances, object instances and lights using visual widgets rendered with OpenGL on top of the raytraced output.
+The goal of this project is to allow users to translate, rotate and scale assembly instances, object instances and lights using visual widgets rendered with OpenGL on top of the raytraced output.
 
 For example, here are the manipulator widgets of Autodesk 3ds Max 2019:
 
@@ -368,19 +251,37 @@ Tasks:
 3. Handle user interaction with these widgets.
 4. Update the entity's transformation during interaction.
 
+### Project 12: Improve Light Paths Visualization
 
+* **Required skills**: C++, OpenGL, basic physics of light
+* **Challenges**: None in particular
+* **Primary mentor**: Franz
+* **Secondary mentor**: Esteban
+
+appleseed has a unique feature: it can record the light paths that contributed to any pixel, accurately and with little overhead. This feature has many uses. In the animation and VFX world, it can be used to understand the cause and the source of fireflies (overly bright pixels caused by the sampling process). In the industrial visualization world, it can be used to  determining the source of unwanted reflections or to better understand how surfaces are illuminated.
+
+While the light path recording framework is solid, it's still missing some features such as the ability to visualize other physical quantities (e.g. irradiance), and the actual visualization is lacking in several ways:
+
+* It's currently implemented using basic OpenGL and as such it can become quite sluggish with large scenes and/or large number of light paths visualized at the same time.
+* The light sources and the camera aren't rendered.
+* Light paths filtering options are limited.
+
+Tasks:
+
+1. Review the current implementation and make sure the radiance visualization code is correct. Anotate the code with physical quantities throughout.
+2. Reimplement the OpenGL visualization code using modern techniques to improve performances.
+3. Render light sources and cameras.
+4. Determine with the community and potential industrial users which additional quantities we should be able to visualize. Check what existing open source and commercial tools are doing.
+5. Record these new quantities and make sure they can be visualized.
+6. Improve the visualization code (transparency, better light paths filtering tools, etc.)
 
 ## Hard Difficulty
-
-
 
 # appleseed-max Projects
 
 ## Medium Difficulty
 
-
-
-### Project 12: appleseed camera
+### Project 12: appleseed Camera
 
 * **Required skills**: C++, Win32
 * **Challenges**: Using the 3ds Max API
@@ -400,13 +301,9 @@ Possible follow-ups:
 
 1. Add user interface widgets to adjust depth of field settings.
 
-
-
 ## Hard Difficulty
 
-
-
-### Project 13: Interactive rendering
+### Project 13: Interactive Rendering
 
 * **Required skills**: C++, Win32
 * **Challenges**: Using the 3ds Max API
@@ -432,7 +329,7 @@ The goal of this project is to enable interactive appleseed rendering inside 3ds
 
 ## Hard Difficulty
 
-### Project 14: Interactive rendering
+### Project 14: Interactive Rendering
 
 * **Required skills**: C++
 * **Challenges**: Using the Maya API
