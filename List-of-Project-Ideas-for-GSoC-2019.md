@@ -31,34 +31,32 @@ Several projects are only starting point for bigger adventures. For those, we gi
 * Medium difficulty:
   * [Project 3: Revisiting Physical Sun and Sky Models](#project-3-revisiting-physical-sun-and-sky-models)
 * Hard difficulty:
-  * [Project 4: Switch to Embree](#project-4-switch-to-embree)
-  * [Project 5: Path Guiding](#project-5-path-guiding)
-  * [Project 6: Unbiased Photon Gathering](#project-6-unbiased-photon-gathering)
-  * [Project 7: Spectral Rendering using Tristimulus Colors](#project-7-spectral-rendering-using-tristimulus-colors)
-  * [Project 8: XXX](#project-8-XXX)
+  * [Project 4: Path Guiding](#project-4-path-guiding)
+  * [Project 5: Unbiased Photon Gathering](#project-5-unbiased-photon-gathering)
+  * [Project 6: Spectral Rendering using Tristimulus Colors](#project-6-spectral-rendering-using-tristimulus-colors)
 
 **appleseed.studio projects**:
 
 * Easy difficulty:
-  * [Project 9: Material Library and Browser](#project-9-material-library-and-browser)
-  * [Project 10: Render History and Render Comparisons](#project-10-render-history-and-render-comparisons)
+  * [Project 7: Material Library and Browser](#project-7-material-library-and-browser)
+  * [Project 8: Render History and Render Comparisons](#project-8-render-history-and-render-comparisons)
 * Medium difficulty:
-  * [Project 11: Translation/Rotation/Scaling Widgets](#project-11-translationrotationscaling-widgets)
-  * [Project 12: Improve Light Paths Visualization](#project-12-improve-light-paths-visualization)
+  * [Project 9: Translation/Rotation/Scaling Widgets](#project-9-translationrotationscaling-widgets)
+  * [Project 10: Improve Light Paths Visualization](#project-10-improve-light-paths-visualization)
 
 **appleseed-max projects**:
 
 * Easy difficulty:
-  * [Project 13: Deformation Motion Blur](#project-13-deformation-motion-blur)
+  * [Project 11: Deformation Motion Blur](#project-11-deformation-motion-blur)
 * Medium difficulty:
-  * [Project 14: appleseed Camera](#project-14-appleseed-camera)
+  * [Project 12: appleseed Camera](#project-12-appleseed-camera)
 * Hard difficulty:
-  * [Project 15: Interactive Rendering](#project-15-interactive-rendering)
+  * [Project 13: Interactive Rendering](#project-13-interactive-rendering)
 
 **appleseed-maya projects**:
 
 * Hard difficulty:
-  * [Project 16: Interactive Rendering](#project-16-interactive-rendering)
+  * [Project 14: Interactive Rendering](#project-14-interactive-rendering)
 
 (Renders and photographs below used with permission of the authors.)
 
