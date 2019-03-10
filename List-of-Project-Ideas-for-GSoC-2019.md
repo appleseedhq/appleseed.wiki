@@ -26,13 +26,16 @@ Several projects are only starting point for bigger adventures. For those, we gi
 **appleseed projects**:
 
 * Easy difficulty:
+
   * [Project 1: New Post-Processing Stages](#project-1-new-post-processing-stages)
   * [Project 2: IES Light Profiles, Part 2](#project-2-ies-light-profiles-part-2)
 
 * Medium difficulty:
+
   * [Project 3: Revisiting Physical Sun and Sky Models](#project-3-revisiting-physical-sun-and-sky-models)
 
 * Hard difficulty:
+
   * [Project 4: Path Guiding](#project-4-path-guiding)
   * [Project 5: Unbiased Photon Gathering](#project-5-unbiased-photon-gathering)
   * [Project 6: Spectral Rendering using Tristimulus Colors](#project-6-spectral-rendering-using-tristimulus-colors)
@@ -40,22 +43,27 @@ Several projects are only starting point for bigger adventures. For those, we gi
 **appleseed.studio projects**:
 
 * Easy difficulty:
+
   * [Project 7: Material Library and Browser](#project-7-material-library-and-browser)
   * [Project 8: Render History and Render Comparisons](#project-8-render-history-and-render-comparisons)
 
 * Medium difficulty:
+
   * [Project 9: Translation/Rotation/Scaling Widgets](#project-9-translationrotationscaling-widgets)
   * [Project 10: Improve Light Paths Visualization](#project-10-improve-light-paths-visualization)
 
 **appleseed-max projects**:
 
 * Easy difficulty:
+
   * [Project 11: Deformation Motion Blur](#project-11-deformation-motion-blur)
 
 * Medium difficulty:
+
   * [Project 12: appleseed Camera](#project-12-appleseed-camera)
 
 * Hard difficulty:
+
   * [Project 13: Interactive Rendering](#project-13-interactive-rendering)
 
 **appleseed-maya projects**:
