@@ -120,7 +120,8 @@ Tasks:
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-![Solar Disk Image from Hosek & Wilkie Model](https://github.com/appleseedhq/appleseed-wiki/blob/master/images/hosek-wilkie-solar-disc-combined.png)
+![Solar Disk Renders](https://github.com/appleseedhq/appleseed-wiki/blob/master/images/hosek-wilkie-solar-disc-combined.png)
+(Solar Disk Renders from [The Sky Dome Appearance Project](https://cgg.mff.cuni.cz/projects/SkylightModelling/))
 
 appleseed implements two physically-based models for day light (the classic but fairly oudated [Preetham](http://www.cs.utah.edu/~shirley/papers/sunsky/sunsky.pdf) model, and the more recent [Hosek & Wilkie](http://cgg.mff.cuni.cz/projects/SkylightModelling/) model) and one for the Sun (also from the Preetham paper).
 
