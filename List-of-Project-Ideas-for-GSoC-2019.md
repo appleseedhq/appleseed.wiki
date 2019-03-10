@@ -75,7 +75,18 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ![Cornell Box, false colors and relative luminance isolines](https://user-images.githubusercontent.com/321290/47707675-b8173300-dc2c-11e8-9ae4-a8bb98bad3ea.png)
 
-appleseed implements a stack of post-processing stages which are applied in a specific order at the end of a render. Two post-processing stages are currently available: a false color visualization stage, and a render stamp stage that allows to add an appleseed logo and various text information to a render.
+appleseed implements a stack of post-processing stages which are applied to the rendered image once rendering is complete. Two post-processing stages are currently available: a false color visualization stage, and a render stamp stage that allows to add an appleseed logo and various text information to a render.
+
+The goal of this project is to add post-processing stages often requested by artists. In particular, two come to mind: tonemapping and bloom.
+
+Tasks:
+
+1. Figure out by discussing with artists and users which post-processing stages are most often requested.
+2. Explore what post-processing features other renderers are offering.
+3. Find out what are the state-of-the-art algorithms and techniques available to implement these stages.
+4. Implement the stages.
+5. Create test scenes for the automatic test suite.
+6. Create one or more eye candy renders to showcase the results and for the future release notes.
 
 ### Project 2: IES Light Profiles, Part 2
 
@@ -230,7 +241,7 @@ Possible follow-ups:
 <!-- ![V-Ray Render History](https://docs.chaosgroup.com/download/attachments/21793409/max2016_3.45_VFB_Compare_AB.png?version=1&modificationDate=1479166894000&api=v2)
 (V-Ray Render History &mdash; [Source](https://docs.chaosgroup.com/display/VRAYMAXBETA/V-Ray+Frame+Buffer+%7C+VFB)) -->
 
-Finding the right trade-off between render time and quality, lighting setup, or material parameters can involve a large number of "proof" renders. A tool that would allow saving a render to some kind of render history and compare renders from the history would be very helpful to both users and developers.
+Finding the right trade-off between render time and quality, lighting setup, or material parameters can involve a large number of "proof" renders. A tool that would saving a render to some kind of render history and compare renders from the history would be very helpful to both users and developers.
 
 When saved to the history, renders should be tagged with the date and time of the render, total render time, render settings, and possibly even the rendering log. In addition, the user should be able to attach comments to renders.
 
