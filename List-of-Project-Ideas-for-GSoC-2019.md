@@ -54,7 +54,7 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 * Medium difficulty:
   * [Project 12: appleseed Camera](#project-12-appleseed-camera)
-  
+
 * Hard difficulty:
   * [Project 13: Interactive Rendering](#project-13-interactive-rendering)
 
@@ -143,36 +143,7 @@ Tasks:
 
 ## Hard Difficulty
 
-### Project 4: Switch to Embree
-
-* **Required skills**: C++
-* **Challenges**: Heavy refactoring
-* **Primary mentor**: Franz
-* **Secondary mentor**: Esteban
-
-![Imperial Crown of Austria](https://embree.github.io/images/crown_close.jpg)
-*(Imperial Crown of Austria, model by [Martin Lubich](http://www.loramel.net/), rendered with [Intel Embree](https://embree.github.io/) &mdash; [Source](https://embree.github.io/renderer.html).)*
-
-The act of tracing rays through the scene is by far the most expensive activity performed by appleseed during rendering. Our ray tracing kernel was state-of-the-art around 2006, there are faster algorithms ([QBVH](https://www.uni-ulm.de/fileadmin/website_uni_ulm/iui.inst.100/institut/Papers/QBVH.pdf) for instance) and faster implementations based on vectorized instructions.
-
-Intel has been developing a pure ray tracing library called Embree which offers state-of-the-art performance on Intel (and supposedly AMD) CPUs. For many years Embree was lacking essential features that prevented its adoption in appleseed, such as multi-step deformation motion blur. Today it seems that Embree offers everything we need and that a switch is finally possible.
-
-Tasks:
-
-1. Make sure that Embree fully supports our needs (double precision ray tracing, motion blur). If it does not, determine if we can still use it for some assemblies while using the traditional intersector for others.
-2. Determine which parts of the ray tracing kernel (trace context, intersector, assembly trees, region trees, triangle trees) we can keep and which parts to discard.
-3. Add Embree to the build.
-4. Write a minimal integration of Embree into appleseed (no motion blur, no instancing).
-5. Compare performances and CPU profiles with the existing ray tracing kernel.
-6. Determine how to support motion blur or instancing with Embree.
-
-Possible follow-ups:
-
-7. Add support for remaining features (motion blur or instancing, depending on what was implemented during the project).
-8. Run whole test suite and investigate regressions if any.
-9. Clean up integration.
-
-### Project 5: Path Guiding
+### Project 4: Path Guiding
 
 * **Required skills**: C++, solid understanding of light transport, reading and understanding scientific papers
 * **Challenges**: Getting it right and fast
@@ -194,7 +165,7 @@ Tasks:
 4. Create test scenes to ensure that the algorithm performs as expected, now and in the future.
 5. Create one or more eye candy renders to showcase the improvement and to illustrate future release notes.
 
-### Project 6: Unbiased Photon Gathering
+### Project 5: Unbiased Photon Gathering
 
 * **Required skills**: C++, reading and understanding scientific papers
 * **Challenges**: Getting it right
@@ -217,7 +188,7 @@ Tasks:
 3. Trace camera paths. At the extreme end of these paths lookup the nearest photon and establish a connection.
 4. Render simple scenes, such as the built-in Cornell Box, for which we know exactly what to expect, and carefully compare results of the new algorithm with ground truth images.
 
-### Project 7: Spectral Rendering using Tristimulus Colors
+### Project 6: Spectral Rendering using Tristimulus Colors
 
 * **Required skills**: C++, reading and understanding scientific papers
 * **Challenges**: Refactoring
@@ -241,14 +212,11 @@ Tasks:
 2. Add unit tests and test scenes.
 3. Render the whole test suite, identify differences due to the new color conversion code and update reference images as appropriate.
 
-### Project 8: XXX
-
-
 # appleseed.studio Projects
 
 ## Easy Difficulty
 
-### Project 9: Material Library and Browser
+### Project 7: Material Library and Browser
 
 * **Required skills**: C++, Qt
 * **Challenges**: None in particular
@@ -275,7 +243,7 @@ Possible follow-ups:
 * Allow for adding "material library sources" (e.g., GitHub repositories) to a material library. This would allow people to publish and share their own collections of materials, in a decentralized manner.
 * Integrate the material library from appleseed.studio into appleseed plugins for 3ds Max and Maya.
 
-### Project 10: Render History and Render Comparisons
+### Project 8: Render History and Render Comparisons
 
 * **Required skills**: C++, Qt
 * **Challenges**: None in particular
@@ -304,7 +272,7 @@ Possible follow-ups:
 
 ## Medium Difficulty
 
-### Project 11: Translation/Rotation/Scaling Widgets
+### Project 9: Translation/Rotation/Scaling Widgets
 
 * **Required skills**: C++, Qt, OpenGL
 * **Challenges**: Interacting with the Project Explorer
@@ -324,7 +292,7 @@ Tasks:
 3. Handle user interaction with these widgets.
 4. Update the entity's transformation during interaction.
 
-### Project 12: Improve Light Paths Visualization
+### Project 10: Improve Light Paths Visualization
 
 * **Required skills**: C++, OpenGL, basic physics of light
 * **Challenges**: None in particular
@@ -354,7 +322,7 @@ Tasks:
 
 ## Easy Difficulty
 
-### Project 13: Deformation Motion Blur
+### Project 11: Deformation Motion Blur
 
 * **Required skills**: C++
 * **Challenges**: Using the 3ds Max API
@@ -378,7 +346,7 @@ Possible followup:
 
 ## Medium Difficulty
 
-### Project 14: appleseed Camera
+### Project 12: appleseed Camera
 
 * **Required skills**: C++
 * **Challenges**: Using the 3ds Max API
@@ -400,7 +368,7 @@ Possible follow-ups:
 
 ## Hard Difficulty
 
-### Project 15: Interactive Rendering
+### Project 13: Interactive Rendering
 
 * **Required skills**: C++
 * **Challenges**: Using the 3ds Max API
@@ -426,7 +394,7 @@ The goal of this project is to enable interactive appleseed rendering inside 3ds
 
 ## Hard Difficulty
 
-### Project 16: Interactive Rendering
+### Project 14: Interactive Rendering
 
 * **Required skills**: C++
 * **Challenges**: Using the Maya API
