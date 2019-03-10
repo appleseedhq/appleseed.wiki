@@ -32,7 +32,7 @@ Several projects are only starting point for bigger adventures. For those, we gi
   * [Project 3: Revisiting Physical Sun and Sky Models](#project-3-revisiting-physical-sun-and-sky-models)
 * Hard difficulty:
   * [Project 4: Switch to Embree](#project-4-switch-to-embree)
-  * [Project 5: XXX](#project-5-XXX)
+  * [Project 5: Path Guiding](#project-5-path-guiding)
   * [Project 6: Unbiased Photon Gathering](#project-6-unbiased-photon-gathering)
   * [Project 7: Spectral Rendering using Tristimulus Colors](#project-7-spectral-rendering-using-tristimulus-colors)
   * [Project 8: XXX](#project-8-XXX)
@@ -169,8 +169,24 @@ Possible follow-ups:
 8. Run whole test suite and investigate regressions if any.
 9. Clean up integration.
 
-### Project 5: XXX
+### Project 5: Path Guiding
 
+* **Required skills**: C++, solid understanding of light transport, reading and understanding scientific papers
+* **Challenges**: Getting it right and fast
+* **Primary mentor**: Franz
+* **Secondary mentor**: Esteban
+
+![Practical Path Guiding for Efficient Light-Transport Simulation](https://github.com/appleseedhq/appleseed-wiki/blob/master/images/path-guiding.png)
+*(Illustration from [Practical Path Guiding for Efficient Light-Transport Simulation](http://drz.disneyresearch.com/~jnovak/publications/PathGuide/index.html).)*
+
+One way to improve the efficiency of path tracing is to perform better importance sampling. This is turns require to build (and potentially to iteratively improve) a data structure that helps figuring out which paths are the most relevant and promising (i.e. carry the most energy). This class of techniques is called Path Guiding. The goal of this project is to introduce path guiding to appleseed to improve its ability to render scenes with complicated light paths which are fairly typical in architecture and product visualization.
+
+Tasks:
+
+1. Get familiar with the topic and survey the state-of-the-art in path guiding. Two good starting points are [Adjoint-Driven Russian Roulette and Splitting in Light Transport Simulation](https://cgg.mff.cuni.cz/~jaroslav/papers/2016-adrrs/index.htm) and [Practical Path Guiding for Efficient Light-Transport Simulation](http://drz.disneyresearch.com/~jnovak/publications/PathGuide/index.html).
+2. Choose the most relevant algorithm for our needs and implement it in appleseed.
+3. Create test scenes to ensure that the algorithm performs as expected, now and in the future.
+4. Create one or more eye candy renders to showcase the improvement and to illustrate future release notes.
 
 ### Project 6: Unbiased Photon Gathering
 
