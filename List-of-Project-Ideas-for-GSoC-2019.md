@@ -73,7 +73,8 @@ Several projects are only starting point for bigger adventures. For those, we gi
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
-![Cornell Box, false colors and relative luminance isolines](https://user-images.githubusercontent.com/321290/47707675-b8173300-dc2c-11e8-9ae4-a8bb98bad3ea.png)
+![Cornell Box rendered with false colors and relative luminance isolines](https://user-images.githubusercontent.com/321290/47707675-b8173300-dc2c-11e8-9ae4-a8bb98bad3ea.png)
+*(Cornell Box rendered with false colors and relative luminance isolines.)*
 
 appleseed implements a stack of post-processing stages which are applied to the rendered image once rendering is complete. Two post-processing stages are currently available: a false color visualization stage, and a render stamp stage that allows to add an appleseed logo and various text information to a render.
 
@@ -96,7 +97,7 @@ Tasks:
 * **Secondary mentor**: Esteban
 
 <!-- ![IES light profiles in Cycles](https://i.imgur.com/BZ8u0Z4.png)
-(IES light profiles in Cycles &mdash; [Source](https://blenderartists.org/forum/showthread.php?276063-IES-Lamps-to-Cycles)) -->
+*(IES light profiles in Cycles &mdash; [Source](https://blenderartists.org/forum/showthread.php?276063-IES-Lamps-to-Cycles).)* -->
 
 IES light profiles describe light distribution in luminaires. [This page](http://www.cgarena.com/freestuff/tutorials/max/ieslights/) has more information on the topic. IES light profile specifications can be found on [this page](https://web.archive.org/web/20130624194355/http://www.ltblight.com:80/English.lproj/LTBLhelp/pages/iesformat.html). Many IES profiles can be downloaded from [this page](http://www.americanelectriclighting.com/Library/Photometry/default.asp).
 
@@ -121,7 +122,7 @@ Tasks:
 * **Secondary mentor**: Esteban
 
 ![Solar Disk Renders](https://github.com/appleseedhq/appleseed-wiki/blob/master/images/hosek-wilkie-solar-disc-combined.png)
-(Solar Disk Renders from [The Sky Dome Appearance Project](https://cgg.mff.cuni.cz/projects/SkylightModelling/))
+*(Solar Disk Renders from [The Sky Dome Appearance Project](https://cgg.mff.cuni.cz/projects/SkylightModelling/).)*
 
 appleseed implements two physically-based models for day light (the classic but fairly oudated [Preetham](http://www.cs.utah.edu/~shirley/papers/sunsky/sunsky.pdf) model, and the more recent [Hosek & Wilkie](http://cgg.mff.cuni.cz/projects/SkylightModelling/) model) and one for the Sun (also from the Preetham paper).
 
@@ -147,7 +148,7 @@ Tasks:
 * **Secondary mentor**: Esteban
 
 ![Imperial Crown of Austria](https://embree.github.io/images/crown_close.jpg)
-(Imperial Crown of Austria, model by [Martin Lubich](http://www.loramel.net/), rendered with [Intel Embree](https://embree.github.io/) &mdash; [Source](https://embree.github.io/renderer.html))
+*(Imperial Crown of Austria, model by [Martin Lubich](http://www.loramel.net/), rendered with [Intel Embree](https://embree.github.io/) &mdash; [Source](https://embree.github.io/renderer.html).)*
 
 The act of tracing rays through the scene is by far the most expensive activity performed by appleseed during rendering. Our ray tracing kernel was state-of-the-art around 2006, there are faster algorithms ([QBVH](https://www.uni-ulm.de/fileadmin/website_uni_ulm/iui.inst.100/institut/Papers/QBVH.pdf) for instance) and faster implementations based on vectorized instructions.
 
@@ -179,7 +180,7 @@ Possible follow-ups:
 * **Secondary mentor**: Esteban
 
 ![Unbiased Photon Gathering for Light Transport Simulation](https://ai2-s2-public.s3.amazonaws.com/figures/2016-11-08/375f38e5a5d28f097b641b456b366da241e463f6/6-Figure5-1.png)
-(Illustration from [Unbiased Photon Gathering for Light Transport Simulation](http://www.kunzhou.net/2015/UPG.pdf).)
+*(Illustration from [Unbiased Photon Gathering for Light Transport Simulation](http://www.kunzhou.net/2015/UPG.pdf).)*
 
 Light transport is the central problem solved by a physically-based global illumination renderer. It implies finding ways to connect, with straight lines (in the absence of scattering media such as smoke or fog), light sources with the camera taking into account how light is reflected by objects. Efficient light transport is one of the most difficult problem in physically-based rendering.
 
@@ -202,7 +203,7 @@ Tasks:
 * **Secondary mentor**: Franz
 
 ![Physically Meaningful Rendering using Tristimulus Colours](http://cg.ivd.kit.edu/publications/2015/spectrum/spec_teaser_medium.png)
-(Illustration from [Physically Meaningful Rendering using Tristimulus Colours](https://jo.dreggn.org/home/2015_spectrum.pdf).)
+*(Illustration from [Physically Meaningful Rendering using Tristimulus Colours](https://jo.dreggn.org/home/2015_spectrum.pdf).)*
 
 One of most unique features of appleseed is the possibility of rendering in both RGB (3 bands) and spectral (31 bands) colorspaces and to mix both color representations in the same scene.
 
@@ -233,7 +234,7 @@ Tasks:
 * **Secondary mentor**: Esteban
 
 <!-- ![modo Preset Browser](http://modo.docs.thefoundry.co.uk/modo/701/help/images/interface/PresetBrowser.png)
-(Preset Browser from The Foundry's modo &mdash; [Source](http://modo.docs.thefoundry.co.uk/modo/701/help/pages/modointerface/viewports/PresetBrowser.html)) -->
+*(Preset Browser from The Foundry's modo &mdash; [Source](http://modo.docs.thefoundry.co.uk/modo/701/help/pages/modointerface/viewports/PresetBrowser.html).)* -->
 
 We need to allow appleseed.studio users to choose pre-made, high quality materials from a material library, as well as to save their own materials into a material library, instead of forcing them to recreate all materials in every scene. Moreover, even tiny scenes can have many materials. Artists can't rely on names to know which material is applied to an object. A material library with material previews would be a tremendous help to appleseed.studio users.
 
@@ -260,7 +261,7 @@ Possible follow-ups:
 * **Secondary mentor**: Esteban
 
 <!-- ![V-Ray Render History](https://docs.chaosgroup.com/download/attachments/21793409/max2016_3.45_VFB_Compare_AB.png?version=1&modificationDate=1479166894000&api=v2)
-(V-Ray Render History &mdash; [Source](https://docs.chaosgroup.com/display/VRAYMAXBETA/V-Ray+Frame+Buffer+%7C+VFB)) -->
+*(V-Ray Render History &mdash; [Source](https://docs.chaosgroup.com/display/VRAYMAXBETA/V-Ray+Frame+Buffer+%7C+VFB).)* -->
 
 Finding the right trade-off between render time and quality, lighting setup, or material parameters can involve a large number of "proof" renders. A tool that would saving a render to some kind of render history and compare renders from the history would be very helpful to both users and developers.
 
