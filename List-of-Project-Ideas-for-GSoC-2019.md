@@ -68,8 +68,8 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ### Project 1: New Post-Processing Stages
 
-* **Required skills**: C++
-* **Challenges**: Reading and understanding scientific papers
+* **Required skills**: C++, Reading and understanding scientific papers
+* **Challenges**: None in particular
 * **Primary mentor**: Franz
 * **Secondary mentor**: Esteban
 
