@@ -29,7 +29,7 @@ Several projects are only starting point for bigger adventures. For those, we gi
   * [Project 1: New Post-Processing Stages](#project-1-new-post-processing-stages)
   * [Project 2: IES Light Profiles, Part 2](#project-2-ies-light-profiles-part-2)
 * Medium difficulty:
-  * [Project 3: XXX](#project-3-XXX)
+  * [Project 3: Revisiting Physical Sun and Sky Models](#project-3-revisiting-physical-sun-and-sky-models)
 * Hard difficulty:
   * [Project 4: Switch to Embree](#project-4-switch-to-embree)
   * [Project 5: XXX](#project-5-XXX)
@@ -86,7 +86,7 @@ Tasks:
 3. Find out what are the state-of-the-art algorithms and techniques available to implement these stages.
 4. Implement the stages.
 5. Create test scenes for the automatic test suite.
-6. Create one or more eye candy renders to showcase the results and for the future release notes.
+6. Create one or more eye candy renders to showcase the results and to illustrate future release notes.
 
 ### Project 2: IES Light Profiles, Part 2
 
@@ -113,8 +113,28 @@ Tasks:
 
 ## Medium Difficulty
 
-### Project 3: XXX
+### Project 3: Revisiting Physical Sun and Sky Models
 
+* **Required skills**: C++, Reading and understanding scientific papers
+* **Challenges**: The science of colors and color spaces
+* **Primary mentor**: Franz
+* **Secondary mentor**: Esteban
+
+![Solar Disk Image from Hosek & Wilkie Model](https://github.com/appleseedhq/appleseed-wiki/blob/master/images/hosek-wilkie-solar-disc1.jpg) ![Solar Disk Image from Hosek & Wilkie Model](https://github.com/appleseedhq/appleseed-wiki/blob/master/images/hosek-wilkie-solar-disc2.jpg) ![Solar Disk Image from Hosek & Wilkie Model](https://github.com/appleseedhq/appleseed-wiki/blob/master/images/hosek-wilkie-solar-disc3.jpg) ![Solar Disk Image from Hosek & Wilkie Model](https://github.com/appleseedhq/appleseed-wiki/blob/master/images/hosek-wilkie-solar-disc4.jpg)
+
+appleseed implements two physically-based models for day light (the classic but fairly oudated [Preetham](http://www.cs.utah.edu/~shirley/papers/sunsky/sunsky.pdf) model, and the more recent [Hosek & Wilkie](http://cgg.mff.cuni.cz/projects/SkylightModelling/) model) and one for the Sun (also from the Preetham paper).
+
+Unfortunately, results from these models aren't entirely satisfactory (results tend to have strong blue/green tints), at least the way they are implemented in appleseed. Either we have some bugs, or we're missing some important tweaks, or there are issues with the way we convert spectral values to RGB (or any combination of the three). We are also missing some features such as a visible solar disk, and the ability to configure the Sun and the sky model with a geographic location, a date and a time.
+
+Tasks:
+
+1. Get familiar with the topic and survey the state-of-the-art in physically-based Sun and sky rendering.
+2. Read the Preetham and Hosek & Wilkie papers.
+3. Check our implementations of these papers, compare our results with those from literature and from other renderers.
+4. Fix and improve the existing implementations.
+5. Implement visible solar disk.
+6. Implement the ability to configure the Sun and the sky with a geographic location, a date and a time.
+7. Create a couple eye candy renders to show the improvements and to illustrate future release notes.
 
 ## Hard Difficulty
 
