@@ -6,41 +6,45 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 
 #### 1.1. The `albedo_aov` Model
 
-#### 1.2. The `depth_aov` Model
+#### 1.2. The `cryptomatte_material_aov` Model
 
-#### 1.3. The `diffuse_aov` Model
+#### 1.3. The `cryptomatte_object_aov` Model
 
-#### 1.4. The `direct_diffuse_aov` Model
+#### 1.4. The `depth_aov` Model
 
-#### 1.5. The `direct_glossy_aov` Model
+#### 1.5. The `diffuse_aov` Model
 
-#### 1.6. The `emission_aov` Model
+#### 1.6. The `direct_diffuse_aov` Model
 
-#### 1.7. The `glossy_aov` Model
+#### 1.7. The `direct_glossy_aov` Model
 
-#### 1.8. The `indirect_diffuse_aov` Model
+#### 1.8. The `emission_aov` Model
 
-#### 1.9. The `indirect_glossy_aov` Model
+#### 1.9. The `glossy_aov` Model
 
-#### 1.10. The `invalid_samples_aov` Model
+#### 1.10. The `indirect_diffuse_aov` Model
 
-#### 1.11. The `normal_aov` Model
+#### 1.11. The `indirect_glossy_aov` Model
 
-#### 1.12. The `npr_contour_aov` Model
+#### 1.12. The `invalid_samples_aov` Model
 
-#### 1.13. The `npr_shading_aov` Model
+#### 1.13. The `normal_aov` Model
 
-#### 1.14. The `pixel_sample_count_aov` Model
+#### 1.14. The `npr_contour_aov` Model
 
-#### 1.15. The `pixel_time_aov` Model
+#### 1.15. The `npr_shading_aov` Model
 
-#### 1.16. The `pixel_variation_aov` Model
+#### 1.16. The `pixel_sample_count_aov` Model
 
-#### 1.17. The `position_aov` Model
+#### 1.17. The `pixel_time_aov` Model
 
-#### 1.18. The `screen_space_velocity_aov` Model
+#### 1.18. The `pixel_variation_aov` Model
 
-#### 1.19. The `uv_aov` Model
+#### 1.19. The `position_aov` Model
+
+#### 1.20. The `screen_space_velocity_aov` Model
+
+#### 1.21. The `uv_aov` Model
 
 ### 2. Built-in BSDF Models
 
@@ -296,7 +300,27 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 
 ### 4. Built-in Camera Models
 
-#### 4.1. The `orthographic_camera` Model
+#### 4.1. The `fisheyelens_camera` Model
+
+| Parameter | Label | Presence | Default | Description |
+| :-------- | :---- | :------- | :------ | :---------- |
+| `shutter_open_begin_time` | Shutter Open Begin Time | optional | 0.0 |  |
+| `shutter_open_end_time` | Shutter Open End Time | optional | 0.0 |  |
+| `shutter_close_begin_time` | Shutter Close Begin Time | optional | 1.0 |  |
+| `shutter_close_end_time` | Shutter Close End Time | optional | 1.0 |  |
+| `shutter_curve_control_points` | Shutter Curve Control Points | optional | _None_ |  |
+| `film_dimensions` | Film Dimensions | **required** | _None_ |  |
+| `film_width` | Film Width | **required** | _None_ |  |
+| `film_height` | Film Height | **required** | _None_ |  |
+| `aspect_ratio` | Aspect Ratio | **required** | _None_ |  |
+| `focal_length` | Focal Length | **required** | _None_ |  |
+| `horizontal_fov` | Horizontal FOV | **required** | _None_ |  |
+| `near_z` | Near Z | optional | -0.001 |  |
+| `shift_x` | Shift X | optional | 0.0 |  |
+| `shift_y` | Shift Y | optional | 0.0 |  |
+| `projection_type` | Projection Type | **required** | `equisolid_angle` |  Possible values are: `equidistant` (Equidistant), `equisolid_angle` (Equisolid Angle), `stereographic` (Stereographic), `thoby` (Thoby). |
+
+#### 4.2. The `orthographic_camera` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
@@ -311,7 +335,7 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `aspect_ratio` | Aspect Ratio | **required** | _None_ |  |
 | `near_z` | Near Z | optional | -0.001 |  |
 
-#### 4.2. The `pinhole_camera` Model
+#### 4.3. The `pinhole_camera` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
@@ -330,7 +354,7 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `shift_x` | Shift X | optional | 0.0 |  |
 | `shift_y` | Shift Y | optional | 0.0 |  |
 
-#### 4.3. The `spherical_camera` Model
+#### 4.4. The `spherical_camera` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
@@ -340,7 +364,7 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `shutter_close_end_time` | Shutter Close End Time | optional | 1.0 |  |
 | `shutter_curve_control_points` | Shutter Curve Control Points | optional | _None_ |  |
 
-#### 4.4. The `thinlens_camera` Model
+#### 4.5. The `thinlens_camera` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
@@ -724,3 +748,5 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `scattering_multiplier` | Scattering Coefficient Multiplier | optional | 1.0 |  |
 | `phase_function_model` | Phase Function Model | **required** | `isotropic` |  Possible values are: `henyey` (Henyey-Greenstein), `isotropic` (Isotropic). |
 | `average_cosine` | Average Cosine (g) | optional | 0.0 |  |
+
+
