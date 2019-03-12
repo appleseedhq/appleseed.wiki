@@ -169,6 +169,11 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
    ```
    (Replace `"Visual Studio 14 2015 Win64"` by `"Visual Studio 11 2012 Win64"` `"Visual Studio 12 2013 Win64"` or `"Visual Studio 15 2017 Win64"` based on the compiler version you are using.)
 
+   **Building for CPUs that do not support SSE4.2:** If you build appleseed with SSE4.2 for a CPU that does not support SSE4.2 instructions, you won't receive an error until you attempt to launch appleseed. Be sure to check compatibility and build with the following if necessary:
+   ```
+   -DUSE_SSE42=OFF
+   ```
+
    **Building appleseed.python with support for Python 3.x:** If you are interested in building appleseed.python with support for Python 3.x, add the following lines to the CMake command:
    ```
    -DWITH_PYTHON3_BINDINGS=ON -DPYTHON3_INCLUDE_DIR=C:\path\to\python3x\include -DPYTHON3_LIBRARY=C:\path\to\python3x\libs\python3x.lib
