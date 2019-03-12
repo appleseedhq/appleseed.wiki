@@ -57,7 +57,7 @@ On Ubuntu, the Qt 4 SDK can be installed with the following command:
 
 5. Build appleseed:
 
-(If your cpu does not support [SSE4.2](https://en.wikipedia.org/wiki/SSE4) instructions, replace `-DUSE_SSE42=ON \` with `-DUSE_SSE42=OFF \` in the cmake-command below.
+(If you have an older cpu which does not support [SSE4.2](https://en.wikipedia.org/wiki/SSE4) instructions, replace `-DUSE_SSE42=ON \` with `-DUSE_SSE=ON \` in the cmake command printed below.
 You can check which cpu instruction extensions your cpu supports with `cat /proc/cpuinfo`. It will be shown under `flags:`)
    ```
    mkdir build
