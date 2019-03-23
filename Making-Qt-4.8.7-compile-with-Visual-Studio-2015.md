@@ -1,6 +1,6 @@
 This patch comes from [user DarthFutuza's post on the Qt forum](https://forum.qt.io/post/338407).
 
-[Download the patch](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/documents/qt-patches/qt-487.patch) and apply it with `patch -p0 < qt-487.patch`. The patch must be applied from within the `src` directory of the Qt source download.
+[Download the patch](https://raw.githubusercontent.com/appleseedhq/appleseed-wiki/master/documents/qt-patches/qt-487.patch) and apply it with `patch -p0 < qt-487.patch`.
 
 Content of the patch:
 
