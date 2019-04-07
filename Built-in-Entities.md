@@ -34,17 +34,19 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 
 #### 1.15. The `npr_shading_aov` Model
 
-#### 1.16. The `pixel_sample_count_aov` Model
+#### 1.16. The `pixel_error_aov` Model
 
-#### 1.17. The `pixel_time_aov` Model
+#### 1.17. The `pixel_sample_count_aov` Model
 
-#### 1.18. The `pixel_variation_aov` Model
+#### 1.18. The `pixel_time_aov` Model
 
-#### 1.19. The `position_aov` Model
+#### 1.19. The `pixel_variation_aov` Model
 
-#### 1.20. The `screen_space_velocity_aov` Model
+#### 1.20. The `position_aov` Model
 
-#### 1.21. The `uv_aov` Model
+#### 1.21. The `screen_space_velocity_aov` Model
+
+#### 1.22. The `uv_aov` Model
 
 ### 2. Built-in BSDF Models
 
@@ -531,7 +533,7 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `resolution` | Resolution | **required** | _None_ |  |
 | `crop_window` | Crop Window | optional | _None_ |  |
 | `tile_size` | Tile Size | **required** | _None_ |  |
-| `filter` | Filter | optional | `blackman-harris` |  Possible values are: `blackman-harris` (Blackman-Harris), `box` (Box), `catmull` (Catmull-Rom Spline), `bspline` (Cubic B-spline), `gaussian` (Gaussian), `lanczos` (Lanczos), `mitchell` (Mitchell-Netravali), `triangle` (Triangle). |
+| `filter` | Filter | optional | `blackman-harris` |  Possible values are: `blackman-harris` (Blackman-Harris), `box` (Box), `gaussian` (Gaussian), `triangle` (Triangle). |
 | `filter_size` | Filter Size | optional | 1.5 |  |
 | `noise_seed` | Noise Seed | optional | 0 |  |
 | `enable_dithering` | Dithering | optional | `true` |  |
@@ -689,6 +691,7 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | :-------- | :---- | :------- | :------ | :---------- |
 | `order` | Order | **required** | 0 |  |
 | `format_string` | Format String | optional | `appleseed {lib-version} | Time: {render-time}` |  |
+| `scale_factor` | Scale Factor | optional | 1.0 |  |
 
 ### 15. Built-in Surface Shader Models
 
@@ -713,7 +716,7 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
-| `mode` | Mode | **required** | `coverage` |  Possible values are: `albedo` (Albedo), `ambient_occlusion` (Ambient Occlusion), `assembly_instances` (Assembly Instances), `barycentric` (Barycentric Coordinates), `bitangent` (Bitangents), `coverage` (Coverage), `depth` (Depth), `facing_ratio` (Facing Ratio), `geometric_normal` (Geometric Normals), `materials` (Materials), `object_instances` (Object Instances), `original_shading_normal` (Original Shading Normals), `primitives` (Primitives), `ray_spread` (Ray Spread), `screen_space_velocity` (Screen-Space Velocity), `screen_space_wireframe` (Screen-Space Wireframe), `shading_normal` (Shading Normals), `sides` (Sides), `tangent` (Tangents), `uv` (UV Coordinates), `world_space_position` (World-Space Position), `world_space_velocity` (World-Space Velocity), `world_space_wireframe` (World-Space Wireframe). |
+| `mode` | Mode | **required** | `coverage` |  Possible values are: `albedo` (Albedo), `ambient_occlusion` (Ambient Occlusion), `assemblies` (Assemblies), `assembly_instances` (Assembly Instances), `barycentric` (Barycentric Coordinates), `bitangent` (Bitangents), `coverage` (Coverage), `depth` (Depth), `facing_ratio` (Facing Ratio), `geometric_normal` (Geometric Normals), `materials` (Materials), `object_instances` (Object Instances), `objects` (Objects), `original_shading_normal` (Original Shading Normals), `primitives` (Primitives), `ray_spread` (Ray Spread), `screen_space_velocity` (Screen-Space Velocity), `screen_space_wireframe` (Screen-Space Wireframe), `shading_normal` (Shading Normals), `sides` (Sides), `tangent` (Tangents), `uv` (UV Coordinates), `world_space_position` (World-Space Position), `world_space_velocity` (World-Space Velocity), `world_space_wireframe` (World-Space Wireframe). |
 
 #### 15.4. The `physical_surface_shader` Model
 
@@ -748,5 +751,6 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 | `scattering_multiplier` | Scattering Coefficient Multiplier | optional | 1.0 |  |
 | `phase_function_model` | Phase Function Model | **required** | `isotropic` |  Possible values are: `henyey` (Henyey-Greenstein), `isotropic` (Isotropic). |
 | `average_cosine` | Average Cosine (g) | optional | 0.0 |  |
+
 
 
