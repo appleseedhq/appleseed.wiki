@@ -6,11 +6,11 @@ The following tools are required to build appleseed and the third-party librarie
 
 * [Git](https://git-scm.com/). Git is required to retrieve the source code from GitHub. On Windows, we recommend [Git Extensions](https://gitextensions.github.io/), [SourceTree](https://www.sourcetreeapp.com/) or [GitKraken](https://www.gitkraken.com/).
 
-* [Microsoft Visual Studio](https://www.visualstudio.com/) 2012, 2013, 2015 or 2017. The free Visual Studio Community is fully supported. It may or may not work with earlier or newer versions or with the Express edition of Visual Studio. **Unless stated explicitly, the instructions below assume Visual Studio 2015 (internally version 14.0): if you are using another version of Visual Studio, you will need to adapt the instructions accordingly.**
+* [Microsoft Visual Studio](https://www.visualstudio.com/) 2015 or 2017. The free Visual Studio Community is fully supported. It may or may not work with earlier or newer versions or with the Express edition of Visual Studio. **Unless stated explicitly, the instructions below assume Visual Studio 2017 (internally version 14.1): if you are using another version of Visual Studio, you will need to adapt the instructions accordingly.**
 
-* [CMake](https://cmake.org/) 3.1 or later. Some people reported that they were successful in building appleseed with slightly older versions. It may or may not work. Version 3.1 is the earliest we officially support. If you are using Boost 1.66 or above, you will need _at least_ CMake 3.12 (if you use an older version, the Boost 1.66 libraries may not be found by the compiler and your appleseed build will fail).
+* [CMake](https://cmake.org/) 3.12 or later. 
 
-* [Python](https://www.python.org/) 2.x. Python is required by LLVM's build system. Python is also required to build appleseed.python (appleseed's Python bindings) and appleseed.studio. Make sure to use a 64-bit version of Python if you are building appleseed in 64-bit mode. You will need a recent version of Python 2.7 (2.7.6 is known to cause problem, Python 2.7.14 is known to work). If you intend to build appleseed.python for Python 3.x, you will also need Python 3.x.
+* [Python](https://www.python.org/) 2.x. Python is required by LLVM's build system. Python is also required to build appleseed.python (appleseed's Python bindings) and appleseed.studio. Make sure to use a 64-bit version of Python if you are building appleseed in 64-bit mode. You will need a recent version of Python 2.7 (2.7.6 is known to cause problem, Python 2.7.14 is known to work). If you intend to build appleseed.python for Python 3.x (required if you want to build blenderseed), you will also need Python 3.x.
 
 **Important:**
 
@@ -25,25 +25,16 @@ You will need a lot of free disk space on your machine; **50 GB** is a safe uppe
 
 #### Boost
 
-appleseed requires [Boost C++ Libraries](http://www.boost.org/) 1.55 or later. Boost 1.55 is the oldest version appleseed supports.
+appleseed requires [Boost C++ Libraries](http://www.boost.org/) 1.61 or later. Boost 1.61 is the oldest version appleseed supports.
 
-- You must use **Boost 1.55** if you intend to use the precompiled dependencies with Visual Studio 2012 or 2015.
-- You must use **Boost 1.66** if you intend to use the precompiled dependencies with Visual Studio 2017.
-- If you are building your own dependencies, we recommend **Boost 1.66** as this version compiles cleanly with VS 2013, 2015 and 2017 without requiring the patching steps described below.
+- You must use **Boost 1.69** if you intend to use the precompiled dependencies with Visual Studio 2015 or 2017.
+- If you are building your own dependencies, we recommend **Boost 1.69** as this version compiles cleanly 2015 and 2017
 
 You can download a particular version of Boost from the [Boost Version History](http://www.boost.org/users/history/).
 
-##### Patching Boost
+##### Patching older Boost versions
 
-**There are a few patches you may need to apply, depending on the libraries and compiler versions:**
-
-* If you are using **Boost 1.55** and **Visual Studio 2013** or **Visual Studio 2015**, you will need to [[patch Boost|Patching Boost 1.55 for Visual Studio 2013]] to make it compile, to work around a bug in Visual Studio 2013's runtime library, to fix a bug in Boost and to make recent versions of OpenImageIO and OpenShadingLanguage compile.
-
-* If you are using **Boost 1.55** and **Visual Studio 2015**, in addition to the patches above, you will need to add support for Visual Studio 2015 to Boost with [[this patch|Patching Boost 1.55 for Visual Studio 2015]].
-
-* If you are using **Boost 1.55** and **Visual Studio 2017**, in addition to the patches listed above, you will also need to apply [[this patch|Patching Boost 1.55 for Visual Studio 2017]].
-
-* If you are using **Boost 1.61** and **Visual Studio 2013**, you will need to [[patch Boost|Patching Boost 1.61 for Visual Studio 2013]] to work around a bug in Visual Studio 2013's runtime library.
+**This is only needed if for compatibility reasons you are required to use older boost libraries and compiler versions:**
 
 * If you are using **Boost 1.66** and a newer revision of **Visual Studio 2017** you may see a warning stating that 'Boost.Config is older than your compiler version'.  This warning is harmless, however if you want to keep it from being displayed, you can follow [[these instructions|Removing compiler warning from Boost 1.66]].
 
@@ -56,25 +47,15 @@ Open a Visual Studio **x64 Native Tools** Command Prompt in Boost's root directo
 bootstrap.bat
 ```
 
-If you are using **Boost 1.55** and **Visual Studio 2015** or **Visual Studio 2017** you will need to make some modifications to the `project-config.jam` file for the next step to work. Open the file and add the following line:
-```
-using msvc : 14 ;
-```
-for VS 2015 or
-```
-using msvc : 14.1 ;
-```
-for VS 2017.
-
 ##### Building Boost with Python 2.7 support only
 
 1. Make sure that _only_ Python 2.7 is in your PATH.
 2. Make sure there is no `bin.v2` directory in Boost. Delete it if it exists.
 3. Type:
    ```
-   b2 address-model=64 toolset=msvc-14.0
+   b2 address-model=64 toolset=msvc-14.1
    ```
-   (Replace `msvc-14.0` by `msvc-11.0` for VS 2012, `msvc-12.0` for VS 2013, or `msvc-14.1` for VS 2017.)
+   (Replace `msvc-14.1` by `msvc-14.0` for VS 2015.)
 
 ##### Building Boost with Python 2.7 and Python 3.x support
 
@@ -84,54 +65,49 @@ Python 3.x support for Boost and appleseed.python is needed only if you intend t
 2. Make sure there is no `bin.v2` directory in Boost. Delete it if it exists.
 3. Type:
    ```
-   b2 address-model=64 toolset=msvc-14.0
+   b2 address-model=64 toolset=msvc-14.1
    ```
-   (Replace `msvc-14.0` by `msvc-11.0` for VS 2012, `msvc-12.0` for VS 2013, or `msvc-14.1` for VS 2017.)
+   (Replace `msvc-14.1` by `msvc-14.0` for VS 2015.)
 4. Edit your PATH to make sure this time _only_ Python 2.7 is present.
 5. Delete the `bin.v2` directory from Boost.
 6. Build Boost.Python only with the following command:
    ```
-   b2 address-model=64 toolset=msvc-14.0 --with-python
+   b2 address-model=64 toolset=msvc-14.1 --with-python
    ```
-   (Replace `msvc-14.0` by `msvc-11.0` for VS 2012, `msvc-12.0` for VS 2013, or `msvc-14.1` for VS 2017.)
+   (Replace `msvc-14.1` by `msvc-14.0` for VS 2015.)
 
 #### Qt
 
-appleseed requires [Qt](https://www.qt.io/) 4.8.x. **We do not support Qt 5.x at this time**. You can download the latest Qt 4.8.x from the [Qt Downloads archive](https://download.qt.io/archive/qt/).
+appleseed requires [Qt](https://www.qt.io/) 5.12.x. 
+The easiest way is to download the installer for Qt 5.12.x from the [Qt Downloads page](https://www.qt.io/download).
 
-**There are a few patches you may need to apply, depending on the libraries and compiler versions:**
-
-* Qt 4.8.6 does not compile out of the box with Visual Studio 2013. You will need to first apply the patch described in [[Making Qt 4.8.6 compile with Visual Studio 2013]].
-
-* Qt 4.8.7 does not compile out of the box with Visual Studio 2015. You will need to first apply the patch described in [[Making Qt 4.8.7 compile with Visual Studio 2015]].
-
+In case you want to build Qt yourself, download the Qt distribution from [Qt Downloads archive](https://download.qt.io/archive/qt/5.12/).
 To build Qt, open a Visual Studio **x64 Native Tools** Command Prompt in Qt's root directory and type:
 ```
-configure -platform win32-msvc2015 -opensource
+configure -platform win32-msvc2017 -opensource -nomake examples -nomake tests
 nmake
 ```
 
-(Replace `win32-msvc2015` by `win32-msvc2012` for VS 2012 or `win32-msvc2013` for VS 2013.)
+(Replace `win32-msvc2017` by `win32-msvc2015` for VS 2015.)
 
 Notes:
 
-* You will need Perl to build Qt.
+* You will need Perl 5.8 or later to build Qt.
 * `sh.exe` must not be in your PATH.
-* Qt 4.8.x will not build with the VS 2017 toolset.  Instead you can use 'win32-msvc2015' to compile with the 2015 toolset even when using the 2017 command line. Make sure to apply the patches specified for Visual Studio 2015 above. 
 
-If you encounter any issue when building Qt, please refer to the [official Qt build instructions](http://doc.qt.io/qt-4.8/install-win.html).
+If you encounter any issue when building Qt, please refer to the [official Qt build instructions](https://doc.qt.io/qt-5/gettingstarted.html#installing-qt)
 
 ### Secondary Third-Party Libraries
 
 #### Alternative 1: Using Prebuilt Third-Party Libraries
 
-We provide prebuild third-party libraries for Visual Studio 2012, 2015 and 2017. This is the easiest, quickest of the two alternatives.
+We provide prebuild third-party libraries for Visual Studio 2015 and 2017. This is the easiest, quickest of the two alternatives.
 
 1. Download the latest version of the prebuilt third-party libraries package from the [Releases](https://github.com/appleseedhq/appleseed-deps/releases) page.
 
-   **Make sure to use prebuilt binaries that match your Boost version. At the time of writing, all prebuilt binaries are based on Boost 1.55 for VS2012 (vc11) & VS2015 (vc14) or Boost 1.66 for VS 2017 (vc14.1) so you will need this exact version.**
+   **Make sure to use prebuilt binaries that match your Boost version. At the time of writing, all prebuilt binaries are based on Boost 1.69 for VS2015 (vc14) and VS 2017 (vc14.1) so you will need this exact version.**
 
-2. Create an `appleseed-deps\` directory in the location of your choice, and extract the zip file inside it. The `appleseed-deps\` directory should now contain a single directory called `stage\` with a `vc14\` subdirectory inside it (depending on which package you downloaded).
+2. Create an `appleseed-deps\` directory in the location of your choice, and extract the zip file inside it. The `appleseed-deps\` directory should now contain a single directory called `stage\` with a `vc141\` subdirectory inside it (depending on which package you downloaded).
 
 #### Alternative 2: Building Third-Party Libraries
 
@@ -147,12 +123,11 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
 
 3. Type:
    ```
-   BuildAll.bat "Visual Studio 14 2015 Win64" C:\path\to\boost C:\path\to\qt\bin\qmake.exe C:\path\to\python\include C:\path\to\python27.lib
+   BuildAll.bat "Visual Studio 15 2017 Win64" C:\path\to\boost C:\path\to\qt\bin\qmake.exe C:\path\to\python\include C:\path\to\python27.lib
    ```
-   (Replace `"Visual Studio 14 2015 Win64"` by `"Visual Studio 11 2012 Win64"` `"Visual Studio 12 2013 Win64"` or `"Visual Studio 15 2017 Win64"` based on the compiler version you are using.)
+   (Replace `"Visual Studio 15 2017 Win64"` by `"Visual Studio 14 2015 Win64"` based on the compiler version you are using.)
 
 ## Building appleseed
-
 1. Clone the appleseed repository on your machine:
    ```
    git clone git://github.com/appleseedhq/appleseed.git
@@ -165,9 +140,9 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
    ```
    mkdir build
    cd build
-   cmake -Wno-dev -G "Visual Studio 14 2015 Win64" -DWITH_DISNEY_MATERIAL=ON -DWITH_EMBREE=ON -DUSE_SSE42=ON -DBOOST_ROOT=C:\path\to\boost -DQT_QMAKE_EXECUTABLE=C:\path\to\qt\bin\qmake.exe -DPYTHON_INCLUDE_DIR=C:\path\to\python\include -DPYTHON_LIBRARY=C:\path\to\python27.lib -DAPPLESEED_DEPS_STAGE_DIR=C:\path\to\appleseed-deps\stage\vc14 ..
+   cmake -Wno-dev -G "Visual Studio 15 2017 Win64" -DWITH_DISNEY_MATERIAL=ON -DWITH_EMBREE=ON -DUSE_SSE42=ON -DBOOST_ROOT=C:\path\to\boost -DCMAKE_PREFIX_PATH=C:\path\to\qt -DPYTHON_INCLUDE_DIR=C:\path\to\python\include -DPYTHON_LIBRARY=C:\path\to\python27.lib -DAPPLESEED_DEPS_STAGE_DIR=C:\path\to\appleseed-deps\stage\vc141 ..
    ```
-   (Replace `"Visual Studio 14 2015 Win64"` by `"Visual Studio 11 2012 Win64"` `"Visual Studio 12 2013 Win64"` or `"Visual Studio 15 2017 Win64"` based on the compiler version you are using.)
+   (Replace `"Visual Studio 15 2017 Win64"` by `"Visual Studio 14 2015 Win64"` based on the compiler version you are using.)
 
    **Building for CPUs that do not support SSE4.2:** If you build appleseed with SSE4.2 for a CPU that does not support SSE4.2 instructions, you won't receive an error until you attempt to launch appleseed. Be sure to check compatibility and build with the following if necessary:
    ```
