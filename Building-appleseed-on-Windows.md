@@ -14,8 +14,8 @@ The following tools are required to build appleseed and the third-party librarie
 
 **Important:**
 
-- Make sure both Python and Git are in your PATH.
-- By "command prompt" we really mean Windows' Command Prompt (`cmd.exe`), not PowerShell! Moreover all commands below requires that you type them in a **x64 Native Tools Command Prompt**, i.e. a command prompt with Visual Studio's environment variables loaded.
+* Make sure both Python and Git are in your PATH.
+* By "command prompt" we really mean Windows' Command Prompt (`cmd.exe`), not PowerShell! Moreover all commands below requires that you type them in a **x64 Native Tools Command Prompt**, i.e. a command prompt with Visual Studio's environment variables loaded.
 
 ### Disk Space
 
@@ -27,8 +27,8 @@ You will need a lot of free disk space on your machine; **50 GB** is a safe uppe
 
 appleseed requires [Boost C++ Libraries](http://www.boost.org/) 1.61 or later. Boost 1.61 is the oldest version appleseed supports.
 
-- You must use **Boost 1.69** if you intend to use the precompiled dependencies with Visual Studio 2015 or 2017.
-- If you are building your own dependencies, we recommend **Boost 1.69** as this version compiles cleanly 2015 and 2017
+* You must use **Boost 1.69** if you intend to use the precompiled dependencies with Visual Studio 2015 or 2017.
+* If you are building your own dependencies, we recommend **Boost 1.69** as this version compiles cleanly 2015 and 2017
 
 You can download a particular version of Boost from the [Boost Version History](http://www.boost.org/users/history/).
 
@@ -43,7 +43,8 @@ You can download a particular version of Boost from the [Boost Version History](
 ##### Preparing for building Boost
 
 Open a Visual Studio **x64 Native Tools** Command Prompt in Boost's root directory and type:
-```
+
+```text
 bootstrap.bat
 ```
 
@@ -52,9 +53,11 @@ bootstrap.bat
 1. Make sure that _only_ Python 2.7 is in your PATH.
 2. Make sure there is no `bin.v2` directory in Boost. Delete it if it exists.
 3. Type:
-   ```
+
+   ```text
    b2 address-model=64 toolset=msvc-14.1
    ```
+
    (Replace `msvc-14.1` by `msvc-14.0` for VS 2015.)
 
 ##### Building Boost with Python 2.7 and Python 3.x support
@@ -64,26 +67,30 @@ Python 3.x support for Boost and appleseed.python is needed only if you intend t
 1. Make sure that _only_ Python 3.x is in your PATH.
 2. Make sure there is no `bin.v2` directory in Boost. Delete it if it exists.
 3. Type:
-   ```
+
+   ```text
    b2 address-model=64 toolset=msvc-14.1
    ```
+
    (Replace `msvc-14.1` by `msvc-14.0` for VS 2015.)
 4. Edit your PATH to make sure this time _only_ Python 2.7 is present.
 5. Delete the `bin.v2` directory from Boost.
 6. Build Boost.Python only with the following command:
-   ```
+
+   ```text
    b2 address-model=64 toolset=msvc-14.1 --with-python
    ```
+
    (Replace `msvc-14.1` by `msvc-14.0` for VS 2015.)
 
 #### Qt
 
-appleseed requires [Qt](https://www.qt.io/) 5.12.x. 
-The easiest way is to download the installer for Qt 5.12.x from the [Qt Downloads page](https://www.qt.io/download).
+appleseed requires [Qt](https://www.qt.io/) 5.12.x. The easiest way is to download the installer for Qt 5.12.x from the [Qt Downloads page](https://www.qt.io/download).
 
 In case you want to build Qt yourself, download the Qt distribution from [Qt Downloads archive](https://download.qt.io/archive/qt/5.12/).
 To build Qt, open a Visual Studio **x64 Native Tools** Command Prompt in Qt's root directory and type:
-```
+
+```text
 configure -platform win32-msvc2017 -opensource -nomake examples -nomake tests
 nmake
 ```
@@ -114,43 +121,54 @@ We provide prebuild third-party libraries for Visual Studio 2015 and 2017. This 
 If you want to use a compiler other than the ones for which we provide prebuilt third-party libraries (or a different Boost version), you will need to build the third-party libraries yourself.
 
 1. Clone this repository on your machine:
-   ```
+
+   ```text
    git clone git://github.com/appleseedhq/appleseed-deps.git
    ```
+
    This will place everything inside an `appleseed-deps\` directory.
 
 2. Open a Visual Studio **x64 Native Tools** Command Prompt and navigate to the `appleseed-deps\` directory.
 
 3. Type:
-   ```
+
+   ```text
    BuildAll.bat "Visual Studio 15 2017 Win64" C:\path\to\boost C:\path\to\qt\bin\qmake.exe C:\path\to\python\include C:\path\to\python27.lib
    ```
+
    (Replace `"Visual Studio 15 2017 Win64"` by `"Visual Studio 14 2015 Win64"` based on the compiler version you are using.)
 
 ## Building appleseed
+
 1. Clone the appleseed repository on your machine:
-   ```
+
+   ```text
    git clone git://github.com/appleseedhq/appleseed.git
    ```
+
    This will place everything inside an `appleseed\` directory.
 
 2. Open a Visual Studio **x64 Native Tools** Command Prompt and navigate to the `appleseed\` directory.
 
 3. Type (**make sure to replace placeholder paths**):
-   ```
+
+   ```text
    mkdir build
    cd build
    cmake -Wno-dev -G "Visual Studio 15 2017 Win64" -DWITH_DISNEY_MATERIAL=ON -DWITH_EMBREE=ON -DUSE_SSE42=ON -DBOOST_ROOT=C:\path\to\boost -DCMAKE_PREFIX_PATH=C:\path\to\qt -DPYTHON_INCLUDE_DIR=C:\path\to\python\include -DPYTHON_LIBRARY=C:\path\to\python27.lib -DAPPLESEED_DEPS_STAGE_DIR=C:\path\to\appleseed-deps\stage\vc141 ..
    ```
+
    (Replace `"Visual Studio 15 2017 Win64"` by `"Visual Studio 14 2015 Win64"` based on the compiler version you are using.)
 
    **Building for CPUs that do not support SSE4.2:** If you build appleseed with SSE4.2 for a CPU that does not support SSE4.2 instructions, you won't receive an error until you attempt to launch appleseed. Be sure to check compatibility and build with the following if necessary:
-   ```
+
+   ```text
    -DUSE_SSE42=OFF
    ```
 
    **Building appleseed.python with support for Python 3.x:** If you are interested in building appleseed.python with support for Python 3.x, add the following lines to the CMake command:
-   ```
+
+   ```text
    -DWITH_PYTHON3_BINDINGS=ON -DPYTHON3_INCLUDE_DIR=C:\path\to\python3x\include -DPYTHON3_LIBRARY=C:\path\to\python3x\libs\python3x.lib
    ```
 
@@ -171,25 +189,29 @@ In order to run the various appleseed tools from within the Visual Studio soluti
 3. Select *All Configurations*.
 
 4. In *Configuration Properties* -> *Debugging*:
-   - Set *Command* to
-     ```
+   * Set *Command* to
+
+     ```text
      $(SolutionDir)..\sandbox\bin\$(PlatformToolset)\$(Configuration)\$(TargetFileName)
      ```
 
-   - Set *Working Directory* to
-     ```
+   * Set *Working Directory* to
+
+     ```text
      $(SolutionDir)..\sandbox\
      ```
 
-   - Set *Environment* to
-     ```
+   * Set *Environment* to
+
+     ```text
      PATH=<path-to-qt-lib-directory>;C:\path\to\python
      PYTHONHOME=C:\path\to\python
      ```
+
      in order for the Qt and Python DLLs to be found when starting appleseed.studio from Visual Studio.
 
    You should end up with something like this:
-   
+
    [![Configuring the Visual Studio solution](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/vs-solution-configuration1.png)](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/vs-solution-configuration1.png)
 
    [![Configuring the Visual Studio solution](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/vs-solution-configuration2.png)](https://raw.github.com/appleseedhq/appleseed-wiki/master/images/vs-solution-configuration2.png)
