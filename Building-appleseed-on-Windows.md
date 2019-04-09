@@ -133,7 +133,7 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
 3. Type:
 
    ```text
-   BuildAll.bat "Visual Studio 15 2017 Win64" C:\path\to\boost C:\path\to\qt\bin\qmake.exe C:\path\to\python\include C:\path\to\python27.lib
+   BuildAll.bat "Visual Studio 15 2017 Win64" C:\path\to\boost C:\path\to\qt C:\path\to\python\include C:\path\to\python27.lib
    ```
 
    (Replace `"Visual Studio 15 2017 Win64"` by `"Visual Studio 14 2015 Win64"` based on the compiler version you are using.)
