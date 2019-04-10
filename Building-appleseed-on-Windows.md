@@ -58,7 +58,7 @@ bootstrap.bat
    b2 address-model=64 toolset=msvc-14.1
    ```
 
-   (Replace `msvc-14.1` by `msvc-14.0` for VS 2015.)
+   (For VS 2015, replace `msvc-14.1` by `msvc-14.0`.)
 
 ##### Building Boost with Python 2.7 and Python 3.x support
 
@@ -81,7 +81,7 @@ Python 3.x support for Boost and appleseed.python is needed only if you intend t
    b2 address-model=64 toolset=msvc-14.1 --with-python
    ```
 
-   (Replace `msvc-14.1` by `msvc-14.0` for VS 2015.)
+   (For VS 2015, replace `msvc-14.1` by `msvc-14.0`.)
 
 #### Qt
 
@@ -95,7 +95,7 @@ configure -platform win32-msvc2017 -opensource -nomake examples -nomake tests
 nmake
 ```
 
-(Replace `win32-msvc2017` by `win32-msvc2015` for VS 2015.)
+(For VS 2015, replace `win32-msvc2017` by `win32-msvc2015`.)
 
 Notes:
 
@@ -112,7 +112,7 @@ We provide prebuild third-party libraries for Visual Studio 2015 and 2017. This 
 
 1. Download the latest version of the prebuilt third-party libraries package from the [Releases](https://github.com/appleseedhq/appleseed-deps/releases) page.
 
-   **Make sure to use prebuilt binaries that match your Boost version. At the time of writing, all prebuilt binaries are based on Boost 1.69 for VS2015 (vc14) and VS 2017 (vc14.1) so you will need this exact version.**
+   **Make sure to use prebuilt binaries that match your Boost version. At the time of writing, all prebuilt binaries are based on Boost 1.69 for VS 2015 and VS 2017 so you will need to use the exact same Boost version.**
 
 2. Create an `appleseed-deps\` directory in the location of your choice, and extract the zip file inside it. The `appleseed-deps\` directory should now contain a single directory called `stage\` with a `vc141\` subdirectory inside it (depending on which package you downloaded).
 
@@ -136,7 +136,7 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
    BuildAll.bat "Visual Studio 15 2017 Win64" C:\path\to\boost C:\path\to\qt C:\path\to\python\include C:\path\to\python27.lib
    ```
 
-   (Replace `"Visual Studio 15 2017 Win64"` by `"Visual Studio 14 2015 Win64"` based on the compiler version you are using.)
+   (For VS 2015, replace `"Visual Studio 15 2017 Win64"` by `"Visual Studio 14 2015 Win64"`.)
 
 ## Building appleseed
 
@@ -158,7 +158,7 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
    cmake -Wno-dev -G "Visual Studio 15 2017 Win64" -DWITH_DISNEY_MATERIAL=ON -DWITH_EMBREE=ON -DUSE_SSE42=ON -DBOOST_ROOT=C:\path\to\boost -DCMAKE_PREFIX_PATH=C:\path\to\qt -DPYTHON_INCLUDE_DIR=C:\path\to\python\include -DPYTHON_LIBRARY=C:\path\to\python27.lib -DAPPLESEED_DEPS_STAGE_DIR=C:\path\to\appleseed-deps\stage\vc141 ..
    ```
 
-   (Replace `"Visual Studio 15 2017 Win64"` by `"Visual Studio 14 2015 Win64"` based on the compiler version you are using.)
+   (For VS 2015, replace `"Visual Studio 15 2017 Win64"` by `"Visual Studio 14 2015 Win64"` and `appleseed-deps\stage\vc141` by `appleseed-deps\stage\vc140`.)
 
    **Building for CPUs that do not support SSE4.2:** If you build appleseed with SSE4.2 for a CPU that does not support SSE4.2 instructions, you won't receive an error until you attempt to launch appleseed. Be sure to check compatibility and build with the following if necessary:
 
