@@ -181,7 +181,7 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
 
 1. Right-click on the `appleseed.studio` project (inside the `Applications` folder) and select *Properties*.
 
-2. Select *All Configurations*.
+2. Set *Configuration* to `All Configurations`.
 
 3. Make sure that *Platform* is set to `Active(x64)`.
 
@@ -222,7 +222,7 @@ Optional: If you want to be able to run appleseed.cli (the command line version 
 
 1. Right-click on the `appleseed.cli` project (inside the `Applications` folder) and select *Properties*.
 
-2. Select *All Configurations*.
+2. Set *Configuration* to `All Configurations`.
 
 3. Make sure that *Platform* is set to `Active(x64)`.
 
