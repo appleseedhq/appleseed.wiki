@@ -177,7 +177,7 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
 
 6. Go to *Build* and select *Rebuild Solution*. If you are updating an existing build, you should choose *Build Solution* instead.
 
-## Configuring the appleseed Visual Studio Solution
+## Configuring the Visual Studio Solution
 
 1. Right-click on the `appleseed.studio` project (inside the `Applications` folder) and select *Properties*.
 
