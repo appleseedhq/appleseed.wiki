@@ -87,8 +87,7 @@ Python 3.x support for Boost and appleseed.python is needed only if you intend t
 
 appleseed requires [Qt](https://www.qt.io/) 5.12.x. The easiest way is to download the installer for Qt 5.12.x from the [Qt Downloads page](https://www.qt.io/download).
 
-In case you want to build Qt yourself, download the Qt distribution from [Qt Downloads archive](https://download.qt.io/archive/qt/5.12/).
-To build Qt, open a Visual Studio **x64 Native Tools** Command Prompt in Qt's root directory and type:
+In case you want to build Qt yourself, download the Qt distribution from [Qt Downloads archive](https://download.qt.io/archive/qt/5.12/) then open a Visual Studio **x64 Native Tools** Command Prompt in Qt's root directory and type:
 
 ```text
 configure -platform win32-msvc2017 -opensource -nomake examples -nomake tests
@@ -180,19 +179,19 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
 
 ## Configuring the appleseed Visual Studio Solution
 
-In order to run the various appleseed tools from within the Visual Studio solution, some things need to be adjusted.
+In order to run the various appleseed tools and applications from Visual Studio, some things need to be adjusted.
 
-1. Select the projects of all the executable programs (at the time of writing: `animatecamera`, `appleseed.cli`, `appleseed.studio`, `convertmeshfile`, `denoiser`, `dumpmetadata`, `makefluffy` and `projecttool`) in the Solution Explorer.
+1. Right-click on the `appleseed.studio` project (inside the `Applications` folder) and select *Properties*.
 
-2. Right-click on one of them, and select *Properties*.
+2. Select *All Configurations*.
 
-3. Select *All Configurations*.
+3. Make sure that *Platform* is set to `Active(x64)`.
 
 4. In *Configuration Properties* -> *Debugging*:
    * Set *Command* to
 
      ```text
-     $(SolutionDir)..\sandbox\bin\$(PlatformToolset)\$(Configuration)\$(TargetFileName)
+     $(SolutionDir)..\sandbox\bin\vc$(PlatformToolsetVersion)\$(Configuration)\$(TargetFileName)
      ```
 
    * Set *Working Directory* to
@@ -204,11 +203,10 @@ In order to run the various appleseed tools from within the Visual Studio soluti
    * Set *Environment* to
 
      ```text
-     PATH=<path-to-qt-lib-directory>;C:\path\to\python
+     PATH=C:\path\to\qt\bin;C:\path\to\python
      PYTHONHOME=C:\path\to\python
+     PYTHONPATH=C:\path\to\appleseed\sandbox\lib\vc$(PlatformToolsetVersion)\$(ConfigurationName)\python
      ```
-
-     in order for the Qt and Python DLLs to be found when starting appleseed.studio from Visual Studio.
 
    You should end up with something like this:
 
@@ -221,3 +219,26 @@ In order to run the various appleseed tools from within the Visual Studio soluti
 6. Right-click on the `appleseed.studio` project in the Solution Explorer and select *Set as StartUp Project*.
 
 7. Press F5 to start appleseed.studio.
+
+Optional: If you want to be able to run appleseed.cli (the command line version of appleseed) from Visual Studio:
+
+1. Right-click on the `appleseed.cli` project (inside the `Applications` folder) and select *Properties*.
+
+2. Select *All Configurations*.
+
+3. Make sure that *Platform* is set to `Active(x64)`.
+
+4. In *Configuration Properties* -> *Debugging*:
+   * Set *Command* to
+
+     ```text
+     $(SolutionDir)..\sandbox\bin\vc$(PlatformToolsetVersion)\$(Configuration)\$(TargetFileName)
+     ```
+
+   * Set *Working Directory* to
+
+     ```text
+     $(SolutionDir)..\sandbox\
+     ```
+
+5. Repeat the steps above for all command line tools you wish to be able to run from Visual Studio (at the time of writing: `animatecamera`, `convertmeshfile`, `denoiser`, `dumpmetadata`, `makefluffy` and `projecttool`).
