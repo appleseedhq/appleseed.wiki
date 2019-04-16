@@ -179,8 +179,6 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
 
 ## Configuring the appleseed Visual Studio Solution
 
-In order to run the various appleseed tools and applications from Visual Studio, some things need to be adjusted.
-
 1. Right-click on the `appleseed.studio` project (inside the `Applications` folder) and select *Properties*.
 
 2. Select *All Configurations*.
