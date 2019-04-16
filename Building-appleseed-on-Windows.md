@@ -218,9 +218,9 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
 
 7. Press F5 to start appleseed.studio.
 
-Optional: If you want to be able to run appleseed.cli (the command line version of appleseed) from Visual Studio:
+**Optional**: If you want to be able to run appleseed.cli (the command line version of appleseed) or any other command line tool (at the time of writing: `animatecamera`, `convertmeshfile`, `denoiser`, `dumpmetadata`, `makefluffy` and `projecttool`) from Visual Studio:
 
-1. Right-click on the `appleseed.cli` project (inside the `Applications` folder) and select *Properties*.
+1. Right-click on the desired project and select *Properties*.
 
 2. Set *Configuration* to `All Configurations`.
 
@@ -238,5 +238,3 @@ Optional: If you want to be able to run appleseed.cli (the command line version 
      ```text
      $(SolutionDir)..\sandbox\
      ```
-
-5. Repeat the steps above for all command line tools you wish to be able to run from Visual Studio (at the time of writing: `animatecamera`, `convertmeshfile`, `denoiser`, `dumpmetadata`, `makefluffy` and `projecttool`).
