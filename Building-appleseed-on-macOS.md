@@ -41,7 +41,7 @@ Adjust instructions if a different version of Python is installed in your system
 Let's start by installing as many dependendies as we can with Homebrew:
 
     brew install boost --without-single --without-static
-    brew install boost-python llvm@3.9 lz4 openimageio qt xerces-c zlib
+    brew install boost-python llvm@5 lz4 openimageio qt xerces-c zlib
 
     mkdir -p $HOME/Library/Python/2.7/lib/python/site-packages
     echo 'import site; site.addsitedir("/usr/local/lib/python2.7/site-packages")' >> $HOME/Library/Python/2.7/lib/python/site-packages/homebrew.pth
@@ -68,7 +68,7 @@ Then build and install OSL:
 
     mkdir build
     cd build
-    cmake -Wno-dev -DLLVM_DIRECTORY=/usr/local/opt/llvm@3.9/ -DLLVM_STATIC=ON -DENABLERTTI=ON -DUSE_LIBCPLUSPLUS=ON ..
+    cmake -Wno-dev -DLLVM_DIRECTORY=/usr/local/opt/llvm@5/ -DLLVM_STATIC=ON -DENABLERTTI=ON -DUSE_LIBCPLUSPLUS=ON ..
     sudo make install
 
 ### SeExpr
@@ -102,6 +102,7 @@ You can finally clone appleseed's repository and build appleseed. Move to the di
       -DPYTHON_LIBRARY=/usr/local/Cellar/python@2/2.7.15/Frameworks/Python.framework/Versions/2.7/lib/libpython2.7.dylib \
       -DZLIB_INCLUDE_DIR=/usr/local/opt/zlib/include \
       -DZLIB_LIBRARY=/usr/local/opt/zlib/lib/libz.dylib \
+      -DCMAKE_PREFIX_PATH=/usr/local/opt/qt \
       ..
     make
 
