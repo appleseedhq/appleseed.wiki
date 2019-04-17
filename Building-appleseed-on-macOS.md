@@ -41,11 +41,7 @@ Adjust instructions if a different version of Python is installed in your system
 Let's start by installing as many dependendies as we can with Homebrew:
 
     brew install boost --without-single --without-static
-    brew install boost-python llvm@3.9 lz4 openimageio xerces-c zlib
-
-    brew tap cartr/qt4
-    brew tap-pin cartr/qt4
-    brew install qt@4 pyqt@4
+    brew install boost-python llvm@3.9 lz4 openimageio qt xerces-c zlib
 
     mkdir -p $HOME/Library/Python/2.7/lib/python/site-packages
     echo 'import site; site.addsitedir("/usr/local/lib/python2.7/site-packages")' >> $HOME/Library/Python/2.7/lib/python/site-packages/homebrew.pth
