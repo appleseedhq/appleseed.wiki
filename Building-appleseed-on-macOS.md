@@ -79,7 +79,6 @@ Move to the directory of your choice, then retrieve, build and install SeExpr by
     cd build 
     cmake \
       -Wno-dev \
-      -DCMAKE_POLICY_DEFAULT_CMP0042=OLD \
       -DCMAKE_PREFIX_PATH=/usr/local/opt/qt \
       ..
     sudo make install
