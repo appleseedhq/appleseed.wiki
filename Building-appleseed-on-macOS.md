@@ -50,25 +50,20 @@ Let's start by installing as many dependendies as we can with Homebrew:
 
 [OpenShadingLanguage](https://github.com/imageworks/OpenShadingLanguage/) (OSL in short) is an advanced shading language for production renderers developed by Sony Pictures Imageworks. OSL is the shading language of appleseed.
 
-Move to the directory of your choice, then clone the OSL repository and switch to the correct branch:
+Move to the directory of your choice, then retrieve, build and install OSL by running the following commands:
 
     git clone https://github.com/imageworks/OpenShadingLanguage.git
     cd OpenShadingLanguage
-    git checkout Release-1.8.12
-
-Edit the file `CMakeLists.txt` and change line 25 from
-
-    # cmake_policy (SET CMP0042 OLD)
-
-to
-
-    cmake_policy (SET CMP0042 OLD)
-
-Then build and install OSL:
-
+    git checkout Release-1.10.3
     mkdir build
     cd build
-    cmake -Wno-dev -DLLVM_DIRECTORY=/usr/local/opt/llvm@5/ -DLLVM_STATIC=ON -DENABLERTTI=ON -DUSE_LIBCPLUSPLUS=ON ..
+    cmake \
+      -Wno-dev \
+      -DLLVM_STATIC=ON \
+      -DENABLERTTI=ON \
+      -DUSE_LIBCPLUSPLUS=ON \
+      -DLLVM_DIRECTORY=/usr/local/opt/llvm@5/ \
+      ..
     sudo make install
 
 ### SeExpr
@@ -77,12 +72,16 @@ Then build and install OSL:
 
 Move to the directory of your choice, then retrieve, build and install SeExpr by running the following commands:
 
-    git clone https://github.com/wdas/SeExpr
+    git clone https://github.com/termhn/SeExpr
     cd SeExpr
-    git checkout db9610a24401fa7198c54c8768d0484175f54172
+    git checkout appleseed-qt5
     mkdir build
     cd build 
-    cmake -Wno-dev -DCMAKE_POLICY_DEFAULT_CMP0042=OLD ..
+    cmake \
+      -Wno-dev \
+      -DCMAKE_POLICY_DEFAULT_CMP0042=OLD \
+      -DCMAKE_PREFIX_PATH=/usr/local/opt/qt \
+      ..
     sudo make install
 
 ## Building appleseed
