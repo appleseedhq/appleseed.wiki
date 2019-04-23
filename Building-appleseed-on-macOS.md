@@ -12,9 +12,13 @@ You may already have Homebrew installed on your system. If `brew help` returns s
 
 #### CMake
 
-CMake 3.1 or later is required. You can install it with Homebrew:
+CMake 3.11 or later is required. If you don't have CMake, you can install it with Homebrew:
 
     brew install cmake
+
+If you do already have CMake, you can update it to the latest version with Homebrew:
+
+    brew upgrade cmake
 
 #### Python
 
@@ -30,7 +34,7 @@ In case you already have a recent version of Python but it just needs to be link
 
     brew link python@2
 
-We assume in the remaining of this document that Python 2.7.15 is installed in `/usr/local/Cellar/python@2/2.7.15`. If you installed Python via Homebrew, you can check where it is installed:
+We assume in the remaining of this document that Python 2.7.16 is installed in `/usr/local/Cellar/python@2/2.7.16`. If you installed Python via Homebrew, you can check where it is installed:
 
     brew info python@2
 
@@ -40,8 +44,7 @@ Adjust instructions if a different version of Python is installed in your system
 
 Let's start by installing as many dependendies as we can with Homebrew:
 
-    brew install boost --without-single --without-static
-    brew install boost-python llvm@5 lz4 openimageio qt xerces-c zlib
+    brew install boost boost-python llvm@5 lz4 openimageio qt xerces-c zlib
 
     mkdir -p $HOME/Library/Python/2.7/lib/python/site-packages
     echo 'import site; site.addsitedir("/usr/local/lib/python2.7/site-packages")' >> $HOME/Library/Python/2.7/lib/python/site-packages/homebrew.pth
@@ -59,6 +62,7 @@ Move to the directory of your choice, then retrieve, build and install OSL by ru
     cd build
     cmake \
       -Wno-dev \
+      -DCMAKE_PREFIX_PATH=/usr/local/opt/qt \
       -DLLVM_STATIC=ON \
       -DENABLERTTI=ON \
       -DUSE_LIBCPLUSPLUS=ON \
@@ -72,7 +76,7 @@ Move to the directory of your choice, then retrieve, build and install OSL by ru
 
 Move to the directory of your choice, then retrieve, build and install SeExpr by running the following commands:
 
-    git clone https://github.com/termhn/SeExpr
+    git clone https://github.com/appleseedhq/SeExpr
     cd SeExpr
     git checkout appleseed-qt5
     mkdir build
@@ -93,14 +97,14 @@ You can finally clone appleseed's repository and build appleseed. Move to the di
     cd build
     cmake \
       -Wno-dev \
+      -DCMAKE_PREFIX_PATH=/usr/local/opt/qt \
       -DWITH_DISNEY_MATERIAL=ON \
       -DUSE_STATIC_BOOST=OFF \
-      -DBoost_PYTHON_LIBRARY_RELEASE=/usr/local/lib/libboost_python27.dylib \
-      -DPYTHON_INCLUDE_DIR=/usr/local/Cellar/python@2/2.7.15/Frameworks/Python.framework/Versions/2.7/include/python2.7/ \
-      -DPYTHON_LIBRARY=/usr/local/Cellar/python@2/2.7.15/Frameworks/Python.framework/Versions/2.7/lib/libpython2.7.dylib \
+      -DBoost_PYTHON_LIBRARY=/usr/local/lib/libboost_python27.dylib \
+      -DPYTHON_INCLUDE_DIR=/usr/local/Cellar/python@2/2.7.16/Frameworks/Python.framework/Versions/2.7/include/python2.7/ \
+      -DPYTHON_LIBRARY=/usr/local/Cellar/python@2/2.7.16/Frameworks/Python.framework/Versions/2.7/lib/libpython2.7.dylib \
       -DZLIB_INCLUDE_DIR=/usr/local/opt/zlib/include \
       -DZLIB_LIBRARY=/usr/local/opt/zlib/lib/libz.dylib \
-      -DCMAKE_PREFIX_PATH=/usr/local/opt/qt \
       ..
     make
 
@@ -124,7 +128,7 @@ When appleseed is built, binaries get automatically deployed to `sandbox/bin/<co
 
 In addition to the sandbox, developer builds of appleseed.studio need to find the standard library of a Python 2.7 installation for the embedded Python 2.7 to function properly. They rely on the `PYTHONHOME` environment to find it. To set this variable, type
 
-    export PYTHONHOME=/usr/local/Cellar/python@2/2.7.15/Frameworks/Python.framework/Versions/2.7/
+    export PYTHONHOME=/usr/local/Cellar/python@2/2.7.16/Frameworks/Python.framework/Versions/2.7/
 
 You should now be able to run appleseed.studio: navigate to `sandbox/bin/<config>` (e.g. `sandbox/bin/Ship`) and type
 
