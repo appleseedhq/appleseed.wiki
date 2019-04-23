@@ -49,7 +49,7 @@ Let's start by installing as many dependendies as we can with Homebrew:
     mkdir -p $HOME/Library/Python/2.7/lib/python/site-packages
     echo 'import site; site.addsitedir("/usr/local/lib/python2.7/site-packages")' >> $HOME/Library/Python/2.7/lib/python/site-packages/homebrew.pth
 
-### OpenShadingLanguage
+### Open Shading Language
 
 [OpenShadingLanguage](https://github.com/imageworks/OpenShadingLanguage/) (OSL in short) is an advanced shading language for production renderers developed by Sony Pictures Imageworks. OSL is the shading language of appleseed.
 
