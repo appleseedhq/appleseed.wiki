@@ -51,7 +51,7 @@ Let's start by installing as many dependendies as we can with Homebrew:
 
 ### Open Shading Language
 
-[OpenShadingLanguage](https://github.com/imageworks/OpenShadingLanguage/) (OSL in short) is an advanced shading language for production renderers developed by Sony Pictures Imageworks. OSL is the shading language of appleseed.
+[Open Shading Language](https://github.com/imageworks/OpenShadingLanguage/) (OSL in short) is an advanced shading language for production renderers developed by Sony Pictures Imageworks. OSL is the shading language of appleseed.
 
 Move to the directory of your choice, then retrieve, build and install OSL by running the following commands:
 
