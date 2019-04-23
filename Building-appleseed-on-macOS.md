@@ -12,7 +12,7 @@ You may already have Homebrew installed on your system. If `brew help` returns s
 
 #### CMake
 
-CMake 3.11 or later is required. If you don't have CMake, you can install it with Homebrew:
+CMake 3.14 or later is required. If you don't have CMake, you can install it with Homebrew:
 
     brew install cmake
 
