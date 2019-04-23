@@ -4,7 +4,9 @@ appleseed has many dependencies, some of them not usually included in common Lin
 
 You may however use a more recent version of gcc (5.x, 6.x, 7.x or 8.x) to compile appleseed against the precompiled dependencies by using a special flag documented below. While this will usually work, we do not officially support this scenario.
 
-## Required Dependencies
+## Prerequisites
+
+### Required Dependencies
 
 There is a repository containing most of appleseed dependencies compiled with gcc 4.8 here:
 https://github.com/appleseedhq/prebuilt-linux-deps
@@ -16,7 +18,7 @@ You must also have the `zlib` and `zlib-devel` packages installed (they are usua
     sudo apt install zlib
     sudo apt install zlib-devel
 
-## Optional Dependencies
+### Optional Dependencies
 
 You will need Qt 4.8 (or later in the 4.x series) if you want to build appleseed.studio, the graphical user interface to appleseed.
 
