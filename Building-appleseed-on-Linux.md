@@ -1,6 +1,6 @@
 appleseed has many dependencies, some of them not usually included in common Linux distributions. The recommended method to build appleseed on Linux is to use precompiled dependencies. This is the method documented here.
 
-**As mandated by the [VFX Reference Platform](http://www.vfxplatform.com/), gcc 4.8 is the only version officially supported to build appleseed.**
+**gcc 4.8 is currently the only version officially supported to build appleseed.**
 
 You may however use a more recent version of gcc (5.x, 6.x, 7.x or 8.x) to compile appleseed against the precompiled dependencies by using a special flag documented below. While this will usually work, we do not officially support this scenario.
 
