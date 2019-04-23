@@ -1,12 +1,16 @@
-appleseed has many dependencies, some of them not usually included in common Linux distributions. The recommended method to build appleseed on Linux is to use precompiled dependencies. This is the method documented here.
+## Prerequisites
+
+### Tools
+
+#### gcc
 
 **gcc 4.8 is currently the only version officially supported to build appleseed.**
 
 You may however use a more recent version of gcc (5.x, 6.x, 7.x or 8.x) to compile appleseed against the precompiled dependencies by using a special flag documented below. While this will usually work, we do not officially support this scenario.
 
-## Prerequisites
-
 ### Required Dependencies
+
+appleseed has many dependencies, some of them not usually included in common Linux distributions. The recommended method to build appleseed on Linux is to use precompiled dependencies. This is the method documented here.
 
 There is a repository containing most of appleseed dependencies compiled with gcc 4.8 here:
 https://github.com/appleseedhq/prebuilt-linux-deps
