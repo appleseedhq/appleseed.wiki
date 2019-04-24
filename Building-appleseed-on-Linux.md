@@ -24,16 +24,19 @@ You must also have the `zlib` and `zlib-devel` packages installed (they are usua
 
 You will need Qt 5 if you want to build appleseed.studio, the graphical user interface to appleseed.
 
-**appleseed will not build using Qt 4.x, you DO need a more recent 5.x version of Qt. Note, the latest Qt 5.12 will not compile with gcc 4.8**
+**appleseed will not build using Qt 4.x, you DO need a recent 5.x version of Qt. Note however that Qt 5.12 (the very latest version at the time of writing) will not compile with gcc 4.8.**
 
-Most Linux distributions allow download of the QT5 libraries from their package repositories.
-On Ubuntu, the Qt 5 SDK can be installed with the following command:
+Most Linux distributions allow to download the Qt 5 SDK from their package repositories. On Ubuntu, the Qt 5 SDK can be installed with the following command:
 
     sudo apt install qt5-dev-tools
 
-Alternatively, you may download the packages from the official QT website [Qt Online Installer for Linux (64-bit)](https://www.qt.io/download-thank-you?os=linux&hsLang=en)
-Once the .run file is downloaded, give it execute permissions e.g. `chmod +x qt-unified-linux-x64-3.1.0-online.run`
-and execute it `./qt-unified-linux-x64-3.1.0-online.run`
+Alternatively, you may download the packages from the official Qt website [Qt Online Installer for Linux (64-bit)](https://www.qt.io/download-thank-you?os=linux&hsLang=en). Once the `.run` file is downloaded, give it execute permissions, e.g.
+
+    chmod +x qt-unified-linux-x64-3.1.0-online.run
+
+and execute it, e.g.
+
+    ./qt-unified-linux-x64-3.1.0-online.run
 
 ## Building appleseed
 
