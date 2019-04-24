@@ -24,9 +24,16 @@ You must also have the `zlib` and `zlib-devel` packages installed (they are usua
 
 You will need Qt 5 if you want to build appleseed.studio, the graphical user interface to appleseed.
 
-**appleseed will not build using Qt 4.x, you DO need a recent 5.x version of Qt.**
+**appleseed will not build using Qt 4.x, you DO need a more recent 5.x version of Qt. Note, the latest Qt 5.12 will not compile with gcc 4.8**
 
-[TODO: add instructions on how to install a recent version of the Qt 5 SDK.]
+Most Linux distributions allow download of the QT5 libraries from their package repositories.
+On Ubuntu, the Qt 5 SDK can be installed with the following command:
+
+    sudo apt install qt5-dev-tools
+
+Alternatively, you may download the packages from the official QT website [Qt Online Installer for Linux (64-bit)](https://www.qt.io/download-thank-you?os=linux&hsLang=en)
+Once the .run file is downloaded, give it execute permissions e.g. `chmod + x qt-unified-linux-x64-3.1.0-online.run`
+and execute it `./qt-unified-linux-x64-3.1.0-online.run`
 
 ## Building appleseed
 
@@ -67,7 +74,7 @@ You can check which cpu instruction extensions your cpu supports with `cat /proc
    cmake \
      -Wno-dev \
      -DUSE_SSE42=ON \
-     -DWITH_DISNEY_MATERIAL=ON \
+     -DWITH_DISNEY_MATERIAL=OFF \
      -DWITH_EMBREE=ON \
      -DUSE_STATIC_BOOST=OFF \
      -DBOOST_INCLUDEDIR=$APPLESEED_DEPENDENCIES/include/boost_1_61_0 \
@@ -93,6 +100,7 @@ You can check which cpu instruction extensions your cpu supports with `cat /proc
      -DOSL_QUERY_INFO=$APPLESEED_DEPENDENCIES/bin/oslinfo \
      -DSEEXPREDITOR_INCLUDE_DIR=$APPLESEED_DEPENDENCIES/include \
      -DSEEXPREDITOR_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libSeExprEditor.so \
+	 -DCMAKE_PREFIX_PATH=/usr/include/x86_64-linux-gnu/qt5 \
      ..
    make
    ```
