@@ -32,7 +32,7 @@ On Ubuntu, the Qt 5 SDK can be installed with the following command:
     sudo apt install qt5-dev-tools
 
 Alternatively, you may download the packages from the official QT website [Qt Online Installer for Linux (64-bit)](https://www.qt.io/download-thank-you?os=linux&hsLang=en)
-Once the .run file is downloaded, give it execute permissions e.g. `chmod + x qt-unified-linux-x64-3.1.0-online.run`
+Once the .run file is downloaded, give it execute permissions e.g. `chmod +x qt-unified-linux-x64-3.1.0-online.run`
 and execute it `./qt-unified-linux-x64-3.1.0-online.run`
 
 ## Building appleseed
