@@ -30,6 +30,10 @@ Most Linux distributions allow to download the Qt 5 SDK from their package repos
 
     sudo apt install qt5-dev-tools
 
+For Fedora the respective command is:
+
+    sudo dnf install qt5-qtbase-devel
+
 Alternatively, you may download the packages from the official Qt website [Qt Online Installer for Linux (64-bit)](https://www.qt.io/download-thank-you?os=linux&hsLang=en). Once the `.run` file is downloaded, give it execute permissions, e.g.
 
     chmod +x qt-unified-linux-x64-3.1.0-online.run
@@ -103,10 +107,13 @@ You can check which cpu instruction extensions your cpu supports with `cat /proc
      -DOSL_QUERY_INFO=$APPLESEED_DEPENDENCIES/bin/oslinfo \
      -DSEEXPREDITOR_INCLUDE_DIR=$APPLESEED_DEPENDENCIES/include \
      -DSEEXPREDITOR_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libSeExprEditor.so \
-	 -DCMAKE_PREFIX_PATH=/usr/include/x86_64-linux-gnu/qt5 \
+     -DCMAKE_PREFIX_PATH=/usr/include/x86_64-linux-gnu/qt5 \
      ..
    make
    ```
+Depending on the Linux distribution, you may have to change the `-DCMAKE_PREFIX_PATH` entry above to point to the correct location of the Qt5 include directory. For users of Fedora this would be:
+
+`-DCMAKE_PREFIX_PATH=/usr/include/qt5 \`
 
 This will install appleseed binaries under the `sandbox/bin/Ship/` directory.
 
