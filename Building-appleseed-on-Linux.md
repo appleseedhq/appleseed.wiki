@@ -4,13 +4,13 @@
 
 #### gcc
 
-gcc 4.8 is currently the only version officially supported to build appleseed. You may however use a more recent version of gcc (5.x, 6.x, 7.x or 8.x) to compile appleseed against the precompiled dependencies by using a special flag documented below. While this will usually work, we do not officially support this scenario.
+gcc 6.3 is currently the officially supported version to build appleseed. You may however use a more recent version of gcc (6.x, 7.x, 8.x or 9.x) to compile appleseed against the precompiled dependencies. While this will usually work, we do not officially support this scenario.
 
 ### Required Dependencies
 
 appleseed has many dependencies, some of them not usually included in common Linux distributions. The recommended method to build appleseed on Linux is to use precompiled dependencies. This is the method documented here.
 
-There is a repository containing most of appleseed dependencies compiled with gcc 4.8 here:
+There is a repository containing most of appleseed dependencies compiled with gcc 6.3 here:
 https://github.com/appleseedhq/prebuilt-linux-deps
 
 They are the same dependencies used to build appleseed on [Travis, our continuous integration server](https://travis-ci.org/appleseedhq/appleseed).
@@ -24,7 +24,7 @@ You must also have the `zlib` and `zlib-devel` packages installed (they are usua
 
 You will need Qt 5 if you want to build appleseed.studio, the graphical user interface to appleseed.
 
-**appleseed will not build using Qt 4.x, you DO need a recent 5.x version of Qt. Note however that Qt 5.12 (the very latest version at the time of writing) will not compile with gcc 4.8.**
+**appleseed will not build using Qt 4.x, you DO need a recent 5.x version of Qt.**
 
 Most Linux distributions allow to download the Qt 5 SDK from their package repositories. On Ubuntu, the Qt 5 SDK can be installed with the following command:
 
@@ -36,16 +36,16 @@ For Fedora the respective command is:
 
 Alternatively, you may download the packages from the official Qt website [Qt Online Installer for Linux (64-bit)](https://www.qt.io/download-thank-you?os=linux&hsLang=en). Once the `.run` file is downloaded, give it execute permissions, e.g.
 
-    chmod +x qt-unified-linux-x64-3.1.0-online.run
+    chmod +x qt-unified-linux-x64-3.1.1-online.run
 
 and execute it, e.g.
 
-    ./qt-unified-linux-x64-3.1.0-online.run
+    ./qt-unified-linux-x64-3.1.1-online.run
 
 ## Building appleseed
 
 1. Download the prebuilt dependencies package and unpack it:  
-   https://github.com/appleseedhq/prebuilt-linux-deps/releases/download/binaries/appleseed-deps-shared-2.0.tgz
+   https://github.com/appleseedhq/prebuilt-linux-deps/releases/download/v2.1/appleseed-deps-shared-2.1.tgz
 
 2. Clone the appleseed repository:
    ```
@@ -53,15 +53,7 @@ and execute it, e.g.
    cd appleseed
    ```
 
-3. **If you are using gcc 5.x or newer**:
-   1. Edit the top-level `CMakeLists.txt` file.
-   2. Locate the `Platform-specific settings` section.
-   3. Add the following line:
-      ```
-      add_definitions (-D_GLIBCXX_USE_CXX11_ABI=0)
-      ```
-
-4. Prepare the environment (**make sure to replace placeholder paths**):
+3. Prepare the environment (**make sure to replace placeholder paths**):
    ```
    cd /directory/with/appleseed/code
 
@@ -71,7 +63,7 @@ and execute it, e.g.
    export LD_LIBRARY_PATH=$APPLESEED_DEPENDENCIES/lib
    ```
 
-5. Build appleseed:
+4. Build appleseed:
 
 (If you have an older cpu which does not support [SSE4.2](https://en.wikipedia.org/wiki/SSE4) instructions, replace `-DUSE_SSE42=ON \` with `-DUSE_SSE=ON \` in the cmake command printed below.
 You can check which cpu instruction extensions your cpu supports with `cat /proc/cpuinfo`. It will be shown under `flags:`)
@@ -87,16 +79,16 @@ You can check which cpu instruction extensions your cpu supports with `cat /proc
      -DBOOST_INCLUDEDIR=$APPLESEED_DEPENDENCIES/include/boost_1_61_0 \
      -DBOOST_LIBRARYDIR=$APPLESEED_DEPENDENCIES/lib/ \
      -DBoost_NO_SYSTEM_PATHS=ON \
-     -DBoost_ATOMIC_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_atomic-gcc48-mt-1_61.so.1.61.0 \
-     -DBoost_CHRONO_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_chrono-gcc48-mt-1_61.so.1.61.0 \
-     -DBoost_DATE_TIME_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_date_time-gcc48-mt-1_61.so.1.61.0 \
-     -DBoost_FILESYSTEM_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_filesystem-gcc48-mt-1_61.so.1.61.0 \
-     -DBoost_PYTHON_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libboost_python-gcc48-mt-1_61.so.1.61.0 \
-     -DBoost_PYTHON_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_python-gcc48-mt-1_61.so.1.61.0 \
-     -DBoost_REGEX_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_regex-gcc48-mt-1_61.so.1.61.0 \
-     -DBoost_SYSTEM_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_system-gcc48-mt-1_61.so.1.61.0 \
-     -DBoost_THREAD_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_thread-gcc48-mt-1_61.so.1.61.0 \
-     -DBoost_WAVE_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_wave-gcc48-mt-1_61.so.1.61.0 \
+     -DBoost_ATOMIC_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_atomic-gcc63-mt-1_61.so.1.61.0 \
+     -DBoost_CHRONO_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_chrono-gcc63-mt-1_61.so.1.61.0 \
+     -DBoost_DATE_TIME_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_date_time-gcc63-mt-1_61.so.1.61.0 \
+     -DBoost_FILESYSTEM_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_filesystem-gcc63-mt-1_61.so.1.61.0 \
+     -DBoost_PYTHON_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libboost_python-gcc63-mt-1_61.so.1.61.0 \
+     -DBoost_PYTHON_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_python-gcc63-mt-1_61.so.1.61.0 \
+     -DBoost_REGEX_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_regex-gcc63-mt-1_61.so.1.61.0 \
+     -DBoost_SYSTEM_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_system-gcc63-mt-1_61.so.1.61.0 \
+     -DBoost_THREAD_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_thread-gcc63-mt-1_61.so.1.61.0 \
+     -DBoost_WAVE_LIBRARY_RELEASE=$APPLESEED_DEPENDENCIES/lib/libboost_wave-gcc63-mt-1_61.so.1.61.0 \
      -DEMBREE_INCLUDE_DIR=$APPLESEED_DEPENDENCIES/include \
      -DEMBREE_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libembree3.so \
      -DLZ4_INCLUDE_DIR=$APPLESEED_DEPENDENCIES/include \
