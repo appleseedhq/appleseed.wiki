@@ -11,7 +11,7 @@ gcc 6.3 is currently the officially supported version to build appleseed. You ma
 appleseed has many dependencies, some of them not usually included in common Linux distributions. The recommended method to build appleseed on Linux is to use precompiled dependencies. This is the method documented here.
 
 There is a repository containing most of appleseed dependencies compiled with gcc 6.3 here:
-https://github.com/appleseedhq/prebuilt-linux-deps
+https://github.com/appleseedhq/linux-deps
 
 They are the same dependencies used to build appleseed on [Travis, our continuous integration server](https://travis-ci.org/appleseedhq/appleseed).
 
@@ -45,7 +45,7 @@ and execute it, e.g.
 ## Building appleseed
 
 1. Download the prebuilt dependencies package and unpack it:  
-   https://github.com/appleseedhq/prebuilt-linux-deps/releases/download/v2.1/appleseed-deps-shared-2.1.tgz
+   https://github.com/appleseedhq/linux-deps/releases/download/v2.1/appleseed-deps-shared-2.1.tgz
 
 2. Clone the appleseed repository:
    ```
