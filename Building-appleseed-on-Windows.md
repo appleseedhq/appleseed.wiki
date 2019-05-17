@@ -109,11 +109,11 @@ If you encounter any issue when building Qt, please refer to the [official Qt bu
 
 We provide prebuild third-party libraries for Visual Studio 2015 and 2017. This is the easiest, quickest of the two alternatives.
 
-1. Download the latest version of the prebuilt third-party libraries package from the [Releases](https://github.com/appleseedhq/appleseed-deps/releases) page.
+1. Download the latest version of the prebuilt third-party libraries package from the [Releases](https://github.com/appleseedhq/windows-deps/releases) page.
 
    **Make sure to use prebuilt binaries that match your Boost version. At the time of writing, all prebuilt binaries are based on Boost 1.69 for VS 2015 and VS 2017 so you will need to use the exact same Boost version.**
 
-2. Create an `appleseed-deps\` directory in the location of your choice, and extract the zip file inside it. The `appleseed-deps\` directory should now contain a single directory called `stage\` with a `vc141\` subdirectory inside it (depending on which package you downloaded).
+2. Create a `windows-deps\` directory in the location of your choice, and extract the zip file inside it. The `windows-deps\` directory should now contain a single directory called `stage\` with a `vc141\` subdirectory inside it (depending on which package you downloaded).
 
 #### Alternative 2: Building Third-Party Libraries
 
@@ -122,12 +122,12 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
 1. Clone this repository on your machine:
 
    ```text
-   git clone git://github.com/appleseedhq/appleseed-deps.git
+   git clone git://github.com/appleseedhq/windows-deps.git
    ```
 
-   This will place everything inside an `appleseed-deps\` directory.
+   This will place everything inside an `windows-deps\` directory.
 
-2. Open a Visual Studio **x64 Native Tools** Command Prompt and navigate to the `appleseed-deps\` directory.
+2. Open a Visual Studio **x64 Native Tools** Command Prompt and navigate to the `windows-deps\` directory.
 
 3. Type:
 
@@ -154,10 +154,10 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
    ```text
    mkdir build
    cd build
-   cmake -Wno-dev -G "Visual Studio 15 2017 Win64" -DWITH_DISNEY_MATERIAL=ON -DWITH_EMBREE=ON -DUSE_SSE42=ON -DBOOST_ROOT=C:\path\to\boost -DCMAKE_PREFIX_PATH=C:\path\to\qt -DPYTHON_INCLUDE_DIR=C:\path\to\python\include -DPYTHON_LIBRARY=C:\path\to\python27.lib -DAPPLESEED_DEPS_STAGE_DIR=C:\path\to\appleseed-deps\stage\vc141 ..
+   cmake -Wno-dev -G "Visual Studio 15 2017 Win64" -DWITH_DISNEY_MATERIAL=ON -DWITH_EMBREE=ON -DUSE_SSE42=ON -DBOOST_ROOT=C:\path\to\boost -DCMAKE_PREFIX_PATH=C:\path\to\qt -DPYTHON_INCLUDE_DIR=C:\path\to\python\include -DPYTHON_LIBRARY=C:\path\to\python27.lib -DAPPLESEED_DEPS_STAGE_DIR=C:\path\to\windows-deps\stage\vc141 ..
    ```
 
-   (For VS 2015, replace `"Visual Studio 15 2017 Win64"` by `"Visual Studio 14 2015 Win64"` and `appleseed-deps\stage\vc141` by `appleseed-deps\stage\vc140`.)
+   (For VS 2015, replace `"Visual Studio 15 2017 Win64"` by `"Visual Studio 14 2015 Win64"` and `windows-deps\stage\vc141` by `windows-deps\stage\vc140`.)
 
    **Building for CPUs that do not support SSE4.2:** If you build appleseed with SSE4.2 for a CPU that does not support SSE4.2 instructions, you won't receive an error until you attempt to launch appleseed. Be sure to check compatibility and build with the following if necessary:
 
