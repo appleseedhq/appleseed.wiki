@@ -20,6 +20,12 @@ You must also have the `zlib` and `zlib-devel` packages installed (they are usua
     sudo apt install zlib
     sudo apt install zlib-devel
 
+On **recent Fedora** versions you will need to install `libnsl.so.1` via: 
+
+    dnf install libnsl
+
+libnsl, the legacy support library for NIS services, is required by the Xerces-c XML parser. It was formerly part of glibc but is now standalone and therefore no longer installed by default. 
+
 ### Optional Dependencies
 
 You will need Qt 5 if you want to build appleseed.studio, the graphical user interface to appleseed.
@@ -53,7 +59,15 @@ and execute it, e.g.
    cd appleseed
    ```
 
-3. Prepare the environment (**make sure to replace placeholder paths**):
+3. **If you are using gcc 5.x or newer**:
+   1. Edit the top-level `CMakeLists.txt` file.
+   2. Locate the `Platform-specific settings` section.
+   3. Add the following line:
+      ```
+      add_definitions (-D_GLIBCXX_USE_CXX11_ABI=0)
+      ```
+
+4. Prepare the environment (**make sure to replace placeholder paths**):
    ```
    cd /directory/with/appleseed/code
 
@@ -63,7 +77,7 @@ and execute it, e.g.
    export LD_LIBRARY_PATH=$APPLESEED_DEPENDENCIES/lib
    ```
 
-4. Build appleseed:
+5. Build appleseed:
 
 (If you have an older cpu which does not support [SSE4.2](https://en.wikipedia.org/wiki/SSE4) instructions, replace `-DUSE_SSE42=ON \` with `-DUSE_SSE=ON \` in the cmake command printed below.
 You can check which cpu instruction extensions your cpu supports with `cat /proc/cpuinfo`. It will be shown under `flags:`)
