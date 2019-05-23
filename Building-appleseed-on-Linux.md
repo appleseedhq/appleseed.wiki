@@ -59,15 +59,7 @@ and execute it, e.g.
    cd appleseed
    ```
 
-3. **If you are not the compiler in CentOS or Red Hat Developer Toolset 6**:
-   1. Edit the top-level `CMakeLists.txt` file.
-   2. Locate the `Platform-specific settings` section.
-   3. Add the following line:
-      ```
-      add_definitions (-D_GLIBCXX_USE_CXX11_ABI=0)
-      ```
-
-4. Prepare the environment (**make sure to replace placeholder paths**):
+3. Prepare the environment (**make sure to replace placeholder paths**):
    ```
    cd /directory/with/appleseed/code
 
@@ -77,7 +69,7 @@ and execute it, e.g.
    export LD_LIBRARY_PATH=$APPLESEED_DEPENDENCIES/lib
    ```
 
-5. Build appleseed:
+4. Build appleseed:
 
 (If you have an older cpu which does not support [SSE4.2](https://en.wikipedia.org/wiki/SSE4) instructions, replace `-DUSE_SSE42=ON \` with `-DUSE_SSE=ON \` in the cmake command printed below.
 You can check which cpu instruction extensions your cpu supports with `cat /proc/cpuinfo`. It will be shown under `flags:`)
@@ -118,6 +110,13 @@ You can check which cpu instruction extensions your cpu supports with `cat /proc
      ..
    make
    ```
+
+*If you are not the compiler in CentOS or Red Hat Developer Toolset 6*
+add the following line to the cmake command line:
+      ```
+      -DCMAKE_CXX_FLAGS="-D_GLIBCXX_USE_CXX11_ABI=0"
+      ```
+
 Depending on the Linux distribution, you may have to change the `-DCMAKE_PREFIX_PATH` entry above to point to the correct location of the Qt5 include directory. For users of Fedora this would be:
 
 `-DCMAKE_PREFIX_PATH=/usr/include/qt5 \`
