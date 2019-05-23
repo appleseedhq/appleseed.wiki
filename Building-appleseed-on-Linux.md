@@ -59,7 +59,7 @@ and execute it, e.g.
    cd appleseed
    ```
 
-3. **If you are using gcc 5.x or newer**:
+3. **If you are not the compiler in CentOS or Red Hat Developer Toolset 6**:
    1. Edit the top-level `CMakeLists.txt` file.
    2. Locate the `Platform-specific settings` section.
    3. Add the following line:
