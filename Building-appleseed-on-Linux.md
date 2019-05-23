@@ -74,7 +74,7 @@ and execute it, e.g.
 If you have an older cpu which does not support [SSE4.2](https://en.wikipedia.org/wiki/SSE4) instructions, replace `-DUSE_SSE42=ON \` with `-DUSE_SSE=ON \` in the cmake command printed below.
 You can check which cpu instruction extensions your cpu supports with `cat /proc/cpuinfo`. It will be shown under `flags:`
 
-If you are not using the compiler in Red Hat Developer Toolset 6*
+If you are not using the compiler in Red Hat Developer Toolset 6,
 add the following line to the cmake command line:
       ```
       -DCMAKE_CXX_FLAGS="-D_GLIBCXX_USE_CXX11_ABI=0"
