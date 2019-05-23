@@ -77,7 +77,7 @@ You can check which cpu instruction extensions your cpu supports with `cat /proc
 If you are not using the compiler in Red Hat Developer Toolset 6,
 add the following line to the cmake command line:
       ```
-      -DCMAKE_CXX_FLAGS="-D_GLIBCXX_USE_CXX11_ABI=0"
+      -DCMAKE_CXX_FLAGS=-D_GLIBCXX_USE_CXX11_ABI=0
       ```
 
    ```
