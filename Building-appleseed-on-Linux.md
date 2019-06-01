@@ -134,6 +134,10 @@ We always make sure that the `master` branch of appleseed builds cleanly (withou
 
 Ideally, we would appreciate that you investigate the cause of these warnings and submit a pull request that fix them. Alternatively, you can add `-DWARNINGS_AS_ERRORS=OFF` to CMake's command line, then run `make` again. Warnings will still be emitted by the compiler but they won't cause builds to fail anymore.
 
+### Building appleseed with static libraries
+
+In some very rare cases you may need to use [static libraries](https://github.com/appleseedhq/appleseed/wiki/Building-appleseed-on-Linux-with-static-libraries) instead of the shared ones. **If you are unsure about which libraries to take, use the shared ones.**
+
 ## Running appleseed
 
 appleseed binaries, appleseed.studio in particular, need an "environment" with a specific directory structure and a number of support files in order to run properly. We call this environment the *sandbox*. The appleseed repository comes with a fully configured sandbox in the `sandbox/` directory.
