@@ -1,6 +1,7 @@
 For convenience, appleseed includes a number of built-in entity models, providing a robust foundation with no external dependencies. This document describes these built-in entity models in details.
 
 This document was generated automatically using the `dumpmetadata` tool that ships with appleseed. 
+In Windows the command to save the output as a markdown file named metadata.md would be: `dumpmetadata.exe --format markdown > metadata.md`
 
 ### 1. Built-in AOV Models
 
@@ -113,14 +114,12 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
-| `mdf` | Microfacet Distribution Function | **required** | `ggx` |  Possible values are: `beckmann` (Beckmann), `ggx` (GGX), `std` (STD). |
 | `surface_transmittance` | Surface Transmittance | **required** | 0.85 |  |
 | `surface_transmittance_multiplier` | Surface Transmittance Multiplier | optional | 1.0 |  |
 | `reflection_tint` | Reflection Tint | optional | 1.0 |  |
 | `refraction_tint` | Refraction Tint | optional | 1.0 |  |
 | `ior` | Index of Refraction | **required** | 1.5 |  |
 | `roughness` | Roughness | optional | 0.15 |  |
-| `highlight_falloff` | Highlight Falloff | optional | 0.4 |  |
 | `anisotropy` | Anisotropy | optional | 0.0 |  |
 | `volume_parameterization` | Volume Absorption Parameterization | **required** | `transmittance` |  Possible values are: `absorption` (Absorption), `transmittance` (Transmittance). |
 | `volume_transmittance` | Volume Transmittance | optional | 1.0 |  |
@@ -134,11 +133,9 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
-| `mdf` | Microfacet Distribution Function | **required** | `ggx` |  Possible values are: `beckmann` (Beckmann), `ggx` (GGX), `std` (STD). |
 | `reflectance` | Reflectance | **required** | 0.75 |  |
 | `reflectance_multiplier` | Reflectance Multiplier | optional | 1.0 |  |
 | `roughness` | Roughness | optional | 0.15 |  |
-| `highlight_falloff` | Highlight Falloff | optional | 0.4 |  |
 | `anisotropy` | Anisotropy | optional | 0.0 |  |
 | `ior` | Index of Refraction | **required** | 1.5 |  |
 | `fresnel_weight` | Fresnel Weight | optional | 1.0 |  |
@@ -165,12 +162,10 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
-| `mdf` | Microfacet Distribution Function | **required** | `ggx` |  Possible values are: `beckmann` (Beckmann), `ggx` (GGX), `std` (STD). |
 | `normal_reflectance` | Normal Reflectance | **required** | 0.92 |  |
 | `edge_tint` | Edge Tint | **required** | 0.98 |  |
 | `reflectance_multiplier` | Reflectance Multiplier | optional | 1.0 |  |
 | `roughness` | Roughness | optional | 0.15 |  |
-| `highlight_falloff` | Highlight Falloff | optional | 0.4 |  |
 | `anisotropy` | Anisotropy | optional | 0.0 |  |
 | `energy_compensation` | Energy Compensation | optional | 0.0 |  |
 
@@ -186,13 +181,11 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
-| `mdf` | Microfacet Distribution Function | **required** | `ggx` |  Possible values are: `beckmann` (Beckmann), `ggx` (GGX), `gtr1` (GTR1), `std` (STD). |
 | `diffuse_reflectance` | Diffuse Reflectance | **required** | 0.5 |  |
 | `diffuse_reflectance_multiplier` | Diffuse Reflectance Multiplier | optional | 1.0 |  |
 | `specular_reflectance` | Specular Reflectance | **required** | 1.0 |  |
 | `specular_reflectance_multiplier` | Specular Reflectance Multiplier | optional | 1.0 |  |
 | `roughness` | Roughness | optional | 0.15 |  |
-| `highlight_falloff` | Highlight Falloff | optional | 0.4 |  |
 | `ior` | Index of Refraction | **required** | 1.5 |  |
 | `internal_scattering` | Internal Scattering | optional | 1.0 |  |
 
@@ -662,11 +655,30 @@ This document was generated automatically using the `dumpmetadata` tool that shi
 
 #### 13.1. The `curve_object` Model
 
-#### 13.2. The `mesh_object` Model
+#### 13.2. The `disk_object` Model
+
+| Parameter | Label | Presence | Default | Description |
+| :-------- | :---- | :------- | :------ | :---------- |
+| `radius` | Radius | optional | 1.0 |  |
+
+#### 13.3. The `mesh_object` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
 | `alpha_map` | Alpha Map | optional | _None_ |  |
+
+#### 13.4. The `rectangle_object` Model
+
+| Parameter | Label | Presence | Default | Description |
+| :-------- | :---- | :------- | :------ | :---------- |
+| `width` | Width | optional | 1.0 |  |
+| `height` | Height | optional | 1.0 |  |
+
+#### 13.5. The `sphere_object` Model
+
+| Parameter | Label | Presence | Default | Description |
+| :-------- | :---- | :------- | :------ | :---------- |
+| `radius` | Radius | optional | 1.0 |  |
 
 ### 14. Built-in Post-Processing Stage Models
 
