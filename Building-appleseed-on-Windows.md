@@ -28,7 +28,7 @@ You will need a lot of free disk space on your machine; **50 GB** is a safe uppe
 appleseed requires [Boost C++ Libraries](http://www.boost.org/) 1.61 or later.
 
 * You must use **Boost 1.69** if you intend to use the precompiled dependencies with Visual Studio 2015 or 2017.
-* If you are building your own dependencies, we recommend **Boost 1.69** as this version compiles cleanly 2015 and 2017
+* If you are building your own dependencies, we recommend **Boost 1.69** as this version compiles cleanly with Visual Studio 2015 and 2017.
 
 You can download a particular version of Boost from the [Boost Version History](http://www.boost.org/users/history/).
 
