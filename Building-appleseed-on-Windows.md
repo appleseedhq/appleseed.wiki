@@ -10,7 +10,7 @@ The following tools are required to build appleseed and the third-party librarie
 
 * [CMake](https://cmake.org/) 3.11 or later. 
 
-* [Python](https://www.python.org/) 2.x. Python is required by LLVM's build system. Python is also required to build appleseed.python (appleseed's Python bindings) and appleseed.studio. Make sure to use a 64-bit version of Python if you are building appleseed in 64-bit mode. You will need a recent version of Python 2.7 (2.7.6 is known to cause problem, Python 2.7.14 is known to work). If you intend to build appleseed.python for Python 3.x (required if you want to build blenderseed), you will also need Python 3.x.
+* [Python](https://www.python.org/) 2.x. Python is required by LLVM's build system. Python is also required to build appleseed.python (appleseed's Python bindings) and appleseed.studio. Make sure to use a 64-bit version of Python if you are building appleseed in 64-bit mode. You will need a recent version of Python 2.7 (2.7.6 is known to cause problem, Python 2.7.14 is known to work). If you intend to build appleseed.python for Python 3.x (required if you want to build [blenderseed](https://github.com/appleseedhq/blenderseed)), you will also need Python 3.x.
 
 **Important:**
 
@@ -62,7 +62,7 @@ bootstrap.bat
 
 ##### Building Boost with Python 2.7 and Python 3.x support
 
-Python 3.x support for Boost and appleseed.python is needed only if you intend to develop the blenderseed plugin. 
+Python 3.x support for Boost and appleseed.python is needed only if you intend to develop [blenderseed](https://github.com/appleseedhq/blenderseed).
 
 1. Make sure that _only_ Python 3.x is in your PATH.
 2. Make sure there is no `bin.v2` directory in Boost. Delete it if it exists.
