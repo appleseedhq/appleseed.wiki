@@ -29,30 +29,37 @@
 
 ### Google Summer of Code
 
+#### 2020 Edition
+
+**We may or may not apply to the Google Summer of Code 2020 edition.**
+
+* [[How to Apply]]
+
 #### 2019 Edition
 
 We have been selected as a Google Summer of Code 2019 mentor organization!
 
-* [[List of Project Ideas for GSoC 2019]]
-* [[How to Apply]]
+* 💡 [[List of Project Ideas for GSoC 2019]]
+* 📝 [Stephen's Final Report](https://github.com/BashPrince/GSoC-2019-Final-Report)
+* 📝 [Gray's Final Report](https://www.grayolson.me/blog/posts/gsoc-2019/)
 
 #### 2018 Edition
 
 We were accepted into the program, and our participation was once again a success!
 
-* [[List of Project Ideas for GSoC 2018]]
-* [Kevin's Final Report](https://github.com/oktomus/gsoc-2018/blob/master/appleseed-final-report.md)
-* [Fedor's Final Report](https://docs.google.com/document/d/1BBKFKzQWjTVDoqYZ9ndKE8jHCdYyCv1IB1r6lNseDLQ/edit#heading=h.xexoeq93i8sj)
-* [Girish's Final Report](https://docs.google.com/document/d/1PwRI3yieYznrLBfh0sA5sI6AHinuv7MV7mva0EspN6o/edit#heading=h.xexoeq93i8sj)
+* 💡 [[List of Project Ideas for GSoC 2018]]
+* 📝 [Kevin's Final Report](https://github.com/oktomus/gsoc-2018/blob/master/appleseed-final-report.md)
+* 📝 [Fedor's Final Report](https://docs.google.com/document/d/1BBKFKzQWjTVDoqYZ9ndKE8jHCdYyCv1IB1r6lNseDLQ/edit#heading=h.xexoeq93i8sj)
+* 📝 [Girish's Final Report](https://docs.google.com/document/d/1PwRI3yieYznrLBfh0sA5sI6AHinuv7MV7mva0EspN6o/edit#heading=h.xexoeq93i8sj)
 
 #### 2017 Edition
 
 We were accepted into the program, and our participation was once again a success!
 
-* [[List of Project Ideas for GSoC 2017]]
-* [Petra's Final Report](https://medium.com/@petragospodneti/gsoc-2017-with-appleseedhq-cc5f33d04170)
-* [Artem's Final Report](https://github.com/biart/appleseed-volumetric-rendering-final-report/blob/master/report.md)
-* [Gleb's Final Report](https://github.com/glebmish/GSoC-appleseed-final-report/blob/master/Readme.md)
+* 💡 [[List of Project Ideas for GSoC 2017]]
+* 📝 [Petra's Final Report](https://medium.com/@petragospodneti/gsoc-2017-with-appleseedhq-cc5f33d04170)
+* 📝 [Artem's Final Report](https://github.com/biart/appleseed-volumetric-rendering-final-report/blob/master/report.md)
+* 📝 [Gleb's Final Report](https://github.com/glebmish/GSoC-appleseed-final-report/blob/master/Readme.md)
 
 #### 2016 Edition
 
@@ -62,14 +69,14 @@ We didn't participate this year.
 
 We didn't get in this year.
 
-* [[List of Project Ideas for GSoC 2015]]
+* 💡 [[List of Project Ideas for GSoC 2015]]
 
 #### 2014 Edition
 
 We were accepted into the program and our participation was a success.
 
-* [[List of Project Ideas for GSoC 2014]]
-* [Google Summer of Code Wrap up: appleseed](https://opensource.googleblog.com/2015/01/google-summer-of-code-wrap-up-appleseed.html)
+* 💡 [[List of Project Ideas for GSoC 2014]]
+* 📝 [Google Summer of Code Wrap up: appleseed](https://opensource.googleblog.com/2015/01/google-summer-of-code-wrap-up-appleseed.html)
 
 ### R&D and Design Documents
 
