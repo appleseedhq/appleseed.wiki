@@ -62,6 +62,7 @@ Move to the directory of your choice, then retrieve, build and install OSL by ru
     cd build
     cmake \
       -Wno-dev \
+      -DCMAKE_CXX_FLAGS="-Wno-deprecated-declarations" \
       -DCMAKE_PREFIX_PATH=/usr/local/opt/qt \
       -DLLVM_STATIC=ON \
       -DENABLERTTI=ON \
