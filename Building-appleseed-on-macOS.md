@@ -44,7 +44,7 @@ Adjust instructions if a different version of Python is installed in your system
 
 Let's start by installing as many dependendies as we can with Homebrew:
 
-    brew install boost boost-python llvm@5 lz4 openimageio qt xerces-c zlib
+    brew install boost boost-python embree llvm@5 lz4 openimageio qt xerces-c zlib
 
     mkdir -p $HOME/Library/Python/2.7/lib/python/site-packages
     echo 'import site; site.addsitedir("/usr/local/lib/python2.7/site-packages")' >> $HOME/Library/Python/2.7/lib/python/site-packages/homebrew.pth
