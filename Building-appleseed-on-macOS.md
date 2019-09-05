@@ -40,6 +40,15 @@ We assume in the remaining of this document that Python 2.7.16 is installed in `
 
 Adjust instructions if a different version of Python is installed in your system.
 
+#### macOS SDK headers
+
+If this is the first time you compile C++ code on your macOS installation, you may not yet have installed the macOS SDK headers.
+
+You can install them with the following package:
+```
+/Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg
+```
+
 ### Libraries available through Homebrew
 
 Let's start by installing as many dependendies as we can with Homebrew:
