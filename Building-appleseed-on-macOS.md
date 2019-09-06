@@ -109,6 +109,7 @@ You can finally clone appleseed's repository and build appleseed. Move to the di
       -Wno-dev \
       -DCMAKE_PREFIX_PATH=/usr/local/opt/qt \
       -DWITH_DISNEY_MATERIAL=ON \
+      -DWITH_EMBREE=ON \
       -DUSE_STATIC_BOOST=OFF \
       -DBoost_PYTHON_LIBRARY=/usr/local/lib/libboost_python27.dylib \
       -DPYTHON_INCLUDE_DIR=/usr/local/Cellar/python@2/2.7.16/Frameworks/Python.framework/Versions/2.7/include/python2.7/ \
