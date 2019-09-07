@@ -34,12 +34,6 @@ In case you already have a recent version of Python but it just needs to be link
 
     brew link python@2
 
-We assume in the remaining of this document that Python 2.7.16 is installed in `/usr/local/Cellar/python@2/2.7.16`. If you installed Python via Homebrew, you can check where it is installed:
-
-    brew info python@2
-
-Adjust instructions if a different version of Python is installed in your system.
-
 #### macOS SDK headers
 
 If this is the first time you compile C++ code on your macOS installation, you may not yet have installed the macOS SDK headers.
@@ -112,8 +106,8 @@ You can finally clone appleseed's repository and build appleseed. Move to the di
       -DWITH_EMBREE=ON \
       -DUSE_STATIC_BOOST=OFF \
       -DBoost_PYTHON_LIBRARY=/usr/local/lib/libboost_python27.dylib \
-      -DPYTHON_INCLUDE_DIR=/usr/local/Cellar/python@2/2.7.16/Frameworks/Python.framework/Versions/2.7/include/python2.7/ \
-      -DPYTHON_LIBRARY=/usr/local/Cellar/python@2/2.7.16/Frameworks/Python.framework/Versions/2.7/lib/libpython2.7.dylib \
+      -DPYTHON_INCLUDE_DIR=/usr/local/opt/python@2/Frameworks/Python.framework/Versions/2.7/include/python2.7/ \
+      -DPYTHON_LIBRARY=/usr/local/opt/python@2/Frameworks/Python.framework/Versions/2.7/lib/libpython2.7.dylib \
       -DZLIB_INCLUDE_DIR=/usr/local/opt/zlib/include \
       -DZLIB_LIBRARY=/usr/local/opt/zlib/lib/libz.dylib \
       ..
@@ -139,7 +133,7 @@ When appleseed is built, binaries get automatically deployed to `sandbox/bin/<co
 
 In addition to the sandbox, developer builds of appleseed.studio need to find the standard library of a Python 2.7 installation for the embedded Python 2.7 to function properly. They rely on the `PYTHONHOME` environment to find it. To set this variable, type
 
-    export PYTHONHOME=/usr/local/Cellar/python@2/2.7.16/Frameworks/Python.framework/Versions/2.7/
+    export PYTHONHOME=/usr/local/opt/python@2/Frameworks/Python.framework/Versions/2.7/
 
 You should now be able to run appleseed.studio: navigate to `sandbox/bin/<config>` (e.g. `sandbox/bin/Ship`) and type
 
