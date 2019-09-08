@@ -24,7 +24,7 @@ On **recent Fedora** versions you will need to install `libnsl.so.1` via:
 
     dnf install libnsl
 
-libnsl, the legacy support library for NIS services, is required by the Xerces-c XML parser. It was formerly part of glibc but is now standalone and therefore no longer installed by default. 
+`libnsl`, the legacy support library for NIS services, is required by the Xerces-C++ XML parser. It was formerly part of glibc but is now standalone and therefore no longer installed by default. 
 
 ### Optional Dependencies
 
