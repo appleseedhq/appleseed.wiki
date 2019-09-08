@@ -154,22 +154,18 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
    ```text
    mkdir build
    cd build
-   cmake -Wno-dev -G "Visual Studio 15 2017 Win64" -DWITH_DISNEY_MATERIAL=ON -DWITH_EMBREE=ON -DUSE_SSE42=ON -DBOOST_ROOT=C:\path\to\boost -DCMAKE_PREFIX_PATH=C:\path\to\qt -DPYTHON_INCLUDE_DIR=C:\path\to\python\include -DPYTHON_LIBRARY=C:\path\to\python27.lib -DAPPLESEED_DEPS_STAGE_DIR=C:\path\to\windows-deps\stage\vc141 ..
+   cmake -Wno-dev -G "Visual Studio 15 2017 Win64" -DWITH_DISNEY_MATERIAL=ON -DWITH_EMBREE=ON -DBOOST_ROOT=C:\path\to\boost -DCMAKE_PREFIX_PATH=C:\path\to\qt -DPYTHON_INCLUDE_DIR=C:\path\to\python\include -DPYTHON_LIBRARY=C:\path\to\python27.lib -DAPPLESEED_DEPS_STAGE_DIR=C:\path\to\windows-deps\stage\vc141 ..
    ```
 
    (For VS 2015, replace `"Visual Studio 15 2017 Win64"` by `"Visual Studio 14 2015 Win64"` and `windows-deps\stage\vc141` by `windows-deps\stage\vc140`.)
-
-   **Building for CPUs that do not support SSE4.2:** If you build appleseed with SSE4.2 for a CPU that does not support SSE4.2 instructions, you won't receive an error until you attempt to launch appleseed. Be sure to check compatibility and build with the following if necessary:
-
-   ```text
-   -DUSE_SSE42=OFF
-   ```
 
    **Building appleseed.python with support for Python 3.x:** If you are interested in building appleseed.python with support for Python 3.x, add the following lines to the CMake command:
 
    ```text
    -DWITH_PYTHON3_BINDINGS=ON -DPYTHON3_INCLUDE_DIR=C:\path\to\python3x\include -DPYTHON3_LIBRARY=C:\path\to\python3x\libs\python3x.lib
    ```
+
+   (Make sure to replace `python3x` as appropriate, e.g. `python37`.)
 
 4. Open the solution file `build\appleseed.sln`.
 
