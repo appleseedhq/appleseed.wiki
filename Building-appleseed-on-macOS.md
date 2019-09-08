@@ -115,6 +115,12 @@ You can finally clone appleseed's repository and build appleseed. Move to the di
 
 This will install appleseed binaries under the `sandbox/bin/Ship/` directory.
 
+**Building appleseed.python with support for Python 3.x**: If you are interested in building appleseed.python with support for Python 3.x, add the following lines to the CMake command:
+
+    -DWITH_PYTHON3_BINDINGS=ON -DBoost_PYTHON_LIBRARY=/usr/local/lib/libboost_python37.dylib -DPYTHON3_INCLUDE_DIR=/usr/local/opt/python@3/Frameworks/Python.framework/Versions/3.7/include/python3.7m/ -DPYTHON3_LIBRARY=/usr/local/opt/python@3/Frameworks/Python.framework/Versions/3.7/lib/libpython3.7.dylib
+
+(Make sure to replace `libboost_python37.dylib`, `python3.7m/` and `libpython3.7.dylib` as appropriate.)
+
 ### A note regarding compiler warnings
 
 The default build configuration (or build type in CMake's terminology) is `Ship` (check [[Build Configurations]] for details). In `Ship` and `Profile` configurations, warnings emitted by the compiler don't cause builds to fail.
