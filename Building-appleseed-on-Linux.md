@@ -85,7 +85,6 @@ add the following line to the cmake command line:
    cd build
    cmake \
      -Wno-dev \
-     -DUSE_SSE42=ON \
      -DWITH_DISNEY_MATERIAL=OFF \
      -DWITH_EMBREE=ON \
      -DUSE_STATIC_BOOST=OFF \
