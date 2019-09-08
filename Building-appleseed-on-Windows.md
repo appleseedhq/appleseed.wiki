@@ -17,11 +17,11 @@ The following tools are required to build appleseed and the third-party librarie
 * Make sure both Python and Git are in your PATH.
 * By "command prompt" we really mean Windows' Command Prompt (`cmd.exe`), not PowerShell! Moreover all commands below requires that you type them in a **x64 Native Tools Command Prompt**, i.e. a command prompt with Visual Studio's environment variables loaded.
 
-### Disk Space
+### Disk space
 
 You will need a lot of free disk space on your machine; **50 GB** is a safe upper bound if you plan to build Boost, Qt and the other third-party dependencies yourself.
 
-### Primary Third-Party Libraries
+### Primary third-party libraries
 
 #### Boost
 
@@ -103,9 +103,9 @@ Notes:
 
 If you encounter any issue when building Qt, please refer to the [official Qt build instructions](https://doc.qt.io/qt-5/gettingstarted.html#installing-qt)
 
-### Secondary Third-Party Libraries
+### Secondary third-party libraries
 
-#### Alternative 1: Using Prebuilt Third-Party Libraries
+#### Alternative 1: Using prebuilt third-party libraries
 
 We provide prebuild third-party libraries for Visual Studio 2015 and 2017. This is the easiest, quickest of the two alternatives.
 
@@ -115,7 +115,7 @@ We provide prebuild third-party libraries for Visual Studio 2015 and 2017. This 
 
 2. Create a `windows-deps\` directory in the location of your choice, and extract the zip file inside it. The `windows-deps\` directory should now contain a single directory called `stage\` with a `vc141\` subdirectory inside it (depending on which package you downloaded).
 
-#### Alternative 2: Building Third-Party Libraries
+#### Alternative 2: Building third-party libraries
 
 If you want to use a compiler other than the ones for which we provide prebuilt third-party libraries (or a different Boost version), you will need to build the third-party libraries yourself.
 
@@ -173,7 +173,7 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
 
 6. Go to *Build* and select *Rebuild Solution*. If you are updating an existing build, you should choose *Build Solution* instead.
 
-## Configuring the Visual Studio Solution
+## Configuring the Visual Studio solution
 
 1. Right-click on the `appleseed.studio` project (inside the `Applications` folder) and select *Properties*.
 
