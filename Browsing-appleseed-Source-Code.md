@@ -1,7 +1,6 @@
 ### Woboq Source Code Browser
 
-The team at [Woboq](https://woboq.com/) is kindly hosting a fully cross-referenced version of appleseed's source code (but it is unfortunately quite outdated):  
-https://code.woboq.org/appleseed/appleseed/
+The team at [Woboq](https://woboq.com/) is kindly hosting a fully cross-referenced version of appleseed's source code (but it is unfortunately quite outdated): https://code.woboq.org/appleseed/appleseed/
 
 ### Top-level Libraries
 
