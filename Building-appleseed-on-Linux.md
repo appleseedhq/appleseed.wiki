@@ -34,7 +34,7 @@ You will need Qt 5 if you want to build appleseed.studio, the graphical user int
 
 Most Linux distributions allow to download the Qt 5 SDK from their package repositories. On Ubuntu, the Qt 5 SDK can be installed with the following command:
 
-    sudo apt install qt5-dev-tools
+    sudo apt install qtbase5-dev
 
 For Fedora the respective command is:
 
@@ -61,24 +61,13 @@ and execute it, e.g.
 
 3. Prepare the environment (**make sure to replace placeholder paths**):
    ```
-   cd /directory/with/appleseed/code
-
-   export APPLESEED_DEPENDENCIES=/directory/with/precompiled/dependencies
+   export APPLESEED_DEPENDENCIES=/path/to/prebuilt-linux-deps
    export CMAKE_INCLUDE_PATH=$APPLESEED_DEPENDENCIES/include
    export CMAKE_LIBRARY_PATH=$APPLESEED_DEPENDENCIES/lib
    export LD_LIBRARY_PATH=$APPLESEED_DEPENDENCIES/lib
    ```
 
 4. Build appleseed:
-
-If you have an older cpu which does not support [SSE4.2](https://en.wikipedia.org/wiki/SSE4) instructions, replace `-DUSE_SSE42=ON \` with `-DUSE_SSE=ON \` in the cmake command printed below.
-You can check which cpu instruction extensions your cpu supports with `cat /proc/cpuinfo`. It will be shown under `flags:`
-
-If you are not using the compiler in Red Hat Developer Toolset 6,
-add the following line to the cmake command line:
-      ```
-      -DCMAKE_CXX_FLAGS=-D_GLIBCXX_USE_CXX11_ABI=0
-      ```
 
    ```
    mkdir build
@@ -117,11 +106,19 @@ add the following line to the cmake command line:
    make
    ```
 
-Depending on the Linux distribution, you may have to change the `-DCMAKE_PREFIX_PATH` entry above to point to the correct location of the Qt5 include directory. For users of Fedora this would be:
+   This will install appleseed binaries under the `sandbox/bin/Ship/` directory.
 
-`-DCMAKE_PREFIX_PATH=/usr/include/qt5 \`
+   If you have an older CPU which does not support [SSE4.2](https://en.wikipedia.org/wiki/SSE4) instructions, replace `-DUSE_SSE42=ON \` with `-DUSE_SSE=ON \` in the CMake command above. You can check which instruction sets your CPU supports with `cat /proc/cpuinfo`. It will be shown under `flags:`.
 
-This will install appleseed binaries under the `sandbox/bin/Ship/` directory.
+   If you are not using the compiler in Red Hat Developer Toolset 6, add the following line to the CMake command:
+   ```
+   -DCMAKE_CXX_FLAGS=-D_GLIBCXX_USE_CXX11_ABI=0
+   ```
+
+   Depending on the Linux distribution, you may have to change the `-DCMAKE_PREFIX_PATH` entry above to point to the correct location of the Qt 5 include directory. For Fedora users this would be:
+   ```
+   -DCMAKE_PREFIX_PATH=/usr/include/qt5 \
+   ```
 
 ### A note regarding compiler warnings
 
