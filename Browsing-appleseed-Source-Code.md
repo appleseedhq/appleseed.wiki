@@ -34,6 +34,6 @@ intersection subsystem, built on top of the generic BVH code and relying on the 
 
 ### Hot Spots
 
-The "hottest" functions when rendering (the ones that have the biggest impact on performances):
+The "hottest" functions when rendering (the ones that have the biggest impact on performance):
 * [`appleseed/foundation/math/bvh/bvh_intersector.h`](https://github.com/appleseedhq/appleseed/blob/c810c80d54b71730c0291c72897aac0e188408d7/src/appleseed/foundation/math/bvh/bvh_intersector.h#L646)
 * [`appleseed/renderer/kernel/intersection/triangletree.h`](https://github.com/appleseedhq/appleseed/blob/9548e981884d05c7b2184d227d66b362f44a0f15/src/appleseed/renderer/kernel/intersection/triangletree.h#L331)
