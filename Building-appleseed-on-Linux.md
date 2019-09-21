@@ -134,6 +134,7 @@ When you will build appleseed, make sure to point CMake to your build of SeExpr 
      -DWITH_DISNEY_MATERIAL=ON \
      -DWITH_EMBREE=ON \
      -DUSE_STATIC_BOOST=OFF \
+     -DUSE_SSE42=ON \
      -DBOOST_INCLUDEDIR=$APPLESEED_DEPENDENCIES/include/boost_1_61_0 \
      -DBOOST_LIBRARYDIR=$APPLESEED_DEPENDENCIES/lib/ \
      -DBoost_NO_SYSTEM_PATHS=ON \
