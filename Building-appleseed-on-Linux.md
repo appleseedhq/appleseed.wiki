@@ -48,7 +48,7 @@ and execute it, e.g.
 
     ./qt-unified-linux-x64-3.1.1-online.run
 
-## SeExpr
+### SeExpr
 
 [SeExpr](https://github.com/wdas/SeExpr) is a simple expression language developed by Walt Disney Animation Studios. SeExpr is required by appleseed to combine layers in the Disney material (and may be used more pervasively in the future).
 
