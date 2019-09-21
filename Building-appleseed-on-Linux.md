@@ -133,8 +133,8 @@ When you will build appleseed, make sure to point CMake to your build of SeExpr 
      -DCMAKE_PREFIX_PATH=/usr/include/x86_64-linux-gnu/qt5 \
      -DWITH_DISNEY_MATERIAL=ON \
      -DWITH_EMBREE=ON \
-     -DUSE_STATIC_BOOST=OFF \
      -DUSE_SSE42=ON \
+     -DUSE_STATIC_BOOST=OFF \
      -DBOOST_INCLUDEDIR=$APPLESEED_DEPENDENCIES/include/boost_1_61_0 \
      -DBOOST_LIBRARYDIR=$APPLESEED_DEPENDENCIES/lib/ \
      -DBoost_NO_SYSTEM_PATHS=ON \
