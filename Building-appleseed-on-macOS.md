@@ -104,8 +104,8 @@ You can finally clone appleseed's repository and build appleseed. Move to the di
       -DCMAKE_PREFIX_PATH=/usr/local/opt/qt \
       -DWITH_DISNEY_MATERIAL=ON \
       -DWITH_EMBREE=ON \
-      -DUSE_STATIC_BOOST=OFF \
       -DUSE_SSE42=ON \
+      -DUSE_STATIC_BOOST=OFF \
       -DBoost_PYTHON_LIBRARY=/usr/local/lib/libboost_python27.dylib \
       -DPYTHON_INCLUDE_DIR=/usr/local/opt/python@2/Frameworks/Python.framework/Versions/2.7/include/python2.7/ \
       -DPYTHON_LIBRARY=/usr/local/opt/python@2/Frameworks/Python.framework/Versions/2.7/lib/libpython2.7.dylib \
