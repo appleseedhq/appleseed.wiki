@@ -20,8 +20,8 @@ This page describes how to build appleseed with static libraries. Since most of 
      -DCMAKE_PREFIX_PATH=/usr/include/x86_64-linux-gnu/qt5 \
      -DWITH_DISNEY_MATERIAL=OFF \
      -DWITH_EMBREE=ON \
-     -DUSE_STATIC_BOOST=ON \
      -DUSE_SSE42=ON \
+     -DUSE_STATIC_BOOST=ON \
      -DBOOST_INCLUDEDIR=$APPLESEED_DEPENDENCIES/include/boost_1_61_0 \
      -DBOOST_LIBRARYDIR=$APPLESEED_DEPENDENCIES/lib/ \
      -DBoost_NO_SYSTEM_PATHS=ON \
