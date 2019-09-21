@@ -1,7 +1,7 @@
 ## Differences to [Building appleseed on Linux](https://github.com/appleseedhq/appleseed/wiki/Building-appleseed-on-Linux)
 This page describes how to build appleseed with static libraries. Since most of the instructions are exactly the same as building it with the shared ones, this page will only highlight the differences. You can find the instructions on how to build appleseed with shared libraries [here](https://github.com/appleseedhq/appleseed/wiki/Building-appleseed-on-Linux).
 
-**Building appleseed with static libraries is not the recommended way and you should only do it, if you know why you would do so. If you just want to develop/build appleseed, please refer to [these build instructions](https://github.com/appleseedhq/appleseed/wiki/Building-appleseed-on-Linux).**
+**Building appleseed with static libraries is not the recommended way. You should only do it if you know what you are doing. If you just want to develop/build appleseed, please refer to the [standard build instructions](https://github.com/appleseedhq/appleseed/wiki/Building-appleseed-on-Linux).**
 
 ## Building appleseed
 
