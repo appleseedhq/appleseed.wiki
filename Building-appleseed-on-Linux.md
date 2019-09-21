@@ -167,8 +167,6 @@ When you will build appleseed, make sure to point CMake to your build of SeExpr 
 
    This will install appleseed binaries under the `sandbox/bin/Ship/` directory.
 
-   If you have an older CPU which does not support [SSE4.2](https://en.wikipedia.org/wiki/SSE4) instructions, replace `-DUSE_SSE42=ON \` with `-DUSE_SSE=ON \` in the CMake command above. You can check which instruction sets your CPU supports with `cat /proc/cpuinfo`. It will be shown under `flags:`.
-
    If you are not using the compiler in Red Hat Developer Toolset 6, add the following line to the CMake command:
    ```
    -DCMAKE_CXX_FLAGS=-D_GLIBCXX_USE_CXX11_ABI=0
