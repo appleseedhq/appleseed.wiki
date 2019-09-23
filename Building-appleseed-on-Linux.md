@@ -6,7 +6,7 @@
 
 Red Hat Developer Toolset 6 gcc is currently the officially supported version to build appleseed. You may however use a more recent version of gcc (6.x, 7.x, 8.x or 9.x) to compile appleseed against the precompiled dependencies. While this will usually work, we do not officially support this scenario.
 
-### Required dependencies
+### Prebuilt dependencies
 
 appleseed has many dependencies, some of them not usually included in common Linux distributions. The recommended method to build appleseed on Linux is to use precompiled dependencies. This is the method documented here.
 
@@ -14,6 +14,8 @@ There is a repository containing most of appleseed dependencies compiled with gc
 https://github.com/appleseedhq/linux-deps
 
 They are the same dependencies used to build appleseed on [Travis, our continuous integration server](https://travis-ci.org/appleseedhq/appleseed).
+
+### zlib, libnsl
 
 You must also have the `zlib` and `zlib-devel` packages installed (they are usually already installed). On Ubuntu, you can install these packages with the following commands:
 
@@ -26,9 +28,9 @@ On **recent Fedora** versions you will need to install `libnsl.so.1` via:
 
 `libnsl`, the legacy support library for NIS services, is required by the Xerces-C++ XML parser. It was formerly part of glibc but is now standalone and therefore no longer installed by default. 
 
-### Optional dependencies
+### Qt 5
 
-You will need Qt 5 if you want to build appleseed.studio, the graphical user interface to appleseed.
+Qt 5 is required to build appleseed.studio, the graphical user interface to appleseed.
 
 **appleseed will not build using Qt 4.x, you DO need a recent 5.x version of Qt.**
 
