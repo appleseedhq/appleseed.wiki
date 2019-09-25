@@ -47,7 +47,7 @@ You can install them with the following package:
 
 Let's start by installing as many dependendies as we can with Homebrew:
 
-    brew install boost boost-python embree llvm@5 lz4 openimageio qt xerces-c zlib
+    brew install boost boost-python embree llvm@6 lz4 openimageio qt xerces-c zlib
 
     mkdir -p $HOME/Library/Python/2.7/lib/python/site-packages
     echo 'import site; site.addsitedir("/usr/local/lib/python2.7/site-packages")' >> $HOME/Library/Python/2.7/lib/python/site-packages/homebrew.pth
@@ -70,7 +70,7 @@ Move to the directory of your choice, then retrieve, build and install OSL by ru
       -DLLVM_STATIC=ON \
       -DENABLERTTI=ON \
       -DUSE_LIBCPLUSPLUS=ON \
-      -DLLVM_DIRECTORY=/usr/local/opt/llvm@5/ \
+      -DLLVM_DIRECTORY=/usr/local/opt/llvm@6/ \
       ..
     sudo make install
 
