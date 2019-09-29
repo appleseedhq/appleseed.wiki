@@ -199,7 +199,7 @@ appleseed binaries, appleseed.studio in particular, need an "environment" with a
 
 When appleseed is built, binaries get automatically deployed to `sandbox/bin/<config>` where `<config>` is the build configuration you selected with CMake's `CMAKE_BUILD_TYPE` option.
 
-In addition to the sandbox, developer builds of appleseed.studio need to find the standard library of a Python 2.7 installation for the embedded Python 2.7 to function properly. They rely on the `PYTHONHOME` environment to find it. To set this variable, type
+In addition to the sandbox, developer builds of appleseed.studio need to find the standard library of a Python 2.7 installation for the embedded Python 2.7 to function properly. The location of the system Python installation varies among the Linux distributions. Python uses [several environment variables](https://docs.python.org/2.7/using/cmdline.html#environment-variables), among them `PYTHONHOME`, to find the executables and modules. To set this variable, type
 
     export PYTHONHOME=/usr
 
