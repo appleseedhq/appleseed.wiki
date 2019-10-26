@@ -6,7 +6,7 @@ The following tools are required to build appleseed and the third-party librarie
 
 * [Git](https://git-scm.com/). Git is required to retrieve the source code from GitHub. On Windows, we recommend [Git Extensions](https://gitextensions.github.io/), [SourceTree](https://www.sourcetreeapp.com/) or [GitKraken](https://www.gitkraken.com/).
 
-* [Microsoft Visual Studio](https://www.visualstudio.com/) 2015 or 2017. The free Visual Studio Community is fully supported. It may or may not work with earlier or newer versions or with the Express edition of Visual Studio. **Unless stated explicitly, the instructions below assume Visual Studio 2017 (internally version 14.1): if you are using another version of Visual Studio, you will need to adapt the instructions accordingly.**
+* [Microsoft Visual Studio](https://www.visualstudio.com/) 2015, 2017 or 2019 with [MSVC v141 (VS 2017) toolset](https://devblogs.microsoft.com/cppblog/cpp-binary-compatibility-and-pain-free-upgrades-to-visual-studio-2019/#v140v141). The free Visual Studio Community is fully supported. It may or may not work with earlier or newer versions or with the Express edition of Visual Studio. **Unless stated explicitly, the instructions below assume Visual Studio 2017 (internally version 14.1): if you are using another version of Visual Studio, you will need to adapt the instructions accordingly.**
 
 * [CMake](https://cmake.org/) 3.11 or later. 
 
@@ -157,7 +157,7 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
    cmake -Wno-dev -G "Visual Studio 15 2017 Win64" -DWITH_DISNEY_MATERIAL=ON -DWITH_EMBREE=ON -DUSE_SSE42=ON -DBOOST_ROOT=C:\path\to\boost -DCMAKE_PREFIX_PATH=C:\path\to\qt -DPYTHON_INCLUDE_DIR=C:\path\to\python\include -DPYTHON_LIBRARY=C:\path\to\python27.lib -DAPPLESEED_DEPS_STAGE_DIR=C:\path\to\windows-deps\stage\vc141 ..
    ```
 
-   (For VS 2015, replace `"Visual Studio 15 2017 Win64"` by `"Visual Studio 14 2015 Win64"` and `windows-deps\stage\vc141` by `windows-deps\stage\vc140`.)
+   (For VS 2015, replace `"Visual Studio 15 2017 Win64"` by `"Visual Studio 14 2015 Win64"` and `windows-deps\stage\vc141` by `windows-deps\stage\vc140`.) <br/> (For VS 2019 with MSVC v141 (VS 2017) toolset, replace `"Visual Studio 15 2017 Win64"` by `"Visual Studio 16 2019" -T v141` )
 
    **Building appleseed.python with support for Python 3.x:** If you are interested in building appleseed.python with support for Python 3.x, add the following lines to the CMake command:
 
