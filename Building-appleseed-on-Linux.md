@@ -94,6 +94,9 @@ You can now build and install SeExpr:
       -DCMAKE_PREFIX_PATH=/usr/include/x86_64-linux-gnu/qt5 \
       -DCMAKE_INSTALL_PREFIX=../install \
       ..
+    cd src/doc
+    doxygen Doxyfile
+    cd ../../
     make install
 
 Depending on the Linux distribution, you may have to change the `-DCMAKE_PREFIX_PATH` entry above to point to the correct location of the Qt 5 include directory. For Fedora users this would be:
