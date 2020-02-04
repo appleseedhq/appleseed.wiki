@@ -34,10 +34,11 @@
 **We may or may not apply to the Google Summer of Code 2020 edition.**
 
 * [[How to Apply]]
+* 💡 [[List of Project Ideas for GSoC 2020]]
 
 #### 2019 Edition
 
-We have been selected as a Google Summer of Code 2019 mentor organization!
+We were accepted into the program, and our participation was once again a success!
 
 * 💡 [[List of Project Ideas for GSoC 2019]]
 * 📝 [Stephen's Final Report](https://github.com/BashPrince/GSoC-2019-Final-Report)
