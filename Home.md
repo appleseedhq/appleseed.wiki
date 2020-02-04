@@ -31,7 +31,7 @@
 
 #### 2020 Edition
 
-**We may or may not apply to the Google Summer of Code 2020 edition.**
+We have applied to the program.
 
 * [[How to Apply]]
 * 💡 [[List of Project Ideas for GSoC 2020]]
