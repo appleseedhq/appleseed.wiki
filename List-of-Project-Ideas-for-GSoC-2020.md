@@ -393,10 +393,9 @@ The goal of this project is to enable interactive appleseed rendering inside 3ds
 
 1. Investigate the ActiveShade API.
 2. Investigate the new API related to interactive rendering in 3ds Max 2017.
-3. Decide whether 3ds Max 2015 and 3ds Max 2016 can, or should, be supported.
-4. Implement a first version of interactive rendering limited to camera movements.
-5. Add support for live material and light adjustements.
-6. Add support for object movements and deformations.
+3. Implement a first version of interactive rendering limited to camera movements.
+4. Add support for live material and light adjustements.
+5. Add support for object movements and deformations.
 
 # appleseed-maya Projects
 
