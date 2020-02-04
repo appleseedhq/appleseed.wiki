@@ -8,7 +8,7 @@ Our Discord server is a safe, welcoming place. Everyone is quite relaxed but we 
 
 ### 2. Introduce yourself
 
-Please join the #gsoc-general channel which will be the central place for all GSoC-related discussions, and introduce yourself there. Don't be shy, and be honest. Here are some things we would love to know:
+Please join the `#gsoc-general` channel which will be the central place for all GSoC-related discussions, and introduce yourself there. Don't be shy, and be honest. Here are some things we would love to know:
 
 About yourself:
 * Where are you from? (Asked out of pure curiosity, and maybe you'll meet other people from your country or city!)
