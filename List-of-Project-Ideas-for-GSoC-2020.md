@@ -50,7 +50,6 @@ Several projects are only starting point for bigger adventures. For those, we gi
 * Medium difficulty:
 
   * [Project 9: Translation/Rotation/Scaling Widgets](#project-9-translationrotationscaling-widgets)
-  * [Project 10: Improve Light Paths Visualization](#project-10-improve-light-paths-visualization)
 
 **appleseed-max projects**:
 
@@ -299,32 +298,6 @@ Tasks:
 2. Draw translation/rotation/scaling widgets when a transformable entity (assembly instance, object instance, light) is selected.
 3. Handle user interaction with these widgets.
 4. Update the entity's transformation during interaction.
-
-### Project 10: Improve Light Paths Visualization
-
-* **Required skills**: C++, OpenGL, basic physics of light
-* **Challenges**: None in particular
-* **Primary mentor**: Franz
-* **Secondary mentor**: Esteban
-
-![Light Paths Visualization on HUBBLE Space Telescope Model by NASA](https://github.com/appleseedhq/appleseed-wiki/blob/master/images/light-paths-visualization1.png)
-
-appleseed has a unique feature: it can record the light paths that contributed to any pixel, accurately and with little overhead. This feature has many uses. In the animation and VFX world, it can be used to understand the cause and the source of fireflies (overly bright pixels caused by the sampling process). In the industrial visualization world, it can be used to  determining the source of unwanted reflections or to better understand how surfaces are illuminated.
-
-While the light path recording framework is solid, it's still missing some features such as the ability to visualize other physical quantities (e.g. irradiance), and the actual visualization is lacking in several ways:
-
-* It's currently implemented using basic OpenGL and as such it can become quite sluggish with large scenes and/or large number of light paths visualized at the same time.
-* The light sources and the camera aren't rendered.
-* Light paths filtering options are limited.
-
-Tasks:
-
-1. Review the current implementation and make sure the radiance visualization code is correct. Anotate the code with physical quantities throughout.
-2. Reimplement the OpenGL visualization code using modern techniques to improve performances.
-3. Render light sources and cameras.
-4. Determine with the community and potential industrial users which additional quantities we should be able to visualize. Check what existing open source and commercial tools are doing.
-5. Record these new quantities and make sure they can be visualized.
-6. Improve the visualization code (transparency, better shading model, better light paths filtering tools, brightness controls, etc.)
 
 # appleseed-max Projects
 
