@@ -156,7 +156,7 @@ Tasks:
 * **Primary mentor**: Kevin
 * **Secondary mentor**: Esteban
 
-![Uniform vs Solid Angle Sampling on a Sphere](https://github.com/appleseedhq/appleseed-wiki/blob/master/images/sphere_uniform_vs_solid_angle)
+![Uniform vs Solid Angle Sampling on a Sphere](https://github.com/appleseedhq/appleseed-wiki/blob/master/images/sphere_uniform_vs_solid_angle.png)
 
 appleseed allow you to use physical objects as light sources to render a scene. Currently, we can either use triangles or analytical shapes (this includes rectangles, disks and spheres). 
 
