@@ -250,7 +250,7 @@ Possible follow-ups:
 * Allow for adding "material library sources" (e.g., GitHub repositories) to a material library. This would allow people to publish and share their own collections of materials, in a decentralized manner.
 * Integrate the material library from appleseed.studio into appleseed plugins for 3ds Max and Maya.
 
-### Project 8: Render History and Render Comparisons
+### Render History and Render Comparisons
 
 * **Required skills**: C++, Qt
 * **Challenges**: None in particular
