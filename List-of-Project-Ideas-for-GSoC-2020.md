@@ -27,48 +27,48 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 * Easy difficulty:
 
-  * [Project 1: New Post-Processing Stages](#project-1-new-post-processing-stages)
-  * [Project 2: IES Light Profiles, Part 2](#project-2-ies-light-profiles-part-2)
+  * [New Post-Processing Stages](#new-post-processing-stages)
+  * [IES Light Profiles, Part 2](#ies-light-profiles-part-2)
 
 * Medium difficulty:
 
-  * [Project 3: Revisiting Physical Sun and Sky Models](#project-3-revisiting-physical-sun-and-sky-models)
+  * [Revisiting Physical Sun and Sky Models](#revisiting-physical-sun-and-sky-models)
 
 * Hard difficulty:
 
-  * [Project 4: Path Guiding](#project-4-path-guiding)
-  * [Project 5: Unbiased Photon Gathering](#project-5-unbiased-photon-gathering)
-  * [Project 6: Spectral Rendering using Tristimulus Colors](#project-6-spectral-rendering-using-tristimulus-colors)
+  * [Path Guiding](#path-guiding)
+  * [Unbiased Photon Gathering](#unbiased-photon-gathering)
+  * [Spectral Rendering using Tristimulus Colors](#spectral-rendering-using-tristimulus-colors)
 
 **appleseed.studio projects**:
 
 * Easy difficulty:
 
-  * [Project 7: Material Library and Browser](#project-7-material-library-and-browser)
-  * [Project 8: Render History and Render Comparisons](#project-8-render-history-and-render-comparisons)
+  * [Material Library and Browser](#material-library-and-browser)
+  * [Render History and Render Comparisons](#render-history-and-render-comparisons)
 
 * Medium difficulty:
 
-  * [Project 9: Translation/Rotation/Scaling Widgets](#project-9-translationrotationscaling-widgets)
+  * [Translation/Rotation/Scaling Widgets](#translationrotationscaling-widgets)
 
 **appleseed-max projects**:
 
 * Easy difficulty:
 
-  * [Project 11: Deformation Motion Blur](#project-11-deformation-motion-blur)
+  * [Deformation Motion Blur](#deformation-motion-blur)
 
 * Medium difficulty:
 
-  * [Project 12: appleseed Camera](#project-12-appleseed-camera)
+  * [appleseed Camera](#appleseed-camera)
 
 * Hard difficulty:
 
-  * [Project 13: Interactive Rendering](#project-13-interactive-rendering)
+  * [Interactive Rendering](#interactive-rendering)
 
 **appleseed-maya projects**:
 
 * Hard difficulty:
-  * [Project 14: Interactive Rendering](#project-14-interactive-rendering)
+  * [Interactive Rendering](#interactive-rendering)
 
 (Renders and photographs below used with permission of the authors.)
 
@@ -76,7 +76,7 @@ Several projects are only starting point for bigger adventures. For those, we gi
 
 ## Easy Difficulty
 
-### Project 1: New Post-Processing Stages
+### New Post-Processing Stages
 
 * **Required skills**: C++, Reading and understanding scientific papers
 * **Challenges**: None in particular
@@ -99,7 +99,7 @@ Tasks:
 5. Create test scenes for the automatic test suite.
 6. Create one or more eye candy renders to showcase the results and to illustrate future release notes.
 
-### Project 2: IES Light Profiles, Part 2
+### IES Light Profiles, Part 2
 
 * **Required skills**: C++
 * **Challenges**: None in particular
@@ -124,7 +124,7 @@ Tasks:
 
 ## Medium Difficulty
 
-### Project 3: Revisiting Physical Sun and Sky Models
+### Revisiting Physical Sun and Sky Models
 
 * **Required skills**: C++, Reading and understanding scientific papers
 * **Challenges**: The science of colors and color spaces
@@ -150,7 +150,7 @@ Tasks:
 
 ## Hard Difficulty
 
-### Project 4: Path Guiding
+### Path Guiding
 
 * **Required skills**: C++, solid understanding of light transport, reading and understanding scientific papers
 * **Challenges**: Getting it right and fast
@@ -172,7 +172,7 @@ Tasks:
 4. Create test scenes to ensure that the algorithm performs as expected, now and in the future.
 5. Create one or more eye candy renders to showcase the improvement and to illustrate future release notes.
 
-### Project 5: Unbiased Photon Gathering
+### Unbiased Photon Gathering
 
 * **Required skills**: C++, reading and understanding scientific papers
 * **Challenges**: Getting it right
@@ -195,7 +195,7 @@ Tasks:
 3. Trace camera paths. At the extreme end of these paths lookup the nearest photon and establish a connection.
 4. Render simple scenes, such as the built-in Cornell Box, for which we know exactly what to expect, and carefully compare results of the new algorithm with ground truth images.
 
-### Project 6: Spectral Rendering using Tristimulus Colors
+### Spectral Rendering using Tristimulus Colors
 
 * **Required skills**: C++, reading and understanding scientific papers
 * **Challenges**: Refactoring
@@ -223,7 +223,7 @@ Tasks:
 
 ## Easy Difficulty
 
-### Project 7: Material Library and Browser
+### Material Library and Browser
 
 * **Required skills**: C++, Qt
 * **Challenges**: None in particular
@@ -279,7 +279,7 @@ Possible follow-ups:
 
 ## Medium Difficulty
 
-### Project 9: Translation/Rotation/Scaling Widgets
+### Translation/Rotation/Scaling Widgets
 
 * **Required skills**: C++, Qt, OpenGL
 * **Challenges**: Interacting with the Project Explorer
@@ -303,7 +303,7 @@ Tasks:
 
 ## Easy Difficulty
 
-### Project 11: Deformation Motion Blur
+### Deformation Motion Blur
 
 * **Required skills**: C++
 * **Challenges**: Using the 3ds Max API
@@ -327,7 +327,7 @@ Possible followup:
 
 ## Medium Difficulty
 
-### Project 12: appleseed Camera
+### appleseed Camera
 
 * **Required skills**: C++
 * **Challenges**: Using the 3ds Max API
@@ -349,7 +349,7 @@ Possible follow-ups:
 
 ## Hard Difficulty
 
-### Project 13: Interactive Rendering
+### Interactive Rendering
 
 * **Required skills**: C++
 * **Challenges**: Using the 3ds Max API
@@ -374,7 +374,7 @@ The goal of this project is to enable interactive appleseed rendering inside 3ds
 
 ## Hard Difficulty
 
-### Project 14: Interactive Rendering
+### Interactive Rendering
 
 * **Required skills**: C++
 * **Challenges**: Using the Maya API
