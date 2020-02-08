@@ -33,6 +33,7 @@ Several projects are only starting point for bigger adventures. For those, we gi
 * Medium difficulty:
 
   * [Revisiting Physical Sun and Sky Models](#revisiting-physical-sun-and-sky-models)
+  * [Solid Angle Sampling of Analytical Shapes and Triangles](#solid-angle-sampling-of-analytical-shapes-and-triangles)
 
 * Hard difficulty:
 
@@ -147,6 +148,37 @@ Tasks:
 5. Implement visible solar disk.
 6. Implement the ability to configure the Sun and the sky with a geographic location, a date and a time.
 7. Create a couple eye candy renders to show the improvements and to illustrate future release notes.
+
+### Solid Angle Sampling of Analytical Shapes and Triangles
+
+* **Required skills**: C++, Reading and understanding scientific papers
+* **Challenges**: Rendering efficiency
+* **Primary mentor**: Kevin
+* **Secondary mentor**: Esteban
+
+appleseed allow you to use physical objects as light sources to render a scene. Currently, we can either use triangles or analytical shapes (this includes rectangles, disks and spheres). 
+
+One of the most quality decisive step that occurs while rendering a scene is light sampling -- the process sampling points on a light that enlighten a given surface. Improving this process has a direct impact on the image quality.
+
+As of today, appleseed use *uniform sampling* to sample physical lights. This technique is easy to implement and to understand, but doesn't take benefits of shape properties. By knowing what kind of light we have in the scene, wether it's a triangle or an analytical shape, we can generate better samples using geometrical their properties.
+
+Tasks:
+
+1. Get familiar with the topic of sampling lights and the solid angle sampling technique.
+2. Implement solid angle sampling for triangles.
+3. Analyse the technique and choose when solid angle sampling should be chosen over uniform sampling.
+4. Provide comparison renders and convergence graphs.
+5. Implement solid angle sampling for analytic shapes (rectangle, sphere and disk).
+6. Analyse the technique and choose when solid angle sampling should be chosen over uniform sampling.
+7. Provide renders and test scenes for the new features.
+
+Additional tasks:
+
+1. Get familiar with more advanced sampling technique such as *Stratified sampling of projected spherical caps*.
+2. Read the [Carlos Ureña & Iliyan Georgiev paper](http://www.iliyan.com/publications/ProjectedSphericalCaps).
+3. Implement *Stratified sampling of projected spherical caps* in appleseed.
+4. Study the technique and choose carefully when to use it or not.
+5. Do some renders and convergence comparison to illustrate future release notes.
 
 ## Hard Difficulty
 
