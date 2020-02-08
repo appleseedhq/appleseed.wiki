@@ -156,6 +156,8 @@ Tasks:
 * **Primary mentor**: Kevin
 * **Secondary mentor**: Esteban
 
+![Uniform vs Solid Angle Sampling on a Sphere](https://github.com/appleseedhq/appleseed-wiki/blob/master/images/sphere_uniform_vs_solid_angle)
+
 appleseed allow you to use physical objects as light sources to render a scene. Currently, we can either use triangles or analytical shapes (this includes rectangles, disks and spheres). 
 
 One of the most quality decisive step that occurs while rendering a scene is light sampling -- the process sampling points on a light that enlighten a given surface. Improving this process has a direct impact on the image quality.
