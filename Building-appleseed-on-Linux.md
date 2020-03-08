@@ -17,11 +17,11 @@ They are the same dependencies used to build appleseed on [Travis, our continuou
 
 ### zlib, libnsl
 
-You must also have the `zlib` and `zlib-devel` packages installed (they are usually already installed). On older Ubuntu vesrions, you can install these packages with the following commands:
+You must also have the `zlib` and `zlib-devel` packages installed (they are usually already installed). On older Ubuntu versions, you can install these packages with the following commands:
 
     sudo apt install zlib
     sudo apt install zlib-devel
-and on newer Ubuntu versions (18.04 etc.) with:
+and on newer Ubuntu releases (18.04 etc.) with:
 
     sudo apt install zlib1g
     sudo apt install zlib1g-dev
