@@ -687,7 +687,7 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
 | `order` | Order | **required** | 0 |  |
-| `color_map` | Color Map | **required** | `inferno` |  Possible values are: `custom` (Custom), `inferno` (Inferno), `jet` (Jet), `magma` (Magma), `plasma` (Plasma), `viridis` (Viridis). |
+| `color_map` | Color Map | **required** | `inferno` |  Possible values are: `custom` (Custom), `inferno` (Inferno), `jet` (Jet), `magma` (Magma), `plasma` (Plasma), `viridis` (Viridis), `turbo` (Turbo). |
 | `color_map_file_path` | Colormap File Path | optional | _None_ |  |
 | `auto_range` | Auto Range | optional | `true` |  |
 | `range_min` | Range Min | optional | 0.0 |  |
