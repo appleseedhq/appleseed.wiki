@@ -114,7 +114,7 @@ In Windows the command to save the output as a markdown file named metadata.md w
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
-| `surface_transmittance` | Surface Transmittance | **required** | 0.85 |  |
+| `surface_transmittance` | Surface Transmittance | **required** | 0.99 |  |
 | `surface_transmittance_multiplier` | Surface Transmittance Multiplier | optional | 1.0 |  |
 | `reflection_tint` | Reflection Tint | optional | 1.0 |  |
 | `refraction_tint` | Refraction Tint | optional | 1.0 |  |
@@ -141,7 +141,19 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | `fresnel_weight` | Fresnel Weight | optional | 1.0 |  |
 | `energy_compensation` | Energy Compensation | optional | 0.0 |  |
 
-#### 2.9. The `kelemen_brdf` Model
+#### 2.9. The `hair_bsdf` Model
+
+| Parameter | Label | Presence | Default | Description |
+| :-------- | :---- | :------- | :------ | :---------- |
+| `reflectance` | Reflectance | **required** | 0.0 |  |
+| `melanin` | Melanin Concentration | optional | 0.3 |  |
+| `melanin_redness` | Melanin Redness | optional | 0.0 |  |
+| `eta` | Index of Refraction | optional | 1.55 |  |
+| `beta_M` | Longitudinal Roughness | optional | 0.3 |  |
+| `beta_N` | Azimuthal Roughness | optional | 0.3 |  |
+| `alpha` | Cuticle Scale Angle | optional | 2.0 |  |
+
+#### 2.10. The `kelemen_brdf` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
@@ -151,14 +163,14 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | `specular_reflectance_multiplier` | Specular Reflectance Multiplier | optional | 1.0 |  |
 | `roughness` | Roughness | **required** | 0.5 |  |
 
-#### 2.10. The `lambertian_brdf` Model
+#### 2.11. The `lambertian_brdf` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
 | `reflectance` | Reflectance | **required** | 0.5 |  |
 | `reflectance_multiplier` | Reflectance Multiplier | optional | 1.0 |  |
 
-#### 2.11. The `metal_brdf` Model
+#### 2.12. The `metal_brdf` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
@@ -169,7 +181,7 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | `anisotropy` | Anisotropy | optional | 0.0 |  |
 | `energy_compensation` | Energy Compensation | optional | 0.0 |  |
 
-#### 2.12. The `orennayar_brdf` Model
+#### 2.13. The `orennayar_brdf` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
@@ -177,7 +189,7 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | `reflectance_multiplier` | Reflectance Multiplier | optional | 1.0 |  |
 | `roughness` | Roughness | **required** | 0.1 |  |
 
-#### 2.13. The `plastic_brdf` Model
+#### 2.14. The `plastic_brdf` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
@@ -189,21 +201,21 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | `ior` | Index of Refraction | **required** | 1.5 |  |
 | `internal_scattering` | Internal Scattering | optional | 1.0 |  |
 
-#### 2.14. The `sheen_brdf` Model
+#### 2.15. The `sheen_brdf` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
 | `reflectance` | Reflectance | **required** | 0.5 |  |
 | `reflectance_multiplier` | Reflectance Multiplier | optional | 1.0 |  |
 
-#### 2.15. The `specular_brdf` Model
+#### 2.16. The `specular_brdf` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
 | `reflectance` | Reflectance | **required** | 0.5 |  |
 | `reflectance_multiplier` | Reflectance Multiplier | optional | 1.0 |  |
 
-#### 2.16. The `specular_btdf` Model
+#### 2.17. The `specular_btdf` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
@@ -434,6 +446,7 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
 | `radiance` | Radiance | **required** | 1.0 | Environment radiance |
+| `cast_shadows` | Cast Shadows | optional | `true` | If enabled, the environment casts shadows |
 
 #### 8.2. The `constant_hemisphere_environment_edf` Model
 
@@ -441,6 +454,7 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | :-------- | :---- | :------- | :------ | :---------- |
 | `upper_hemi_radiance` | Upper Hemisphere Radiance | **required** | 0.7 | Upper hemisphere radiance |
 | `lower_hemi_radiance` | Lower Hemisphere Radiance | **required** | 0.3 | Lower hemisphere radiance |
+| `cast_shadows` | Cast Shadows | optional | `true` | If enabled, the environment casts shadows |
 
 #### 8.3. The `gradient_environment_edf` Model
 
@@ -448,6 +462,7 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | :-------- | :---- | :------- | :------ | :---------- |
 | `horizon_radiance` | Horizon Radiance | **required** | 0.3 | Horizon radiance |
 | `zenith_radiance` | Zenith Radiance | **required** | 0.7 | Zenith radiance |
+| `cast_shadows` | Cast Shadows | optional | `true` | If enabled, the environment casts shadows |
 
 #### 8.4. The `hosek_environment_edf` Model
 
@@ -462,6 +477,7 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | `saturation_multiplier` | Saturation Multiplier | optional | 1.0 | Sky color saturation multiplier |
 | `horizon_shift` | Horizon Shift | optional | 0.0 | Shift the horizon vertically |
 | `ground_albedo` | Ground Albedo | optional | 0.3 | Ground albedo (reflection coefficient of the ground) |
+| `cast_shadows` | Cast Shadows | optional | `true` | If enabled, the environment casts shadows |
 
 #### 8.5. The `latlong_map_environment_edf` Model
 
@@ -470,9 +486,9 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | `radiance` | Radiance | **required** | 1.0 | Environment texture |
 | `radiance_multiplier` | Radiance Multiplier | optional | 1.0 | Environment texture radiance multiplier |
 | `exposure` | Exposure | optional | 0.0 | Environment exposure |
-| `exposure_multiplier` | Exposure Multiplier | optional | 1.0 | Environment exposure multiplier |
 | `horizontal_shift` | Horizontal Shift | optional | 0.0 | Environment texture horizontal shift in degrees |
 | `vertical_shift` | Vertical Shift | optional | 0.0 | Environment texture vertical shift in degrees |
+| `cast_shadows` | Cast Shadows | optional | `true` | If enabled, the environment casts shadows |
 
 #### 8.6. The `mirrorball_map_environment_edf` Model
 
@@ -480,14 +496,16 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | :-------- | :---- | :------- | :------ | :---------- |
 | `radiance` | Radiance | **required** | 1.0 | Environment texture |
 | `radiance_multiplier` | Radiance Multiplier | optional | 1.0 | Environment texture radiance multiplier |
-| `exposure` | Exposure | **required** | 0.0 | Environment exposure |
-| `exposure_multiplier` | Exposure Multiplier | optional | 1.0 | Environment exposure multiplier |
+| `exposure` | Exposure | optional | 0.0 | Environment exposure |
+| `cast_shadows` | Cast Shadows | optional | `true` | If enabled, the environment casts shadows |
 
 #### 8.7. The `osl_environment_edf` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
 | `osl_background` | OSL Background | optional | _None_ |  |
+| `importance_map_size` | Importance Map size | optional | 1024 | Importance map size: width = size, height = size/2 |
+| `cast_shadows` | Cast Shadows | optional | `true` | If enabled, the environment casts shadows |
 
 #### 8.8. The `preetham_environment_edf` Model
 
@@ -501,6 +519,7 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | `luminance_gamma` | Luminance Gamma | optional | 1.0 | Sky luminance gamma |
 | `saturation_multiplier` | Saturation Multiplier | optional | 1.0 | Sky color saturation multiplier |
 | `horizon_shift` | Horizon Shift | optional | 0.0 | Shift the horizon vertically |
+| `cast_shadows` | Cast Shadows | optional | `true` | If enabled, the environment casts shadows |
 
 ### 9. Built-in Environment Shader Models
 
@@ -550,6 +569,7 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | `exposure` | Exposure | optional | 0.0 | Light exposure |
 | `cast_indirect_light` | Cast Indirect Light | optional | `true` | If enabled, this light contributes to indirect lighting |
 | `importance_multiplier` | Importance Multiplier | optional | 1.0 | Adjust the sampling effort for this light with respect to the other lights |
+| `cast_shadows` | Cast Shadows | optional | `true` | If enabled, this light casts shadows |
 
 #### 11.2. The `max_omni_light` Model
 
@@ -561,6 +581,7 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | `decay_exponent` | Decay Exponent | optional | 2.0 | Exponent of the light decay function |
 | `cast_indirect_light` | Cast Indirect Light | optional | `true` | If enabled, this light contributes to indirect lighting |
 | `importance_multiplier` | Importance Multiplier | optional | 1.0 | Adjust the sampling effort for this light with respect to the other lights |
+| `cast_shadows` | Cast Shadows | optional | `true` | If enabled, this light casts shadows |
 
 #### 11.3. The `max_spot_light` Model
 
@@ -575,6 +596,7 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | `decay_exponent` | Decay Exponent | optional | 2.0 | Exponent of the light decay function |
 | `cast_indirect_light` | Cast Indirect Light | optional | `true` | If enabled, this light contributes to indirect lighting |
 | `importance_multiplier` | Importance Multiplier | optional | 1.0 | Adjust the sampling effort for this light with respect to the other lights |
+| `cast_shadows` | Cast Shadows | optional | `true` | If enabled, this light casts shadows |
 
 #### 11.4. The `point_light` Model
 
@@ -585,6 +607,7 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | `exposure` | Exposure | optional | 0.0 | Light exposure |
 | `cast_indirect_light` | Cast Indirect Light | optional | `true` | If enabled, this light contributes to indirect lighting |
 | `importance_multiplier` | Importance Multiplier | optional | 1.0 | Adjust the sampling effort for this light with respect to the other lights |
+| `cast_shadows` | Cast Shadows | optional | `true` | If enabled, this light casts shadows |
 
 #### 11.5. The `spot_light` Model
 
@@ -593,12 +616,12 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | `intensity` | Intensity | **required** | 1.0 | Light intensity |
 | `intensity_multiplier` | Intensity Multiplier | optional | 1.0 | Light intensity multiplier |
 | `exposure` | Exposure | optional | 0.0 | Light exposure |
-| `exposure_multiplier` | Exposure Multiplier | optional | 1.0 | Spotlight exposure multiplier |
 | `inner_angle` | Inner Angle | **required** | 20.0 | Cone distribution inner angle |
 | `outer_angle` | Outer Angle | **required** | 30.0 | Cone distribution outer angle |
-| `tilt_angle` | Tilt Angle | optional | 0.0 | Rotate the spot light around its axis; only useful when using the light intensity is textured (gobo) |
+| `tilt_angle` | Tilt Angle | optional | 0.0 | Rotate the spot light around the emission axis; only useful when the light intensity is textured (gobo) |
 | `cast_indirect_light` | Cast Indirect Light | optional | `true` | If enabled, this light contributes to indirect lighting |
 | `importance_multiplier` | Importance Multiplier | optional | 1.0 | Adjust the sampling effort for this light with respect to the other lights |
+| `cast_shadows` | Cast Shadows | optional | `true` | If enabled, this light casts shadows |
 
 #### 11.6. The `sun_light` Model
 
@@ -611,6 +634,7 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | `distance` | Distance | optional | 149.6 | Distance between Sun and scene (millions of km) |
 | `cast_indirect_light` | Cast Indirect Light | optional | `true` | If enabled, this light contributes to indirect lighting |
 | `importance_multiplier` | Importance Multiplier | optional | 1.0 | Adjust the sampling effort for this light with respect to the other lights |
+| `cast_shadows` | Cast Shadows | optional | `true` | If enabled, this light casts shadows |
 
 ### 12. Built-in Material Models
 
@@ -687,7 +711,7 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
 | `order` | Order | **required** | 0 |  |
-| `color_map` | Color Map | **required** | `inferno` |  Possible values are: `custom` (Custom), `inferno` (Inferno), `jet` (Jet), `magma` (Magma), `plasma` (Plasma), `viridis` (Viridis), `turbo` (Turbo). |
+| `color_map` | Color Map | **required** | `inferno` |  Possible values are: `custom` (Custom), `inferno` (Inferno), `jet` (Jet), `magma` (Magma), `plasma` (Plasma), `turbo` (Turbo), `viridis` (Viridis). |
 | `color_map_file_path` | Colormap File Path | optional | _None_ |  |
 | `auto_range` | Auto Range | optional | `true` |  |
 | `range_min` | Range Min | optional | 0.0 |  |
@@ -704,6 +728,14 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | `order` | Order | **required** | 0 |  |
 | `format_string` | Format String | optional | `appleseed {lib-version} | Time: {render-time}` |  |
 | `scale_factor` | Scale Factor | optional | 1.0 |  |
+
+#### 14.3. The `vignette_post_processing_stage` Model
+
+| Parameter | Label | Presence | Default | Description |
+| :-------- | :---- | :------- | :------ | :---------- |
+| `order` | Order | **required** | 0 |  |
+| `intensity` | Intensity | optional | 0.5 |  |
+| `anisotropy` | Anisotropy | optional | 0.0 |  |
 
 ### 15. Built-in Surface Shader Models
 
