@@ -79,6 +79,14 @@ We were accepted into the program and our participation was a success.
 * 💡 [[List of Project Ideas for GSoC 2014]]
 * 📝 [Google Summer of Code Wrap up: appleseed](https://opensource.googleblog.com/2015/01/google-summer-of-code-wrap-up-appleseed.html)
 
+### Google Season of Docs
+
+#### 2020 Edition
+
+We may apply to the program.
+
+* 📖 [[List of Project Ideas for GSoD 2020]]
+
 ### R&D and Design Documents
 
 * [[Open Source Technologies]]
