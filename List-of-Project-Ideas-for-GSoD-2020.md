@@ -32,8 +32,26 @@ We also keep a list of thirdparties docs that are necessary for some use of appl
 * **Primary mentor**: Kevin
 * **Secondary mentor**: To be determined
 
+Tasks:
 
+1. Combine and rewrite all existing documentations in a singular place
+2. Reference the new documentation location in previous documentations
+3. Create an overview page that helps users find their way in the documentation
+4. Organize the new documentation so that contributors can easily add new informations
+5. Prepare for translations
+6. Help us to make our documentation less look like a wall of text
+
+### Document the use of *appleseed.cli*
+
+* **Requirements**: Not be afraid of a terminal
+* **Challenges**: None in particular
+* **Primary mentor**: To be determined
+* **Secondary mentor**: To be determined
 
 Tasks:
 
-1. Organize
+1. Find out what *appleseed.cli* can do
+2. Write a reference documentation of the program
+3. Write tutorials on most common use of the program
+4. Organize the reference and the tutorials along with other docs
+5. Help us to start translating the documentation
