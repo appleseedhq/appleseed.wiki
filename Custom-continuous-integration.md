@@ -49,20 +49,23 @@ apt-get install python-pip
 pip install colorama
 ```
 
-Then create a folder dedicated so that we can easily show the test report online.
+And then, write a scrip to run the tests.
 
 ```sh
-mkdir -p /home/johnny/test_scenes_result
+# run_tests.sh
+TESTSUITE_PATH="/home/johnny/last_master_build/scripts/runtestsuite/runtestsuite.py"
+APPLESEED_PATH="/home/johnny/last_master_build/sandbox/bin/Ship/appleseed.cli"
+TEST_SCENES_PATH="/home/johnny/last_master_build/sandbox/tests/test scenes/"
+
+export LD_LIBRARY_PATH=/home/johnny/last_master_build/sandbox/lib/Ship:/home/johnny/last_master_build/prebuilt-linux-deps/lib
+
+cd "$TEST_SCENES_PATH"
+
+set -x
+python $TESTSUITE_PATH -r -t $APPLESEED_PATH alpha
 ```
 
-Go there and run the tests.
-
-```sh
-cd /home/johnny/test_scenes_result
-python /home/johnny/last_master_build/scripts/runtestsuite/runtestsuite.py -r -t /home/johnny/last_master_build/sandbox/bin/appleseed
-```
-
-To automatically run these tests for new builds, we call a script from the Travis job that run these commands.
+To automatically run these tests for new builds, we call the script from the Travis job that run these commands.
 
 ## Show test scenes report online
 
