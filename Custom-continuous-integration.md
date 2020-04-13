@@ -9,13 +9,13 @@ We deploy master builds on a dedicated server. We then use these builds to run t
 We first need to add a specific user for deployment on the server.
 
 ```sh
-sudo user add johny
-sudo passwd johny
-sudo mkdir -p /home/johny
-sudo chown -R johny:johny /home/johny
+sudo user add johnny
+sudo passwd johnny
+sudo mkdir -p /home/johnny
+sudo chown -R johny:johnny/home/johnny
 ```
 
-The chosen password for `johny` will be configured in Travis. Be sure to choose a safe password and never give `sudo` permissions to `johny`.
+The chosen password for `johnny` will be configured in Travis. Be sure to choose a safe password and never give `sudo` permissions to `johnny`.
 
 ### Configure Travis for deployment
 
