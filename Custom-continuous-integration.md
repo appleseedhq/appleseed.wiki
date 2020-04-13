@@ -62,6 +62,8 @@ cd /home/johnny/test_scenes_result
 python /home/johnny/last_master_build/scripts/runtestsuite/runtestsuite.py -r -t /home/johnny/last_master_build/sandbox/bin/appleseed
 ```
 
+To automatically run these tests for new builds, we call a script from the Travis job that run these commands.
+
 ## Show test scenes report online
 
 We use a docker container with `nginx`.
