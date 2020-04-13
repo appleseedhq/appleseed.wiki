@@ -53,6 +53,7 @@ And then, write a script to run the tests.
 
 ```sh
 # run_tests.sh
+# make sure the user johnny can run this script and write in all the folder here bellow. 
 TESTSUITE_PATH="/home/johnny/last_master_build/scripts/runtestsuite/runtestsuite.py"
 APPLESEED_PATH="/home/johnny/last_master_build/sandbox/bin/Ship/appleseed.cli"
 TEST_SCENES_PATH="/home/johnny/last_master_build/sandbox/tests/test scenes/"
