@@ -62,7 +62,7 @@ export LD_LIBRARY_PATH=/home/johnny/last_master_build/sandbox/lib/Ship:/home/joh
 cd "$TEST_SCENES_PATH"
 
 set -x
-python $TESTSUITE_PATH -r -t $APPLESEED_PATH alpha
+python $TESTSUITE_PATH -r -t $APPLESEED_PATH
 ```
 
 To automatically run these tests for new builds, we call the script from the Travis job that run these commands.
