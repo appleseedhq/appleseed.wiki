@@ -49,7 +49,7 @@ apt-get install python-pip
 pip install colorama
 ```
 
-And then, write a scrip to run the tests.
+And then, write a script to run the tests.
 
 ```sh
 # run_tests.sh
