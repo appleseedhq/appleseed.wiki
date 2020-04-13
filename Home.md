@@ -101,3 +101,4 @@ We may apply to the program.
 
 * [[Version Numbering Scheme]]
 * [[Releasing appleseed]]
+* [[Custom continuous integration]]
