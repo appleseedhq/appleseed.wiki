@@ -1,5 +1,7 @@
 ## Introduction
 
+We use a custom server to run appleseed test scenes on each master build. Travis jobs take care of sending the linux build to our server and then ask it to run the test scenes. The test scenes report is then available under [107.170.222.178:8181](http://107.170.222.178:8181/)
+
 ## Deploying master builds to a dedicated server
 
 We deploy master builds on a dedicated server. We then use these builds to run test scenes.
