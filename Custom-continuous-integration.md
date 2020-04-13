@@ -72,10 +72,16 @@ To automatically run these tests for new builds, we call the script from the Tra
 We use a docker container with `nginx`.
 
 ```sh
-docker run --name test-scenes-web-result -v /home/johnny/test_scenes_result:/usr/share/nginx/html:ro -p 8181:80 -d nginx
+# start_server.sh
+
+set -x
+
+docker container stop test-scenes-web-result
+docker container rm test-scenes-web-result
+docker run --name test-scenes-web-result -v /home/johnny/last_master_build/sandbox/tests/test\ scenes:/usr/share/nginx/html:ro -p 8181:80 -d nginx
 ```
 
-The test scenes report will be accessible under `SERVER_IP:8181/report.html`.
+The test scenes report will be accessible under `http://SERVER_IP:8181`.
 
 ## Install Jenkins on the build server
 
