@@ -1,6 +1,6 @@
 ## Introduction
 
-We use a custom server to run appleseed test scenes on each master build. Travis jobs take care of sending the linux build to our server and then ask it to run the test scenes. The test scenes report is then available under [107.170.222.178:8181](http://107.170.222.178:8181/)
+We use a custom server to run appleseed test scenes on each master build. Travis jobs take care of sending the linux build to our server and then ask it to run the test scenes. The test scenes report is then available at [107.170.222.178:8181](http://107.170.222.178:8181/).
 
 ## Deploying master builds to a dedicated server
 
@@ -22,8 +22,8 @@ The chosen password for `johnny` will be configured in Travis. Be sure to choose
 
 ### Configure Travis for deployment
 
-- [Travis deploy documentation](https://docs.travis-ci.com/user/deployment/)
-- [Travis script deploy documentation](https://docs.travis-ci.com/user/deployment/script/)
+- [Travis deployment documentation](https://docs.travis-ci.com/user/deployment/)
+- [Travis script deployment documentation](https://docs.travis-ci.com/user/deployment/script/)
 
 Travis needs to know where to deploy and which user/password to use for `shh`. Define the following variables in [appleseed Travis settings](https://travis-ci.org/github/appleseedhq/appleseed/settings):
 
@@ -130,7 +130,7 @@ The test scenes report will be accessible under `http://SERVER_IP:8181`.
 We do not use Jenkins at the moment. Although, the service is already installed on our server.
 
 - [Jenkins Debian package](https://pkg.jenkins.io/debian-stable/)
-- [Jenkins Download page](https://jenkins.io/download/)
+- [Jenkins download page](https://jenkins.io/download/)
 
 Steps to install Jenkins:
 
