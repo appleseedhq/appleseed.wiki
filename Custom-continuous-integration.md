@@ -79,9 +79,9 @@ TEST_SCENES_PATH="/home/johnny/build/sandbox/tests/test scenes/"
 cd "$TEST_SCENES_PATH"
 
 # Prepare for running.
-rm index.html
-touch index.html
-echo "running..." >> index.html
+cp index.html last_report.html
+touch running.html
+echo "running..." >> running.html
 
 # Run the tests.
 # We use nice to reduce the test job process priority.
@@ -94,6 +94,7 @@ nice -n1 python $TESTSUITE_PATH -r -t $APPLESEED_PATH alpha > job.log 2>&1
 
 # Show the test report to the world.
 mv report.html index.html
+rm running.html
 
 
 set +x
