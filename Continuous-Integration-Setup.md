@@ -1,10 +1,10 @@
 ## Introduction
 
-We use a custom server to run appleseed test scenes on each master build. Travis jobs take care of sending the linux build to our server and then ask it to run the test scenes. The test scenes report is then available at [107.170.222.178:8181](http://107.170.222.178:8181/).
+We use a dedicated server on Digital Ocean to run the appleseed test suite on each master build. Travis jobs take care of uploading the Linux build to our server and then ask it to run the test suite. The test suite report is then available at [107.170.222.178:8181](http://107.170.222.178:8181/).
 
 ## Deploying master builds to a dedicated server
 
-We deploy master builds on a dedicated server. We then use these builds to run test scenes.
+We deploy master builds on a dedicated server. We then use these builds to run the test suite.
 
 ### Prepare the server
 
@@ -25,13 +25,13 @@ The chosen password for `johnny` will be configured in Travis. Be sure to choose
 - [Travis deployment documentation](https://docs.travis-ci.com/user/deployment/)
 - [Travis script deployment documentation](https://docs.travis-ci.com/user/deployment/script/)
 
-Travis needs to know where to deploy and which user/password to use for `shh`. Define the following variables in [appleseed Travis settings](https://travis-ci.org/github/appleseedhq/appleseed/settings):
+Travis needs to know where to deploy and which user/password to use for `ssh`. Define the following variables in [appleseed Travis settings](https://travis-ci.org/github/appleseedhq/appleseed/settings):
 
 - `DEPLOY_FOLDER`, where to deploy on the server. `last_master_build/` will deploy in `/home/johnny/last_master_build/`
 - `DEPLOY_PASSWORD`, johnny password
-- `DEPLOY_URL`, server name, ip, or whatever we need to ssh on it
+- `DEPLOY_URL`, server name, IP address, or whatever we need to ssh to it
 - `DEPLOY_USER`, simply `johnny`
-- `DEPLOY_SSS_KEY`, public key of the server.
+- `DEPLOY_SSS_KEY`, public key of the server
 
 To obtain the public key of the server, run the following:
 
@@ -53,7 +53,6 @@ pip install colorama
 And then, write a script to run the tests:
 
 ```sh
-
 set -x
 
 #
@@ -97,10 +96,9 @@ mv report.html index.html
 rm running.html
 
 set +x
-
 ```
 
-To automatically run these tests for new builds, we use `cron` to run this script every 24 hours. The `crontab` needs to be edited with a sudo user.
+To automatically run these tests for new builds, we use `cron` to run this script every 24 hours. The `crontab` needs to be edited with a sudo user:
 
 ```sh
 $ sudo crontab -u johnny -e
@@ -123,11 +121,11 @@ docker container rm test-scenes-web-result
 docker run --name test-scenes-web-result -v /home/johnny/build/sandbox/tests/test\ scenes:/usr/share/nginx/html:ro -p 8181:80 -d nginx
 ```
 
-The test scenes report will be accessible under `http://SERVER_IP:8181`.
+The test suite report will be available at `http://SERVER_IP:8181`.
 
 ## Install Jenkins on the build server
 
-We do not use Jenkins at the moment. Although, the service is already installed on our server.
+Although we do not use Jenkins at the moment, the service is already installed on our server.
 
 - [Jenkins Debian package](https://pkg.jenkins.io/debian-stable/)
 - [Jenkins download page](https://jenkins.io/download/)
