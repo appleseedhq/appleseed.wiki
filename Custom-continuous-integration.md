@@ -15,6 +15,7 @@ sudo user add johnny
 sudo passwd johnny
 sudo mkdir -p /home/johnny
 sudo chown -R johny:johnny/home/johnny
+sudo usermod --shell /bin/bash johnny
 ```
 
 The chosen password for `johnny` will be configured in Travis. Be sure to choose a safe password and never give `sudo` permissions to `johnny`.
