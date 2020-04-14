@@ -75,12 +75,13 @@ We use a docker container with `nginx`.
 
 ```sh
 # start_server.sh
+# johnny user doesn't have permission to run this script. Run it with a sudo user.
 
 set -x
 
 docker container stop test-scenes-web-result
 docker container rm test-scenes-web-result
-docker run --name test-scenes-web-result -v /home/johnny/last_master_build/sandbox/tests/test\ scenes:/usr/share/nginx/html:ro -p 8181:80 -d nginx
+docker run --name test-scenes-web-result -v /home/johnny/build/sandbox/tests/test\ scenes:/usr/share/nginx/html:ro -p 8181:80 -d nginx
 ```
 
 The test scenes report will be accessible under `http://SERVER_IP:8181`.
