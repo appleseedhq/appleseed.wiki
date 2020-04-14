@@ -8,7 +8,7 @@ We deploy master builds on a dedicated server. We then use these builds to run t
 
 ### Prepare the server
 
-We first need to add a specific user for deployment on the server.
+We first need to add a specific user for deployment on the server:
 
 ```sh
 sudo user add johnny
@@ -43,14 +43,14 @@ For more details, see `deploy` in `.travis.yml`.
 
 ## Run test scenes on the server 
 
-First, install some dependencies.
+First, install some dependencies:
 
 ```sh
 apt-get install python-pip
 pip install colorama
 ```
 
-And then, write a script to run the tests.
+And then, write a script to run the tests:
 
 ```sh
 
@@ -96,12 +96,11 @@ nice -n1 python $TESTSUITE_PATH -r -t $APPLESEED_PATH alpha > job.log 2>&1
 mv report.html index.html
 rm running.html
 
-
 set +x
 
 ```
 
-To automatically run these tests for new builds, we use `cron` to run this script every 24h. The `crontab` needs to be edited with a sudo user.
+To automatically run these tests for new builds, we use `cron` to run this script every 24 hours. The `crontab` needs to be edited with a sudo user.
 
 ```sh
 $ sudo crontab -u johnny -e
@@ -109,11 +108,9 @@ $ sudo crontab -u johnny -e
 0 0 * * * sh /home/johnny/run_tests.sh
 ```
 
-
-
 ## Show test scenes report online
 
-We use a docker container with `nginx`.
+We use a Docker container with `nginx`.
 
 ```sh
 # start_server.sh
@@ -137,7 +134,7 @@ We do not use Jenkins at the moment. Although, the service is already installed 
 
 Steps to install Jenkins:
 
-- Add jenkins key to the system : `wget -q -O - https://pkg.jenkins.io/debian-stable/jenkins.io.key | sudo apt-key add -`
+- Add jenkins key to the system: `wget -q -O - https://pkg.jenkins.io/debian-stable/jenkins.io.key | sudo apt-key add -`
 - Add this `deb https://pkg.jenkins.io/debian-stable binary/` to `/etc/apt/sources.list`
 - Install Java 8 `sudo apt install openjdk-8-jdk openjdk-8-jre`
 - Install jenkins `sudo apt-get install jenkins`
