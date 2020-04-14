@@ -53,21 +53,62 @@ pip install colorama
 And then, write a script to run the tests.
 
 ```sh
-# run_tests.sh
-# make sure the user johnny can run this script and write in all the folder here bellow. 
-TESTSUITE_PATH="/home/johnny/last_master_build/scripts/runtestsuite/runtestsuite.py"
-APPLESEED_PATH="/home/johnny/last_master_build/sandbox/bin/Ship/appleseed.cli"
-TEST_SCENES_PATH="/home/johnny/last_master_build/sandbox/tests/test scenes/"
-
-export LD_LIBRARY_PATH=/home/johnny/last_master_build/sandbox/lib/Ship:/home/johnny/last_master_build/prebuilt-linux-deps/lib
-
-cd "$TEST_SCENES_PATH"
 
 set -x
-python $TESTSUITE_PATH -r -t $APPLESEED_PATH
+
+#
+# The build is duplicated in case another build
+# is being deployed while we run the tests.
+#
+
+DEPLOY_BUILD="/home/johnny/last_master_build/"
+RUN_BUILD="/home/johnny/build/"
+
+# Duplicate the build.
+rsync \
+    -raz --stats \
+    --exclude 'src' \
+    --exclude 'docs' \
+    --exclude 'cmake' \
+    $DEPLOY_BUILD \
+    $RUN_BUILD
+
+# We run the tests from the tests scenes folder directory.
+# A web server is pointing to this directory to expose the results.
+TEST_SCENES_PATH="/home/johnny/build/sandbox/tests/test scenes/"
+cd "$TEST_SCENES_PATH"
+
+# Prepare for running.
+rm index.html
+touch index.html
+echo "running..." >> index.html
+
+# Run the tests.
+# We use nice to reduce the test job process priority.
+APPLESEED_PATH="/home/johnny/build/sandbox/bin/Ship/appleseed.cli"
+TESTSUITE_PATH="/home/johnny/build/scripts/runtestsuite/runtestsuite.py"
+export LD_LIBRARY_PATH=/home/johnny/build/sandbox/lib/Ship:/home/johnny/build/prebuilt-linux-deps/lib
+
+rm job.log
+nice -n1 python $TESTSUITE_PATH -r -t $APPLESEED_PATH alpha > job.log 2>&1
+
+# Show the test report to the world.
+mv report.html index.html
+
+
+set +x
+
 ```
 
-To automatically run these tests for new builds, we call the script from the Travis job that run these commands.
+To automatically run these tests for new builds, we use `cron` to run this script every 24h. The `crontab` needs to be edited with a sudo user.
+
+```sh
+$ sudo crontab -u johnny -e
+# m h  dom mon dow   command
+0 0 * * * sh /home/johnny/run_tests.sh
+```
+
+
 
 ## Show test scenes report online
 
