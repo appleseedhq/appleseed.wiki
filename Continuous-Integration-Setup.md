@@ -123,7 +123,7 @@ $ sudo crontab -u johnny -e
 
 ## Show test scenes report online
 
-We use a Docker container with `nginx`.
+We use a Docker container with `nginx:alpine`.
 
 ```sh
 # start_server.sh
@@ -133,7 +133,7 @@ set -x
 
 docker container stop test-scenes-web-result
 docker container rm test-scenes-web-result
-docker run --name test-scenes-web-result -v /home/johnny/build/sandbox/tests/test\ scenes:/usr/share/nginx/html:ro -p 8181:80 -d nginx
+docker run --name test-scenes-web-result -v /home/johnny/build/sandbox/tests/test\ scenes:/usr/share/nginx/html:ro -p 8181:80 -d nginx:alpine
 ```
 
 The test suite report will be available at `http://SERVER_IP:8181`.
