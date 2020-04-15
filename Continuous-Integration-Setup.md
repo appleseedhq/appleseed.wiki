@@ -53,12 +53,27 @@ pip install colorama
 And then, write a script to run the tests:
 
 ```sh
+
 set -x
 
-#
+# We run the tests from the tests scenes folder directory.
+# A web server is pointing to this directory to expose the results.
+TEST_SCENES_PATH="/home/johnny/build/sandbox/tests/test scenes/"
+cd "$TEST_SCENES_PATH"
+
+# Stop this script if a job is already running.
+{
+if [ -f ./running.html ]; then
+    echo "Job already running."
+    exit 0
+fi
+}
+
+touch running.html
+echo "running..." >> running.html
+
 # The build is duplicated in case another build
 # is being deployed while we run the tests.
-#
 
 DEPLOY_BUILD="/home/johnny/last_master_build/"
 RUN_BUILD="/home/johnny/build/"
@@ -72,15 +87,8 @@ rsync \
     $DEPLOY_BUILD \
     $RUN_BUILD
 
-# We run the tests from the tests scenes folder directory.
-# A web server is pointing to this directory to expose the results.
-TEST_SCENES_PATH="/home/johnny/build/sandbox/tests/test scenes/"
-cd "$TEST_SCENES_PATH"
-
 # Prepare for running.
 cp index.html last_report.html
-touch running.html
-echo "running..." >> running.html
 
 # Run the tests.
 # We use nice to reduce the test job process priority.
@@ -92,7 +100,8 @@ rm job.log
 nice -n1 python $TESTSUITE_PATH -r -t $APPLESEED_PATH > job.log 2>&1
 
 # Show the test report to the world.
-mv report.html index.html
+rm index.html
+cp report.html index.html
 rm running.html
 
 set +x
