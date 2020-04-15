@@ -102,7 +102,7 @@ TESTSUITE_PATH="/home/johnny/build/scripts/runtestsuite/runtestsuite.py"
 export LD_LIBRARY_PATH=/home/johnny/build/sandbox/lib/Ship:/home/johnny/build/prebuilt-linux-deps/lib
 
 rm job.log
-# nice -n1 python $TESTSUITE_PATH -r -t $APPLESEED_PATH > job.log 2>&1
+nice -n1 python $TESTSUITE_PATH -r -t $APPLESEED_PATH > job.log 2>&1
 
 # Show the test report to the world.
 rm index.html
