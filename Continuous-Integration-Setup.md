@@ -59,6 +59,7 @@ set -x
 # We run the tests from the tests scenes folder directory.
 # A web server is pointing to this directory to expose the results.
 TEST_SCENES_PATH="/home/johnny/build/sandbox/tests/test scenes/"
+mkdir -p "$TEST_SCENES_PATH"
 cd "$TEST_SCENES_PATH"
 
 # Stop this script if a job is already running.
@@ -87,8 +88,12 @@ rsync \
     $DEPLOY_BUILD \
     $RUN_BUILD
 
-# Prepare for running.
+# Archive last report.
 cp index.html last_report.html
+
+# Update build report and show it to the world.
+rm report.txt
+cp ../../../report.txt report.txt
 
 # Run the tests.
 # We use nice to reduce the test job process priority.
@@ -97,7 +102,7 @@ TESTSUITE_PATH="/home/johnny/build/scripts/runtestsuite/runtestsuite.py"
 export LD_LIBRARY_PATH=/home/johnny/build/sandbox/lib/Ship:/home/johnny/build/prebuilt-linux-deps/lib
 
 rm job.log
-nice -n1 python $TESTSUITE_PATH -r -t $APPLESEED_PATH > job.log 2>&1
+# nice -n1 python $TESTSUITE_PATH -r -t $APPLESEED_PATH > job.log 2>&1
 
 # Show the test report to the world.
 rm index.html
@@ -105,6 +110,7 @@ cp report.html index.html
 rm running.html
 
 set +x
+
 ```
 
 To automatically run these tests for new builds, we use `cron` to run this script every 24 hours. The `crontab` needs to be edited with a sudo user:
