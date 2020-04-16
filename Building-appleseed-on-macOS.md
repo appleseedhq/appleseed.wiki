@@ -74,23 +74,6 @@ Move to the directory of your choice, then retrieve, build and install OSL by ru
       ..
     sudo make install
 
-### SeExpr
-
-[SeExpr](https://github.com/wdas/SeExpr) is a simple expression language developed by Walt Disney Animation Studios. SeExpr is required by appleseed to combine layers in the Disney material (and may be used more pervasively in the future).
-
-Move to the directory of your choice, then retrieve, build and install SeExpr by running the following commands:
-
-    git clone https://github.com/appleseedhq/SeExpr
-    cd SeExpr
-    git checkout appleseed-qt5
-    mkdir build
-    cd build 
-    cmake \
-      -Wno-dev \
-      -DCMAKE_PREFIX_PATH=/usr/local/opt/qt \
-      ..
-    sudo make install
-
 ## Building appleseed
 
 You can finally clone appleseed's repository and build appleseed. Move to the directory of your choice, then retrieve and build appleseed by running the following commands:
@@ -102,7 +85,6 @@ You can finally clone appleseed's repository and build appleseed. Move to the di
     cmake \
       -Wno-dev \
       -DCMAKE_PREFIX_PATH=/usr/local/opt/qt \
-      -DWITH_DISNEY_MATERIAL=ON \
       -DWITH_EMBREE=ON \
       -DUSE_SSE42=ON \
       -DUSE_STATIC_BOOST=OFF \
