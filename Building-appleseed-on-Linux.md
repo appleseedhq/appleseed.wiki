@@ -54,66 +54,6 @@ and execute it, e.g.
 
     ./qt-unified-linux-x64-3.1.1-online.run
 
-### SeExpr
-
-[SeExpr](https://github.com/wdas/SeExpr) is a simple expression language developed by Walt Disney Animation Studios. SeExpr is required by appleseed to combine layers in the Disney material (and may be used more pervasively in the future).
-
-SeExpr is included in the precompiled dependency package. However SeExprEditor, a component of SeExpr, was built against a specific version of Qt (Qt 5.12.0 in the 2.1 version of the dependency package) which may be different than the version you are planning to build appleseed against. In that case, you will need to build SeExpr yourself using the instructions below.
-
-Move to the directory of your choice then clone the repo and checkout the proper branch:
-
-    git clone https://github.com/appleseedhq/SeExpr
-    cd SeExpr
-    git checkout appleseed-qt5
-
-If you are not using the compiler in Red Hat Developer Toolset 6, edit the top-level `CMakeLists.txt` file and add the following line between lines 50 and 51:
-
-```cmake
-ADD_DEFINITIONS (-D_GLIBCXX_USE_CXX11_ABI=0)
-```
-
-The whole block should look like this:
-
-```cmake
-## Setup platform specific helper defines build variants
-IF(WIN32)
-  include (GenerateExportHeader)
-  ADD_DEFINITIONS (-DSEEXPR_WIN32)
-ELSE(WIN32)
-  ADD_DEFINITIONS (-Wall  -Wextra)
-  ADD_DEFINITIONS (-pthread)
-
-  SET( CMAKE_CXX_FLAGS "-fPIC")
-  ADD_DEFINITIONS (-D_GLIBCXX_USE_CXX11_ABI=0)
-ENDIF(WIN32)
-```
-
-You can now build and install SeExpr:
-
-    mkdir install
-    mkdir build
-    cd build 
-    cmake \
-      -Wno-dev \
-      -DCMAKE_PREFIX_PATH=/usr/include/x86_64-linux-gnu/qt5 \
-      -DCMAKE_INSTALL_PREFIX=../install \
-      ..
-    cd src/doc
-    doxygen Doxyfile
-    cd ../../
-    make install
-
-Depending on the Linux distribution, you may have to change the `-DCMAKE_PREFIX_PATH` entry above to point to the correct location of the Qt 5 include directory. For Fedora users this would be:
-
-    -DCMAKE_PREFIX_PATH=/usr/include/qt5 \
-
-When you will build appleseed, make sure to point CMake to your build of SeExpr by passing it the following arguments (**make sure to replace placeholder paths**):
-
-    -DSEEXPR_INCLUDE_DIR=/path/to/SeExpr/install/include \
-    -DSEEXPR_LIBRARY=/path/to/SeExpr/install/lib/libSeExpr.so \
-    -DSEEXPREDITOR_INCLUDE_DIR=/path/to/SeExpr/install/include \
-    -DSEEXPREDITOR_LIBRARY=/path/to/SeExpr/install/lib/libSeExprEditor.so
-
 ## Building appleseed
 
 1. Download the prebuilt dependencies package and unpack it:  
@@ -140,7 +80,6 @@ When you will build appleseed, make sure to point CMake to your build of SeExpr 
    cmake \
      -Wno-dev \
      -DCMAKE_PREFIX_PATH=/usr/include/x86_64-linux-gnu/qt5 \
-     -DWITH_DISNEY_MATERIAL=ON \
      -DWITH_EMBREE=ON \
      -DUSE_SSE42=ON \
      -DUSE_STATIC_BOOST=OFF \
@@ -166,10 +105,6 @@ When you will build appleseed, make sure to point CMake to your build of SeExpr 
      -DOSL_COMPILER=$APPLESEED_DEPENDENCIES/bin/oslc \
      -DOSL_MAKETX=$APPLESEED_DEPENDENCIES/bin/maketx \
      -DOSL_QUERY_INFO=$APPLESEED_DEPENDENCIES/bin/oslinfo \
-     -DSEEXPR_INCLUDE_DIR=$APPLESEED_DEPENDENCIES/include \
-     -DSEEXPR_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libSeExpr.so \
-     -DSEEXPREDITOR_INCLUDE_DIR=$APPLESEED_DEPENDENCIES/include \
-     -DSEEXPREDITOR_LIBRARY=$APPLESEED_DEPENDENCIES/lib/libSeExprEditor.so \
      ..
    make
    ```
