@@ -90,10 +90,11 @@ rsync \
 
 # Archive last report.
 cp index.html last_report.html
+cp build_report.txt last_build_report.html
+cp job.txt last_job.txt
 
 # Update build report and show it to the world.
-rm report.txt
-cp ../../../report.txt report.txt
+cp ../../../build_report.txt build_report.txt
 
 # Run the tests.
 # We use nice to reduce the test job process priority.
@@ -101,8 +102,8 @@ APPLESEED_PATH="/home/johnny/build/sandbox/bin/Ship/appleseed.cli"
 TESTSUITE_PATH="/home/johnny/build/scripts/runtestsuite/runtestsuite.py"
 export LD_LIBRARY_PATH=/home/johnny/build/sandbox/lib/Ship:/home/johnny/build/prebuilt-linux-deps/lib
 
-rm job.log
-nice -n1 python $TESTSUITE_PATH -r -t $APPLESEED_PATH > job.log 2>&1
+rm job.txt
+nice -n1 python $TESTSUITE_PATH -r -t $APPLESEED_PATH > job.txt 2>&1
 
 # Show the test report to the world.
 rm index.html
