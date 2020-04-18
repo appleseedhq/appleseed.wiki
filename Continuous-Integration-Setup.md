@@ -1,6 +1,6 @@
 ## Introduction
 
-We use a dedicated server on Digital Ocean to run the appleseed test suite on each master build. Travis jobs take care of uploading the Linux build to our server and then ask it to run the test suite. The test suite report is then available at [107.170.222.178:8181](http://107.170.222.178:8181/).
+We use a dedicated server on Digital Ocean to run the appleseed test suite on each master build. Travis jobs take care of uploading the Linux build to our server and then ask it to run the test suite. The test suite report is then available at http://testsuite.appleseedhq.net:8080/.
 
 ## Deploying master builds to a dedicated server
 
