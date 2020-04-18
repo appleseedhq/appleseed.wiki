@@ -127,7 +127,6 @@ We use a Docker container with `nginx:alpine`.
 # start_server.sh
 # johnny user doesn't have permission to run this script. Run it with a sudo user.
 
-
 set -x
 
 docker container stop test-scenes-web-result
@@ -151,9 +150,8 @@ server {
         listen 8080;
         listen [::]:8080;
 
-        # Be sure to add the server ip in /etc/hosts.
+        # Be sure to add the server IP to /etc/hosts.
         server_name localhost;
-
 
         location / {
                 root /var/www;
@@ -162,7 +160,7 @@ server {
 }
 ```
 
-The test suite report will be available at `http://testsuite.appleseedhq.net:8080/`.
+The test suite report will be available at http://testsuite.appleseedhq.net:8080/.
 
 ## Install Jenkins on the build server
 
@@ -173,8 +171,8 @@ Although we do not use Jenkins at the moment, the service is already installed o
 
 Steps to install Jenkins:
 
-- Add jenkins key to the system: `wget -q -O - https://pkg.jenkins.io/debian-stable/jenkins.io.key | sudo apt-key add -`
-- Add this `deb https://pkg.jenkins.io/debian-stable binary/` to `/etc/apt/sources.list`
-- Install Java 8 `sudo apt install openjdk-8-jdk openjdk-8-jre`
-- Install jenkins `sudo apt-get install jenkins`
-- Go to `http://[SERVER_IP]:8080/` and follow the steps
+- Add Jenkins key to the system: `wget -q -O - https://pkg.jenkins.io/debian-stable/jenkins.io.key | sudo apt-key add -`
+- Add `deb https://pkg.jenkins.io/debian-stable binary/` to `/etc/apt/sources.list`
+- Install Java 8: `sudo apt install openjdk-8-jdk openjdk-8-jre`
+- Install Jenkins: `sudo apt-get install jenkins`
+- Go to `http://[SERVER_IP]:8080/` and follow the steps.
