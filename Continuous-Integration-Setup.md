@@ -89,8 +89,8 @@ rsync \
     $RUN_BUILD
 
 # Archive last report.
-cp index.html last_report.html
-cp build_report.txt last_build_report.html
+cp report.html last_report.html
+cp build_report.txt last_build_report.txt
 cp job.txt last_job.txt
 
 # Update build report and show it to the world.
@@ -105,9 +105,6 @@ export LD_LIBRARY_PATH=/home/johnny/build/sandbox/lib/Ship:/home/johnny/build/pr
 rm job.txt
 nice -n1 python $TESTSUITE_PATH -r -t $APPLESEED_PATH > job.txt 2>&1
 
-# Show the test report to the world.
-rm index.html
-cp report.html index.html
 rm running.html
 
 set +x
