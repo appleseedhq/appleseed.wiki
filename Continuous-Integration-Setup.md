@@ -127,14 +127,42 @@ We use a Docker container with `nginx:alpine`.
 # start_server.sh
 # johnny user doesn't have permission to run this script. Run it with a sudo user.
 
+
 set -x
 
 docker container stop test-scenes-web-result
 docker container rm test-scenes-web-result
-docker run --name test-scenes-web-result -v /home/johnny/build/sandbox/tests/test\ scenes:/usr/share/nginx/html:ro -p 8181:80 -d nginx:alpine
+
+docker run --name test-scenes-web-result \
+        --network host \
+        -v /home/johnny/build/sandbox/tests/test\ scenes:/var/www:ro \
+        -v /home/johnny/webserver_nginx_conf:/etc/nginx/conf.d:ro \
+        -p 8080:8080 \
+        -d nginx:alpine
 ```
 
-The test suite report will be available at `http://SERVER_IP:8181`.
+```sh
+# /home/johnny/webserver_nginx_conf/app.conf
+
+error_log /dev/stdout info;
+
+server {
+        access_log /dev/stdout;
+        listen 8080;
+        listen [::]:8080;
+
+        # Be sure to add the server ip in /etc/hosts.
+        server_name localhost;
+
+
+        location / {
+                root /var/www;
+                index index.html;
+        }
+}
+```
+
+The test suite report will be available at `http://testsuite.appleseedhq.net:8080/`.
 
 ## Install Jenkins on the build server
 
