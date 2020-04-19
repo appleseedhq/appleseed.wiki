@@ -33,7 +33,22 @@ We currently have a [blenderseed](https://appleseed.readthedocs.io/projects/appl
 
 ## Ideas
 
-### Make a *blenderseed* new user guide
+### Make a video tutorial series on how to use *appleseed in Blender*
+
+Most of *appleseed* users are using *Blender*. We have a *Blender* plugin called *blenderseed* that allows to use our renderer inside of *Blender*. At the moment, if you want to learn how to use this plugin, you would need to ask developers themselves and read our [reference documentation](https://appleseed.readthedocs.io/projects/appleseed-blenderseed/en/2.0.0-beta/) which is not very helpful for beginners. A tutorial series which cover most important things such as installation and rendering a simple frame can be very helpful for users but also for new contributors.
+
+* **Requirements**: Know your way around Blender and video-recording 
+* **Challenges**: Making short but comprehensive videos
+* **Primary mentor**: Kevin
+* **Secondary mentor**: To be determined
+
+Tasks:
+
+1. Learn how to use the *appleseed* plugin
+2. Determine what you want to explain in the guide
+3. Record, edit and publish your videos
+4. Write subtitles in your native language and explain how the video can be translated by other people
+5. Reference your tutorials in appleseed's written documentation
 
 ### Show usage examples of *appleseed shader in Blender*
 
@@ -54,6 +69,8 @@ Tasks:
 
 ### Modernize, rewrite and combine all reference documentation
 
+We currently have many documentation that are located in different places. Each documentation style and structure is not consistent. It can be hard for new users to find informations about appleseed programs and plugins. We would like to merge all our documentations in one place and rethink the style and structure of it.
+
 * **Requirements**: Know how to use [readthedocs](https://readthedocs.org/)
 * **Challenges**: None in particular
 * **Primary mentor**: Kevin
@@ -70,6 +87,8 @@ Tasks:
 
 ### Document the use of *appleseed.cli*
 
+The command-line program is our simplest program. It can be used to make renders without any GUI or DCC app like Blender. Moreover, we use the *cli* to run tests and to create plugins for DCC apps. Explaining how to find and use this program will be very helpful for new contributors and advanced users. The *cli* also has features that are not exposed on other applications like *checkpoint rendering*.
+
 * **Requirements**: Not be afraid of a terminal
 * **Challenges**: None in particular
 * **Primary mentor**: To be determined
@@ -80,5 +99,6 @@ Tasks:
 1. Find out what *appleseed.cli* can do
 2. Write a reference documentation of the program
 3. Write tutorials on most common use of the program
-4. Organize the reference and the tutorials along with other docs
-5. Help us to start translating the documentation
+4. Talk about the features that are only available in the *cli* but not elsewhere
+5. Organize the reference and the tutorials along with other docs
+6. Help us to start translating the documentation
