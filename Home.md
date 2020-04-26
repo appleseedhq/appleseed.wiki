@@ -85,7 +85,7 @@ We were accepted into the program and our participation was a success.
 
 We are applying to the program.
 
-* 📖 [[List of Project Ideas for GSoD 2020]]
+* 💡 [[List of Project Ideas for GSoD 2020]]
 
 ### R&D and Design Documents
 
