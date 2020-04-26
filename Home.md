@@ -99,6 +99,7 @@ We are applying to the program.
 
 ### Internal Documentation
 
+* **[Functional Test Suite Report (Updated Daily)](http://testsuite.appleseedhq.net:8080/)**
+* [[Continuous Integration Setup]]
 * [[Version Numbering Scheme]]
 * [[Releasing appleseed]]
-* [[Continuous Integration Setup]]
