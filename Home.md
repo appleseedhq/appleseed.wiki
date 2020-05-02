@@ -100,6 +100,6 @@ We are applying to the program.
 ### Internal Documentation
 
 * **[Functional Test Suite Report (Updated Daily)](http://testsuite.appleseedhq.net:8080/)**
-* [[Continuous Integration Setup]]
+* [Automated test suite server](https://github.com/appleseedhq/automated-test-suite)
 * [[Version Numbering Scheme]]
 * [[Releasing appleseed]]
