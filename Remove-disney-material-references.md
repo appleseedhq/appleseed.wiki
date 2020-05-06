@@ -154,7 +154,7 @@ If you want to use a compiler other than the ones for which we provide prebuilt 
    ```text
    mkdir build
    cd build
-   cmake -Wno-dev -G "Visual Studio 15 2017 Win64" -DWITH_DISNEY_MATERIAL=ON -DWITH_EMBREE=ON -DUSE_SSE42=ON -DBOOST_ROOT=C:\path\to\boost -DCMAKE_PREFIX_PATH=C:\path\to\qt -DPYTHON_INCLUDE_DIR=C:\path\to\python\include -DPYTHON_LIBRARY=C:\path\to\python27.lib -DAPPLESEED_DEPS_STAGE_DIR=C:\path\to\windows-deps\stage\vc141 ..
+   cmake -Wno-dev -G "Visual Studio 15 2017 Win64" -DWITH_EMBREE=ON -DUSE_SSE42=ON -DBOOST_ROOT=C:\path\to\boost -DCMAKE_PREFIX_PATH=C:\path\to\qt -DPYTHON_INCLUDE_DIR=C:\path\to\python\include -DPYTHON_LIBRARY=C:\path\to\python27.lib -DAPPLESEED_DEPS_STAGE_DIR=C:\path\to\windows-deps\stage\vc141 ..
    ```
 
    (For VS 2015, replace `"Visual Studio 15 2017 Win64"` by `"Visual Studio 14 2015 Win64"` and `windows-deps\stage\vc141` by `windows-deps\stage\vc140`.) <br/> (For VS 2019 with MSVC v141 (VS 2017) toolset, replace `"Visual Studio 15 2017 Win64"` by `"Visual Studio 16 2019" -T v141` )
