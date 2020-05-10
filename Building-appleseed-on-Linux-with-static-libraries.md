@@ -8,7 +8,7 @@ This page describes how to build appleseed with static libraries. Since most of 
 - Everything up to the `Building appleseed` step is exactly the same as with shared libraries.
 
 - Instead of the shared ones, you need to download the static libraries:
-  https://github.com/appleseedhq/linux-deps/releases/download/v2.1/appleseed-deps-static-2.1.tgz
+  https://github.com/appleseedhq/linux-deps/releases/download/v2.1.1/appleseed-deps-static-2.1.1.tgz
 
 - You don't need the environment variable `LD_LIBRARY_PATH`, all the others stay the same.
 
