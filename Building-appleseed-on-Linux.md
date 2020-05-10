@@ -57,7 +57,7 @@ and execute it, e.g.
 ## Building appleseed
 
 1. Download the prebuilt dependencies package and unpack it:  
-   https://github.com/appleseedhq/linux-deps/releases/download/v2.1/appleseed-deps-shared-2.1.tgz
+   https://github.com/appleseedhq/linux-deps/releases/download/v2.1.1/appleseed-deps-shared-2.1.1.tgz
 
 2. Clone the appleseed repository:
    ```
