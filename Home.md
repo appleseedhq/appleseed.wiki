@@ -15,6 +15,7 @@
 * [[Built-in Entities]]
 * [[Renderer Components]]
 * [[Log Format]]
+* [[Post-Processing Stages]]
 
 #### File Formats
 
