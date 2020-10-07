@@ -176,6 +176,7 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | :-------- | :---- | :------- | :------ | :---------- |
 | `normal_reflectance` | Normal Reflectance | **required** | 0.92 |  |
 | `edge_tint` | Edge Tint | **required** | 0.98 |  |
+| `edge_tint_weight` | Edge Tint Weight | optional | 1.0 |  |
 | `reflectance_multiplier` | Reflectance Multiplier | optional | 1.0 |  |
 | `roughness` | Roughness | optional | 0.15 |  |
 | `anisotropy` | Anisotropy | optional | 0.0 |  |
@@ -638,20 +639,7 @@ In Windows the command to save the output as a markdown file named metadata.md w
 
 ### 12. Built-in Material Models
 
-#### 12.1. The `disney_material` Model
-
-| Parameter | Label | Presence | Default | Description |
-| :-------- | :---- | :------- | :------ | :---------- |
-| `surface_shader` | Surface Shader | optional | _None_ |  |
-| `edf` | EDF | optional | _None_ |  |
-| `alpha_map` | Alpha Map | optional | _None_ |  |
-| `displacement_map` | Displacement Map | optional | _None_ |  |
-| `displacement_method` | Displacement Method | **required** | `bump` |  Possible values are: `bump` (Bump Mapping), `normal` (Normal Mapping). |
-| `bump_amplitude` | Bump Amplitude | optional | 1.0 |  |
-| `bump_offset` | Bump Offset | optional | 0.5 |  |
-| `normal_map_up` | Normal Map Up Vector | optional | `z` |  Possible values are: `z` (Blue Channel (Z)), `y` (Green Channel (Y)). |
-
-#### 12.2. The `generic_material` Model
+#### 12.1. The `generic_material` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
@@ -666,14 +654,16 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | `bump_amplitude` | Bump Amplitude | optional | 1.0 |  |
 | `bump_offset` | Bump Offset | optional | 0.5 |  |
 | `normal_map_up` | Normal Map Up Vector | optional | `z` |  Possible values are: `z` (Blue Channel (Z)), `y` (Green Channel (Y)). |
+| `default_tangent_mode` | Default Tangent Mode | optional | `uv` |  Possible values are: `local_x` (Local X direction), `local_y` (Local Y direction), `local_z` (Local Z direction), `radial` (Radial), `uv` (UV Coordinates). |
 
-#### 12.3. The `osl_material` Model
+#### 12.2. The `osl_material` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
 | `surface_shader` | Surface Shader | optional | _None_ |  |
 | `osl_surface` | OSL Surface | optional | _None_ |  |
 | `alpha_map` | Alpha Map | optional | _None_ |  |
+| `default_tangent_mode` | Default Tangent Mode | optional | `uv` |  Possible values are: `local_x` (Local X direction), `local_y` (Local Y direction), `local_z` (Local Z direction), `radial` (Radial), `uv` (UV Coordinates). |
 
 ### 13. Built-in Object Models
 
@@ -706,36 +696,87 @@ In Windows the command to save the output as a markdown file named metadata.md w
 
 ### 14. Built-in Post-Processing Stage Models
 
-#### 14.1. The `color_map_post_processing_stage` Model
+#### 14.1. The `bloom_post_processing_stage` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
-| `order` | Order | **required** | 0 |  |
-| `color_map` | Color Map | **required** | `inferno` |  Possible values are: `custom` (Custom), `inferno` (Inferno), `jet` (Jet), `magma` (Magma), `plasma` (Plasma), `turbo` (Turbo), `viridis` (Viridis). |
-| `color_map_file_path` | Colormap File Path | optional | _None_ |  |
-| `auto_range` | Auto Range | optional | `true` |  |
-| `range_min` | Range Min | optional | 0.0 |  |
-| `range_max` | Range Max | optional | 1.0 |  |
-| `add_legend_bar` | Add Legend Bar | optional | `true` |  |
-| `legend_bar_ticks` | Legend Bar Ticks | optional | 8 |  |
-| `render_isolines` | Render Isolines | optional | `false` |  |
-| `line_thickness` | Line Thickness | optional | 1.0 |  |
+| `order` | Order | **required** | 0 | Determines the order in which this stage is applied |
+| `iterations` | Radius | optional | 4 |  |
+| `intensity` | Intensity | optional | 0.1 |  |
+| `threshold` | Threshold | optional | 1.0 |  |
+| `soft_knee` | Soft Knee | optional | 0.5 |  |
+| `debug_blur` | Debug Blur | optional | `false` |  |
 
-#### 14.2. The `render_stamp_post_processing_stage` Model
+#### 14.2. The `chromatic_aberration_post_processing_stage` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
-| `order` | Order | **required** | 0 |  |
-| `format_string` | Format String | optional | `appleseed {lib-version} | Time: {render-time}` |  |
-| `scale_factor` | Scale Factor | optional | 1.0 |  |
+| `order` | Order | **required** | 0 | Determines the order in which this stage is applied |
+| `strength` | Strength | optional | 0.4 |  |
+| `fringe_smoothness` | Fringe Smoothness | optional | 6 |  |
 
-#### 14.3. The `vignette_post_processing_stage` Model
+#### 14.3. The `color_map_post_processing_stage` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
-| `order` | Order | **required** | 0 |  |
-| `intensity` | Intensity | optional | 0.5 |  |
-| `anisotropy` | Anisotropy | optional | 0.0 |  |
+| `order` | Order | **required** | 0 | Determines the order in which this stage is applied |
+| `color_map` | Color Map | **required** | `inferno` | Applied color map. Possible values are: `custom` (Custom), `inferno` (Inferno), `jet` (Jet), `magma` (Magma), `plasma` (Plasma), `turbo` (Turbo), `viridis` (Viridis). |
+| `color_map_file_path` | Color Map File Path | optional | _None_ | Path to a custom color map image |
+| `auto_range` | Auto Range | optional | `true` | Maps the full range of luminance values to the color map |
+| `range_min` | Range Min | optional | 0.0 | Luminance value mapped to the first row in the colormap |
+| `range_max` | Range Max | optional | 1.0 | Luminance value mapped to the last row in the colormap |
+| `add_legend_bar` | Add Legend Bar | optional | `true` | Include a legend bar next to the color map |
+| `legend_bar_ticks` | Legend Bar Ticks | optional | 8 | Set the number of divisions in the legend bar |
+| `render_isolines` | Render Isolines | optional | `false` | Draw lines of equal relative luminance |
+| `line_thickness` | Line Thickness | optional | 1.0 | Set the thickness of luminance isolines |
+
+#### 14.4. The `render_stamp_post_processing_stage` Model
+
+| Parameter | Label | Presence | Default | Description |
+| :-------- | :---- | :------- | :------ | :---------- |
+| `order` | Order | **required** | 0 | Determines the order in which this stage is applied |
+| `format_string` | Format String | optional | `appleseed {lib-version} | Time: {render-time}` | Render stamp text
+Available predefined variables:
+{lib-name}, {lib-version},
+{lib-cpu-features}, {lib-config},
+{lib-build-date}, {lib-build-time},
+{render-time}, {peak-memory} |
+| `scale_factor` | Scale Factor | optional | 1.0 | Controls the size of the render stamp |
+
+#### 14.5. The `tone_map_post_processing_stage` Model
+
+| Parameter | Label | Presence | Default | Description |
+| :-------- | :---- | :------- | :------ | :---------- |
+| `order` | Order | **required** | 0 | Determines the order in which this stage is applied |
+| `tone_map_operator` | Operator | **required** | `linear` |  Possible values are: `aces_narkowicz` (ACES (Narkowicz)), `aces_unreal` (ACES (Unreal)), `filmic_hejl` (Filmic (Hejl)), `filmic_piecewise` (Filmic (Piecewise)), `filmic_uncharted` (Filmic (Uncharted)), `linear` (Linear), `reinhard` (Reinhard), `reinhard_extended` (Reinhard (Extended)). |
+| `clamp_colors` | Clamp Colors | optional | `true` |  |
+| `aces_narkowicz_exposure_bias` | Exposure bias | optional | 0.8 |  |
+| `filmic_uncharted_A` | Shoulder Strength (A) | optional | 0.22 |  |
+| `filmic_uncharted_B` | Linear Strength (B) | optional | 0.30 |  |
+| `filmic_uncharted_C` | Linear Angle (C) | optional | 0.10 |  |
+| `filmic_uncharted_D` | Toe Strength (D) | optional | 0.20 |  |
+| `filmic_uncharted_E` | Toe Numerator (E) | optional | 0.01 |  |
+| `filmic_uncharted_F` | Toe Denominator (F) | optional | 0.30 |  |
+| `filmic_uncharted_W` | Linear white point | optional | 11.2 |  |
+| `filmic_uncharted_exposure_bias` | Exposure bias | optional | 2.0 |  |
+| `filmic_piecewise_toe_strength` | Toe Strength | optional | 0.0 |  |
+| `filmic_piecewise_toe_length` | Toe Length | optional | 0.5 |  |
+| `filmic_piecewise_shoulder_strength` | Shoulder Strength | optional | 0.0 |  |
+| `filmic_piecewise_shoulder_length` | Shoulder Length (F-stops) | optional | 0.5 |  |
+| `filmic_piecewise_shoulder_angle` | Shoulder Angle | optional | 0.0 |  |
+| `reinhard_use_luminance` | Use Luminance | optional | `true` |  |
+| `reinhard_extended_max_white` | Max White | optional | 1.0 |  |
+| `reinhard_extended_use_luminance` | Use Luminance | optional | `true` |  |
+
+#### 14.6. The `vignette_post_processing_stage` Model
+
+| Parameter | Label | Presence | Default | Description |
+| :-------- | :---- | :------- | :------ | :---------- |
+| `order` | Order | **required** | 0 | Determines the order in which this stage is applied |
+| `intensity` | Intensity | optional | 0.5 | Strength of the vignetting effect
+(higher values lead to stronger darkening of the image edges) |
+| `anisotropy` | Anisotropy | optional | 0.0 | Vignette's degree of deviation from a circle
+(0.0 = perfectly rounded, 1.0 = mimics the image aspect ratio) |
 
 ### 15. Built-in Surface Shader Models
 
@@ -795,6 +836,8 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | `scattering_multiplier` | Scattering Coefficient Multiplier | optional | 1.0 |  |
 | `phase_function_model` | Phase Function Model | **required** | `isotropic` |  Possible values are: `henyey` (Henyey-Greenstein), `isotropic` (Isotropic). |
 | `average_cosine` | Average Cosine (g) | optional | 0.0 |  |
+
+
 
 
 
