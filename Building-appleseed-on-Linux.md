@@ -54,6 +54,12 @@ and execute it, e.g.
 
     ./qt-unified-linux-x64-3.1.1-online.run
 
+### Python 2.7
+A system installation of Python 2.7 is necessary to build appleseed studio. Current Fedora 33 does not come anymore with Python 2.7 installed by default. It needs to be added manually via dnf:
+
+`sudo dnf install python2.7`
+
+
 ## Building appleseed
 
 1. Download the prebuilt dependencies package and unpack it:  
