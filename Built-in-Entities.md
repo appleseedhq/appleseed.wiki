@@ -182,15 +182,45 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | `anisotropy` | Anisotropy | optional | 0.0 |  |
 | `energy_compensation` | Energy Compensation | optional | 0.0 |  |
 
-#### 2.13. The `orennayar_brdf` Model
+#### 2.13. The `microfacet_normal_mapping_blinn_brdf` Model
+
+| Parameter | Label | Presence | Default | Description |
+| :-------- | :---- | :------- | :------ | :---------- |
+| `exponent` | Exponent | **required** | 0.5 |  |
+| `ior` | Index of Refraction | **required** | 1.5 |  |
+
+#### 2.14. The `microfacet_normal_mapping_glossy_brdf` Model
+
+| Parameter | Label | Presence | Default | Description |
+| :-------- | :---- | :------- | :------ | :---------- |
+| `reflectance` | Reflectance | **required** | 0.75 |  |
+| `reflectance_multiplier` | Reflectance Multiplier | optional | 1.0 |  |
+| `roughness` | Roughness | optional | 0.15 |  |
+| `anisotropy` | Anisotropy | optional | 0.0 |  |
+| `ior` | Index of Refraction | **required** | 1.5 |  |
+| `fresnel_weight` | Fresnel Weight | optional | 1.0 |  |
+| `energy_compensation` | Energy Compensation | optional | 0.0 |  |
+
+#### 2.15. The `microfacet_normal_mapping_lambertian_brdf` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
 | `reflectance` | Reflectance | **required** | 0.5 |  |
 | `reflectance_multiplier` | Reflectance Multiplier | optional | 1.0 |  |
-| `roughness` | Roughness | **required** | 0.1 |  |
 
-#### 2.14. The `plastic_brdf` Model
+#### 2.16. The `microfacet_normal_mapping_metal_brdf` Model
+
+| Parameter | Label | Presence | Default | Description |
+| :-------- | :---- | :------- | :------ | :---------- |
+| `normal_reflectance` | Normal Reflectance | **required** | 0.92 |  |
+| `edge_tint` | Edge Tint | **required** | 0.98 |  |
+| `edge_tint_weight` | Edge Tint Weight | optional | 1.0 |  |
+| `reflectance_multiplier` | Reflectance Multiplier | optional | 1.0 |  |
+| `roughness` | Roughness | optional | 0.15 |  |
+| `anisotropy` | Anisotropy | optional | 0.0 |  |
+| `energy_compensation` | Energy Compensation | optional | 0.0 |  |
+
+#### 2.17. The `microfacet_normal_mapping_plastic_brdf` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
@@ -202,21 +232,48 @@ In Windows the command to save the output as a markdown file named metadata.md w
 | `ior` | Index of Refraction | **required** | 1.5 |  |
 | `internal_scattering` | Internal Scattering | optional | 1.0 |  |
 
-#### 2.15. The `sheen_brdf` Model
+#### 2.18. The `microfacet_normal_mapping_sheen_brdf` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
 | `reflectance` | Reflectance | **required** | 0.5 |  |
 | `reflectance_multiplier` | Reflectance Multiplier | optional | 1.0 |  |
 
-#### 2.16. The `specular_brdf` Model
+#### 2.19. The `orennayar_brdf` Model
+
+| Parameter | Label | Presence | Default | Description |
+| :-------- | :---- | :------- | :------ | :---------- |
+| `reflectance` | Reflectance | **required** | 0.5 |  |
+| `reflectance_multiplier` | Reflectance Multiplier | optional | 1.0 |  |
+| `roughness` | Roughness | **required** | 0.1 |  |
+
+#### 2.20. The `plastic_brdf` Model
+
+| Parameter | Label | Presence | Default | Description |
+| :-------- | :---- | :------- | :------ | :---------- |
+| `diffuse_reflectance` | Diffuse Reflectance | **required** | 0.5 |  |
+| `diffuse_reflectance_multiplier` | Diffuse Reflectance Multiplier | optional | 1.0 |  |
+| `specular_reflectance` | Specular Reflectance | **required** | 1.0 |  |
+| `specular_reflectance_multiplier` | Specular Reflectance Multiplier | optional | 1.0 |  |
+| `roughness` | Roughness | optional | 0.15 |  |
+| `ior` | Index of Refraction | **required** | 1.5 |  |
+| `internal_scattering` | Internal Scattering | optional | 1.0 |  |
+
+#### 2.21. The `sheen_brdf` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
 | `reflectance` | Reflectance | **required** | 0.5 |  |
 | `reflectance_multiplier` | Reflectance Multiplier | optional | 1.0 |  |
 
-#### 2.17. The `specular_btdf` Model
+#### 2.22. The `specular_brdf` Model
+
+| Parameter | Label | Presence | Default | Description |
+| :-------- | :---- | :------- | :------ | :---------- |
+| `reflectance` | Reflectance | **required** | 0.5 |  |
+| `reflectance_multiplier` | Reflectance Multiplier | optional | 1.0 |  |
+
+#### 2.23. The `specular_btdf` Model
 
 | Parameter | Label | Presence | Default | Description |
 | :-------- | :---- | :------- | :------ | :---------- |
@@ -836,8 +893,4 @@ Available predefined variables:
 | `scattering_multiplier` | Scattering Coefficient Multiplier | optional | 1.0 |  |
 | `phase_function_model` | Phase Function Model | **required** | `isotropic` |  Possible values are: `henyey` (Henyey-Greenstein), `isotropic` (Isotropic). |
 | `average_cosine` | Average Cosine (g) | optional | 0.0 |  |
-
-
-
-
 
