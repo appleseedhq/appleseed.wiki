@@ -32,10 +32,11 @@
 
 #### 2020 Edition
 
-We were accepted into the program.
+We were accepted into the program, and our participation was once again a success!
 
-* [[How to Apply]]
 * 💡 [[List of Project Ideas for GSoC 2020]]
+* 📝 [Lovro's Final Report](https://github.com/lorentzo/GSOC-2020-Report)
+* 📝 [Tiago's Final Report](https://github.com/laurelkeys/gsoc-2020/blob/master/gsoc-final-report.md)
 
 #### 2019 Edition
 
