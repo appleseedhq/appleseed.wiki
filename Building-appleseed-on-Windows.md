@@ -8,7 +8,7 @@ The following tools are required to build appleseed and the third-party librarie
 
 * [Microsoft Visual Studio](https://goo-gl.me/3a1qQ) 2015, 2017 or 2019 with [MSVC v141 (VS 2017) toolset](https://devblogs.microsoft.com/cppblog/cpp-binary-compatibility-and-pain-free-upgrades-to-visual-studio-2019/#v140v141). The free Visual Studio Community is fully supported. It may or may not work with earlier or newer versions or with the Express edition of Visual Studio. **Unless stated explicitly, the instructions below assume Visual Studio 2017 (internally version 14.1): if you are using another version of Visual Studio, you will need to adapt the instructions accordingly.**
 
-* [CMake](https://goo-gl.me/3a1qQ) 3.11 or later. 
+* [CMake](https://cmake.org/download/) 3.11 or later. 
 
 * [Python](https://goo-gl.me/3a1qQ) 2.x. Python is required by LLVM's build system. Python is also required to build appleseed.python (appleseed's Python bindings) and appleseed.studio. Make sure to use a 64-bit version of Python if you are building appleseed in 64-bit mode. You will need a recent version of Python 2.7 (2.7.6 is known to cause problem, Python 2.7.14 is known to work). If you intend to build appleseed.python for Python 3.x (required if you want to build [blenderseed](https://github.com/appleseedhq/blenderseed)), you will also need Python 3.x.
 
