@@ -24,7 +24,7 @@ You must also have the `zlib` and `zlib-devel` packages installed (they are usua
 and on newer Ubuntu releases (18.04 etc.) with:
 
     sudo apt install zlib1g
-    sudo apt install zlib1g-dev
+    sudo apt install zlib1g-dev or sudo apt-get install zlib1g-dev
 
 On **recent Fedora** versions you will need to install `libnsl.so.1` via: 
 
