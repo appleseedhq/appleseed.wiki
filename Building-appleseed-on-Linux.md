@@ -115,6 +115,14 @@ A system installation of Python 2.7 is necessary to build appleseed studio. Curr
    make
    ```
 
+   After you run the CMake command if several warnings are raised, Include both of these lines in the `CMakeLists.txt` file present in the root              directory of appleseed.
+Add these lines right below the `cmake_minimum_required` command
+   ```
+   set(CMAKE_SKIP_BUILD_RPATH TRUE)
+   set(CMAKE_BUILD_WITH_INSTALL_RPATH TRUE)
+
+   ```
+
    This will install appleseed binaries under the `sandbox/bin/Ship/` directory.
 
    If you are not using the compiler in Red Hat Developer Toolset 6, add the following line to the CMake command:
