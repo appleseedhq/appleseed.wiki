@@ -114,6 +114,7 @@ A system installation of Python 2.7 is necessary to build appleseed studio. Curr
      ..
    make
    ```
+  You can also use `make -j$(nproc)` to run multiple jobs parallely and speed up the build process
 
    After you run the CMake command if several warnings are raised, Include both of these lines in the `CMakeLists.txt` file present in the root              directory of appleseed.
 Add these lines right below the `cmake_minimum_required` command
